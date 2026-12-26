@@ -1,0 +1,27 @@
+[
+  {
+    "file": "art/ivanovic-autoportret.jpg",
+    "artist": "Katarina Ivanović",
+    "title": "Autoportret",
+    "year": 1836,
+    "institution": "Narodni muzej Srbije",
+    "source": "https://commons.wikimedia.org/wiki/File%3AKatarina_Ivanovic%2C_Autoportret_v.jpg",
+    "rights": "Public-domain artwork and faithful photographic reproduction as described in source."
+  },
+  {
+    "file": "art/ivanovic-sarajlija.jpg",
+    "artist": "Katarina Ivanović",
+    "title": "Sima Milutinović Sarajlija",
+    "year": 1840,
+    "source": "https://commons.wikimedia.org/wiki/File%3ASima_Milutinovi%C4%87_Sarajlija.jpg",
+    "rights": "Public-domain artwork per source; image resized for web display."
+  },
+  {
+    "file": "/gens/art/ostrvo-ljubavi.jpg",
+    "artist": "Nadežda Petrović",
+    "title": "Ostrvo ljubavi",
+    "year": 1907,
+    "source": "https://commons.wikimedia.org/wiki/File%3ANade%C5%BEda_Petrovi%C4%87_-_Ostrvo_ljubavi%2C_1907.jpg",
+    "rights": "Existing public-domain image hosted on Gens."
+  }
+]

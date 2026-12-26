@@ -1,6 +1,4 @@
 {
   "development": true,
-  "metrum_enabled": false,
-  "editorial_status_sr": "Развојни приказ. Независна провера штампаних издања, систематски преглед историјских превода, поравнање реч по реч и стручна редакција нису завршени.",
-  "editorial_status_en": "Development preview. Independent print collation, systematic historical translation research, word-by-word alignment and expert editorial review remain incomplete."
+  "metrum_enabled": true
 }

@@ -1,18 +1,1 @@
-{
-  "status": "development_version",
-  "poems": 1051,
-  "authors": 24,
-  "source_versions": 1062,
-  "complete_translated_works": 267,
-  "complete_translation_versions": 272,
-  "external_translation_versions": 8,
-  "digitally_complete_collections": 6,
-  "multi_source_works": 11,
-  "source_lines": 31681,
-  "complete_text_files": 1334,
-  "frontmatter_text_files": 1,
-  "date": "2026-12-26",
-  "glossed_source_lines": 47,
-  "glossed_source_works": 12,
-  "glossed_tokens": 222
-}
+{"status":"development_version","poems":1051,"authors":24,"source_versions":1062,"complete_translated_works":361,"complete_translation_versions":366,"external_translation_versions":8,"digitally_complete_collections":6,"multi_source_works":11,"source_lines":31681,"complete_text_files":1428,"frontmatter_text_files":1,"date":"2026-12-26","glossed_source_lines":47,"glossed_source_works":12,"glossed_tokens":222}

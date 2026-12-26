@@ -45,3 +45,16 @@ main{min-height:68vh;padding:38px 0 70px}h1,h2,h3{font-family:var(--serif);font-
 .collection-grid>h2{grid-column:1/-1}
 
 .missing-portrait{padding:7px 16px;background:var(--pale);color:var(--muted);font-size:.75rem}.poet-card:has(.missing-portrait) .pcrop{height:180px}.poetry-sources{margin-top:28px;text-align:center}
+
+/* Reader-local controls; appear at the anchored line and on focus/hover. */
+.verse-mode-actions{display:flex;position:absolute;right:0;top:0;gap:2px;background:var(--sheet);border:1px solid var(--line);border-radius:4px;opacity:0;pointer-events:none;z-index:2}
+.verse-mode-actions button{background:transparent;border:0;color:var(--deep);font:600 1rem/1 var(--body);min-width:28px;min-height:28px;padding:4px}
+.verse:hover .verse-mode-actions,.verse.active .verse-mode-actions,.verse:focus-within .verse-mode-actions{opacity:1;pointer-events:auto}
+.verse-mode-actions button:hover,.verse-mode-actions button:focus-visible{background:var(--deep);color:#fff}
+.verse.active .verse-text,.verse:hover .verse-text{padding-right:64px}
+.about-panel{padding:0;overflow:hidden;border-radius:10px;margin:24px 0;background:var(--sheet)}
+.about-panel>.pcrop{height:90px}.about-body{padding:clamp(20px,4vw,40px)}
+.about-body h3{margin:30px 0 14px}.about-source-list{columns:2;column-gap:34px;padding-left:1.3em;line-height:1.9}.about-source-list li{break-inside:avoid;overflow-wrap:anywhere}
+.about-body .button{display:inline-flex;align-items:center;white-space:normal}
+.pcard{cursor:pointer}.pbody{border-top:0}
+@media(max-width:600px){.about-source-list{columns:1}.about-panel>.pcrop{height:70px}.reader.both .verse.active .verse-mode-actions{top:-20px}.reader.both .verse.active .verse-text,.reader.both .verse:hover .verse-text{padding-right:0}.reader.both .verse-mode-actions button{min-width:24px;min-height:24px;font-size:.85rem}.verse.active .verse-mode-actions{top:-20px}.verse.active .verse-text{padding-right:0}.verse:hover .verse-text{padding-right:0}}

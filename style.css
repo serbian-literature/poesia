@@ -15,3 +15,13 @@ main{min-height:68vh;padding:38px 0 70px}h1,h2,h3{font-family:var(--serif);font-
 .reader-settings label{min-width:0;max-width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap}.reader-settings label select{min-width:0;max-width:100%;text-overflow:ellipsis}.reader-settings select{max-width:min(100%,480px)}@media(max-width:720px){.reader-settings label{flex:1 1 100%;display:grid;grid-template-columns:minmax(0,1fr);gap:3px}.reader-settings label select{width:100%;min-width:0;max-width:100%;font-size:.82rem}.reader-actions .actions{min-width:0;max-width:100%}.reader-actions .button{white-space:normal}.reader.both .verse-column{min-width:0}.reader .verse-title{overflow-wrap:anywhere}}
 
 .source-note-link{font-size:.75em;vertical-align:super;text-decoration:underline dotted;text-underline-offset:2px;margin-left:3px}
+
+/* One real scroll viewport for side-by-side reading: every movement affects both texts. */
+.reader.both{max-height:min(75vh,800px);overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:auto;scrollbar-gutter:stable;align-items:stretch;gap:0;border:1px solid var(--line);background:var(--sheet);padding:0}
+.reader.both .verse-column{max-height:none!important;overflow:visible!important;overscroll-behavior:auto;border:0;min-width:0;background:var(--sheet)}
+.reader.both .verse-column+.verse-column{border-left:1px solid var(--line)}
+.reader.both .alignment-pad{display:block;min-height:0;flex:none;padding:0;margin:0}
+.gloss-unavailable{display:inline-block;font:400 .76rem/1.5 var(--body);color:var(--muted);padding:5px 0;max-width:100%}
+.gloss-count{font-size:.8em;color:inherit;opacity:.85;white-space:nowrap}.gloss-info{line-height:1.5}
+.reader.both:focus-visible{outline:3px solid #587ca1;outline-offset:2px}
+@media(max-width:720px){.reader.both{max-height:68svh;scrollbar-gutter:auto;gap:0}.reader.both .verse-column{padding:9px 7px}.reader.both .verse-column .gloss-unavailable{font-size:.69rem}.reader.both .verse-title{align-items:flex-start}.reader.both .verse-title .button{white-space:normal}.reader.both .verse-column .wordpairs{gap:.12em .25em}.reader.both .verse-column .pair{max-width:100%;overflow-wrap:anywhere}}

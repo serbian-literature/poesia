@@ -331,5 +331,163 @@
       "PV-16940-bb66e1e04bc810f3-l009": "PV-16940-7eea61e483f07a90-l017",
       "PV-16940-bb66e1e04bc810f3-l010": "PV-16940-7eea61e483f07a90-l019"
     }
+  },
+  {
+    "poem_id": "PW-ws-17116",
+    "prior_source_version_id": "PV-17116-62f88ca5b6698582",
+    "restored_source_version_id": "PV-17116-f6bdef558a0a4c93",
+    "old_lines": 16,
+    "new_lines": 25,
+    "missing_lines_restored": 10,
+    "removed_paratext_lines": [
+      {
+        "previous_line_id": "PV-17116-62f88ca5b6698582-l016",
+        "text": "Уб."
+      }
+    ],
+    "archived_translation_ids": [
+      "PV-17116-62f88ca5b6698582-en-meaning-f8116bbc7e"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%82%D0%BF%D1%98%D0%B5%D0%B2_%D0%BD%D0%B0_%D0%BF%D1%98%D0%B5%D1%81%D0%BC%D1%83_%D0%BE_%D1%81%D0%B2._%D0%A1%D0%B0%D0%B2%D0%B8&oldid=128163",
+    "source_edition": "Ова песма је објављена у часопису Подунавка 1846, бр. 4, и у књизи Пјесме 1854.; Јован Илић: Целокупна дела, страна 16-17. Библиотека српских писаца, Народна просвета.",
+    "audit_date": "2026-12-27",
+    "source_mapping": {
+      "PV-17116-62f88ca5b6698582-l001": "PV-17116-f6bdef558a0a4c93-l001",
+      "PV-17116-62f88ca5b6698582-l002": "PV-17116-f6bdef558a0a4c93-l002",
+      "PV-17116-62f88ca5b6698582-l003": "PV-17116-f6bdef558a0a4c93-l005",
+      "PV-17116-62f88ca5b6698582-l004": "PV-17116-f6bdef558a0a4c93-l006",
+      "PV-17116-62f88ca5b6698582-l005": "PV-17116-f6bdef558a0a4c93-l007",
+      "PV-17116-62f88ca5b6698582-l006": "PV-17116-f6bdef558a0a4c93-l010",
+      "PV-17116-62f88ca5b6698582-l007": "PV-17116-f6bdef558a0a4c93-l011",
+      "PV-17116-62f88ca5b6698582-l008": "PV-17116-f6bdef558a0a4c93-l012",
+      "PV-17116-62f88ca5b6698582-l009": "PV-17116-f6bdef558a0a4c93-l015",
+      "PV-17116-62f88ca5b6698582-l010": "PV-17116-f6bdef558a0a4c93-l016",
+      "PV-17116-62f88ca5b6698582-l011": "PV-17116-f6bdef558a0a4c93-l017",
+      "PV-17116-62f88ca5b6698582-l012": "PV-17116-f6bdef558a0a4c93-l020",
+      "PV-17116-62f88ca5b6698582-l013": "PV-17116-f6bdef558a0a4c93-l021",
+      "PV-17116-62f88ca5b6698582-l014": "PV-17116-f6bdef558a0a4c93-l022",
+      "PV-17116-62f88ca5b6698582-l015": "PV-17116-f6bdef558a0a4c93-l025"
+    }
+  },
+  {
+    "poem_id": "PW-ws-16855",
+    "prior_source_version_id": "PV-16855-9a1f4fa0e556b5db",
+    "restored_source_version_id": "PV-16855-8eb7d1f5382b278d",
+    "old_lines": 10,
+    "new_lines": 14,
+    "missing_lines_restored": 4,
+    "removed_paratext_lines": [],
+    "archived_translation_ids": [
+      "PV-16855-9a1f4fa0e556b5db-en-meaning-2492a17542"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%82%D0%BE%D1%80%D1%92%D1%83_%D0%A1%D0%B8%D0%BC%D0%B8%D1%9B%D1%83&oldid=128154",
+    "source_edition": "Ова песма издата у: Пјесме 1854 ; рукопис; Јован Илић: Целокупна дела, страна 77 , Библиотека српских писаца, Народна просвета.",
+    "audit_date": "2026-12-27",
+    "source_mapping": {
+      "PV-16855-9a1f4fa0e556b5db-l001": "PV-16855-8eb7d1f5382b278d-l002",
+      "PV-16855-9a1f4fa0e556b5db-l002": "PV-16855-8eb7d1f5382b278d-l003",
+      "PV-16855-9a1f4fa0e556b5db-l003": "PV-16855-8eb7d1f5382b278d-l004",
+      "PV-16855-9a1f4fa0e556b5db-l004": "PV-16855-8eb7d1f5382b278d-l006",
+      "PV-16855-9a1f4fa0e556b5db-l005": "PV-16855-8eb7d1f5382b278d-l007",
+      "PV-16855-9a1f4fa0e556b5db-l006": "PV-16855-8eb7d1f5382b278d-l008",
+      "PV-16855-9a1f4fa0e556b5db-l007": "PV-16855-8eb7d1f5382b278d-l010",
+      "PV-16855-9a1f4fa0e556b5db-l008": "PV-16855-8eb7d1f5382b278d-l011",
+      "PV-16855-9a1f4fa0e556b5db-l009": "PV-16855-8eb7d1f5382b278d-l013",
+      "PV-16855-9a1f4fa0e556b5db-l010": "PV-16855-8eb7d1f5382b278d-l014"
+    }
+  },
+  {
+    "poem_id": "PW-ws-16901",
+    "prior_source_version_id": "PV-16901-98dd30780148d9b4",
+    "restored_source_version_id": "PV-16901-578ad12ef8d1af87",
+    "old_lines": 10,
+    "new_lines": 14,
+    "missing_lines_restored": 4,
+    "removed_paratext_lines": [],
+    "archived_translation_ids": [
+      "PV-16901-98dd30780148d9b4-en-meaning-0e0c6b87cb"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%B8%D0%B1%D1%83%D0%BB%D0%BE&oldid=38072",
+    "source_edition": "Војислав Илић: Целокупна дела, Књига I, страна 46, Издање Свесловенске књижаре, М. Ј. Стефановића и Друга, Београд, 1922.",
+    "audit_date": "2026-12-27",
+    "source_mapping": {
+      "PV-16901-761b34aff25b45e0-l001": "PV-16901-578ad12ef8d1af87-l001",
+      "PV-16901-761b34aff25b45e0-l002": "PV-16901-578ad12ef8d1af87-l002",
+      "PV-16901-761b34aff25b45e0-l003": "PV-16901-578ad12ef8d1af87-l003",
+      "PV-16901-761b34aff25b45e0-l004": "PV-16901-578ad12ef8d1af87-l004",
+      "PV-16901-761b34aff25b45e0-l005": "PV-16901-578ad12ef8d1af87-l006",
+      "PV-16901-761b34aff25b45e0-l006": "PV-16901-578ad12ef8d1af87-l008",
+      "PV-16901-761b34aff25b45e0-l007": "PV-16901-578ad12ef8d1af87-l009",
+      "PV-16901-761b34aff25b45e0-l008": "PV-16901-578ad12ef8d1af87-l010",
+      "PV-16901-761b34aff25b45e0-l009": "PV-16901-578ad12ef8d1af87-l011",
+      "PV-16901-761b34aff25b45e0-l010": "PV-16901-578ad12ef8d1af87-l013"
+    }
+  },
+  {
+    "poem_id": "PW-ws-16902",
+    "prior_source_version_id": "PV-16902-8e9398cf5046aa7f",
+    "restored_source_version_id": "PV-16902-f8ae5949f69f467b",
+    "old_lines": 14,
+    "new_lines": 28,
+    "missing_lines_restored": 14,
+    "removed_paratext_lines": [],
+    "archived_translation_ids": [
+      "PV-16902-8e9398cf5046aa7f-en-meaning-2aa7906fa2"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%9B%D0%B5_(%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B)&oldid=38074",
+    "source_edition": "Војислав Илић: Целокупна дела, Књига I, страна 46-47, Издање Свесловенске књижаре, М. Ј. Стефановића и Друга, Београд, 1922.",
+    "audit_date": "2026-12-27",
+    "source_mapping": {
+      "PV-16902-f080e62445c92140-l001": "PV-16902-f8ae5949f69f467b-l005",
+      "PV-16902-f080e62445c92140-l002": "PV-16902-f8ae5949f69f467b-l006",
+      "PV-16902-f080e62445c92140-l003": "PV-16902-f8ae5949f69f467b-l007",
+      "PV-16902-f080e62445c92140-l004": "PV-16902-f8ae5949f69f467b-l009",
+      "PV-16902-f080e62445c92140-l005": "PV-16902-f8ae5949f69f467b-l010",
+      "PV-16902-f080e62445c92140-l006": "PV-16902-f8ae5949f69f467b-l011",
+      "PV-16902-f080e62445c92140-l007": "PV-16902-f8ae5949f69f467b-l012",
+      "PV-16902-f080e62445c92140-l008": "PV-16902-f8ae5949f69f467b-l017",
+      "PV-16902-f080e62445c92140-l009": "PV-16902-f8ae5949f69f467b-l018",
+      "PV-16902-f080e62445c92140-l010": "PV-16902-f8ae5949f69f467b-l019",
+      "PV-16902-f080e62445c92140-l011": "PV-16902-f8ae5949f69f467b-l021",
+      "PV-16902-f080e62445c92140-l012": "PV-16902-f8ae5949f69f467b-l022",
+      "PV-16902-f080e62445c92140-l013": "PV-16902-f8ae5949f69f467b-l023",
+      "PV-16902-f080e62445c92140-l014": "PV-16902-f8ae5949f69f467b-l024"
+    }
+  },
+  {
+    "poem_id": "PW-ws-16862",
+    "prior_source_version_id": "PV-16862-fde56d479f39e73c",
+    "restored_source_version_id": "PV-16862-41119f420a87d8fc",
+    "old_lines": 15,
+    "new_lines": 14,
+    "missing_lines_restored": 0,
+    "removed_paratext_lines": [
+      {
+        "previous_line_id": "PV-16862-fde56d479f39e73c-l001",
+        "text": "(По прочитан. Срб. Пешт. Нов. ч. 42)"
+      }
+    ],
+    "archived_translation_ids": [
+      "PV-16862-fde56d479f39e73c-en-meaning-f39dfb67dd"
+    ],
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BE%D0%BD%D0%B5%D1%82_%D1%81%D1%80%D0%BF%D1%81%D1%82%D0%B2%D1%83&oldid=128159",
+    "source_edition": "Ова песма је објављена у Српски Народни Лист, 1845, бр. 22.; Јован Илић: Целокупна дела, страна 12-13, Библиотека српских писаца, Народна просвета.",
+    "audit_date": "2026-12-27",
+    "source_mapping": {
+      "PV-16862-fde56d479f39e73c-l002": "PV-16862-41119f420a87d8fc-l001",
+      "PV-16862-fde56d479f39e73c-l003": "PV-16862-41119f420a87d8fc-l002",
+      "PV-16862-fde56d479f39e73c-l004": "PV-16862-41119f420a87d8fc-l003",
+      "PV-16862-fde56d479f39e73c-l005": "PV-16862-41119f420a87d8fc-l004",
+      "PV-16862-fde56d479f39e73c-l006": "PV-16862-41119f420a87d8fc-l005",
+      "PV-16862-fde56d479f39e73c-l007": "PV-16862-41119f420a87d8fc-l006",
+      "PV-16862-fde56d479f39e73c-l008": "PV-16862-41119f420a87d8fc-l007",
+      "PV-16862-fde56d479f39e73c-l009": "PV-16862-41119f420a87d8fc-l008",
+      "PV-16862-fde56d479f39e73c-l010": "PV-16862-41119f420a87d8fc-l009",
+      "PV-16862-fde56d479f39e73c-l011": "PV-16862-41119f420a87d8fc-l010",
+      "PV-16862-fde56d479f39e73c-l012": "PV-16862-41119f420a87d8fc-l011",
+      "PV-16862-fde56d479f39e73c-l013": "PV-16862-41119f420a87d8fc-l012",
+      "PV-16862-fde56d479f39e73c-l014": "PV-16862-41119f420a87d8fc-l013",
+      "PV-16862-fde56d479f39e73c-l015": "PV-16862-41119f420a87d8fc-l014"
+    }
   }
 ]

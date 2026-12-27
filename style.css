@@ -68,3 +68,30 @@ main{min-height:68vh;padding:38px 0 70px}h1,h2,h3{font-family:var(--serif);font-
 .chronology-tools p{margin:0;line-height:1.55}.chronology-tools .chronology-count{margin-top:7px}.chronology-tools label{display:grid;gap:4px;font-size:.88rem;font-weight:600}.chronology-tools select{width:100%;min-width:0}
 .ptimeline-marker{align-self:start;padding-right:10px}.ptimeline-marker h3{font-size:1.65rem;line-height:1.1;margin:0 0 12px;color:var(--deep)}.ptimeline.undated:after{background:var(--line)}.ptimeline-marker .phistory{display:flex;align-items:flex-start;gap:7px;margin:9px 0;font-size:.87rem;line-height:1.4}.phistory .history-icon{flex:0 0 20px;text-align:center}.phistory .history-icon img{width:18px;height:auto}
 @media(max-width:750px){.work-view-toggle{width:100%;justify-content:space-between}.work-view-toggle .view-option{flex:1;text-align:center;padding:9px 8px}.chronology-tools{grid-template-columns:1fr;gap:12px;padding:12px}.ptimeline-marker{padding-right:0}.ptimeline-marker h3{font-size:1.45rem}.ptimeline-marker .phistory{font-size:.85rem}}
+
+/* Poet cards harmonised with Theoria: artwork strip, uncropped real portrait,
+   name/dates and concise catalogue metadata, source outside the record link. */
+.poet-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:24px 0 32px;align-items:stretch}
+.poet-card-shell{display:flex;flex-direction:column;min-width:0;background:var(--sheet);border-radius:11px;cursor:pointer;transition:box-shadow .18s,border-color .18s}
+.poet-card-shell:hover,.poet-card-shell:focus-within{box-shadow:0 8px 20px #2946661a}
+.poet-card-shell>.pcard.poet-card{height:100%;min-height:0;flex:1;transform:none!important;box-shadow:none!important;cursor:pointer;display:flex;flex-direction:column}
+.poet-card-shell.has-credit>.pcard.poet-card{border-radius:11px 11px 0 0!important;border-bottom:0!important}
+.poet-portrait{position:relative;aspect-ratio:4/4.3;background:#f1eee7;border-bottom:1px solid var(--line);overflow:hidden}
+.poet-portrait img.poet-authentic-image{position:absolute;inset:0;height:100%!important;width:100%!important;max-height:none!important;object-fit:contain!important;object-position:center!important;background:#f1eee7;transform:none!important;display:block}
+.poet-portrait img[hidden]{display:none!important}
+.poet-portrait-placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:7px;padding:12px;color:var(--muted);text-align:center}
+.poet-portrait-placeholder span{font:400 clamp(2rem,5vw,3.1rem)/1 var(--serif);color:var(--deep);letter-spacing:.05em}
+.poet-portrait-placeholder small{font-size:.78rem}
+.poet-card-body{display:flex;flex-direction:column;flex:1;padding:15px 17px 18px}
+.poet-card-body h3{color:var(--ink);font:600 clamp(1.12rem,1.55vw,1.4rem)/1.25 var(--serif);margin:0 0 7px;overflow-wrap:anywhere}
+.poet-card-shell:hover .poet-card-body h3{color:var(--deep)}
+.poet-dates{margin:0 0 9px;color:var(--muted);font-size:.92rem;font-variant-numeric:tabular-nums}
+.poet-work-count{margin:0 0 6px;color:var(--deep);font-size:.86rem;font-weight:600}
+.poet-translations{display:flex;gap:4px 10px;flex-wrap:wrap;margin:0;color:var(--muted);font-size:.73rem;line-height:1.45}
+.poet-portrait-credit{margin:0;padding:8px 12px;border:1px solid var(--line);border-top-color:var(--line);border-radius:0 0 11px 11px;font-size:.68rem;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
+.poet-portrait-credit a{font-weight:600;color:var(--deep);text-underline-offset:3px;cursor:pointer}
+.poet-portrait-credit a:hover,.poet-portrait-credit a:focus-visible{text-decoration:underline}
+.profile figure .poet-portrait{border:1px solid var(--line);border-radius:7px}.profile figure .poet-portrait-credit{border:0;padding:8px 0 0}
+@media(max-width:1000px){.poet-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}}
+@media(max-width:670px){.poet-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.poet-card-body{padding:11px 9px 13px}.poet-card-body h3{font-size:1.05rem}.poet-dates{font-size:.79rem;margin-bottom:6px}.poet-work-count{font-size:.75rem}.poet-translations{font-size:.66rem;gap:3px 6px}.poet-portrait-credit{font-size:.62rem;padding:6px 8px}}
+@media(max-width:340px){.poet-grid{grid-template-columns:1fr}}

@@ -8357,7 +8357,17 @@
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l001",
                 "text": "Миле сeљанке",
-                "indent": 7
+                "indent": 7,
+                "gloss": [
+                  {
+                    "sr": "Миле",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "сeљанке",
+                    "en": "village girls"
+                  }
+                ]
               }
             ]
           },
@@ -8367,22 +8377,78 @@
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l002",
                 "text": "На посао лепи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "посао",
+                    "en": "work"
+                  },
+                  {
+                    "sr": "лепи",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l003",
                 "text": "Девице се дале,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Девице",
+                    "en": "maidens"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "дале,",
+                    "en": "set"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l004",
                 "text": "Те кидају вољно",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "кидају",
+                    "en": "pluck"
+                  },
+                  {
+                    "sr": "вољно",
+                    "en": "willingly"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l005",
                 "text": "Зумбуле и лале.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Зумбуле",
+                    "en": "hyacinths"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "лале.",
+                    "en": "tulips"
+                  }
+                ]
               }
             ]
           },
@@ -8392,22 +8458,82 @@
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l006",
                 "text": "О, сељанке драге,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "сељанке",
+                    "en": "village girls"
+                  },
+                  {
+                    "sr": "драге,",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l007",
                 "text": "О, пупољци лепи,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "пупољци",
+                    "en": "buds"
+                  },
+                  {
+                    "sr": "лепи,",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l008",
                 "text": "Кога ли ће стручак",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кога",
+                    "en": "whom"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "стручак",
+                    "en": "little sprig"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l009",
                 "text": "Мирисом да крепи?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Мирисом",
+                    "en": "with fragrance"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "крепи?",
+                    "en": "refresh"
+                  }
+                ]
               }
             ]
           },
@@ -8417,22 +8543,82 @@
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l010",
                 "text": "Питам их полако,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Питам",
+                    "en": "ask"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "полако,",
+                    "en": "gently"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l011",
                 "text": "Питам их по реду,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Питам",
+                    "en": "ask"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "реду,",
+                    "en": "turn"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l012",
                 "text": "Ал' пупољци рујни —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал'",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "пупољци",
+                    "en": "buds"
+                  },
+                  {
+                    "sr": "рујни",
+                    "en": "crimson"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l013",
                 "text": "Лагати умеду!",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Лагати",
+                    "en": "to lie"
+                  },
+                  {
+                    "sr": "умеду!",
+                    "en": "know how"
+                  }
+                ]
               }
             ]
           },
@@ -8442,22 +8628,78 @@
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l014",
                 "text": "О, врагови мали!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "врагови",
+                    "en": "devils"
+                  },
+                  {
+                    "sr": "мали!",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l015",
                 "text": "Девојане младе!",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Девојане",
+                    "en": "maidens"
+                  },
+                  {
+                    "sr": "младе!",
+                    "en": "young"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l016",
                 "text": "Пролеће ће каз'ти,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пролеће",
+                    "en": "spring"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "каз'ти,",
+                    "en": "tell"
+                  }
+                ]
               },
               {
                 "id": "PV-24512-7c485cb1e2c5e877-l017",
                 "text": "Оно — свате знаде!",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Оно",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "свате",
+                    "en": "everything [printed svate]"
+                  },
+                  {
+                    "sr": "знаде!",
+                    "en": "knows"
+                  }
+                ]
               }
             ]
           }
@@ -8489,7 +8731,184 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-24512-7c485cb1e2c5e877",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%B5_%D1%81%D1%99%D0%B0%D0%BD%D0%BA%D0%B5&oldid=115223",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f.txt",
+        "text_sha256": "9d8dc2134f79dc4df5f6970a507e206cffeff970e3d1ef5f6a356a08afcc452b",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Dear Village Girls",
+        "card": {
+          "recordId": "poesia:PW-ws-24512",
+          "sourceVersionId": "PV-24512-7c485cb1e2c5e877",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%B5_%D1%81%D1%99%D0%B0%D0%BD%D0%BA%D0%B5&oldid=115223",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f",
+          "sha256": "9d8dc2134f79dc4df5f6970a507e206cffeff970e3d1ef5f6a356a08afcc452b",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%B5_%D1%81%D1%99%D0%B0%D0%BD%D0%BA%D0%B5&oldid=115223; edition reference: Ова песма је објављена у: Матица, 1868, стр. 728.; Јован Грчић Миленко: Целокупна дела, страна 48-49, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s001",
+            "lines": [
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s001-l001",
+                "text": "Dear village girls [repeated heading]",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l001"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s002",
+            "lines": [
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s002-l001",
+                "text": "To lovely work",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l002"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s002-l002",
+                "text": "The maidens set themselves,",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l003"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s002-l003",
+                "text": "And willingly pluck",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l004"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s002-l004",
+                "text": "Hyacinths and tulips.",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s003",
+            "lines": [
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s003-l001",
+                "text": "Oh, dear village girls,",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l006"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s003-l002",
+                "text": "Oh, lovely buds,",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l007"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s003-l003",
+                "text": "Whom shall the little sprig",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l008"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s003-l004",
+                "text": "Refresh with its fragrance?",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s004",
+            "lines": [
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s004-l001",
+                "text": "I ask them gently,",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l010"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s004-l002",
+                "text": "I ask them each in turn,",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l011"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s004-l003",
+                "text": "But these crimson buds —",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l012"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s004-l004",
+                "text": "Know how to tell lies!",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s005",
+            "lines": [
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s005-l001",
+                "text": "Oh, you little devils!",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l014"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s005-l002",
+                "text": "Young maidens!",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l015"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s005-l003",
+                "text": "Spring will tell me,",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l016"
+                ]
+              },
+              {
+                "id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f-s005-l004",
+                "text": "It knows everything!",
+                "source_line_ids": [
+                  "PV-24512-7c485cb1e2c5e877-l017"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

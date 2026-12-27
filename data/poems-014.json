@@ -2879,17 +2879,79 @@
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l002",
                 "text": "Кад ишета зора рујна",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "ишета",
+                    "en": "walks out"
+                  },
+                  {
+                    "sr": "зора",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "рујна",
+                    "en": "rosy"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l003",
                 "text": "— Љубованка бела дана —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "Љубованка",
+                    "en": "sweetheart"
+                  },
+                  {
+                    "sr": "бела",
+                    "en": "bright"
+                  },
+                  {
+                    "sr": "дана",
+                    "en": "day"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l004",
                 "text": "Срце ми је пуно рана.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "пуно",
+                    "en": "full"
+                  },
+                  {
+                    "sr": "рана.",
+                    "en": "wounds"
+                  }
+                ]
               }
             ]
           },
@@ -2899,17 +2961,79 @@
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l005",
                 "text": "Ој, та како не би било,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "било,",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l006",
                 "text": "Када нема мога миља,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is not"
+                  },
+                  {
+                    "sr": "мога",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "миља,",
+                    "en": "darling"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l007",
                 "text": "Да ми зору благосиља!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "зору",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "благосиља!",
+                    "en": "bless"
+                  }
+                ]
               }
             ]
           },
@@ -2919,17 +3043,79 @@
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l008",
                 "text": "Кад осване данак лепи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "осване",
+                    "en": "dawns"
+                  },
+                  {
+                    "sr": "данак",
+                    "en": "little day"
+                  },
+                  {
+                    "sr": "лепи,",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l009",
                 "text": "На мене се туге свале,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "туге",
+                    "en": "sorrows"
+                  },
+                  {
+                    "sr": "свале,",
+                    "en": "descend"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l010",
                 "text": "Па ми срце болом пале.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "болом",
+                    "en": "with pain"
+                  },
+                  {
+                    "sr": "пале.",
+                    "en": "set ablaze"
+                  }
+                ]
               }
             ]
           },
@@ -2939,17 +3125,79 @@
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l011",
                 "text": "Ој, та како да не пале,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "пале,",
+                    "en": "burn"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l012",
                 "text": "Када нема мога миља,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is not"
+                  },
+                  {
+                    "sr": "мога",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "миља,",
+                    "en": "darling"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l013",
                 "text": "Да ми данак благосиља!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "данак",
+                    "en": "little day"
+                  },
+                  {
+                    "sr": "благосиља!",
+                    "en": "bless"
+                  }
+                ]
               }
             ]
           },
@@ -2959,17 +3207,75 @@
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l014",
                 "text": "Кад рашири поноћ крила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "рашири",
+                    "en": "spreads"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "крила,",
+                    "en": "wings"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l015",
                 "text": "Око ми се склапа, дрема,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Око",
+                    "en": "eye"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "склапа,",
+                    "en": "closes"
+                  },
+                  {
+                    "sr": "дрема,",
+                    "en": "drowses"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l016",
                 "text": "Али души санка нема.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Али",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "души",
+                    "en": "for soul"
+                  },
+                  {
+                    "sr": "санка",
+                    "en": "little sleep"
+                  },
+                  {
+                    "sr": "нема.",
+                    "en": "there is not"
+                  }
+                ]
               }
             ]
           },
@@ -2979,17 +3285,79 @@
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l017",
                 "text": "Ој, та како и да буде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "буде,",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l018",
                 "text": "Када нема мога миља,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is not"
+                  },
+                  {
+                    "sr": "мога",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "миља,",
+                    "en": "darling"
+                  }
+                ]
               },
               {
                 "id": "PV-24508-5f4e9e54dee550a0-l019",
                 "text": "Да ми нојцу благосиља!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "нојцу",
+                    "en": "little night"
+                  },
+                  {
+                    "sr": "благосиља!",
+                    "en": "bless"
+                  }
+                ]
               }
             ]
           }
@@ -3053,7 +3421,196 @@
         ],
         "previous_version_id": "PV-24508-5f4e9e54dee550a0",
         "previous_text_sha256": "5f4e9e54dee550a04c2bcd0798cfd51e529c39db8bc4d4e826e48d96f98e135b",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-24508-c791dbaa6744c59c",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B6%D0%BD%D0%BE_%D1%81%D0%B5%D1%9B%D0%B0%D1%9A%D0%B5&oldid=57469",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652.txt",
+        "text_sha256": "a664aa76523fae9be2671460e0c6c24b8d885c30db42a7e3cc0e50432bf214cd",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Sad Remembrance",
+        "card": {
+          "recordId": "poesia:PW-ws-24508",
+          "sourceVersionId": "PV-24508-c791dbaa6744c59c",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B6%D0%BD%D0%BE_%D1%81%D0%B5%D1%9B%D0%B0%D1%9A%D0%B5&oldid=57469",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652",
+          "sha256": "a664aa76523fae9be2671460e0c6c24b8d885c30db42a7e3cc0e50432bf214cd",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B6%D0%BD%D0%BE_%D1%81%D0%B5%D1%9B%D0%B0%D1%9A%D0%B5&oldid=57469; edition reference: Ова песма је објављена у: Даница, 1865, стр. 521.; Јован Грчић Миленко: Целокупна дела, страна 16-17, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s001",
+            "lines": [
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s001-l001",
+                "text": "When the rosy dawn walks out",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l002"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s001-l002",
+                "text": "— Sweetheart of the bright day —",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l003"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s001-l003",
+                "text": "My heart is full of wounds.",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s002",
+            "lines": [
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s002-l001",
+                "text": "Oh, how could it not be so,",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l005"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s002-l002",
+                "text": "When my darling is not here",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l006"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s002-l003",
+                "text": "To bless the dawn for me!",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l007"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s003",
+            "lines": [
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s003-l001",
+                "text": "When the lovely day dawns,",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l008"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s003-l002",
+                "text": "Sorrows descend upon me,",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l009"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s003-l003",
+                "text": "And set my heart ablaze with pain.",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l010"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s004",
+            "lines": [
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s004-l001",
+                "text": "Oh, how could they not burn it,",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l011"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s004-l002",
+                "text": "When my darling is not here",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l012"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s004-l003",
+                "text": "To bless the little day for me!",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s005",
+            "lines": [
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s005-l001",
+                "text": "When midnight spreads its wings,",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l014"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s005-l002",
+                "text": "My eye closes, drowses,",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l015"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s005-l003",
+                "text": "But there is no sleep for my soul.",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s006",
+            "lines": [
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s006-l001",
+                "text": "Oh, how could there be sleep,",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l017"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s006-l002",
+                "text": "When my darling is not here",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l018"
+                ]
+              },
+              {
+                "id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652-s006-l003",
+                "text": "To bless the little night for me!",
+                "source_line_ids": [
+                  "PV-24508-5f4e9e54dee550a0-l019"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

@@ -1,8 +1,8 @@
 {
-  "accepted": 764,
-  "distinct_translated": 754,
+  "accepted": 774,
+  "distinct_translated": 760,
   "authors": 26,
-  "lines": 15223,
+  "lines": 15396,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -7458,6 +7458,116 @@
       "author_id": "PA-5369f7a1f71e",
       "kind": "meaning",
       "rights_evidence": "Velimir Rajić died 1915; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија „Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24225",
+      "source_version_id": "PV-24225-dcce3a53e6f089ef",
+      "translation_id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc",
+      "text_sha256": "e8b9c6e6fcfcf455f525b2e96349cf918d20b70bc48f8fca47cc8a0f81c9f417",
+      "source_text_sha256": "dcce3a53e6f089ef812da756fe02788eae1d234b7c2a7d204368e4ad10fe47eb",
+      "lines": 16,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=(%D0%A1%D0%B0%D0%BC._%D0%94%D0%B0%D0%BB%D0%B5%D0%BA%D0%BE._%D0%9D%D0%B8%D0%B3%D0%B4%D0%B5_%D1%99%D1%83%D0%B4%D1%81%D0%BA%D0%BE%D0%B3_%D0%B3%D0%BB%D0%B0%D1%81%D0%B0...)&oldid=57000; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 26"
+    },
+    {
+      "poem_id": "PW-ws-24226",
+      "source_version_id": "PV-24226-06107eb57dacd3eb",
+      "translation_id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7",
+      "text_sha256": "c85e9c42d784b3b8e9da73184a1ab88329d3a8e6d62800e9faff27c1bb754eb9",
+      "source_text_sha256": "06107eb57dacd3eb52c1a34a9b87fe84eb6e5a3f8975fb981d0f2b6307dfb5a1",
+      "lines": 12,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=(%D0%9F%D0%BE%D0%B4_%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D0%BC_%D0%B2%D0%B5%D0%BD%D1%86%D0%B5%D0%BC_%D0%BC%D1%80%D1%82%D0%B2%D0%B0_%D1%98%D0%B5%D1%81%D0%B5%D0%BD_%D0%BB%D0%B5%D0%B6%D0%B8...)&oldid=57001; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 26-27"
+    },
+    {
+      "poem_id": "PW-ws-24553",
+      "source_version_id": "PV-24553-9b8eebee9c39da27",
+      "translation_id": "PV-24553-9b8eebee9c39da27-en-meaning-91e4fc34be",
+      "text_sha256": "91e4fc34bea6bf57fd755f386c87353f8a3ac6bccd1fa2b9d89df3caeae116c7",
+      "source_text_sha256": "9b8eebee9c39da27ccf73b7f6eddd42055563a4888b8342d13383ee7027b1d61",
+      "lines": 20,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B2%D0%BE%D0%B4%D0%B0%D0%BC%D0%B0_%D0%B2%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%BC_(%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=57560; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 103"
+    },
+    {
+      "poem_id": "PW-ws-24555",
+      "source_version_id": "PV-24555-264e87aae4139981",
+      "translation_id": "PV-24555-264e87aae4139981-en-meaning-a3084731a5",
+      "text_sha256": "a3084731a551c851c7e79c927588d0ada67279e2bbfa20b64e78c202426ccde8",
+      "source_text_sha256": "264e87aae4139981170b39ec14e6e1de27f1c18f9e06a24770dfc2289574a0d9",
+      "lines": 26,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%80%D0%B0%D0%BE,_%D0%B2%D1%80%D0%B0%D0%BD%D0%B0_%D0%B8_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA&oldid=57562; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 104"
+    },
+    {
+      "poem_id": "PW-ws-17661",
+      "source_version_id": "PV-17661-558e2ff821dcbde8",
+      "translation_id": "PV-17661-558e2ff821dcbde8-en-meaning-918049a588",
+      "text_sha256": "918049a588f8cc42076a055413caf99ae419f369d4facedfc34e12274b17f26d",
+      "source_text_sha256": "558e2ff821dcbde8bf3d356c2318d7d6c385baa00e7960a262ea8055ff3f528d",
+      "lines": 12,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%82%D0%B0%D0%BE_%D1%81%D0%B0%D0%BC&oldid=41642; edition reference: Ова песма је објављена у: Даница, 1864, стр. 137.; Јован Грчић Миленко: Целокупна дела, страна 4-5, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-17660",
+      "source_version_id": "PV-17660-1eeaefb0e19b363c",
+      "translation_id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3",
+      "text_sha256": "3bebeeecb33f3319792be127086a58de604a030ff7cd87f976ea81108014581a",
+      "source_text_sha256": "1eeaefb0e19b363cb2fe204f383c0d019e89ff874067e5726d6f2cfc8b133fcf",
+      "lines": 16,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%B4_%D1%81%D0%B0%D0%BC_%D0%B1%D0%B8%D0%BE&oldid=44699; edition reference: Ова песма је објављена у: Даница, 1863, стр. 731.; Јован Грчић Миленко: Целокупна дела, страна 4, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-22253",
+      "source_version_id": "PV-22253-b0a13151fe7f94d3",
+      "translation_id": "PV-22253-b0a13151fe7f94d3-en-meaning-23aef97f7d",
+      "text_sha256": "23aef97f7d5682c691a4889161763efeeac0662c0776c9c41cd2f2f191cf900a",
+      "source_text_sha256": "b0a13151fe7f94d39f7108807421e2c5a4a2356e467df878a8415cc3a6211dcd",
+      "lines": 16,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0%D0%BF%D0%BB%D0%B0%D0%BA%D0%B0%D1%9B%D0%B5&oldid=52743; edition reference: Ова песма је објављена у: Даница. 1865, стр. 138.; Јован Грчић Миленко: Целокупна дела, страна 14, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-24512",
+      "source_version_id": "PV-24512-7c485cb1e2c5e877",
+      "translation_id": "PV-24512-7c485cb1e2c5e877-en-meaning-9d8dc2134f",
+      "text_sha256": "9d8dc2134f79dc4df5f6970a507e206cffeff970e3d1ef5f6a356a08afcc452b",
+      "source_text_sha256": "7c485cb1e2c5e87792e5a62ec97f136b8bb4248dcadca9eaeed20ed310e49cd5",
+      "lines": 17,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%B5_%D1%81%D1%99%D0%B0%D0%BD%D0%BA%D0%B5&oldid=115223; edition reference: Ова песма је објављена у: Матица, 1868, стр. 728.; Јован Грчић Миленко: Целокупна дела, страна 48-49, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-24508",
+      "source_version_id": "PV-24508-c791dbaa6744c59c",
+      "translation_id": "PV-24508-c791dbaa6744c59c-en-meaning-a664aa7652",
+      "text_sha256": "a664aa76523fae9be2671460e0c6c24b8d885c30db42a7e3cc0e50432bf214cd",
+      "source_text_sha256": "c791dbaa6744c59c513e9d8aab4693043718930da6774ed492ea00844c9a333a",
+      "lines": 18,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B6%D0%BD%D0%BE_%D1%81%D0%B5%D1%9B%D0%B0%D1%9A%D0%B5&oldid=57469; edition reference: Ова песма је објављена у: Даница, 1865, стр. 521.; Јован Грчић Миленко: Целокупна дела, страна 16-17, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-17659",
+      "source_version_id": "PV-17659-cb155eabaf224757",
+      "translation_id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2",
+      "text_sha256": "a0e019b7d2661ec5a8bcbc25cd37874911d6a801f219b6584b8fd3ae31ba4716",
+      "source_text_sha256": "cb155eabaf22475760dd67f780aca7c4672b600612510d9ea0dd400ed4d9418e",
+      "lines": 20,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5_%D0%B1%D0%BE%D1%98_%D0%BC%D0%B8_%D1%81%D0%B5&oldid=41643; edition reference: Ова песма је објављена у: Даница, 1863, стр. 557.; Јован Грчић Миленко: Целокупна дела, страна 3, Библиотека српских писаца, Народна просвета."
     }
   ],
   "rejected": []

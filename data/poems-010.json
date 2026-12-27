@@ -6078,22 +6078,102 @@
               {
                 "id": "PV-17659-cb155eabaf224757-l001",
                 "text": "Не бој ми се, злато моје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "бој",
+                    "en": "fear"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "for me"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "злато",
+                    "en": "treasure"
+                  },
+                  {
+                    "sr": "моје!",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l002",
                 "text": "Туде нико сада није,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Туде",
+                    "en": "here"
+                  },
+                  {
+                    "sr": "нико",
+                    "en": "nobody"
+                  },
+                  {
+                    "sr": "сада",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "није,",
+                    "en": "is not"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l003",
                 "text": "До славујак онај мали",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "До",
+                    "en": "except"
+                  },
+                  {
+                    "sr": "славујак",
+                    "en": "little nightingale"
+                  },
+                  {
+                    "sr": "онај",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "мали",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l004",
                 "text": "Што умилно песму вије.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "умилно",
+                    "en": "tenderly"
+                  },
+                  {
+                    "sr": "песму",
+                    "en": "song"
+                  },
+                  {
+                    "sr": "вије.",
+                    "en": "weaves"
+                  }
+                ]
               }
             ]
           },
@@ -6103,22 +6183,90 @@
               {
                 "id": "PV-17659-cb155eabaf224757-l005",
                 "text": "Гле, како је весео, душо!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гле,",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "весео,",
+                    "en": "cheerful"
+                  },
+                  {
+                    "sr": "душо!",
+                    "en": "soul"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l006",
                 "text": "Чуј, весело како поје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чуј,",
+                    "en": "hear"
+                  },
+                  {
+                    "sr": "весело",
+                    "en": "cheerfully"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "поје!",
+                    "en": "sings"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l007",
                 "text": "Опеваће плет песама,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Опеваће",
+                    "en": "will sing"
+                  },
+                  {
+                    "sr": "плет",
+                    "en": "garland"
+                  },
+                  {
+                    "sr": "песама,",
+                    "en": "songs"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l008",
                 "text": "Гледајући лице твоје.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гледајући",
+                    "en": "looking"
+                  },
+                  {
+                    "sr": "лице",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "твоје.",
+                    "en": "your"
+                  }
+                ]
               }
             ]
           },
@@ -6128,22 +6276,98 @@
               {
                 "id": "PV-17659-cb155eabaf224757-l009",
                 "text": "Не бој ми се, крине бели,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "бој",
+                    "en": "fear"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "for me"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "крине",
+                    "en": "lily"
+                  },
+                  {
+                    "sr": "бели,",
+                    "en": "white"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l010",
                 "text": "Моје лепо љиљан-цвеће;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "лепо",
+                    "en": "beautiful"
+                  },
+                  {
+                    "sr": "љиљан-цвеће;",
+                    "en": "lily flower"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l011",
                 "text": "Та славујак нашу тајну",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "славујак",
+                    "en": "little nightingale"
+                  },
+                  {
+                    "sr": "нашу",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "тајну",
+                    "en": "secret"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l012",
                 "text": "Ником, ником открит' неће.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ником,",
+                    "en": "to anyone"
+                  },
+                  {
+                    "sr": "ником",
+                    "en": "to anyone"
+                  },
+                  {
+                    "sr": "открит'",
+                    "en": "reveal"
+                  },
+                  {
+                    "sr": "неће.",
+                    "en": "not will"
+                  }
+                ]
               }
             ]
           },
@@ -6153,22 +6377,122 @@
               {
                 "id": "PV-17659-cb155eabaf224757-l013",
                 "text": "Ви'ш да су га већ занеле",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ви'ш",
+                    "en": "you see"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "занеле",
+                    "en": "enchanted"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l014",
                 "text": "Твоје лепе очи црне —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Твоје",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "лепе",
+                    "en": "lovely"
+                  },
+                  {
+                    "sr": "очи",
+                    "en": "eyes"
+                  },
+                  {
+                    "sr": "црне",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l015",
                 "text": "Смета ли ти? — севни оком,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смета",
+                    "en": "troubles"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "ти?",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "севни",
+                    "en": "flash"
+                  },
+                  {
+                    "sr": "оком,",
+                    "en": "with eye"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l016",
                 "text": "Сад ће с гране да посрне!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "гране",
+                    "en": "branch"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "посрне!",
+                    "en": "stumble"
+                  }
+                ]
               }
             ]
           },
@@ -6178,22 +6502,98 @@
               {
                 "id": "PV-17659-cb155eabaf224757-l017",
                 "text": "Остаћемо тада сами",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Остаћемо",
+                    "en": "we shall remain"
+                  },
+                  {
+                    "sr": "тада",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "сами",
+                    "en": "alone"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l018",
                 "text": "До зориног белог дана;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "До",
+                    "en": "until"
+                  },
+                  {
+                    "sr": "зориног",
+                    "en": "dawn's"
+                  },
+                  {
+                    "sr": "белог",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "дана;",
+                    "en": "day"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l019",
                 "text": "Та и ко би с' пре растао",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "с'",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "пре",
+                    "en": "sooner"
+                  },
+                  {
+                    "sr": "растао",
+                    "en": "part"
+                  }
+                ]
               },
               {
                 "id": "PV-17659-cb155eabaf224757-l020",
                 "text": "Од твојијех мед-усана!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "твојијех",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "мед-усана!",
+                    "en": "honey lips"
+                  }
+                ]
               }
             ]
           }
@@ -6225,7 +6625,205 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-17659-cb155eabaf224757",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5_%D0%B1%D0%BE%D1%98_%D0%BC%D0%B8_%D1%81%D0%B5&oldid=41643",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2.txt",
+        "text_sha256": "a0e019b7d2661ec5a8bcbc25cd37874911d6a801f219b6584b8fd3ae31ba4716",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Do Not Be Afraid",
+        "card": {
+          "recordId": "poesia:PW-ws-17659",
+          "sourceVersionId": "PV-17659-cb155eabaf224757",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5_%D0%B1%D0%BE%D1%98_%D0%BC%D0%B8_%D1%81%D0%B5&oldid=41643",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2",
+          "sha256": "a0e019b7d2661ec5a8bcbc25cd37874911d6a801f219b6584b8fd3ae31ba4716",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5_%D0%B1%D0%BE%D1%98_%D0%BC%D0%B8_%D1%81%D0%B5&oldid=41643; edition reference: Ова песма је објављена у: Даница, 1863, стр. 557.; Јован Грчић Миленко: Целокупна дела, страна 3, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s001",
+            "lines": [
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s001-l001",
+                "text": "Do not be afraid, my treasure!",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l001"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s001-l002",
+                "text": "There is nobody here now,",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l002"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s001-l003",
+                "text": "Except that little nightingale",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l003"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s001-l004",
+                "text": "Which tenderly weaves its song.",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s002",
+            "lines": [
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s002-l001",
+                "text": "Look how cheerful he is, darling!",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l005"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s002-l002",
+                "text": "Hear how cheerfully he sings!",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l006"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s002-l003",
+                "text": "He will sing a garland of songs",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l007"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s002-l004",
+                "text": "As he looks upon your face.",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s003",
+            "lines": [
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s003-l001",
+                "text": "Do not fear, white lily,",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l009"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s003-l002",
+                "text": "My beautiful lily flower;",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l010"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s003-l003",
+                "text": "The little nightingale, our secret,",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l011"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s003-l004",
+                "text": "Will never reveal to anyone, anyone.",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s004",
+            "lines": [
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s004-l001",
+                "text": "You see that he is already enchanted",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l013"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s004-l002",
+                "text": "By your lovely black eyes —",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l014"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s004-l003",
+                "text": "Does he trouble you? Flash your eyes,",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l015"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s004-l004",
+                "text": "And now he will stumble from the branch!",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s005",
+            "lines": [
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s005-l001",
+                "text": "Then we shall remain alone",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l017"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s005-l002",
+                "text": "Until the bright day of dawn;",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l018"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s005-l003",
+                "text": "Indeed, who would sooner part",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l019"
+                ]
+              },
+              {
+                "id": "PV-17659-cb155eabaf224757-en-meaning-a0e019b7d2-s005-l004",
+                "text": "From your honeyed lips!",
+                "source_line_ids": [
+                  "PV-17659-cb155eabaf224757-l020"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -12645,22 +13243,86 @@
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l001",
                 "text": "Кад сам био, Боже свети,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "I was"
+                  },
+                  {
+                    "sr": "био,",
+                    "en": "been"
+                  },
+                  {
+                    "sr": "Боже",
+                    "en": "God"
+                  },
+                  {
+                    "sr": "свети,",
+                    "en": "holy"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l002",
                 "text": "У Новоме Саду,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "Новоме",
+                    "en": "Novi"
+                  },
+                  {
+                    "sr": "Саду,",
+                    "en": "Sad"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l003",
                 "text": "Видео сам једну лепу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Видео",
+                    "en": "saw"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "I did"
+                  },
+                  {
+                    "sr": "једну",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "лепу",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l004",
                 "text": "Српкињицу младу.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Српкињицу",
+                    "en": "Serbian girl"
+                  },
+                  {
+                    "sr": "младу.",
+                    "en": "young"
+                  }
+                ]
               }
             ]
           },
@@ -12670,22 +13332,98 @@
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l005",
                 "text": "К'о небо јој очи плаве,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "К'о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "небо",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "очи",
+                    "en": "eyes"
+                  },
+                  {
+                    "sr": "плаве,",
+                    "en": "blue"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l006",
                 "text": "К'о ружица уста;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "К'о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "ружица",
+                    "en": "little rose"
+                  },
+                  {
+                    "sr": "уста;",
+                    "en": "lips"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l007",
                 "text": "А на врат јој, снежак бео,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "врат",
+                    "en": "neck"
+                  },
+                  {
+                    "sr": "јој,",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "снежак",
+                    "en": "little snow"
+                  },
+                  {
+                    "sr": "бео,",
+                    "en": "white"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l008",
                 "text": "Пала коса густа.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пала",
+                    "en": "fell"
+                  },
+                  {
+                    "sr": "коса",
+                    "en": "hair"
+                  },
+                  {
+                    "sr": "густа.",
+                    "en": "thick"
+                  }
+                ]
               }
             ]
           },
@@ -12695,22 +13433,90 @@
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l009",
                 "text": "На грудма јој кита цвећа,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "грудма",
+                    "en": "breast"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "кита",
+                    "en": "bunch"
+                  },
+                  {
+                    "sr": "цвећа,",
+                    "en": "flowers"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l010",
                 "text": "Понајвише плава, —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Понајвише",
+                    "en": "mostly"
+                  },
+                  {
+                    "sr": "плава,",
+                    "en": "blue"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l011",
                 "text": "Ој, та баш је Српкињица,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "баш",
+                    "en": "quite"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "Српкињица,",
+                    "en": "Serbian girl"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l012",
                 "text": "Српкињица права.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Српкињица",
+                    "en": "Serbian girl"
+                  },
+                  {
+                    "sr": "права.",
+                    "en": "true"
+                  }
+                ]
               }
             ]
           },
@@ -12720,22 +13526,90 @@
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l013",
                 "text": "И сад када какву видим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "какву",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "видим",
+                    "en": "I see"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l014",
                 "text": "Српкињицу младу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Српкињицу",
+                    "en": "Serbian girl"
+                  },
+                  {
+                    "sr": "младу,",
+                    "en": "young"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l015",
                 "text": "Одма с' сетим оне лепе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Одма",
+                    "en": "at once"
+                  },
+                  {
+                    "sr": "с'",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "сетим",
+                    "en": "remember"
+                  },
+                  {
+                    "sr": "оне",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "лепе",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-17660-1eeaefb0e19b363c-l016",
                 "text": "У Новоме Саду!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "Новоме",
+                    "en": "Novi"
+                  },
+                  {
+                    "sr": "Саду!",
+                    "en": "Sad"
+                  }
+                ]
               }
             ]
           }
@@ -12767,7 +13641,172 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-17660-1eeaefb0e19b363c",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%B4_%D1%81%D0%B0%D0%BC_%D0%B1%D0%B8%D0%BE&oldid=44699",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3.txt",
+        "text_sha256": "3bebeeecb33f3319792be127086a58de604a030ff7cd87f976ea81108014581a",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "When I Was",
+        "card": {
+          "recordId": "poesia:PW-ws-17660",
+          "sourceVersionId": "PV-17660-1eeaefb0e19b363c",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%B4_%D1%81%D0%B0%D0%BC_%D0%B1%D0%B8%D0%BE&oldid=44699",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3",
+          "sha256": "3bebeeecb33f3319792be127086a58de604a030ff7cd87f976ea81108014581a",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%B4_%D1%81%D0%B0%D0%BC_%D0%B1%D0%B8%D0%BE&oldid=44699; edition reference: Ова песма је објављена у: Даница, 1863, стр. 731.; Јован Грчић Миленко: Целокупна дела, страна 4, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s001",
+            "lines": [
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s001-l001",
+                "text": "When I was, holy God,",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l001"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s001-l002",
+                "text": "In Novi Sad,",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l002"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s001-l003",
+                "text": "I saw a lovely",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l003"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s001-l004",
+                "text": "Young Serbian girl.",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s002",
+            "lines": [
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s002-l001",
+                "text": "Like the sky her eyes were blue,",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l005"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s002-l002",
+                "text": "Like a little rose her lips;",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l006"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s002-l003",
+                "text": "And upon her neck, white as snow,",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l007"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s002-l004",
+                "text": "Fell her thick hair.",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s003",
+            "lines": [
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s003-l001",
+                "text": "At her breast a bunch of flowers,",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l009"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s003-l002",
+                "text": "Mostly blue, —",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l010"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s003-l003",
+                "text": "Oh, a Serbian girl indeed,",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l011"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s003-l004",
+                "text": "A true Serbian girl.",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s004",
+            "lines": [
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s004-l001",
+                "text": "And even now whenever I see",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l013"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s004-l002",
+                "text": "A young Serbian girl,",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l014"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s004-l003",
+                "text": "At once I remember that lovely one",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l015"
+                ]
+              },
+              {
+                "id": "PV-17660-1eeaefb0e19b363c-en-meaning-3bebeeecb3-s004-l004",
+                "text": "In Novi Sad!",
+                "source_line_ids": [
+                  "PV-17660-1eeaefb0e19b363c-l016"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

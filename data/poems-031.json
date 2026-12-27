@@ -13935,22 +13935,118 @@
               {
                 "id": "PV-24225-a931e9bccbebcad2-l002",
                 "text": "Сам. Далеко. Нигде људског гласа,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Сам.",
+                    "en": "alone"
+                  },
+                  {
+                    "sr": "Далеко.",
+                    "en": "far away"
+                  },
+                  {
+                    "sr": "Нигде",
+                    "en": "nowhere"
+                  },
+                  {
+                    "sr": "људског",
+                    "en": "human"
+                  },
+                  {
+                    "sr": "гласа,",
+                    "en": "voice"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l003",
                 "text": "Само шумор са гранчица вити';",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "шумор",
+                    "en": "rustle"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "гранчица",
+                    "en": "little branches"
+                  },
+                  {
+                    "sr": "вити';",
+                    "en": "slender"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l004",
                 "text": "А ноћ баца своје звезде сјајне",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "ноћ",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "баца",
+                    "en": "casts"
+                  },
+                  {
+                    "sr": "своје",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "звезде",
+                    "en": "stars"
+                  },
+                  {
+                    "sr": "сјајне",
+                    "en": "bright"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l005",
                 "text": "И са њима свод бескрајни кити.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "њима",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "свод",
+                    "en": "vault"
+                  },
+                  {
+                    "sr": "бескрајни",
+                    "en": "boundless"
+                  },
+                  {
+                    "sr": "кити.",
+                    "en": "adorns"
+                  }
+                ]
               }
             ]
           },
@@ -13960,22 +14056,130 @@
               {
                 "id": "PV-24225-a931e9bccbebcad2-l006",
                 "text": "И час небу молитва ми крене,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "час",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "towards heaven"
+                  },
+                  {
+                    "sr": "молитва",
+                    "en": "prayer"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "крене,",
+                    "en": "sets out"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l007",
                 "text": "Те ме теши, па ми душу крепи;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "so"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "теши,",
+                    "en": "comforts"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "душу",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "крепи;",
+                    "en": "strengthens"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l008",
                 "text": "А час опет овлада ме туга",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "час",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "опет",
+                    "en": "again"
+                  },
+                  {
+                    "sr": "овлада",
+                    "en": "overwhelms"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l009",
                 "text": "И срине ме са висина лепи'.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "срине",
+                    "en": "casts down"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "висина",
+                    "en": "heights"
+                  },
+                  {
+                    "sr": "лепи'.",
+                    "en": "lovely"
+                  }
+                ]
               }
             ]
           },
@@ -13985,22 +14189,122 @@
               {
                 "id": "PV-24225-a931e9bccbebcad2-l010",
                 "text": "Па шта хоћу? Тако питам себе,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "шта",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "хоћу?",
+                    "en": "want"
+                  },
+                  {
+                    "sr": "Тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "питам",
+                    "en": "ask"
+                  },
+                  {
+                    "sr": "себе,",
+                    "en": "myself"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l011",
                 "text": "Станем, мислим, ил' и разум стане.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Станем,",
+                    "en": "I stop"
+                  },
+                  {
+                    "sr": "мислим,",
+                    "en": "I think"
+                  },
+                  {
+                    "sr": "ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "разум",
+                    "en": "reason"
+                  },
+                  {
+                    "sr": "стане.",
+                    "en": "stops"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l012",
                 "text": "Ноћ. Тишина. Тек са неба сјајна",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ноћ.",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "Тишина.",
+                    "en": "silence"
+                  },
+                  {
+                    "sr": "Тек",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "неба",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "сјајна",
+                    "en": "shining"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l013",
                 "text": "Каткад кришом која капка кане...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Каткад",
+                    "en": "sometimes"
+                  },
+                  {
+                    "sr": "кришом",
+                    "en": "furtively"
+                  },
+                  {
+                    "sr": "која",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "капка",
+                    "en": "little drop"
+                  },
+                  {
+                    "sr": "кане...",
+                    "en": "falls"
+                  }
+                ]
               }
             ]
           },
@@ -14010,22 +14314,138 @@
               {
                 "id": "PV-24225-a931e9bccbebcad2-l014",
                 "text": "Срце, срце!... Ил' ти ниси криво.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Срце,",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "срце!...",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "Ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "ниси",
+                    "en": "are not"
+                  },
+                  {
+                    "sr": "криво.",
+                    "en": "to blame"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l015",
                 "text": "Ја разумем, што те немир схваћа:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "разумем,",
+                    "en": "understand"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "немир",
+                    "en": "unrest"
+                  },
+                  {
+                    "sr": "схваћа:",
+                    "en": "grips"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l016",
                 "text": "Дух је с неба, он би небу хтео,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дух",
+                    "en": "spirit"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "неба,",
+                    "en": "heaven"
+                  },
+                  {
+                    "sr": "он",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "to heaven"
+                  },
+                  {
+                    "sr": "хтео,",
+                    "en": "wish"
+                  }
+                ]
               },
               {
                 "id": "PV-24225-a931e9bccbebcad2-l017",
                 "text": "Ал' ме смртност у прах прози враћа.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал'",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "смртност",
+                    "en": "mortality"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "прах",
+                    "en": "dust"
+                  },
+                  {
+                    "sr": "прози",
+                    "en": "wretched"
+                  },
+                  {
+                    "sr": "враћа.",
+                    "en": "returns"
+                  }
+                ]
               }
             ]
           }
@@ -14089,7 +14509,11 @@
           }
         ],
         "previous_version_id": "PV-24225-a931e9bccbebcad2",
-        "previous_text_sha256": "a931e9bccbebcad250e49b175dfb2472a3007c84020ee76c51d2d8a209fb5c3a"
+        "previous_text_sha256": "a931e9bccbebcad250e49b175dfb2472a3007c84020ee76c51d2d8a209fb5c3a",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
       },
       {
         "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb",
@@ -14108,19 +14532,115 @@
             "lines": [
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l001",
-                "text": "Сам. Далеко. Нигде људска гласа,"
+                "text": "Сам. Далеко. Нигде људска гласа,",
+                "gloss": [
+                  {
+                    "sr": "Сам.",
+                    "en": "alone"
+                  },
+                  {
+                    "sr": "Далеко.",
+                    "en": "far away"
+                  },
+                  {
+                    "sr": "Нигде",
+                    "en": "nowhere"
+                  },
+                  {
+                    "sr": "људска",
+                    "en": "human"
+                  },
+                  {
+                    "sr": "гласа,",
+                    "en": "voice"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l002",
-                "text": "Само шумор са гранчица вити;"
+                "text": "Само шумор са гранчица вити;",
+                "gloss": [
+                  {
+                    "sr": "Само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "шумор",
+                    "en": "rustle"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "гранчица",
+                    "en": "little branches"
+                  },
+                  {
+                    "sr": "вити;",
+                    "en": "slender"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l003",
-                "text": "А ноћ баца своје звезде сјајне"
+                "text": "А ноћ баца своје звезде сјајне",
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "ноћ",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "баца",
+                    "en": "casts"
+                  },
+                  {
+                    "sr": "своје",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "звезде",
+                    "en": "stars"
+                  },
+                  {
+                    "sr": "сјајне",
+                    "en": "bright"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l004",
-                "text": "И са њима свод бескрајни кити."
+                "text": "И са њима свод бескрајни кити.",
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "њима",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "свод",
+                    "en": "vault"
+                  },
+                  {
+                    "sr": "бескрајни",
+                    "en": "boundless"
+                  },
+                  {
+                    "sr": "кити.",
+                    "en": "adorns"
+                  }
+                ]
               }
             ]
           },
@@ -14129,19 +14649,127 @@
             "lines": [
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l005",
-                "text": "И час небу молитва ме крене,"
+                "text": "И час небу молитва ме крене,",
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "час",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "towards heaven"
+                  },
+                  {
+                    "sr": "молитва",
+                    "en": "prayer"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "крене,",
+                    "en": "sets in motion"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l006",
-                "text": "Па ме теши, па ми душу крепи;"
+                "text": "Па ме теши, па ми душу крепи;",
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "теши,",
+                    "en": "comforts"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "душу",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "крепи;",
+                    "en": "strengthens"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l007",
-                "text": "А час опет овлада ме туга"
+                "text": "А час опет овлада ме туга",
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "час",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "опет",
+                    "en": "again"
+                  },
+                  {
+                    "sr": "овлада",
+                    "en": "overwhelms"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l008",
-                "text": "И срине ме са висина лепи."
+                "text": "И срине ме са висина лепи.",
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "срине",
+                    "en": "casts down"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "висина",
+                    "en": "heights"
+                  },
+                  {
+                    "sr": "лепи.",
+                    "en": "lovely"
+                  }
+                ]
               }
             ]
           },
@@ -14150,19 +14778,119 @@
             "lines": [
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l009",
-                "text": "Па шта хоћу? Тако питам себе,"
+                "text": "Па шта хоћу? Тако питам себе,",
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "шта",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "хоћу?",
+                    "en": "want"
+                  },
+                  {
+                    "sr": "Тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "питам",
+                    "en": "ask"
+                  },
+                  {
+                    "sr": "себе,",
+                    "en": "myself"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l010",
-                "text": "Станем, мислим, ил' и разум стане."
+                "text": "Станем, мислим, ил' и разум стане.",
+                "gloss": [
+                  {
+                    "sr": "Станем,",
+                    "en": "I stop"
+                  },
+                  {
+                    "sr": "мислим,",
+                    "en": "I think"
+                  },
+                  {
+                    "sr": "ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "разум",
+                    "en": "reason"
+                  },
+                  {
+                    "sr": "стане.",
+                    "en": "stops"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l011",
-                "text": "Ноћ. Тишина. Тек са неба сјајна"
+                "text": "Ноћ. Тишина. Тек са неба сјајна",
+                "gloss": [
+                  {
+                    "sr": "Ноћ.",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "Тишина.",
+                    "en": "silence"
+                  },
+                  {
+                    "sr": "Тек",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "неба",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "сјајна",
+                    "en": "shining"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l012",
-                "text": "Каткад кришом која капка кане..."
+                "text": "Каткад кришом која капка кане...",
+                "gloss": [
+                  {
+                    "sr": "Каткад",
+                    "en": "sometimes"
+                  },
+                  {
+                    "sr": "кришом",
+                    "en": "furtively"
+                  },
+                  {
+                    "sr": "која",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "капка",
+                    "en": "little drop"
+                  },
+                  {
+                    "sr": "кане...",
+                    "en": "falls"
+                  }
+                ]
               }
             ]
           },
@@ -14171,19 +14899,135 @@
             "lines": [
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l013",
-                "text": "Срце, срце!... Ил' ти ниси криво"
+                "text": "Срце, срце!... Ил' ти ниси криво",
+                "gloss": [
+                  {
+                    "sr": "Срце,",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "срце!...",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "Ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "ниси",
+                    "en": "are not"
+                  },
+                  {
+                    "sr": "криво",
+                    "en": "to blame"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l014",
-                "text": "Ја разумем што те немир схваћа:"
+                "text": "Ја разумем што те немир схваћа:",
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "разумем",
+                    "en": "understand"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "немир",
+                    "en": "unrest"
+                  },
+                  {
+                    "sr": "схваћа:",
+                    "en": "grips"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l015",
-                "text": "Дух је с неба, он би небу хтео,"
+                "text": "Дух је с неба, он би небу хтео,",
+                "gloss": [
+                  {
+                    "sr": "Дух",
+                    "en": "spirit"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "неба,",
+                    "en": "heaven"
+                  },
+                  {
+                    "sr": "он",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "to heaven"
+                  },
+                  {
+                    "sr": "хтео,",
+                    "en": "wish"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-02-05-096-2820cddfd22ff2fb-l016",
-                "text": "Ал' ме смртност у прах прози враћа."
+                "text": "Ал' ме смртност у прах прози враћа.",
+                "gloss": [
+                  {
+                    "sr": "Ал'",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "смртност",
+                    "en": "mortality"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "прах",
+                    "en": "dust"
+                  },
+                  {
+                    "sr": "прози",
+                    "en": "wretched"
+                  },
+                  {
+                    "sr": "враћа.",
+                    "en": "returns"
+                  }
+                ]
               }
             ]
           }
@@ -14217,6 +15061,10 @@
           "script": "sr-Cyrl",
           "edition_year": 1901,
           "related_source_dossier": "https://serbian-literature.github.io/philology/#acta/skg-1901-02-05-096"
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
         }
       },
       {
@@ -14378,6 +15226,167 @@
           }
         ],
         "collection_year_reference": 1901
+      },
+      {
+        "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-24225-dcce3a53e6f089ef",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=(%D0%A1%D0%B0%D0%BC._%D0%94%D0%B0%D0%BB%D0%B5%D0%BA%D0%BE._%D0%9D%D0%B8%D0%B3%D0%B4%D0%B5_%D1%99%D1%83%D0%B4%D1%81%D0%BA%D0%BE%D0%B3_%D0%B3%D0%BB%D0%B0%D1%81%D0%B0...)&oldid=57000",
+        "edition_id": "PC-8cba6640c6a7",
+        "text_path": "texts/PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc.txt",
+        "text_sha256": "e8b9c6e6fcfcf455f525b2e96349cf918d20b70bc48f8fca47cc8a0f81c9f417",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "[Alone. Far away. No human voice,]",
+        "card": {
+          "recordId": "poesia:PW-ws-24225",
+          "sourceVersionId": "PV-24225-dcce3a53e6f089ef",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=(%D0%A1%D0%B0%D0%BC._%D0%94%D0%B0%D0%BB%D0%B5%D0%BA%D0%BE._%D0%9D%D0%B8%D0%B3%D0%B4%D0%B5_%D1%99%D1%83%D0%B4%D1%81%D0%BA%D0%BE%D0%B3_%D0%B3%D0%BB%D0%B0%D1%81%D0%B0...)&oldid=57000",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc",
+          "sha256": "e8b9c6e6fcfcf455f525b2e96349cf918d20b70bc48f8fca47cc8a0f81c9f417",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=(%D0%A1%D0%B0%D0%BC._%D0%94%D0%B0%D0%BB%D0%B5%D0%BA%D0%BE._%D0%9D%D0%B8%D0%B3%D0%B4%D0%B5_%D1%99%D1%83%D0%B4%D1%81%D0%BA%D0%BE%D0%B3_%D0%B3%D0%BB%D0%B0%D1%81%D0%B0...)&oldid=57000; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 26"
+        },
+        "stanzas": [
+          {
+            "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s001",
+            "lines": [
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s001-l001",
+                "text": "Alone. Far away. No human voice anywhere,",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l002"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s001-l002",
+                "text": "Only the rustle of slender little branches;",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l003"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s001-l003",
+                "text": "And night casts out its bright stars",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l004"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s001-l004",
+                "text": "And adorns the boundless vault with them.",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s002",
+            "lines": [
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s002-l001",
+                "text": "Now my prayer rises heavenward,",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l006"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s002-l002",
+                "text": "To comfort me and strengthen my soul;",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l007"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s002-l003",
+                "text": "Now sorrow overwhelms me again",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l008"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s002-l004",
+                "text": "And casts me down from lovely heights.",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s003",
+            "lines": [
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s003-l001",
+                "text": "So what is it I want? I ask myself,",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l010"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s003-l002",
+                "text": "I stop, I think, or even reason stops.",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l011"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s003-l003",
+                "text": "Night. Silence. Only from the shining sky",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l012"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s003-l004",
+                "text": "Sometimes a little drop falls furtively…",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s004",
+            "lines": [
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s004-l001",
+                "text": "Heart, heart!… Or are you not to blame?",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l014"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s004-l002",
+                "text": "I understand why unrest grips you:",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l015"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s004-l003",
+                "text": "The spirit is from heaven; it would return to heaven,",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l016"
+                ]
+              },
+              {
+                "id": "PV-24225-dcce3a53e6f089ef-en-meaning-e8b9c6e6fc-s004-l004",
+                "text": "But wretched mortality returns me to the dust.",
+                "source_line_ids": [
+                  "PV-24225-a931e9bccbebcad2-l017"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -14688,22 +15697,126 @@
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l002",
                 "text": "Под увелим венцем мртва јесен лежи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "увелим",
+                    "en": "withered"
+                  },
+                  {
+                    "sr": "венцем",
+                    "en": "wreath"
+                  },
+                  {
+                    "sr": "мртва",
+                    "en": "dead"
+                  },
+                  {
+                    "sr": "јесен",
+                    "en": "autumn"
+                  },
+                  {
+                    "sr": "лежи,",
+                    "en": "lies"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l003",
                 "text": "Кô принцеза сана из прастаре бајке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кô",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "принцеза",
+                    "en": "princess"
+                  },
+                  {
+                    "sr": "сана",
+                    "en": "of dream"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "прастаре",
+                    "en": "ancient"
+                  },
+                  {
+                    "sr": "бајке,",
+                    "en": "fairy tale"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l004",
                 "text": "А око ње тице оборених глава,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "око",
+                    "en": "around"
+                  },
+                  {
+                    "sr": "ње",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "тице",
+                    "en": "birds"
+                  },
+                  {
+                    "sr": "оборених",
+                    "en": "bowed"
+                  },
+                  {
+                    "sr": "глава,",
+                    "en": "heads"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l005",
                 "text": "Ко дечица мала око мртве мајке.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "дечица",
+                    "en": "little children"
+                  },
+                  {
+                    "sr": "мала",
+                    "en": "small"
+                  },
+                  {
+                    "sr": "око",
+                    "en": "around"
+                  },
+                  {
+                    "sr": "мртве",
+                    "en": "dead"
+                  },
+                  {
+                    "sr": "мајке.",
+                    "en": "mother"
+                  }
+                ]
               }
             ]
           },
@@ -14713,22 +15826,138 @@
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l006",
                 "text": "И небо је тужно као сузно око,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "небо",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "тужно",
+                    "en": "sad"
+                  },
+                  {
+                    "sr": "као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "сузно",
+                    "en": "tearful"
+                  },
+                  {
+                    "sr": "око,",
+                    "en": "eye"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l007",
                 "text": "Ил' кô нежна душа, што  одзива нема,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "кô",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "нежна",
+                    "en": "tender"
+                  },
+                  {
+                    "sr": "душа,",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "одзива",
+                    "en": "answer"
+                  },
+                  {
+                    "sr": "нема,",
+                    "en": "has not"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l008",
                 "text": "А снег тихо вије кроз провидну таму",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "снег",
+                    "en": "snow"
+                  },
+                  {
+                    "sr": "тихо",
+                    "en": "softly"
+                  },
+                  {
+                    "sr": "вије",
+                    "en": "drifts"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "провидну",
+                    "en": "translucent"
+                  },
+                  {
+                    "sr": "таму",
+                    "en": "darkness"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l009",
                 "text": "И јесени мртвој бели покров спрема.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "јесени",
+                    "en": "for autumn"
+                  },
+                  {
+                    "sr": "мртвој",
+                    "en": "dead"
+                  },
+                  {
+                    "sr": "бели",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "покров",
+                    "en": "shroud"
+                  },
+                  {
+                    "sr": "спрема.",
+                    "en": "prepares"
+                  }
+                ]
               }
             ]
           },
@@ -14738,22 +15967,142 @@
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l010",
                 "text": "Тишина је гробна. И тек каткад само",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тишина",
+                    "en": "silence"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гробна.",
+                    "en": "sepulchral"
+                  },
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тек",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "каткад",
+                    "en": "occasionally"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "merely"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l011",
                 "text": "Протегне се јаук слабије ил' јаче.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Протегне",
+                    "en": "stretches"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "јаук",
+                    "en": "cry"
+                  },
+                  {
+                    "sr": "слабије",
+                    "en": "weaker"
+                  },
+                  {
+                    "sr": "ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "јаче.",
+                    "en": "stronger"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l012",
                 "text": "То је јаук ветра... О, та знам му тугу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јаук",
+                    "en": "cry"
+                  },
+                  {
+                    "sr": "ветра...",
+                    "en": "wind's"
+                  },
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "ah"
+                  },
+                  {
+                    "sr": "знам",
+                    "en": "know"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "тугу,",
+                    "en": "sorrow"
+                  }
+                ]
               },
               {
                 "id": "PV-24226-7f4c8dc252deef7c-l013",
                 "text": "Тако срце моје над прошлошћу плаче.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "над",
+                    "en": "over"
+                  },
+                  {
+                    "sr": "прошлошћу",
+                    "en": "past"
+                  },
+                  {
+                    "sr": "плаче.",
+                    "en": "weeps"
+                  }
+                ]
               }
             ]
           }
@@ -14817,7 +16166,11 @@
           }
         ],
         "previous_version_id": "PV-24226-7f4c8dc252deef7c",
-        "previous_text_sha256": "7f4c8dc252deef7cd9e4174c6e2ec7f8014b00337c058d523bb74ec590b617c6"
+        "previous_text_sha256": "7f4c8dc252deef7cd9e4174c6e2ec7f8014b00337c058d523bb74ec590b617c6",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
       },
       {
         "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f",
@@ -14836,19 +16189,123 @@
             "lines": [
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l001",
-                "text": "Под венцима свелим мртва јесен лежи,"
+                "text": "Под венцима свелим мртва јесен лежи,",
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "венцима",
+                    "en": "wreaths"
+                  },
+                  {
+                    "sr": "свелим",
+                    "en": "withered"
+                  },
+                  {
+                    "sr": "мртва",
+                    "en": "dead"
+                  },
+                  {
+                    "sr": "јесен",
+                    "en": "autumn"
+                  },
+                  {
+                    "sr": "лежи,",
+                    "en": "lies"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l002",
-                "text": "К'о принцеза снена из прастаре бајке,"
+                "text": "К'о принцеза снена из прастаре бајке,",
+                "gloss": [
+                  {
+                    "sr": "К'о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "принцеза",
+                    "en": "princess"
+                  },
+                  {
+                    "sr": "снена",
+                    "en": "dreamy"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "прастаре",
+                    "en": "ancient"
+                  },
+                  {
+                    "sr": "бајке,",
+                    "en": "fairy tale"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l003",
-                "text": "А покрај ње тице оборених глава,"
+                "text": "А покрај ње тице оборених глава,",
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "покрај",
+                    "en": "beside"
+                  },
+                  {
+                    "sr": "ње",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "тице",
+                    "en": "birds"
+                  },
+                  {
+                    "sr": "оборених",
+                    "en": "bowed"
+                  },
+                  {
+                    "sr": "глава,",
+                    "en": "heads"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l004",
-                "text": "К'о дечица мала око мртве мајке."
+                "text": "К'о дечица мала око мртве мајке.",
+                "gloss": [
+                  {
+                    "sr": "К'о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "дечица",
+                    "en": "little children"
+                  },
+                  {
+                    "sr": "мала",
+                    "en": "small"
+                  },
+                  {
+                    "sr": "око",
+                    "en": "around"
+                  },
+                  {
+                    "sr": "мртве",
+                    "en": "dead"
+                  },
+                  {
+                    "sr": "мајке.",
+                    "en": "mother"
+                  }
+                ]
               }
             ]
           },
@@ -14857,19 +16314,135 @@
             "lines": [
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l005",
-                "text": "И небо је тужно као сузно око,"
+                "text": "И небо је тужно као сузно око,",
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "небо",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "тужно",
+                    "en": "sad"
+                  },
+                  {
+                    "sr": "као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "сузно",
+                    "en": "tearful"
+                  },
+                  {
+                    "sr": "око,",
+                    "en": "eye"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l006",
-                "text": "Ил' к'о нежна душа, што одзива нема,"
+                "text": "Ил' к'о нежна душа, што одзива нема,",
+                "gloss": [
+                  {
+                    "sr": "Ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "к'о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "нежна",
+                    "en": "tender"
+                  },
+                  {
+                    "sr": "душа,",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "одзива",
+                    "en": "answer"
+                  },
+                  {
+                    "sr": "нема,",
+                    "en": "has not"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l007",
-                "text": "А снег тихо веје кроз провидну таму,"
+                "text": "А снег тихо веје кроз провидну таму,",
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "снег",
+                    "en": "snow"
+                  },
+                  {
+                    "sr": "тихо",
+                    "en": "softly"
+                  },
+                  {
+                    "sr": "веје",
+                    "en": "falls"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "провидну",
+                    "en": "translucent"
+                  },
+                  {
+                    "sr": "таму,",
+                    "en": "darkness"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l008",
-                "text": "И јесени мртвој бели покров спрема."
+                "text": "И јесени мртвој бели покров спрема.",
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "јесени",
+                    "en": "for autumn"
+                  },
+                  {
+                    "sr": "мртвој",
+                    "en": "dead"
+                  },
+                  {
+                    "sr": "бели",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "покров",
+                    "en": "shroud"
+                  },
+                  {
+                    "sr": "спрема.",
+                    "en": "prepares"
+                  }
+                ]
               }
             ]
           },
@@ -14878,19 +16451,143 @@
             "lines": [
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l009",
-                "text": "Тишина је гробна. И тек каткад само"
+                "text": "Тишина је гробна. И тек каткад само",
+                "gloss": [
+                  {
+                    "sr": "Тишина",
+                    "en": "silence"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гробна.",
+                    "en": "sepulchral"
+                  },
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тек",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "каткад",
+                    "en": "occasionally"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "merely"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l010",
-                "text": "Протегне се јаук слабије ил' јаче."
+                "text": "Протегне се јаук слабије ил' јаче.",
+                "gloss": [
+                  {
+                    "sr": "Протегне",
+                    "en": "stretches"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "јаук",
+                    "en": "cry"
+                  },
+                  {
+                    "sr": "слабије",
+                    "en": "weaker"
+                  },
+                  {
+                    "sr": "ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "јаче.",
+                    "en": "stronger"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l011",
-                "text": "То је јаук ветра... О, та знам му тугу, —"
+                "text": "То је јаук ветра... О, та знам му тугу, —",
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јаук",
+                    "en": "cry"
+                  },
+                  {
+                    "sr": "ветра...",
+                    "en": "wind's"
+                  },
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "ah"
+                  },
+                  {
+                    "sr": "знам",
+                    "en": "know"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "тугу,",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-acta-skg-1901-04-05-226-133f09d88f0aa72f-l012",
-                "text": "Тако срце моје над прошлошћу плаче."
+                "text": "Тако срце моје над прошлошћу плаче.",
+                "gloss": [
+                  {
+                    "sr": "Тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "над",
+                    "en": "over"
+                  },
+                  {
+                    "sr": "прошлошћу",
+                    "en": "past"
+                  },
+                  {
+                    "sr": "плаче.",
+                    "en": "weeps"
+                  }
+                ]
               }
             ]
           }
@@ -14924,6 +16621,10 @@
           "script": "sr-Cyrl",
           "edition_year": 1901,
           "related_source_dossier": "https://serbian-literature.github.io/philology/#acta/skg-1901-04-05-226"
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
         }
       },
       {
@@ -15052,6 +16753,134 @@
           }
         ],
         "collection_year_reference": 1901
+      },
+      {
+        "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-24226-06107eb57dacd3eb",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=(%D0%9F%D0%BE%D0%B4_%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D0%BC_%D0%B2%D0%B5%D0%BD%D1%86%D0%B5%D0%BC_%D0%BC%D1%80%D1%82%D0%B2%D0%B0_%D1%98%D0%B5%D1%81%D0%B5%D0%BD_%D0%BB%D0%B5%D0%B6%D0%B8...)&oldid=57001",
+        "edition_id": "PC-8cba6640c6a7",
+        "text_path": "texts/PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7.txt",
+        "text_sha256": "c85e9c42d784b3b8e9da73184a1ab88329d3a8e6d62800e9faff27c1bb754eb9",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "[Beneath a withered wreath, dead autumn lies,]",
+        "card": {
+          "recordId": "poesia:PW-ws-24226",
+          "sourceVersionId": "PV-24226-06107eb57dacd3eb",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=(%D0%9F%D0%BE%D0%B4_%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D0%BC_%D0%B2%D0%B5%D0%BD%D1%86%D0%B5%D0%BC_%D0%BC%D1%80%D1%82%D0%B2%D0%B0_%D1%98%D0%B5%D1%81%D0%B5%D0%BD_%D0%BB%D0%B5%D0%B6%D0%B8...)&oldid=57001",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7",
+          "sha256": "c85e9c42d784b3b8e9da73184a1ab88329d3a8e6d62800e9faff27c1bb754eb9",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=(%D0%9F%D0%BE%D0%B4_%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D0%BC_%D0%B2%D0%B5%D0%BD%D1%86%D0%B5%D0%BC_%D0%BC%D1%80%D1%82%D0%B2%D0%B0_%D1%98%D0%B5%D1%81%D0%B5%D0%BD_%D0%BB%D0%B5%D0%B6%D0%B8...)&oldid=57001; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 26-27"
+        },
+        "stanzas": [
+          {
+            "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s001",
+            "lines": [
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s001-l001",
+                "text": "Beneath a withered wreath, dead autumn lies,",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l002"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s001-l002",
+                "text": "Like a princess of dreams from an ancient tale,",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l003"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s001-l003",
+                "text": "And around her birds with heads bowed,",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l004"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s001-l004",
+                "text": "Like little children around their dead mother.",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s002",
+            "lines": [
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s002-l001",
+                "text": "And the sky is sad like a tearful eye,",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l006"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s002-l002",
+                "text": "Or like a tender soul that finds no answer,",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l007"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s002-l003",
+                "text": "And snow drifts softly through the translucent darkness",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l008"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s002-l004",
+                "text": "And prepares a white shroud for dead autumn.",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s003",
+            "lines": [
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s003-l001",
+                "text": "The silence is sepulchral. Only occasionally",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l010"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s003-l002",
+                "text": "A cry stretches forth, weaker or stronger.",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l011"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s003-l003",
+                "text": "It is the wind's cry… Oh, I know its sorrow,",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l012"
+                ]
+              },
+              {
+                "id": "PV-24226-06107eb57dacd3eb-en-meaning-c85e9c42d7-s003-l004",
+                "text": "Thus my heart weeps over the past.",
+                "source_line_ids": [
+                  "PV-24226-7f4c8dc252deef7c-l013"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

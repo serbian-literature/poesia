@@ -58,3 +58,13 @@ main{min-height:68vh;padding:38px 0 70px}h1,h2,h3{font-family:var(--serif);font-
 .about-body .button{display:inline-flex;align-items:center;white-space:normal}
 .pcard{cursor:pointer}.pbody{border-top:0}
 @media(max-width:600px){.about-source-list{columns:1}.about-panel>.pcrop{height:70px}.reader.both .verse.active .verse-mode-actions{top:-20px}.reader.both .verse.active .verse-text,.reader.both .verse:hover .verse-text{padding-right:0}.reader.both .verse-mode-actions button{min-width:24px;min-height:24px;font-size:.85rem}.verse.active .verse-mode-actions{top:-20px}.verse.active .verse-text{padding-right:0}.verse:hover .verse-text{padding-right:0}}
+
+/* Chronological catalogue: same clear two-option view control as Theoria. */
+.work-view-toggle{display:inline-flex;flex-wrap:wrap;gap:3px;align-items:center;border:1px solid var(--line);border-radius:7px;padding:3px;background:var(--paper,#f8f6f0);min-width:0}
+.work-view-toggle .view-option{display:block;padding:10px 16px;color:var(--deep);font-weight:600;text-decoration:none;border-radius:4px;white-space:nowrap}
+.work-view-toggle .view-option.active{background:var(--deep);color:white}
+.work-view-toggle .view-option:not(.active):hover,.work-view-toggle .view-option:focus-visible{background:#dbe6ef;color:var(--deep);outline-offset:2px}
+.chronology-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,220px);align-items:end;gap:22px;margin:15px 0 20px;padding:15px 18px;border:1px solid var(--line);background:#fbfaf6;border-radius:8px}
+.chronology-tools p{margin:0;line-height:1.55}.chronology-tools .chronology-count{margin-top:7px}.chronology-tools label{display:grid;gap:4px;font-size:.88rem;font-weight:600}.chronology-tools select{width:100%;min-width:0}
+.ptimeline-marker{align-self:start;padding-right:10px}.ptimeline-marker h3{font-size:1.65rem;line-height:1.1;margin:0 0 12px;color:var(--deep)}.ptimeline.undated:after{background:var(--line)}.ptimeline-marker .phistory{display:flex;align-items:flex-start;gap:7px;margin:9px 0;font-size:.87rem;line-height:1.4}.phistory .history-icon{flex:0 0 20px;text-align:center}.phistory .history-icon img{width:18px;height:auto}
+@media(max-width:750px){.work-view-toggle{width:100%;justify-content:space-between}.work-view-toggle .view-option{flex:1;text-align:center;padding:9px 8px}.chronology-tools{grid-template-columns:1fr;gap:12px;padding:12px}.ptimeline-marker{padding-right:0}.ptimeline-marker h3{font-size:1.45rem}.ptimeline-marker .phistory{font-size:.85rem}}

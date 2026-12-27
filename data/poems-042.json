@@ -4590,47 +4590,245 @@
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l001",
                 "text": "Откуд Алимп свашта знаде?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Откуд",
+                    "en": "whence"
+                  },
+                  {
+                    "sr": "Алимп",
+                    "en": "Alimp"
+                  },
+                  {
+                    "sr": "свашта",
+                    "en": "everything"
+                  },
+                  {
+                    "sr": "знаде?",
+                    "en": "knows"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l002",
                 "text": "Питате ме бадаваде.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Питате",
+                    "en": "you ask"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "бадаваде.",
+                    "en": "in vain"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l003",
                 "text": "Та, за Бога, јесте л' људи?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та,",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "Бога,",
+                    "en": "God"
+                  },
+                  {
+                    "sr": "јесте",
+                    "en": "are you"
+                  },
+                  {
+                    "sr": "л'",
+                    "en": "question"
+                  },
+                  {
+                    "sr": "људи?",
+                    "en": "people"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l004",
                 "text": "Ум да вам се томе чуди!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ум",
+                    "en": "mind"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "вам",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "томе",
+                    "en": "at that"
+                  },
+                  {
+                    "sr": "чуди!",
+                    "en": "wonders"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l005",
                 "text": "Он богослов! Он филозоф...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Он",
+                    "en": "he"
+                  },
+                  {
+                    "sr": "богослов!",
+                    "en": "theologian"
+                  },
+                  {
+                    "sr": "Он",
+                    "en": "he"
+                  },
+                  {
+                    "sr": "филозоф...",
+                    "en": "philosopher"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l006",
                 "text": "Та да не зна, да не чита,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "зна,",
+                    "en": "knows"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "чита,",
+                    "en": "reads"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l007",
                 "text": "Да не види, да не пита —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "види,",
+                    "en": "sees"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "пита",
+                    "en": "asks"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l008",
                 "text": "Опет мора свашта знати:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Опет",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "мора",
+                    "en": "must"
+                  },
+                  {
+                    "sr": "свашта",
+                    "en": "everything"
+                  },
+                  {
+                    "sr": "знати:",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-11574-0d516b5115c9fa7d-l009",
                 "text": "Бар невешто — критисати...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бар",
+                    "en": "at least"
+                  },
+                  {
+                    "sr": "невешто",
+                    "en": "clumsily"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "критисати...",
+                    "en": "criticise"
+                  }
+                ]
               }
             ]
           }
@@ -4665,7 +4863,106 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1878) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1878) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1878) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
+        }
+      },
+      {
+        "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-11574-0d516b5115c9fa7d",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%90%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D1%98%D1%83_%D0%BA%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%B0%D1%80%D1%83&oldid=20266",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14.txt",
+        "text_sha256": "c0a6c00f14ba11fefde34dcb139156a9aad31862cf44d7954b0a0329d85089ca",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-ws-11574",
+          "sourceVersionId": "PV-11574-0d516b5115c9fa7d",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%90%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D1%98%D1%83_%D0%BA%D1%80%D0%B8%D1%82%D0%B8%D1%87%D0%B0%D1%80%D1%83&oldid=20266",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14",
+          "sha256": "c0a6c00f14ba11fefde34dcb139156a9aad31862cf44d7954b0a0329d85089ca"
+        },
+        "stanzas": [
+          {
+            "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001",
+            "lines": [
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l001",
+                "text": "How does Alimp know everything?",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l001"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l002",
+                "text": "You ask me in vain.",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l002"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l003",
+                "text": "For God's sake, are you human?",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l003"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l004",
+                "text": "That your mind should wonder at it!",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l004"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l005",
+                "text": "He a theologian! He a philosopher…",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l005"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l006",
+                "text": "Even if he does not know, does not read,",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l006"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l007",
+                "text": "If he does not see, does not ask —",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l007"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l008",
+                "text": "Still he must know everything:",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l008"
+                ]
+              },
+              {
+                "id": "PV-11574-0d516b5115c9fa7d-en-meaning-c0a6c00f14-s001-l009",
+                "text": "At least know how to criticise, however clumsily…",
+                "source_line_ids": [
+                  "PV-11574-0d516b5115c9fa7d-l009"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -4680,7 +4977,8 @@
     ],
     "source_dated_year": 1878,
     "source_date_kind": "author_index_date_not_print",
-    "stanza_ids": []
+    "stanza_ids": [],
+    "title_en": "To Alimpije the Critic"
   },
   {
     "id": "PW-ws-19996",

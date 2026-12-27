@@ -18581,112 +18581,672 @@
               {
                 "id": "PV-11453-6f664abeae95e61e-l001",
                 "text": "Као бедем тврди црна поноћ стоји,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "бедем",
+                    "en": "rampart"
+                  },
+                  {
+                    "sr": "тврди",
+                    "en": "solid"
+                  },
+                  {
+                    "sr": "црна",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "стоји,",
+                    "en": "stands"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l002",
                 "text": "Преко кога прећи пуст се живот боји.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Преко",
+                    "en": "across"
+                  },
+                  {
+                    "sr": "кога",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "прећи",
+                    "en": "to cross"
+                  },
+                  {
+                    "sr": "пуст",
+                    "en": "desolate"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "боји.",
+                    "en": "fears"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l003",
                 "text": "Побожна обитељ светог манастира",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Побожна",
+                    "en": "devout"
+                  },
+                  {
+                    "sr": "обитељ",
+                    "en": "community"
+                  },
+                  {
+                    "sr": "светог",
+                    "en": "of holy"
+                  },
+                  {
+                    "sr": "манастира",
+                    "en": "monastery"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l004",
                 "text": "Грешноме је телу давно нашла мира.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Грешноме",
+                    "en": "sinful"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "телу",
+                    "en": "for flesh"
+                  },
+                  {
+                    "sr": "давно",
+                    "en": "long ago"
+                  },
+                  {
+                    "sr": "нашла",
+                    "en": "found"
+                  },
+                  {
+                    "sr": "мира.",
+                    "en": "peace"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l005",
                 "text": "Онемеше стене, што неме бејаху,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Онемеше",
+                    "en": "grew mute"
+                  },
+                  {
+                    "sr": "стене,",
+                    "en": "rocks"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "неме",
+                    "en": "mute"
+                  },
+                  {
+                    "sr": "бејаху,",
+                    "en": "were"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l006",
                 "text": "Умукнупе звери у дивијем страху. —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Умукнупе",
+                    "en": "fell silent [source typo]"
+                  },
+                  {
+                    "sr": "звери",
+                    "en": "beasts"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "дивијем",
+                    "en": "wild"
+                  },
+                  {
+                    "sr": "страху.",
+                    "en": "fear"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l007",
                 "text": "Не миче се листак, шума не шумори,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "миче",
+                    "en": "stirs"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "листак,",
+                    "en": "little leaf"
+                  },
+                  {
+                    "sr": "шума",
+                    "en": "forest"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "шумори,",
+                    "en": "murmurs"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l008",
                 "text": "Мрка поноћ прети мркој пустој гори...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мрка",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "прети",
+                    "en": "threatens"
+                  },
+                  {
+                    "sr": "мркој",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "пустој",
+                    "en": "desolate"
+                  },
+                  {
+                    "sr": "гори...",
+                    "en": "mountain"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l009",
                 "text": "Па и Млава пуста уздише потмуло,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "Млава",
+                    "en": "Mlava"
+                  },
+                  {
+                    "sr": "пуста",
+                    "en": "desolate"
+                  },
+                  {
+                    "sr": "уздише",
+                    "en": "sighs"
+                  },
+                  {
+                    "sr": "потмуло,",
+                    "en": "muffled"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l010",
                 "text": "Да се не би њено уздисање чуло.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "so that"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "њено",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "уздисање",
+                    "en": "sighing"
+                  },
+                  {
+                    "sr": "чуло.",
+                    "en": "be heard"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l011",
                 "text": "Сама у свом страху природа се грози,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сама",
+                    "en": "alone"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "свом",
+                    "en": "her own"
+                  },
+                  {
+                    "sr": "страху",
+                    "en": "fear"
+                  },
+                  {
+                    "sr": "природа",
+                    "en": "nature"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "грози,",
+                    "en": "shudders"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l012",
                 "text": "Страховите тајне нема понос носи...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Страховите",
+                    "en": "terrible"
+                  },
+                  {
+                    "sr": "тајне",
+                    "en": "secrets"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "silent"
+                  },
+                  {
+                    "sr": "понос",
+                    "en": "pride"
+                  },
+                  {
+                    "sr": "носи...",
+                    "en": "bears"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l013",
                 "text": "Уздрма се кула, звоно се занија,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уздрма",
+                    "en": "shook"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "кула,",
+                    "en": "tower"
+                  },
+                  {
+                    "sr": "звоно",
+                    "en": "bell"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "занија,",
+                    "en": "swayed"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l014",
                 "text": "У цркви се чује молитвица тија,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "цркви",
+                    "en": "church"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "чује",
+                    "en": "is heard"
+                  },
+                  {
+                    "sr": "молитвица",
+                    "en": "little prayer"
+                  },
+                  {
+                    "sr": "тија,",
+                    "en": "quiet"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l015",
                 "text": "Ужегу се саме погашене свеће,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ужегу",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "саме",
+                    "en": "by themselves"
+                  },
+                  {
+                    "sr": "погашене",
+                    "en": "extinguished"
+                  },
+                  {
+                    "sr": "свеће,",
+                    "en": "candles"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l016",
                 "text": "Кроз немо двориште неки дух пролеће.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "немо",
+                    "en": "mute"
+                  },
+                  {
+                    "sr": "двориште",
+                    "en": "courtyard"
+                  },
+                  {
+                    "sr": "неки",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "дух",
+                    "en": "spirit"
+                  },
+                  {
+                    "sr": "пролеће.",
+                    "en": "flits"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l017",
                 "text": "На челу се бледом, где је круна сјала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "челу",
+                    "en": "forehead"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "бледом,",
+                    "en": "pale"
+                  },
+                  {
+                    "sr": "где",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "had"
+                  },
+                  {
+                    "sr": "круна",
+                    "en": "crown"
+                  },
+                  {
+                    "sr": "сјала,",
+                    "en": "shone"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l018",
                 "text": "Светитељска светлост дивно заблистала...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Светитељска",
+                    "en": "saintly"
+                  },
+                  {
+                    "sr": "светлост",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "дивно",
+                    "en": "wondrously"
+                  },
+                  {
+                    "sr": "заблистала...",
+                    "en": "shone"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l019",
                 "text": "Тихим ходом прође кроз дворану стару,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тихим",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "ходом",
+                    "en": "with steps"
+                  },
+                  {
+                    "sr": "прође",
+                    "en": "passed"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "дворану",
+                    "en": "hall"
+                  },
+                  {
+                    "sr": "стару,",
+                    "en": "old"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l020",
                 "text": "Поклони се трипут светоме олтару,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Поклони",
+                    "en": "bowed"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "трипут",
+                    "en": "three times"
+                  },
+                  {
+                    "sr": "светоме",
+                    "en": "holy"
+                  },
+                  {
+                    "sr": "олтару,",
+                    "en": "altar"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l021",
                 "text": "Па ишчезне опет у поноћном мраку...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ишчезне",
+                    "en": "vanished"
+                  },
+                  {
+                    "sr": "опет",
+                    "en": "again"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "поноћном",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "мраку...",
+                    "en": "darkness"
+                  }
+                ]
               },
               {
                 "id": "PV-11453-6f664abeae95e61e-l022",
                 "text": "Тако царе Лазо доходи Горњаку.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "царе",
+                    "en": "Tsar"
+                  },
+                  {
+                    "sr": "Лазо",
+                    "en": "Lazar"
+                  },
+                  {
+                    "sr": "доходи",
+                    "en": "comes"
+                  },
+                  {
+                    "sr": "Горњаку.",
+                    "en": "to Gornjak"
+                  }
+                ]
               }
             ]
           }
@@ -18736,6 +19296,196 @@
             "source_marker": "[2]",
             "note_provenance": "source footnote, author/editor attribution not established; see pinned referenced note rather than republishing unverified editorial content"
           }
+        ],
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
+        }
+      },
+      {
+        "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-11453-6f664abeae95e61e",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B_%D1%83_%D0%93%D0%BE%D1%80%D1%9A%D0%B0%D0%BA%D1%83&oldid=20149",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b.txt",
+        "text_sha256": "f4a48b135b4f5f25a835fe7b0a9979a8ab17cfd6549a638f37aac9d6dfedfe2c",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-ws-11453",
+          "sourceVersionId": "PV-11453-6f664abeae95e61e",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B_%D1%83_%D0%93%D0%BE%D1%80%D1%9A%D0%B0%D0%BA%D1%83&oldid=20149",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b",
+          "sha256": "f4a48b135b4f5f25a835fe7b0a9979a8ab17cfd6549a638f37aac9d6dfedfe2c"
+        },
+        "stanzas": [
+          {
+            "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001",
+            "lines": [
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l001",
+                "text": "Black midnight stands like a solid rampart,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l001"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l002",
+                "text": "Which desolate life fears to cross.",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l002"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l003",
+                "text": "The devout community of the holy monastery",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l003"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l004",
+                "text": "Has long found peace for the sinful flesh.",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l004"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l005",
+                "text": "The rocks grew mute, though already mute,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l005"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l006",
+                "text": "The beasts fell silent in wild fear. —",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l006"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l007",
+                "text": "Not a leaf stirs, the forest does not murmur,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l007"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l008",
+                "text": "Dark midnight threatens the dark, desolate mountain…",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l008"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l009",
+                "text": "Even the desolate Mlava heaves a muffled sigh,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l009"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l010",
+                "text": "Lest her sighing be heard.",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l010"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l011",
+                "text": "Alone in her fear, nature shudders,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l011"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l012",
+                "text": "Silent pride bears terrible secrets…",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l012"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l013",
+                "text": "The tower shook, the bell began to sway,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l013"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l014",
+                "text": "A quiet little prayer is heard in the church,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l014"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l015",
+                "text": "Extinguished candles light of their own accord,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l015"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l016",
+                "text": "Through the mute courtyard a spirit flits.",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l016"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l017",
+                "text": "On the pale forehead where a crown had shone,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l017"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l018",
+                "text": "The light of a saint shone wondrously…",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l018"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l019",
+                "text": "With quiet steps he passed through the old hall,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l019"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l020",
+                "text": "Bowed three times before the holy altar,",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l020"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l021",
+                "text": "Then vanished again in the midnight darkness…",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l021"
+                ]
+              },
+              {
+                "id": "PV-11453-6f664abeae95e61e-en-meaning-f4a48b135b-s001-l022",
+                "text": "Thus Tsar Lazar visits Gornjak.",
+                "source_line_ids": [
+                  "PV-11453-6f664abeae95e61e-l022"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -18748,7 +19498,8 @@
         "source_label": "Ноћ у Горњаку",
         "source_occurrence_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B_%D1%83_%D0%93%D0%BE%D1%80%D1%9A%D0%B0%D0%BA%D1%83&oldid=20149"
       }
-    ]
+    ],
+    "title_en": "Night in Gornjak"
   },
   {
     "id": "PW-ws-60731",

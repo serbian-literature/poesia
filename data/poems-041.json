@@ -28,22 +28,102 @@
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l001",
                 "text": "Jеданпут иде стари Амиџа",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Jеданпут",
+                    "en": "one day"
+                  },
+                  {
+                    "sr": "иде",
+                    "en": "goes"
+                  },
+                  {
+                    "sr": "стари",
+                    "en": "old"
+                  },
+                  {
+                    "sr": "Амиџа",
+                    "en": "Amija"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l002",
                 "text": "Кô неки седи мандарин,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кô",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "неки",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "седи",
+                    "en": "grey-haired"
+                  },
+                  {
+                    "sr": "мандарин,",
+                    "en": "mandarin"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l003",
                 "text": "А за њим тапка, трчи, скакуће",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "after"
+                  },
+                  {
+                    "sr": "њим",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "тапка,",
+                    "en": "patters"
+                  },
+                  {
+                    "sr": "трчи,",
+                    "en": "runs"
+                  },
+                  {
+                    "sr": "скакуће",
+                    "en": "skips"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l004",
                 "text": "Јуначке крви најмлађи син.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јуначке",
+                    "en": "heroic"
+                  },
+                  {
+                    "sr": "крви",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "најмлађи",
+                    "en": "youngest"
+                  },
+                  {
+                    "sr": "син.",
+                    "en": "son"
+                  }
+                ]
               }
             ]
           },
@@ -53,22 +133,110 @@
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l005",
                 "text": "Вашар је био — а на вашару",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Вашар",
+                    "en": "fair"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "it was"
+                  },
+                  {
+                    "sr": "био",
+                    "en": "was"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "а",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "вашару",
+                    "en": "fair"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l006",
                 "text": "Сабље, пиштољи, арапски ат;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сабље,",
+                    "en": "sabres"
+                  },
+                  {
+                    "sr": "пиштољи,",
+                    "en": "pistols"
+                  },
+                  {
+                    "sr": "арапски",
+                    "en": "Arab"
+                  },
+                  {
+                    "sr": "ат;",
+                    "en": "steed"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l007",
                 "text": "Туниске капе, сребро и злато,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Туниске",
+                    "en": "Tunisian"
+                  },
+                  {
+                    "sr": "капе,",
+                    "en": "caps"
+                  },
+                  {
+                    "sr": "сребро",
+                    "en": "silver"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "злато,",
+                    "en": "gold"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l008",
                 "text": "Млетачка свила, женевски сат.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Млетачка",
+                    "en": "Venetian"
+                  },
+                  {
+                    "sr": "свила,",
+                    "en": "silk"
+                  },
+                  {
+                    "sr": "женевски",
+                    "en": "Geneva"
+                  },
+                  {
+                    "sr": "сат.",
+                    "en": "watch"
+                  }
+                ]
               }
             ]
           },
@@ -78,22 +246,126 @@
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l009",
                 "text": "— „Е, шта ћеш, сине, да купи бабо?“",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "„Е,",
+                    "en": "well"
+                  },
+                  {
+                    "sr": "шта",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "ћеш,",
+                    "en": "will you"
+                  },
+                  {
+                    "sr": "сине,",
+                    "en": "son"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "купи",
+                    "en": "buys"
+                  },
+                  {
+                    "sr": "бабо?“",
+                    "en": "father"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l010",
                 "text": "— Детета склоност кушаше свог; —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "Детета",
+                    "en": "child's"
+                  },
+                  {
+                    "sr": "склоност",
+                    "en": "inclination"
+                  },
+                  {
+                    "sr": "кушаше",
+                    "en": "tested"
+                  },
+                  {
+                    "sr": "свог;",
+                    "en": "his own"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l011",
                 "text": "„Хоћеш ли сабљу, ту бритку, сјајну,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "„Хоћеш",
+                    "en": "would you like"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "question marker"
+                  },
+                  {
+                    "sr": "сабљу,",
+                    "en": "sabre"
+                  },
+                  {
+                    "sr": "ту",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "бритку,",
+                    "en": "sharp"
+                  },
+                  {
+                    "sr": "сјајну,",
+                    "en": "gleaming"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l012",
                 "text": "Ил’ волиш ата мисирског?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил’",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "волиш",
+                    "en": "prefer"
+                  },
+                  {
+                    "sr": "ата",
+                    "en": "steed"
+                  },
+                  {
+                    "sr": "мисирског?",
+                    "en": "Egyptian"
+                  }
+                ]
               }
             ]
           },
@@ -103,22 +375,110 @@
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l013",
                 "text": "„Ил’ можда, желиш од свиле рухо?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "„Ил’",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "можда,",
+                    "en": "perhaps"
+                  },
+                  {
+                    "sr": "желиш",
+                    "en": "wish"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "свиле",
+                    "en": "silk"
+                  },
+                  {
+                    "sr": "рухо?",
+                    "en": "garments"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l014",
                 "text": "Нека ти буде свилено све!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нека",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "for you"
+                  },
+                  {
+                    "sr": "буде",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "свилено",
+                    "en": "silken"
+                  },
+                  {
+                    "sr": "све!",
+                    "en": "everything"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l015",
                 "text": "Говори, сине, говори брже!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Говори,",
+                    "en": "speak"
+                  },
+                  {
+                    "sr": "сине,",
+                    "en": "son"
+                  },
+                  {
+                    "sr": "говори",
+                    "en": "speak"
+                  },
+                  {
+                    "sr": "брже!",
+                    "en": "more quickly"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l016",
                 "text": "Да купим оне токе злаћене?“",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "shall"
+                  },
+                  {
+                    "sr": "купим",
+                    "en": "I buy"
+                  },
+                  {
+                    "sr": "оне",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "токе",
+                    "en": "breastplates"
+                  },
+                  {
+                    "sr": "злаћене?“",
+                    "en": "gilded"
+                  }
+                ]
               }
             ]
           },
@@ -128,22 +488,142 @@
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l017",
                 "text": "Дете се чешка руком по глави,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дете",
+                    "en": "child"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "чешка",
+                    "en": "scratches"
+                  },
+                  {
+                    "sr": "руком",
+                    "en": "with hand"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "глави,",
+                    "en": "head"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l018",
                 "text": "Као да не зна шта би од свег —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Као",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "зна",
+                    "en": "knows"
+                  },
+                  {
+                    "sr": "шта",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "свег",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l019",
                 "text": "— „Ах, бабо, — бабо, — купи ми, — бабо..",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "„Ах,",
+                    "en": "ah"
+                  },
+                  {
+                    "sr": "бабо,",
+                    "en": "father"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "бабо,",
+                    "en": "father"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "купи",
+                    "en": "buy"
+                  },
+                  {
+                    "sr": "ми,",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "бабо..",
+                    "en": "father"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l020",
                 "text": "Печења купи јарећег!“",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Печења",
+                    "en": "roast"
+                  },
+                  {
+                    "sr": "купи",
+                    "en": "buy"
+                  },
+                  {
+                    "sr": "јарећег!“",
+                    "en": "of kid"
+                  }
+                ]
               }
             ]
           },
@@ -153,22 +633,130 @@
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l021",
                 "text": "Сад се и бабо чешка по глави,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "бабо",
+                    "en": "father"
+                  },
+                  {
+                    "sr": "чешка",
+                    "en": "scratches"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "глави,",
+                    "en": "head"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l022",
                 "text": "Гледајућ’ дуго синчића свог —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гледајућ’",
+                    "en": "looking"
+                  },
+                  {
+                    "sr": "дуго",
+                    "en": "long"
+                  },
+                  {
+                    "sr": "синчића",
+                    "en": "little son"
+                  },
+                  {
+                    "sr": "свог",
+                    "en": "his own"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l023",
                 "text": "— „Е, ја сам волô сабље и копља,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "„Е,",
+                    "en": "well"
+                  },
+                  {
+                    "sr": "ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "did"
+                  },
+                  {
+                    "sr": "волô",
+                    "en": "love"
+                  },
+                  {
+                    "sr": "сабље",
+                    "en": "sabres"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "копља,",
+                    "en": "spears"
+                  }
+                ]
               },
               {
                 "id": "PV-53318-e0cb5befcb191d3a-l024",
                 "text": "А син ми јарца печеног!“",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "син",
+                    "en": "son"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "јарца",
+                    "en": "goat"
+                  },
+                  {
+                    "sr": "печеног!“",
+                    "en": "roasted"
+                  }
+                ]
               }
             ]
           }
@@ -203,7 +791,236 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1871) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1871) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1871) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
+        }
+      },
+      {
+        "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-53318-e0cb5befcb191d3a",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%82%D0%B0%D1%86_%D0%B8_%D1%81%D0%B8%D0%BD&oldid=116054",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4.txt",
+        "text_sha256": "6b312403f455c7b4dd9c78d4d0c9da053ab14b512b43cc0d1aa7db6d2409ae6f",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-ws-53318",
+          "sourceVersionId": "PV-53318-e0cb5befcb191d3a",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%82%D0%B0%D1%86_%D0%B8_%D1%81%D0%B8%D0%BD&oldid=116054",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4",
+          "sha256": "6b312403f455c7b4dd9c78d4d0c9da053ab14b512b43cc0d1aa7db6d2409ae6f"
+        },
+        "stanzas": [
+          {
+            "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s001",
+            "lines": [
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s001-l001",
+                "text": "One day old Amija is walking along,",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l001"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s001-l002",
+                "text": "Like some grey-haired mandarin,",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l002"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s001-l003",
+                "text": "And after him patters, runs and skips",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l003"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s001-l004",
+                "text": "The youngest son of heroic blood.",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s002",
+            "lines": [
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s002-l001",
+                "text": "It was fair day — and at the fair",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l005"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s002-l002",
+                "text": "Were sabres, pistols, Arab steeds;",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l006"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s002-l003",
+                "text": "Tunisian caps, silver and gold,",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l007"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s002-l004",
+                "text": "Venetian silk, a Geneva watch.",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s003",
+            "lines": [
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s003-l001",
+                "text": "— “Well, my son, what shall your father buy?”",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l009"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s003-l002",
+                "text": "— He tested his child's inclination; —",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l010"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s003-l003",
+                "text": "“Would you like a sabre, sharp and gleaming,",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l011"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s003-l004",
+                "text": "Or do you prefer an Egyptian steed?",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s004",
+            "lines": [
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s004-l001",
+                "text": "“Or perhaps you wish for silken attire?",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l013"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s004-l002",
+                "text": "Let everything you wear be silk!",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l014"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s004-l003",
+                "text": "Speak, my son, speak more quickly!",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l015"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s004-l004",
+                "text": "Shall I buy those gilded breastplates?”",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s005",
+            "lines": [
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s005-l001",
+                "text": "The child scratches his head with his hand,",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l017"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s005-l002",
+                "text": "As if he does not know what to choose of it all —",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l018"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s005-l003",
+                "text": "— “Ah, father, — father, — buy me, — father…",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l019"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s005-l004",
+                "text": "Buy me some roast kid!”",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s006",
+            "lines": [
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s006-l001",
+                "text": "Now the father too scratches his head,",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l021"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s006-l002",
+                "text": "Looking long at his little son —",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l022"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s006-l003",
+                "text": "— “Well, I loved sabres and spears,",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l023"
+                ]
+              },
+              {
+                "id": "PV-53318-e0cb5befcb191d3a-en-meaning-6b312403f4-s006-l004",
+                "text": "And my son loves roasted goat!”",
+                "source_line_ids": [
+                  "PV-53318-e0cb5befcb191d3a-l024"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -218,7 +1035,8 @@
     ],
     "source_dated_year": 1871,
     "source_date_kind": "author_index_date_not_print",
-    "stanza_ids": []
+    "stanza_ids": [],
+    "title_en": "Father and Son"
   },
   {
     "id": "PW-ws-19984",

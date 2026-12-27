@@ -842,5 +842,210 @@
     "bio_sr": "Песник осебујног језичког израза, аутор дугих спевова. За живота је објавио Роморанку (1862), док су други спевови остали у рукопису и објављени знатно касније.",
     "bio_en": "Poet noted for his distinctive language and long poems. During his lifetime he published Romoranka (1862); other long poems remained in manuscript and appeared much later.",
     "bio_source": "https://www.maticasrpska.org.rs/letopis/letopis_478_5.pdf#page=72"
+  },
+  {
+    "id": "PA-roster-a9cfdc4dc9ea",
+    "name": "Доментијан",
+    "bio_sr": "Хиландарски монах и средњовековни писац, аутор житија Светог Саве и Светог Симеона.",
+    "bio_en": "A Hilandar monk and medieval writer, author of the Lives of Saint Sava and Saint Simeon.",
+    "bio_source": "https://digitalizacija.ns.rs/lat/domentijan/tab-os-biografija",
+    "lifespan_sr": "око 1210 – после 1264.",
+    "lifespan_en": "c. 1210 – after 1264"
+  },
+  {
+    "id": "PA-roster-27bb4073c7d9",
+    "name": "Теодосије Хиландарац",
+    "bio_sr": "Хиландарски монах и црквени писац, аутор житија и богослужбених песничких састава.",
+    "bio_en": "A Hilandar monk and ecclesiastical writer, author of hagiographies and liturgical verse.",
+    "bio_source": "https://enciklopedija.hr/clanak/teodosije-hilandarski",
+    "lifespan_sr": "XIII–XIV век",
+    "lifespan_en": "13th–14th centuries"
+  },
+  {
+    "id": "PA-roster-f111d2198326",
+    "name": "Силуан",
+    "bio_sr": "Средњовековни монах и песник; познат по стиховима за пролошка житија Светог Симеона и Светог Саве.",
+    "bio_en": "A medieval monk and poet, known for verses accompanying the prologue Lives of Saints Simeon and Sava.",
+    "bio_source": "https://www.academia.edu/79263121/",
+    "lifespan_sr": "XIV век",
+    "lifespan_en": "14th century"
+  },
+  {
+    "id": "PA-roster-909f1fce2020",
+    "name": "Јефимија",
+    "bio_sr": "Јелена, удовица деспота Угљеше, замонашила се под именом Јефимија. Њена књижевна дела сачувана су и у уметничким предметима и везу.",
+    "bio_en": "Jelena, widow of Despot Uglješa, became a nun under the name Jefimija. Her literary works also survive as inscriptions and embroidery.",
+    "bio_source": "https://preservehilandar.org/sr/stories/jefimija-prva-srpska-pesnikinja/",
+    "lifespan_sr": "око 1350 – почетак XV века",
+    "lifespan_en": "c. 1350 – early 15th century"
+  },
+  {
+    "id": "PA-roster-e6dbc7355d79",
+    "name": "Данило III",
+    "bio_sr": "Српски патријарх и писац, изабран око 1390. године. Написао је Слово о Светом кнезу Лазару и Службу Светом краљу Милутину.",
+    "bio_en": "A Serbian patriarch and writer, elected around 1390. He wrote an encomium for Prince Lazar and a liturgical service for King Milutin.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-d/page/danilo-iii-mladji-banjski",
+    "lifespan_sr": "XIV век – 1399. или 1400.",
+    "lifespan_en": "14th century – 1399 or 1400"
+  },
+  {
+    "id": "PA-roster-925fe768f9d9",
+    "name": "Григорије Цамблак",
+    "bio_sr": "Црквени писац и кијевски митрополит, рођен у Трнову. Био је игуман манастира Дечана.",
+    "bio_en": "An ecclesiastical writer and Metropolitan of Kyiv, born in Tarnovo. He served as abbot of the Dečani Monastery.",
+    "bio_source": "https://proleksis.lzmk.hr/14342/",
+    "lifespan_sr": "око 1364 – око 1419.",
+    "lifespan_en": "c. 1364 – c. 1419"
+  },
+  {
+    "id": "PA-roster-d8a0a2ae3d44",
+    "name": "Димитрије Кантакузин",
+    "bio_sr": "Писац византијског порекла повезан са Новим Брдом. Његов опсежни песнички састав Молитва с умиљењем Богородици припада српској средњовековној књижевности.",
+    "bio_en": "A writer of Byzantine origin associated with Novo Brdo. His extensive verse Prayer to the Mother of God belongs to medieval Serbian literature.",
+    "bio_source": "https://enciklopedija.hr/clanak/kantakuzin-dimitrije",
+    "lifespan_sr": "око 1435 – крај XV века",
+    "lifespan_en": "c. 1435 – late 15th century"
+  },
+  {
+    "id": "PA-roster-574db5e71506",
+    "name": "Андоније Рафаил Епактит",
+    "bio_sr": "Средњовековни црквени писац, аутор Слова о Светом кнезу Лазару, сачуваног у више преписа.",
+    "bio_en": "A medieval ecclesiastical writer, author of an encomium for Prince Lazar surviving in several manuscripts.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-a/page/andonije-rafail-epaktit",
+    "lifespan_sr": "XV век",
+    "lifespan_en": "15th century"
+  },
+  {
+    "id": "PA-roster-aa2b0a5ff5ee",
+    "name": "Лонгин Зограф",
+    "bio_sr": "Зограф и монах, истакнути иконописац обновљене Пећке патријаршије. Његово дело повезује црквену уметност са култом Светог краља Стефана Дечанског.",
+    "bio_en": "A monk and distinguished icon painter of the restored Patriarchate of Peć. His art is closely associated with the cult of Saint King Stefan of Dečani.",
+    "bio_source": "https://doi.ub.kg.ac.rs/doi/casopisi/10-46793-sanali19-13-204m/?pismo=lat",
+    "lifespan_sr": "друга половина XVI века",
+    "lifespan_en": "second half of the 16th century"
+  },
+  {
+    "id": "PA-roster-1d8feec746a6",
+    "name": "Пајсије Јањевац",
+    "death": 1647,
+    "bio_sr": "Српски патријарх од 1614. године и црквени писац. Поред управљања Патријаршијом, посветио се обнови црквеног и књижевног живота.",
+    "bio_en": "Serbian patriarch from 1614 and ecclesiastical writer. His leadership fostered the renewal of church and literary life.",
+    "bio_source": "https://www.rts.rs/lat/radio/radio-beograd-2/4579224/.html?print=true",
+    "lifespan_sr": "око 1542 – 1647.",
+    "lifespan_en": "c. 1542 – 1647"
+  },
+  {
+    "id": "PA-roster-9f04368aeceb",
+    "name": "Андрија Чубрановић",
+    "bio_sr": "Име под којим је приписивана дубровачка Јеђупка; истраживања оспоравају постојање засебног писца. Овде је заведено као традиционална, спорна атрибуција.",
+    "bio_en": "A name traditionally associated with the Ragusan Jeđupka; scholarship disputes the existence of a separate author. Listed here as a traditional, disputed attribution.",
+    "bio_source": "https://www.enciklopedija.hr/clanak/cubranovic-andrija",
+    "lifespan_sr": "спорно ауторство",
+    "lifespan_en": "disputed attribution"
+  },
+  {
+    "id": "PA-roster-2796bbf03b4e",
+    "name": "Иван Бунић Вучић",
+    "birth": 1592,
+    "death": 1658,
+    "bio_sr": "Дубровачки барокни песник и државник, познат по збирци Пландовања и религиозној поеми Мандалијена покорница.",
+    "bio_en": "A Ragusan Baroque poet and statesman, known for the collection Plandovanja and the religious poem Mandalijena pokornica.",
+    "bio_source": "https://www.enciklopedija.hr/clanak/bunic-vucic-ivan",
+    "lifespan_sr": "1592–1658.",
+    "lifespan_en": "1592–1658"
+  },
+  {
+    "id": "PA-roster-9c989e6df58b",
+    "name": "Андрија Змајевић",
+    "birth": 1628,
+    "death": 1694,
+    "bio_sr": "Перашки црквени великодостојник, барски надбискуп, хроничар и песник. Песму Словинска Дубрава написао је поводом дубровачког земљотреса 1667. године.",
+    "bio_en": "A cleric from Perast, Archbishop of Bar, chronicler and poet. His Slovinska Dubrava responds to the Dubrovnik earthquake of 1667.",
+    "bio_source": "https://www.enciklopedija.hr/clanak/zmajevic-andrija",
+    "lifespan_sr": "1628–1694.",
+    "lifespan_en": "1628–1694"
+  },
+  {
+    "id": "PA-roster-0f804638af8d",
+    "name": "Иван Антун Ненадић",
+    "birth": 1723,
+    "death": 1784,
+    "bio_sr": "Писац, преводилац и свештеник из Боке которске, аутор религиозних песничких и драмских дела.",
+    "bio_en": "A writer, translator and priest from the Bay of Kotor, author of religious poetry and drama.",
+    "bio_source": "https://teatroslov.mpus.org.rs/licnost.php?id=13038",
+    "lifespan_sr": "1723–1784.",
+    "lifespan_en": "1723–1784"
+  },
+  {
+    "id": "PA-roster-b2b592a1fa7a",
+    "name": "Гаврил Стефановић Венцловић",
+    "bio_sr": "Јеромонах, проповедник и писац. У рукописном наслеђу спаја средњовековну црквену традицију са барокним књижевним поступцима и народним језиком.",
+    "bio_en": "A hieromonk, preacher and writer. His manuscript legacy brings together medieval ecclesiastical tradition, Baroque literary techniques and the vernacular.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-v/page/venclovic-gavril-stefanovic",
+    "lifespan_sr": "око 1680 – средина XVIII века",
+    "lifespan_en": "c. 1680 – mid-18th century"
+  },
+  {
+    "id": "PA-roster-476f1b093204",
+    "name": "Алексије Везилић",
+    "birth": 1753,
+    "death": 1792,
+    "bio_sr": "Учитељ и песник српског класицизма. Збирку Краткоје написаније о спокојној жизни објавио је у Бечу 1788. године.",
+    "bio_en": "A teacher and poet of Serbian Classicism. He published the collection Kratkoje napisanije o spokojnoj žizni in Vienna in 1788.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-v/page/vezilic-aleksije",
+    "lifespan_sr": "1753–1792.",
+    "lifespan_en": "1753–1792"
+  },
+  {
+    "id": "PA-roster-8bb5c3338424",
+    "name": "Јован Авакумовић",
+    "bio_sr": "Правник и песник из Сентандреје, учесник Темишварског сабора 1790. године. Његови стихови припадају српској грађанској лирици.",
+    "bio_en": "A lawyer and poet from Szentendre, and participant in the 1790 Assembly of Timișoara. His verse belongs to Serbian urban lyric poetry.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-a/page/avakumovic-jovan",
+    "lifespan_sr": "1747/1748 – око 1810.",
+    "lifespan_en": "1747/1748 – c. 1810"
+  },
+  {
+    "id": "PA-roster-a5a6cd468d0a",
+    "name": "Викентије Ракић",
+    "birth": 1750,
+    "death": 1818,
+    "bio_sr": "Свештеник и писац, сарадник Доситеја Обрадовића. Писао је стихована житија и религиозно-историјске спевове.",
+    "bio_en": "A priest and writer associated with Dositej Obradović. He composed verse hagiographies and religious-historical poems.",
+    "bio_source": "https://rastko.rs/knjizevnost/pavic/predromantizam/mpavic-predromantizam-1.html",
+    "lifespan_sr": "1750–1818.",
+    "lifespan_en": "1750–1818"
+  },
+  {
+    "id": "PA-roster-f1905b4bf91e",
+    "name": "Гаврило Ковачевић",
+    "birth": 1765,
+    "death": 1832,
+    "bio_sr": "Песник и аутор стихованих историјских и библијских спевова. Његова песничка хроника Првог српског устанка штампана је 1806. године.",
+    "bio_en": "A poet who wrote historical and biblical verse narratives. His verse chronicle of the First Serbian Uprising was published in 1806.",
+    "bio_source": "https://www.maticasrpska.org.rs/stariSajt/casopisi/rad_ms_2020.pdf#page=45",
+    "lifespan_sr": "1765–1832.",
+    "lifespan_en": "1765–1832"
+  },
+  {
+    "id": "PA-roster-1139875c7717",
+    "name": "Еустахија Арсић",
+    "birth": 1776,
+    "death": 1843,
+    "bio_sr": "Књижевница и добротворка из Ирига, чланица Матице српске. Писала је у духу просветитељства, а њена књига из 1814. садржи и класицистичку лирику.",
+    "bio_en": "A writer and benefactor from Irig, and a member of Matica srpska. An Enlightenment author, she included Classicist lyric poetry in her 1814 book.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-a/page/arsic-eustaxija-jevstaxija",
+    "lifespan_sr": "1776–1843.",
+    "lifespan_en": "1776–1843"
+  },
+  {
+    "id": "PA-roster-bdbd001ef35d",
+    "name": "Јован Дошеновић",
+    "birth": 1781,
+    "bio_sr": "Песник и филозоф, аутор збирке Лирическа пјенија (1809), у којој су оригиналне песме и прераде италијанских песника.",
+    "bio_en": "A poet and philosopher, author of the 1809 collection Liričeska pjenija, containing original poems and adaptations of Italian poets.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-d/page/dosenovic-jovan",
+    "lifespan_sr": "1781 – око 1813.",
+    "lifespan_en": "1781 – c. 1813"
   }
 ]

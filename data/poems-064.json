@@ -6689,22 +6689,90 @@
               {
                 "id": "PV-roster-b397c764706a621f-l001",
                 "text": "Плови, плови, моја лаћо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Плови,",
+                    "en": "sail"
+                  },
+                  {
+                    "sr": "плови,",
+                    "en": "sail"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "лаћо,",
+                    "en": "little boat [source typo]"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l002",
                 "text": "    Напред, брже, хај!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Напред,",
+                    "en": "onward"
+                  },
+                  {
+                    "sr": "брже,",
+                    "en": "faster"
+                  },
+                  {
+                    "sr": "хај!",
+                    "en": "come"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l003",
                 "text": "Плови, плови, само право —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Плови,",
+                    "en": "sail"
+                  },
+                  {
+                    "sr": "плови,",
+                    "en": "sail"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "право",
+                    "en": "straight"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l004",
                 "text": "    У мој завичај!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "мој",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "завичај!",
+                    "en": "homeland"
+                  }
+                ]
               }
             ]
           },
@@ -6714,22 +6782,94 @@
               {
                 "id": "PV-roster-b397c764706a621f-l005",
                 "text": "О, не бој се страшне буре",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "бој",
+                    "en": "fear"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "страшне",
+                    "en": "of terrible"
+                  },
+                  {
+                    "sr": "буре",
+                    "en": "storm"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l006",
                 "text": "    Ни валова бес,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ни",
+                    "en": "nor"
+                  },
+                  {
+                    "sr": "валова",
+                    "en": "of waves"
+                  },
+                  {
+                    "sr": "бес,",
+                    "en": "fury"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l007",
                 "text": "Ни хујања силног ветра,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ни",
+                    "en": "nor"
+                  },
+                  {
+                    "sr": "хујања",
+                    "en": "howling"
+                  },
+                  {
+                    "sr": "силног",
+                    "en": "of mighty"
+                  },
+                  {
+                    "sr": "ветра,",
+                    "en": "wind"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l008",
                 "text": "    Ни громова трес!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ни",
+                    "en": "nor"
+                  },
+                  {
+                    "sr": "громова",
+                    "en": "of thunderbolts"
+                  },
+                  {
+                    "sr": "трес!",
+                    "en": "crash"
+                  }
+                ]
               }
             ]
           },
@@ -6739,22 +6879,74 @@
               {
                 "id": "PV-roster-b397c764706a621f-l009",
                 "text": "Преко мора широкога",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Преко",
+                    "en": "across"
+                  },
+                  {
+                    "sr": "мора",
+                    "en": "sea"
+                  },
+                  {
+                    "sr": "широкога",
+                    "en": "wide"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l010",
                 "text": "    Трепти једрилом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Трепти",
+                    "en": "flutter"
+                  },
+                  {
+                    "sr": "једрилом,",
+                    "en": "with sail"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l011",
                 "text": "Сеци воду, право плови",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сеци",
+                    "en": "cut"
+                  },
+                  {
+                    "sr": "воду,",
+                    "en": "water"
+                  },
+                  {
+                    "sr": "право",
+                    "en": "straight"
+                  },
+                  {
+                    "sr": "плови",
+                    "en": "sail"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l012",
                 "text": "    Завичају мом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Завичају",
+                    "en": "towards homeland"
+                  },
+                  {
+                    "sr": "мом.",
+                    "en": "my"
+                  }
+                ]
               }
             ]
           },
@@ -6764,22 +6956,90 @@
               {
                 "id": "PV-roster-b397c764706a621f-l013",
                 "text": "Напред само, моја лађо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Напред",
+                    "en": "onward"
+                  },
+                  {
+                    "sr": "само,",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "лађо,",
+                    "en": "little boat"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l014",
                 "text": "    Сеци, ломи вал —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сеци,",
+                    "en": "cut"
+                  },
+                  {
+                    "sr": "ломи",
+                    "en": "break"
+                  },
+                  {
+                    "sr": "вал",
+                    "en": "wave"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l015",
                 "text": "Ено и сам своме хита",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ено",
+                    "en": "behold"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "своме",
+                    "en": "to his own"
+                  },
+                  {
+                    "sr": "хита",
+                    "en": "hastens"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l016",
                 "text": "    Завичају ждрал!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Завичају",
+                    "en": "towards homeland"
+                  },
+                  {
+                    "sr": "ждрал!",
+                    "en": "crane"
+                  }
+                ]
               }
             ]
           },
@@ -6789,22 +7049,86 @@
               {
                 "id": "PV-roster-b397c764706a621f-l017",
                 "text": "Хајде, хајде, моја лађо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Хајде,",
+                    "en": "come"
+                  },
+                  {
+                    "sr": "хајде,",
+                    "en": "come"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "лађо,",
+                    "en": "little boat"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l018",
                 "text": "    Нигде ми не стај,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нигде",
+                    "en": "nowhere"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "for me"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "стај,",
+                    "en": "stop"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l019",
                 "text": "Јер одавно нисам вид'о",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "одавно",
+                    "en": "long ago"
+                  },
+                  {
+                    "sr": "нисам",
+                    "en": "I have not"
+                  },
+                  {
+                    "sr": "вид'о",
+                    "en": "seen"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l020",
                 "text": "    Мили завичај.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мили",
+                    "en": "beloved"
+                  },
+                  {
+                    "sr": "завичај.",
+                    "en": "homeland"
+                  }
+                ]
               }
             ]
           },
@@ -6814,22 +7138,86 @@
               {
                 "id": "PV-roster-b397c764706a621f-l021",
                 "text": "Плови, плови, моја лађо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Плови,",
+                    "en": "sail"
+                  },
+                  {
+                    "sr": "плови,",
+                    "en": "sail"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "лађо,",
+                    "en": "little boat"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l022",
                 "text": "    Плови брже хај!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Плови",
+                    "en": "sail"
+                  },
+                  {
+                    "sr": "брже",
+                    "en": "faster"
+                  },
+                  {
+                    "sr": "хај!",
+                    "en": "come"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l023",
                 "text": "Однеси ме право у мој",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Однеси",
+                    "en": "carry"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "право",
+                    "en": "straight"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "мој",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-b397c764706a621f-l024",
                 "text": "    Мили завичај!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мили",
+                    "en": "beloved"
+                  },
+                  {
+                    "sr": "завичај!",
+                    "en": "homeland"
+                  }
+                ]
               }
             ]
           }
@@ -6845,7 +7233,236 @@
           "level": "I",
           "edition": "Песме, Социјалистичка издавачка књижара Туцовић, Београд, 1920, стр. 1; written 1892.",
           "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
         }
+      },
+      {
+        "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-b397c764706a621f",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=63429",
+        "edition_id": "PC-roster-81b38a3c01cc",
+        "text_path": "texts/PV-roster-b397c764706a621f-en-meaning-e268bf8867.txt",
+        "text_sha256": "e268bf8867d70a762c3a14d4740704cf3b12e9fdcd5843879a8de4c0c9943230",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-roster-643c3d5c96b7",
+          "sourceVersionId": "PV-roster-b397c764706a621f",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?oldid=63429",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-b397c764706a621f-en-meaning-e268bf8867",
+          "sha256": "e268bf8867d70a762c3a14d4740704cf3b12e9fdcd5843879a8de4c0c9943230"
+        },
+        "stanzas": [
+          {
+            "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s001",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s001-l001",
+                "text": "Sail, sail, my little boat,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s001-l002",
+                "text": "Onward, faster, come!",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s001-l003",
+                "text": "Sail, sail, straight ahead —",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s001-l004",
+                "text": "Into my homeland!",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s002",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s002-l001",
+                "text": "Oh, be not afraid of the terrible storm",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s002-l002",
+                "text": "Nor of the fury of waves,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s002-l003",
+                "text": "Nor the howling of the mighty wind,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s002-l004",
+                "text": "Nor the crash of thunderbolts!",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s003",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s003-l001",
+                "text": "Across the wide sea",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s003-l002",
+                "text": "Flutter your sail,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l010"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s003-l003",
+                "text": "Cut the water, sail straight",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l011"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s003-l004",
+                "text": "Towards my homeland.",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s004",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s004-l001",
+                "text": "Only onward, my little boat,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l013"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s004-l002",
+                "text": "Cut, break the wave —",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l014"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s004-l003",
+                "text": "See, the crane himself hastens",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l015"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s004-l004",
+                "text": "Towards his homeland!",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s005",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s005-l001",
+                "text": "Come, come, my little boat,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l017"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s005-l002",
+                "text": "Do not stop for me anywhere,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l018"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s005-l003",
+                "text": "For I have not seen for so long",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l019"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s005-l004",
+                "text": "My beloved homeland.",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s006",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s006-l001",
+                "text": "Sail, sail, my little boat,",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l021"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s006-l002",
+                "text": "Sail faster, come!",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l022"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s006-l003",
+                "text": "Carry me straight into my",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l023"
+                ]
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-en-meaning-e268bf8867-s006-l004",
+                "text": "Beloved homeland!",
+                "source_line_ids": [
+                  "PV-roster-b397c764706a621f-l024"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -6855,7 +7472,8 @@
         "position": 1,
         "source_label": "Пут у завичај"
       }
-    ]
+    ],
+    "title_en": "Journey Home"
   },
   {
     "id": "PW-roster-070e03bfff39",

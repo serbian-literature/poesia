@@ -25185,27 +25185,101 @@
               {
                 "id": "PV-52684-a0438c774fdbbac3-l001",
                 "text": "Чарна горо, ал’ си пуна",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чарна",
+                    "en": "enchanted"
+                  },
+                  {
+                    "sr": "горо,",
+                    "en": "woods"
+                  },
+                  {
+                    "sr": "ал’",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "си",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "пуна",
+                    "en": "full"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l002",
                 "text": "Тијанога лада,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тијанога",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "лада,",
+                    "en": "shade"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l003",
                 "text": "Пуна чара, бајна цвећа",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пуна",
+                    "en": "full"
+                  },
+                  {
+                    "sr": "чара,",
+                    "en": "charm"
+                  },
+                  {
+                    "sr": "бајна",
+                    "en": "wondrous"
+                  },
+                  {
+                    "sr": "цвећа",
+                    "en": "flowers"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l004",
                 "text": "Пуна рајског слада,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пуна",
+                    "en": "full"
+                  },
+                  {
+                    "sr": "рајског",
+                    "en": "heavenly"
+                  },
+                  {
+                    "sr": "слада,",
+                    "en": "sweetness"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l005",
                 "text": "Тијанога лада!",
-                "indent": 8
+                "indent": 8,
+                "gloss": [
+                  {
+                    "sr": "Тијанога",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "лада!",
+                    "en": "shade"
+                  }
+                ]
               }
             ]
           },
@@ -25215,27 +25289,113 @@
               {
                 "id": "PV-52684-a0438c774fdbbac3-l006",
                 "text": "Ал’ што кријеш у недрима",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "кријеш",
+                    "en": "hide"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "недрима",
+                    "en": "bosom"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l007",
                 "text": "Твоје тихе душе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Твоје",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "тихе",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "душе,",
+                    "en": "soul"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l008",
                 "text": "Чувај, јер међ’ цвећем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чувај,",
+                    "en": "guard"
+                  },
+                  {
+                    "sr": "јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "међ’",
+                    "en": "among"
+                  },
+                  {
+                    "sr": "цвећем",
+                    "en": "flowers"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l009",
                 "text": "То су беле руже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "беле",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "руже,",
+                    "en": "roses"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l010",
                 "text": "Твоје тихе душе!",
-                "indent": 8
+                "indent": 8,
+                "gloss": [
+                  {
+                    "sr": "Твоје",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "тихе",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "душе!",
+                    "en": "soul"
+                  }
+                ]
               }
             ]
           },
@@ -25245,27 +25405,113 @@
               {
                 "id": "PV-52684-a0438c774fdbbac3-l011",
                 "text": "Кад нам паде наша слава",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "паде",
+                    "en": "fell"
+                  },
+                  {
+                    "sr": "наша",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "слава",
+                    "en": "glory"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l012",
                 "text": "У Косову равном,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "Косову",
+                    "en": "Kosovo"
+                  },
+                  {
+                    "sr": "равном,",
+                    "en": "flat"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l013",
                 "text": "Нек у теби беле руже",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "теби",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "беле",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "руже",
+                    "en": "roses"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l014",
                 "text": "Одену се славом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Одену",
+                    "en": "clothe"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "славом,",
+                    "en": "with glory"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l015",
                 "text": "У Косову равном!",
-                "indent": 8
+                "indent": 8,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "Косову",
+                    "en": "Kosovo"
+                  },
+                  {
+                    "sr": "равном!",
+                    "en": "flat"
+                  }
+                ]
               }
             ]
           },
@@ -25275,27 +25521,105 @@
               {
                 "id": "PV-52684-a0438c774fdbbac3-l016",
                 "text": "Па ту славу нек донесу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ту",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "славу",
+                    "en": "glory"
+                  },
+                  {
+                    "sr": "нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "донесу,",
+                    "en": "bring"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l017",
                 "text": "Нек пресаде ’вамо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "пресаде",
+                    "en": "transplant"
+                  },
+                  {
+                    "sr": "’вамо,",
+                    "en": "hither"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l018",
                 "text": "Нек у Српству замирише",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "Српству",
+                    "en": "Serbdom"
+                  },
+                  {
+                    "sr": "замирише",
+                    "en": "give fragrance"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l019",
                 "text": "Цвеће неговано",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "неговано",
+                    "en": "nurtured"
+                  }
+                ]
               },
               {
                 "id": "PV-52684-a0438c774fdbbac3-l020",
                 "text": "Кад пресаде ’вамо!",
-                "indent": 8
+                "indent": 8,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "пресаде",
+                    "en": "transplant"
+                  },
+                  {
+                    "sr": "’вамо!",
+                    "en": "hither"
+                  }
+                ]
               }
             ]
           }
@@ -25355,7 +25679,198 @@
         ],
         "previous_version_id": "PV-52684-a0438c774fdbbac3",
         "previous_text_sha256": "a0438c774fdbbac3f8905da8895678f344e89f0321ff399bfed093aa87be56c1",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
+        }
+      },
+      {
+        "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52684-ee9c87a8f65d249a",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0_%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%BE%D0%BC&oldid=146648",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7.txt",
+        "text_sha256": "cfb97c7fb7576b561d6c2991d139688b8c1e6185775d40a41955b0f5f0d0ec91",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-ws-52684",
+          "sourceVersionId": "PV-52684-ee9c87a8f65d249a",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0_%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%BE%D0%BC&oldid=146648",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7",
+          "sha256": "cfb97c7fb7576b561d6c2991d139688b8c1e6185775d40a41955b0f5f0d0ec91"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s001",
+            "lines": [
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s001-l001",
+                "text": "Enchanted woods, how full you are",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l001"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s001-l002",
+                "text": "Of quiet shade,",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l002"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s001-l003",
+                "text": "Full of charm and wondrous flowers",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l003"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s001-l004",
+                "text": "Full of heavenly sweetness,",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l004"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s001-l005",
+                "text": "Quiet shade!",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s002",
+            "lines": [
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s002-l001",
+                "text": "But what you hide in the bosom",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l006"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s002-l002",
+                "text": "Of your quiet soul,",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l007"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s002-l003",
+                "text": "Guard, for among the flowers",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l008"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s002-l004",
+                "text": "These are the white roses",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l009"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s002-l005",
+                "text": "Of your quiet soul!",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l010"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s003",
+            "lines": [
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s003-l001",
+                "text": "When our glory fell",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l011"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s003-l002",
+                "text": "Upon the Kosovo plain,",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l012"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s003-l003",
+                "text": "Let the white roses within you",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l013"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s003-l004",
+                "text": "Be clothed in glory,",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l014"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s003-l005",
+                "text": "Upon the Kosovo plain!",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l015"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s004",
+            "lines": [
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s004-l001",
+                "text": "Then let them bring that glory,",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l016"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s004-l002",
+                "text": "Let them transplant it hither,",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l017"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s004-l003",
+                "text": "Let the nurtured flowers give fragrance",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l018"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s004-l004",
+                "text": "Throughout Serbdom",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l019"
+                ]
+              },
+              {
+                "id": "PV-52684-ee9c87a8f65d249a-en-meaning-cfb97c7fb7-s004-l005",
+                "text": "When they transplant it hither!",
+                "source_line_ids": [
+                  "PV-52684-a0438c774fdbbac3-l020"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -25370,7 +25885,8 @@
     ],
     "stanza_ids": [
       "stanza-5"
-    ]
+    ],
+    "title_en": "For Freedom"
   },
   {
     "id": "PW-ws-20544",

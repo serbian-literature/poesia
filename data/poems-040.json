@@ -4959,22 +4959,86 @@
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l001",
                 "text": "Ране моје љуто тишту,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ране",
+                    "en": "wounds"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "љуто",
+                    "en": "fiercely"
+                  },
+                  {
+                    "sr": "тишту,",
+                    "en": "pain"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l002",
                 "text": "Мила, дивна Црногорко!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мила,",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "дивна",
+                    "en": "glorious"
+                  },
+                  {
+                    "sr": "Црногорко!",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l003",
                 "text": "Моје груди помоћ ишту,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "груди",
+                    "en": "breast"
+                  },
+                  {
+                    "sr": "помоћ",
+                    "en": "aid"
+                  },
+                  {
+                    "sr": "ишту,",
+                    "en": "seeks"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l004",
                 "text": "Испаране на бојишту.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Испаране",
+                    "en": "ripped open"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "бојишту.",
+                    "en": "battlefield"
+                  }
+                ]
               }
             ]
           },
@@ -4984,22 +5048,86 @@
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l005",
                 "text": "Помоћ, помоћ, Црногорко!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Помоћ,",
+                    "en": "help"
+                  },
+                  {
+                    "sr": "помоћ,",
+                    "en": "help"
+                  },
+                  {
+                    "sr": "Црногорко!",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l006",
                 "text": "Потпраши ми пушке мале:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Потпраши",
+                    "en": "prime"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "for me"
+                  },
+                  {
+                    "sr": "пушке",
+                    "en": "guns"
+                  },
+                  {
+                    "sr": "мале:",
+                    "en": "small"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l007",
                 "text": "Руке су ми малаксале,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Руке",
+                    "en": "hands"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "малаксале,",
+                    "en": "weakened"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l008",
                 "text": "Секућ' Турке, Црногорко!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Секућ'",
+                    "en": "cutting"
+                  },
+                  {
+                    "sr": "Турке,",
+                    "en": "Turks"
+                  },
+                  {
+                    "sr": "Црногорко!",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               }
             ]
           },
@@ -5009,22 +5137,94 @@
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l009",
                 "text": "А кад паднем, горски лаве,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "паднем,",
+                    "en": "I fall"
+                  },
+                  {
+                    "sr": "горски",
+                    "en": "mountain"
+                  },
+                  {
+                    "sr": "лаве,",
+                    "en": "lion"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l010",
                 "text": "Моја лепа Црногорко,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "лепа",
+                    "en": "beautiful"
+                  },
+                  {
+                    "sr": "Црногорко,",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l011",
                 "text": "Тешке ране и крваве",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тешке",
+                    "en": "grievous"
+                  },
+                  {
+                    "sr": "ране",
+                    "en": "wounds"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "крваве",
+                    "en": "bloody"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l012",
                 "text": "Нек замене турске главе!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "замене",
+                    "en": "replace"
+                  },
+                  {
+                    "sr": "турске",
+                    "en": "Turkish"
+                  },
+                  {
+                    "sr": "главе!",
+                    "en": "heads"
+                  }
+                ]
               }
             ]
           },
@@ -5034,22 +5234,102 @@
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l013",
                 "text": "Ох, свети ме, Црногорко,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "свети",
+                    "en": "avenge"
+                  },
+                  {
+                    "sr": "ме,",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "Црногорко,",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l014",
                 "text": "Не кукањем и са плачем,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "кукањем",
+                    "en": "with wailing"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "плачем,",
+                    "en": "weeping"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l015",
                 "text": "Већ крвавим љутим мачем:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "крвавим",
+                    "en": "bloody"
+                  },
+                  {
+                    "sr": "љутим",
+                    "en": "keen"
+                  },
+                  {
+                    "sr": "мачем:",
+                    "en": "sword"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l016",
                 "text": "У бој, у бој, Црногорко!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "бој,",
+                    "en": "battle"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "бој,",
+                    "en": "battle"
+                  },
+                  {
+                    "sr": "Црногорко!",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               }
             ]
           },
@@ -5059,22 +5339,90 @@
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l017",
                 "text": "А на дому храни синке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "дому",
+                    "en": "home"
+                  },
+                  {
+                    "sr": "храни",
+                    "en": "nourish"
+                  },
+                  {
+                    "sr": "синке,",
+                    "en": "dear sons"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l018",
                 "text": "Моју надо, Црногорко;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моју",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "надо,",
+                    "en": "hope"
+                  },
+                  {
+                    "sr": "Црногорко;",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l019",
                 "text": "Оне дивне мушке слике,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Оне",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "дивне",
+                    "en": "glorious"
+                  },
+                  {
+                    "sr": "мушке",
+                    "en": "male"
+                  },
+                  {
+                    "sr": "слике,",
+                    "en": "images"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l020",
                 "text": "Оне храбре осветнике,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Оне",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "храбре",
+                    "en": "brave"
+                  },
+                  {
+                    "sr": "осветнике,",
+                    "en": "avengers"
+                  }
+                ]
               }
             ]
           },
@@ -5084,22 +5432,90 @@
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l021",
                 "text": "Храни, негуј, Црногорко,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Храни,",
+                    "en": "feed"
+                  },
+                  {
+                    "sr": "негуј,",
+                    "en": "cherish"
+                  },
+                  {
+                    "sr": "Црногорко,",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l022",
                 "text": "И леп наук казуј њима:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "леп",
+                    "en": "fine"
+                  },
+                  {
+                    "sr": "наук",
+                    "en": "lesson"
+                  },
+                  {
+                    "sr": "казуј",
+                    "en": "teach"
+                  },
+                  {
+                    "sr": "њима:",
+                    "en": "them"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l023",
                 "text": "Светити се душманима —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Светити",
+                    "en": "to avenge"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "душманима",
+                    "en": "upon enemies"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-11496-eefa3ac2c2242e54-l024",
                 "text": "Моја верна Црногорко!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "верна",
+                    "en": "faithful"
+                  },
+                  {
+                    "sr": "Црногорко!",
+                    "en": "Montenegrin woman"
+                  }
+                ]
               }
             ]
           }
@@ -5134,7 +5550,236 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1862) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1862) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1862) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
+        }
+      },
+      {
+        "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-11496-eefa3ac2c2242e54",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A6%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D0%B0%D1%86_%D0%A6%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D0%BA%D0%B8&oldid=20195",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0.txt",
+        "text_sha256": "456db436e0a62816e61a18d173581bdda8df348330e60d024fd4717d4a322368",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-ws-11496",
+          "sourceVersionId": "PV-11496-eefa3ac2c2242e54",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A6%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D0%B0%D1%86_%D0%A6%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D0%BA%D0%B8&oldid=20195",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0",
+          "sha256": "456db436e0a62816e61a18d173581bdda8df348330e60d024fd4717d4a322368"
+        },
+        "stanzas": [
+          {
+            "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s001",
+            "lines": [
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s001-l001",
+                "text": "My wounds pain me fiercely,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l001"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s001-l002",
+                "text": "Dear, glorious Montenegrin woman!",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l002"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s001-l003",
+                "text": "My breast calls for aid,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l003"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s001-l004",
+                "text": "Ripped open on the battlefield.",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s002",
+            "lines": [
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s002-l001",
+                "text": "Help, help, Montenegrin woman!",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l005"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s002-l002",
+                "text": "Prime my little guns for me:",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l006"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s002-l003",
+                "text": "My hands have lost their strength,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l007"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s002-l004",
+                "text": "Cutting down the Turks, Montenegrin woman!",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s003",
+            "lines": [
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s003-l001",
+                "text": "And when I fall, mountain lioness,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l009"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s003-l002",
+                "text": "My beautiful Montenegrin woman,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l010"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s003-l003",
+                "text": "For grievous, bloody wounds",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l011"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s003-l004",
+                "text": "Let Turkish heads be the recompense!",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s004",
+            "lines": [
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s004-l001",
+                "text": "Oh, avenge me, Montenegrin woman,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l013"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s004-l002",
+                "text": "Not with wailing and with tears,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l014"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s004-l003",
+                "text": "But with a bloody, keen sword:",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l015"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s004-l004",
+                "text": "Into battle, into battle, Montenegrin woman!",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s005",
+            "lines": [
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s005-l001",
+                "text": "And at home, nourish our dear sons,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l017"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s005-l002",
+                "text": "My hope, Montenegrin woman;",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l018"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s005-l003",
+                "text": "Those glorious images of men,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l019"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s005-l004",
+                "text": "Those brave avengers,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s006",
+            "lines": [
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s006-l001",
+                "text": "Feed and cherish them, Montenegrin woman,",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l021"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s006-l002",
+                "text": "And impart this fine lesson to them:",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l022"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s006-l003",
+                "text": "To avenge themselves upon the enemy —",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l023"
+                ]
+              },
+              {
+                "id": "PV-11496-eefa3ac2c2242e54-en-meaning-456db436e0-s006-l004",
+                "text": "My faithful Montenegrin woman!",
+                "source_line_ids": [
+                  "PV-11496-eefa3ac2c2242e54-l024"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -5149,7 +5794,8 @@
     ],
     "source_dated_year": 1862,
     "source_date_kind": "author_index_date_not_print",
-    "stanza_ids": []
+    "stanza_ids": [],
+    "title_en": "A Montenegrin to a Montenegrin Woman"
   },
   {
     "id": "PW-ws-19976",
@@ -16247,22 +16893,114 @@
               {
                 "id": "PV-1674-1b93c4d0911c2104-l001",
                 "text": "Теби да певам — теби, тиранко!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Теби",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "певам",
+                    "en": "I sing"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "теби,",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "тиранко!",
+                    "en": "tyrant"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l002",
                 "text": "А дух ми мори отров и гнев;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "дух",
+                    "en": "spirit"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "мори",
+                    "en": "oppress"
+                  },
+                  {
+                    "sr": "отров",
+                    "en": "poison"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гнев;",
+                    "en": "wrath"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l003",
                 "text": "Увреда твојих жаоци јетки",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Увреда",
+                    "en": "of insults"
+                  },
+                  {
+                    "sr": "твојих",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "жаоци",
+                    "en": "stings"
+                  },
+                  {
+                    "sr": "јетки",
+                    "en": "bitter"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l004",
                 "text": "Потпаљују ми племенит спев.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Потпаљују",
+                    "en": "kindle"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "племенит",
+                    "en": "noble"
+                  },
+                  {
+                    "sr": "спев.",
+                    "en": "song"
+                  }
+                ]
               }
             ]
           },
@@ -16272,22 +17010,94 @@
               {
                 "id": "PV-1674-1b93c4d0911c2104-l005",
                 "text": "Милионима народи пиште,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Милионима",
+                    "en": "by millions"
+                  },
+                  {
+                    "sr": "народи",
+                    "en": "nations"
+                  },
+                  {
+                    "sr": "пиште,",
+                    "en": "cry out"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l006",
                 "text": "Милион груди просипа крв —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Милион",
+                    "en": "million"
+                  },
+                  {
+                    "sr": "груди",
+                    "en": "breasts"
+                  },
+                  {
+                    "sr": "просипа",
+                    "en": "pour out"
+                  },
+                  {
+                    "sr": "крв",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l007",
                 "text": "Милионима пале кућиште,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Милионима",
+                    "en": "by millions"
+                  },
+                  {
+                    "sr": "пале",
+                    "en": "burn"
+                  },
+                  {
+                    "sr": "кућиште,",
+                    "en": "homesteads"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l008",
                 "text": "Милион људи гмиже ко црв.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Милион",
+                    "en": "million"
+                  },
+                  {
+                    "sr": "људи",
+                    "en": "people"
+                  },
+                  {
+                    "sr": "гмиже",
+                    "en": "crawls"
+                  },
+                  {
+                    "sr": "ко",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "црв.",
+                    "en": "worm"
+                  }
+                ]
               }
             ]
           },
@@ -16297,22 +17107,106 @@
               {
                 "id": "PV-1674-1b93c4d0911c2104-l009",
                 "text": "И милиони долазе смерно",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "милиони",
+                    "en": "millions"
+                  },
+                  {
+                    "sr": "долазе",
+                    "en": "come"
+                  },
+                  {
+                    "sr": "смерно",
+                    "en": "meekly"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l010",
                 "text": "Јевропи гордој на холи суд:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јевропи",
+                    "en": "to Europe"
+                  },
+                  {
+                    "sr": "гордој",
+                    "en": "proud"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "before"
+                  },
+                  {
+                    "sr": "холи",
+                    "en": "haughty"
+                  },
+                  {
+                    "sr": "суд:",
+                    "en": "tribunal"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l011",
                 "text": "»Не може више, раја не може",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Не",
+                    "en": "no"
+                  },
+                  {
+                    "sr": "може",
+                    "en": "can"
+                  },
+                  {
+                    "sr": "више,",
+                    "en": "any longer"
+                  },
+                  {
+                    "sr": "раја",
+                    "en": "oppressed populace"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "може",
+                    "en": "can"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l012",
                 "text": "Сносити јарам, мучити труд!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сносити",
+                    "en": "bear"
+                  },
+                  {
+                    "sr": "јарам,",
+                    "en": "yoke"
+                  },
+                  {
+                    "sr": "мучити",
+                    "en": "suffer"
+                  },
+                  {
+                    "sr": "труд!",
+                    "en": "toil"
+                  }
+                ]
               }
             ]
           },
@@ -16322,27 +17216,121 @@
               {
                 "id": "PV-1674-1b93c4d0911c2104-l013",
                 "text": "Тиран нас гази, срамоти жене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тиран",
+                    "en": "tyrant"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "гази,",
+                    "en": "tramples"
+                  },
+                  {
+                    "sr": "срамоти",
+                    "en": "dishonours"
+                  },
+                  {
+                    "sr": "жене,",
+                    "en": "women"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l014",
                 "text": "Усева наших отима плод.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Усева",
+                    "en": "of crops"
+                  },
+                  {
+                    "sr": "наших",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "отима",
+                    "en": "snatches"
+                  },
+                  {
+                    "sr": "плод.",
+                    "en": "fruit"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l015",
                 "text": "Пресуди, смерна, да л' живот може",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пресуди,",
+                    "en": "judge"
+                  },
+                  {
+                    "sr": "смерна,",
+                    "en": "meek one"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "whether"
+                  },
+                  {
+                    "sr": "л'",
+                    "en": "question marker"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "може",
+                    "en": "can"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l016",
                 "text": "У таквом игу несрећни род?...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "under"
+                  },
+                  {
+                    "sr": "таквом",
+                    "en": "such"
+                  },
+                  {
+                    "sr": "игу",
+                    "en": "yoke"
+                  },
+                  {
+                    "sr": "несрећни",
+                    "en": "wretched"
+                  },
+                  {
+                    "sr": "род?...",
+                    "en": "people"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l017",
                 "text": "Изгинућемо!«...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Изгинућемо!«...",
+                    "en": "we shall perish"
+                  }
+                ]
               }
             ]
           },
@@ -16352,42 +17340,202 @@
               {
                 "id": "PV-1674-1b93c4d0911c2104-l018",
                 "text": "»Па изгините!«",
-                "indent": 6
+                "indent": 6,
+                "gloss": [
+                  {
+                    "sr": "»Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "изгините!«",
+                    "en": "perish"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l019",
                 "text": "Подсмеха твога горди је збор.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Подсмеха",
+                    "en": "of mockery"
+                  },
+                  {
+                    "sr": "твога",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "горди",
+                    "en": "haughty"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "збор.",
+                    "en": "word"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l020",
                 "text": "»И гинућемо, гинути славно —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гинућемо,",
+                    "en": "shall perish"
+                  },
+                  {
+                    "sr": "гинути",
+                    "en": "perish"
+                  },
+                  {
+                    "sr": "славно",
+                    "en": "gloriously"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l021",
                 "text": "Ил' мачем пресећ' Гордијев чвор!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "мачем",
+                    "en": "with sword"
+                  },
+                  {
+                    "sr": "пресећ'",
+                    "en": "cut through"
+                  },
+                  {
+                    "sr": "Гордијев",
+                    "en": "Gordian"
+                  },
+                  {
+                    "sr": "чвор!",
+                    "en": "knot"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l022",
                 "text": "Изгинућемо — али слободни,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Изгинућемо",
+                    "en": "we shall perish"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "али",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "слободни,",
+                    "en": "free"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l023",
                 "text": "Јер Србин неће да буде роб!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "неће",
+                    "en": "will not"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "буде",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "роб!",
+                    "en": "slave"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l024",
                 "text": "Тамо далеко, на светом гробљу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тамо",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "далеко,",
+                    "en": "far away"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "светом",
+                    "en": "holy"
+                  },
+                  {
+                    "sr": "гробљу,",
+                    "en": "graveyard"
+                  }
+                ]
               },
               {
                 "id": "PV-1674-1b93c4d0911c2104-l025",
                 "text": "Потражићемо живот ил' гроб!«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Потражићемо",
+                    "en": "we shall seek"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "ил'",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "гроб!«",
+                    "en": "grave"
+                  }
+                ]
               }
             ]
           }
@@ -16432,7 +17580,238 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1866) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1866) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1866) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
+        }
+      },
+      {
+        "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-1674-d2ac2cdfab08ddab",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B8&oldid=145496",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89.txt",
+        "text_sha256": "b38334bc89824ad8262b5331bca931e6a4e60a174479ac12e59ac4c33eef6efe",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-ws-1674",
+          "sourceVersionId": "PV-1674-d2ac2cdfab08ddab",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B8&oldid=145496",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89",
+          "sha256": "b38334bc89824ad8262b5331bca931e6a4e60a174479ac12e59ac4c33eef6efe"
+        },
+        "stanzas": [
+          {
+            "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s001",
+            "lines": [
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s001-l001",
+                "text": "To sing to you — to you, tyrant!",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l001"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s001-l002",
+                "text": "Yet poison and wrath oppress my spirit;",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l002"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s001-l003",
+                "text": "The bitter stings of your insults",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l003"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s001-l004",
+                "text": "Kindle my noble song.",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s002",
+            "lines": [
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s002-l001",
+                "text": "Nations cry out by the millions,",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l005"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s002-l002",
+                "text": "A million breasts pour out blood —",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l006"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s002-l003",
+                "text": "By the millions they burn homesteads,",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l007"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s002-l004",
+                "text": "A million people crawl like worms.",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s003",
+            "lines": [
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s003-l001",
+                "text": "And millions come meekly",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l009"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s003-l002",
+                "text": "Before proud Europe's haughty tribunal:",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l010"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s003-l003",
+                "text": "“No longer can the oppressed, no longer can they",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l011"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s003-l004",
+                "text": "Bear the yoke and suffer in toil!",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s004",
+            "lines": [
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s004-l001",
+                "text": "The tyrant tramples us, dishonours our women,",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l013"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s004-l002",
+                "text": "Snatches the fruit of our crops.",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l014"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s004-l003",
+                "text": "Judge, meek one, whether the wretched people",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l015"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s004-l004",
+                "text": "Can live under such a yoke?…",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l016"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s004-l005",
+                "text": "We shall perish!”…",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005",
+            "lines": [
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l001",
+                "text": "“Then perish!”",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l018"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l002",
+                "text": "Such is the haughty word of your mockery.",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l019"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l003",
+                "text": "“And we shall perish, perish with glory —",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l020"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l004",
+                "text": "Or cut the Gordian knot with the sword!",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l021"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l005",
+                "text": "We shall perish — but free,",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l022"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l006",
+                "text": "For the Serb will not be a slave!",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l023"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l007",
+                "text": "Far away there, in the holy graveyard,",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l024"
+                ]
+              },
+              {
+                "id": "PV-1674-d2ac2cdfab08ddab-en-meaning-b38334bc89-s005-l008",
+                "text": "We shall seek life or the grave!”",
+                "source_line_ids": [
+                  "PV-1674-1b93c4d0911c2104-l025"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -16447,7 +17826,8 @@
     ],
     "source_dated_year": 1866,
     "source_date_kind": "author_index_date_not_print",
-    "stanza_ids": []
+    "stanza_ids": [],
+    "title_en": "To Europe"
   },
   {
     "id": "PW-ws-19981",
@@ -17612,42 +18992,202 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l001",
                 "text": "Шта ће нам овај мир,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Шта",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "to us"
+                  },
+                  {
+                    "sr": "овај",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "мир,",
+                    "en": "peace"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l002",
                 "text": "Овај блатомир?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Овај",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "блатомир?",
+                    "en": "muddy peace"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l003",
                 "text": "Зар није боље борба — и крв и нож,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "is it"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "боље",
+                    "en": "better"
+                  },
+                  {
+                    "sr": "борба",
+                    "en": "battle"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "крв",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "нож,",
+                    "en": "knife"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l004",
                 "text": "И крвав онај пир?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "крвав",
+                    "en": "bloody"
+                  },
+                  {
+                    "sr": "онај",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "пир?",
+                    "en": "feast"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l005",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l006",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l007",
                 "text": "Смрскаће теме душману свом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смрскаће",
+                    "en": "will crush"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l008",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           },
@@ -17657,42 +19197,186 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l009",
                 "text": "Зар није боља смрт?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "is it"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "боља",
+                    "en": "better"
+                  },
+                  {
+                    "sr": "смрт?",
+                    "en": "death"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l010",
                 "text": "Није ли лепши гроб —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Није",
+                    "en": "is not"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "question marker"
+                  },
+                  {
+                    "sr": "лепши",
+                    "en": "lovelier"
+                  },
+                  {
+                    "sr": "гроб",
+                    "en": "grave"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l011",
                 "text": "Но хладан ланац, мемла, тамница,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Но",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "хладан",
+                    "en": "cold"
+                  },
+                  {
+                    "sr": "ланац,",
+                    "en": "chain"
+                  },
+                  {
+                    "sr": "мемла,",
+                    "en": "damp"
+                  },
+                  {
+                    "sr": "тамница,",
+                    "en": "dungeon"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l012",
                 "text": "Срамотни роб?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Срамотни",
+                    "en": "shameful"
+                  },
+                  {
+                    "sr": "роб?",
+                    "en": "slave"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l013",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l014",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l015",
                 "text": "Смрскаће теме душману свом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смрскаће",
+                    "en": "will crush"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l016",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           },
@@ -17702,42 +19386,174 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l017",
                 "text": "Тирану бити ђон,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тирану",
+                    "en": "to a tyrant"
+                  },
+                  {
+                    "sr": "бити",
+                    "en": "to be"
+                  },
+                  {
+                    "sr": "ђон,",
+                    "en": "sole"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l018",
                 "text": "На ђону прљав прах?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "ђону",
+                    "en": "sole"
+                  },
+                  {
+                    "sr": "прљав",
+                    "en": "dirty"
+                  },
+                  {
+                    "sr": "прах?",
+                    "en": "dust"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l019",
                 "text": "Династу самар, императору трон,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Династу",
+                    "en": "to a dynast"
+                  },
+                  {
+                    "sr": "самар,",
+                    "en": "pack saddle"
+                  },
+                  {
+                    "sr": "императору",
+                    "en": "to an emperor"
+                  },
+                  {
+                    "sr": "трон,",
+                    "en": "throne"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l020",
                 "text": "Слободи страх?…",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Слободи",
+                    "en": "to freedom"
+                  },
+                  {
+                    "sr": "страх?…",
+                    "en": "fear"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l021",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l022",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l023",
                 "text": "Смрскаће теме душману свом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смрскаће",
+                    "en": "will crush"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l024",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           },
@@ -17747,42 +19563,186 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l025",
                 "text": "Подлацу бити ма̑м,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Подлацу",
+                    "en": "to a knave"
+                  },
+                  {
+                    "sr": "бити",
+                    "en": "to be"
+                  },
+                  {
+                    "sr": "ма̑м,",
+                    "en": "bait"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l026",
                 "text": "А самом себи срам?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "самом",
+                    "en": "to one's own"
+                  },
+                  {
+                    "sr": "себи",
+                    "en": "self"
+                  },
+                  {
+                    "sr": "срам?",
+                    "en": "shame"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l027",
                 "text": "Зар није боља пушка, сабља, топ,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "is it"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "боља",
+                    "en": "better"
+                  },
+                  {
+                    "sr": "пушка,",
+                    "en": "gun"
+                  },
+                  {
+                    "sr": "сабља,",
+                    "en": "sabre"
+                  },
+                  {
+                    "sr": "топ,",
+                    "en": "cannon"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l028",
                 "text": "Гаравог праха плам?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гаравог",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "праха",
+                    "en": "powder"
+                  },
+                  {
+                    "sr": "плам?",
+                    "en": "flame"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l029",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l030",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l031",
                 "text": "Смрскаће теме душману свом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смрскаће",
+                    "en": "will crush"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l032",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           },
@@ -17792,42 +19752,226 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l033",
                 "text": "Све ј’ драже, лепше ј’ све!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "ј’",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "драже,",
+                    "en": "dearer"
+                  },
+                  {
+                    "sr": "лепше",
+                    "en": "lovelier"
+                  },
+                  {
+                    "sr": "ј’",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "све!",
+                    "en": "all"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l034",
                 "text": "И живот када мре —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "мре",
+                    "en": "dies"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l035",
                 "text": "И нож и рана, и бол, и ма̑м и бес,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "нож",
+                    "en": "knife"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "рана,",
+                    "en": "wound"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "бол,",
+                    "en": "pain"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "ма̑м",
+                    "en": "bait"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "бес,",
+                    "en": "rage"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l036",
                 "text": "Но да те тиран тре!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Но",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "тиран",
+                    "en": "tyrant"
+                  },
+                  {
+                    "sr": "тре!",
+                    "en": "grinds down"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l037",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l038",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l039",
                 "text": "Смрскаће теме душману свом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смрскаће",
+                    "en": "will crush"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l040",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           },
@@ -17837,42 +19981,190 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l041",
                 "text": "Зар не чу рајин плач?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "did"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "чу",
+                    "en": "hear"
+                  },
+                  {
+                    "sr": "рајин",
+                    "en": "of the oppressed"
+                  },
+                  {
+                    "sr": "плач?",
+                    "en": "cry"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l042",
                 "text": "Те сузе свака кап",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "of those"
+                  },
+                  {
+                    "sr": "сузе",
+                    "en": "tears"
+                  },
+                  {
+                    "sr": "свака",
+                    "en": "every"
+                  },
+                  {
+                    "sr": "кап",
+                    "en": "drop"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l043",
                 "text": "У руци српској, мушкој, слободној",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "руци",
+                    "en": "hand"
+                  },
+                  {
+                    "sr": "српској,",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "мушкој,",
+                    "en": "manly"
+                  },
+                  {
+                    "sr": "слободној",
+                    "en": "free"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l044",
                 "text": "Постаће челик, мач…",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Постаће",
+                    "en": "will become"
+                  },
+                  {
+                    "sr": "челик,",
+                    "en": "steel"
+                  },
+                  {
+                    "sr": "мач…",
+                    "en": "sword"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l045",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l046",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l047",
                 "text": "Смрвиће теме душману свом.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Смрвиће",
+                    "en": "will grind"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l048",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           },
@@ -17882,42 +20174,194 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l049",
                 "text": "Маџар те гази — скот!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Маџар",
+                    "en": "Magyar"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "гази",
+                    "en": "tramples"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "скот!",
+                    "en": "brute"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l050",
                 "text": "Бешчасти брата твог,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бешчасти",
+                    "en": "dishonours"
+                  },
+                  {
+                    "sr": "брата",
+                    "en": "brother"
+                  },
+                  {
+                    "sr": "твог,",
+                    "en": "your"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l051",
                 "text": "У таму светлост баца, и у тамницу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "таму",
+                    "en": "darkness"
+                  },
+                  {
+                    "sr": "светлост",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "баца,",
+                    "en": "casts"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "тамницу",
+                    "en": "dungeon"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l052",
                 "text": "Мужа ти љубљеног.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мужа",
+                    "en": "husband"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "љубљеног.",
+                    "en": "beloved"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l053",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l054",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l055",
                 "text": "Смрскаће теме душману свом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смрскаће",
+                    "en": "will crush"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l056",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           },
@@ -17927,42 +20371,190 @@
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l057",
                 "text": "Видиш ли барјак тај?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Видиш",
+                    "en": "see"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "question marker"
+                  },
+                  {
+                    "sr": "барјак",
+                    "en": "banner"
+                  },
+                  {
+                    "sr": "тај?",
+                    "en": "that"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l058",
                 "text": "Сина под барјак дај!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сина",
+                    "en": "son"
+                  },
+                  {
+                    "sr": "под",
+                    "en": "under"
+                  },
+                  {
+                    "sr": "барјак",
+                    "en": "banner"
+                  },
+                  {
+                    "sr": "дај!",
+                    "en": "give"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l059",
                 "text": "Нека за братство, слободу лије крв,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нека",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "братство,",
+                    "en": "brotherhood"
+                  },
+                  {
+                    "sr": "слободу",
+                    "en": "freedom"
+                  },
+                  {
+                    "sr": "лије",
+                    "en": "shed"
+                  },
+                  {
+                    "sr": "крв,",
+                    "en": "blood"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l060",
                 "text": "За мили завичај.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "мили",
+                    "en": "beloved"
+                  },
+                  {
+                    "sr": "завичај.",
+                    "en": "homeland"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l061",
                 "text": "На оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l062",
                 "text": "Србин је јунак, јунак је гром,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "јунак,",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "јунак",
+                    "en": "hero"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гром,",
+                    "en": "thunder"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l063",
                 "text": "Смрскаће теме душману свом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смрскаће",
+                    "en": "will crush"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown of head"
+                  },
+                  {
+                    "sr": "душману",
+                    "en": "of enemy"
+                  },
+                  {
+                    "sr": "свом.",
+                    "en": "his own"
+                  }
+                ]
               },
               {
                 "id": "PV-60564-d68e7b4fcc634c9a-l064",
                 "text": "На оружје! на оружје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "оружје!",
+                    "en": "arms"
+                  }
+                ]
               }
             ]
           }
@@ -18007,7 +20599,526 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1871) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1871) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1871) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source lines; multiword equivalents preserve grammar and meaning; not human-reviewed.",
+          "coverage": "all verse lines in the source witness"
+        }
+      },
+      {
+        "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60564-fb0850d958fd88e4",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D1%98%D0%BD%D0%B0_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0_(%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B)&oldid=145472",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3.txt",
+        "text_sha256": "3582fb53c314bc1d7673a7da24a96e4ac97ea63f5b16a92282fc7adabf7e296c",
+        "rights": "Machine rendering of the cited historical author text; source attribution retained.",
+        "card": {
+          "recordId": "poesia:PW-ws-60564",
+          "sourceVersionId": "PV-60564-fb0850d958fd88e4",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D1%98%D0%BD%D0%B0_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0_(%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B)&oldid=145472",
+          "method": "Complete literary translation prioritizing meaning; exact stanza/line alignment, not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3",
+          "sha256": "3582fb53c314bc1d7673a7da24a96e4ac97ea63f5b16a92282fc7adabf7e296c"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l001",
+                "text": "What use is this peace to us,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l001"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l002",
+                "text": "This muddy peace?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l002"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l003",
+                "text": "Is not battle better — blood and knife,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l003"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l004",
+                "text": "And that bloody feast?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l004"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l005"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l006"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l007",
+                "text": "He will crush his enemy's crown.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l007"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s001-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l001",
+                "text": "Is death not better?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l009"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l002",
+                "text": "Is the grave not lovelier —",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l010"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l003",
+                "text": "Than cold chains, damp and dungeon,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l011"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l004",
+                "text": "A shame-ridden slave?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l012"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l013"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l014"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l007",
+                "text": "He will crush his enemy's crown.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l015"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s002-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l001",
+                "text": "To be a tyrant's sole,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l017"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l002",
+                "text": "Dirty dust on that sole?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l018"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l003",
+                "text": "A dynast's pack saddle, an emperor's throne,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l019"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l004",
+                "text": "A fear of freedom?…",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l020"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l021"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l022"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l007",
+                "text": "He will crush his enemy's crown.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l023"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s003-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l001",
+                "text": "To be a knave's bait,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l025"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l002",
+                "text": "And a shame to oneself?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l026"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l003",
+                "text": "Is not a gun, a sabre, a cannon better,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l027"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l004",
+                "text": "The flame of black powder?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l028"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l029"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l030"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l007",
+                "text": "He will crush his enemy's crown.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l031"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s004-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l032"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l001",
+                "text": "All is dearer, all is lovelier!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l033"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l002",
+                "text": "Even life when it dies —",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l034"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l003",
+                "text": "The knife, the wound, pain, bait and rage,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l035"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l004",
+                "text": "Than for a tyrant to grind you down!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l036"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l037"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l038"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l007",
+                "text": "He will crush his enemy's crown.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l039"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s005-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l040"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l001",
+                "text": "Did you not hear the oppressed people's cry?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l041"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l002",
+                "text": "Every drop of those tears",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l042"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l003",
+                "text": "In the Serb's manly, free hand",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l043"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l004",
+                "text": "Will turn into steel, into a sword…",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l044"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l045"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l046"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l007",
+                "text": "He will grind his enemy's crown to dust.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l047"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s006-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l048"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l001",
+                "text": "The Magyar tramples you — the brute!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l049"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l002",
+                "text": "He dishonours your brother,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l050"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l003",
+                "text": "He casts the light into darkness, and into a dungeon",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l051"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l004",
+                "text": "Your beloved husband.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l052"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l053"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l054"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l007",
+                "text": "He will crush his enemy's crown.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l055"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s007-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l056"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008",
+            "lines": [
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l001",
+                "text": "Do you see that banner?",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l057"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l002",
+                "text": "Give your son to the banner!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l058"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l003",
+                "text": "Let him shed his blood for brotherhood, freedom,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l059"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l004",
+                "text": "For his beloved homeland.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l060"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l005",
+                "text": "To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l061"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l006",
+                "text": "The Serb is a hero, a hero is thunder,",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l062"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l007",
+                "text": "He will crush his enemy's crown.",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l063"
+                ]
+              },
+              {
+                "id": "PV-60564-fb0850d958fd88e4-en-meaning-3582fb53c3-s008-l008",
+                "text": "To arms! To arms!",
+                "source_line_ids": [
+                  "PV-60564-d68e7b4fcc634c9a-l064"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -18022,7 +21133,8 @@
     ],
     "source_dated_year": 1871,
     "source_date_kind": "author_index_date_not_print",
-    "stanza_ids": []
+    "stanza_ids": [],
+    "title_en": "Battle Song"
   },
   {
     "id": "PW-ws-16707",

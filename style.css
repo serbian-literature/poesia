@@ -95,3 +95,14 @@ main{min-height:68vh;padding:38px 0 70px}h1,h2,h3{font-family:var(--serif);font-
 @media(max-width:1000px){.poet-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}}
 @media(max-width:670px){.poet-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.poet-card-body{padding:11px 9px 13px}.poet-card-body h3{font-size:1.05rem}.poet-dates{font-size:.79rem;margin-bottom:6px}.poet-work-count{font-size:.75rem}.poet-translations{font-size:.66rem;gap:3px 6px}.poet-portrait-credit{font-size:.62rem;padding:6px 8px}}
 @media(max-width:340px){.poet-grid{grid-template-columns:1fr}}
+
+/* Poesia statistics use the same artwork-strip card template as catalogue cards. */
+.stat.poesia-stat-card{padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.poesia-stat-card>.pcrop{height:14px;overflow:hidden}
+.poesia-stat-card>.pcrop img{width:100%;height:100%;object-fit:cover;display:block}
+.poesia-stat-body{padding:18px}
+.poesia-verse-layout.verse-split-open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1.5rem;align-items:start}
+.verse-split-open .verse-examples-pane{border:1px solid var(--line);border-radius:8px;padding:1rem;background:var(--sheet);max-height:75vh;overflow:auto;position:sticky;top:1rem}
+.verse-examples-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.verse-examples-head h2{margin:0}
+@media(max-width:720px){.poesia-stat-body{padding:12px}.poesia-verse-layout.verse-split-open{grid-template-columns:1fr}.verse-split-open .verse-examples-pane{position:static;max-height:unset}.verse-split-open .verse-examples-pane{grid-row:1}}

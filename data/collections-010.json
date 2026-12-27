@@ -1,0 +1,783 @@
+[
+  {
+    "id": "PC-roster-729931a00622",
+    "title": "Лесковац, М. 1972. Антологија старије српске поезије. Нови Сад: Матица српска. стр. 68-69.",
+    "author_id": "PA-roster-e2e0c2ea4265",
+    "type": "selection",
+    "year": 1790,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/%D0%9A%D0%B0%D0%BD%D1%82",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Јован Рајић, умро 1801, пре 225 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. First printing confirmed as 1790 by academic study: https://www.rastko.rs/rastko-ukr/au/grdinic_rajic.html (also 1790 songbook and Ruvarec 1901 documented https://www.snp.org.rs/wp-content/uploads/2025/02/Ogledi-Djordje-Peric-KNJIGA.pdf#page=109).",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-ef8314e885a8",
+        "version_id": "PV-roster-1a3b41f50992d21b",
+        "position": 1,
+        "source_label": "Кант"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-bf464f77eff9",
+    "title": "Лесковац, М. 1972. Антологија старије српске поезије. Нови Сад: Матица српска. стр. 70-72.",
+    "author_id": "PA-roster-e2e0c2ea4265",
+    "type": "selection",
+    "year": 1798,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/%D0%A1%D0%B5%D1%80%D0%B1%D0%BB%D0%B8%D1%98%D0%B0",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Јован Рајић, умро 1801, пре 225 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. Serbian National Theatre Encyclopedia identifies this standalone stage song in Rajić’s Tragedija, Budim 1798: https://snp.org.rs/enciklopedija/?p=14600 .",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-10d1822d5341",
+        "version_id": "PV-roster-0da60c31290312b3",
+        "position": 1,
+        "source_label": "Серблија"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-6094968d9301",
+    "title": "Лесковац Младен, Антологија старије српске поезије, Матица српска, СКЗ, Нови Сад, 1964, стр 231-232",
+    "author_id": "PA-roster-37581339ca0f",
+    "type": "selection",
+    "year": null,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/%D0%92%D0%B0%D1%80%D0%B0%D0%BB%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0%D0%B4%D0%B8",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Никанор Грујић, умро 1887, пре 139 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. Both poem titles explicitly identified as printed in Srbski narodni list during Teodor Pavlović editorship by research: https://izvornik.co.rs/images/PDF/Izvornik7.pdf#page=43 ; poem date 1842, exact issue currently not established.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-09b624c17915",
+        "version_id": "PV-roster-c085fba157cbc0bb",
+        "position": 1,
+        "source_label": "Варалици нади"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-e55ba791b5da",
+    "title": "Лесковац Младен, Антологија старије српске поезије, Матица српска, СКЗ, Нови Сад, 1964, стр 229-230",
+    "author_id": "PA-roster-37581339ca0f",
+    "type": "selection",
+    "year": null,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/%D0%98%D0%B4%D0%B5%D0%B0%D0%BB%D1%83",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Никанор Грујић, умро 1887, пре 139 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. Both poem titles explicitly identified as printed in Srbski narodni list during Teodor Pavlović editorship by research: https://izvornik.co.rs/images/PDF/Izvornik7.pdf#page=43 ; poem date 1842, exact issue currently not established.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-708414a6d708",
+        "version_id": "PV-roster-0f7d302569016f07",
+        "position": 1,
+        "source_label": "Идеалу"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-823d3b7d0eeb",
+    "title": "Јован Суботић, Дѣла Јована Субботића, књ. I, Пѣсне лирске, Карловци 1858, стр. 1.",
+    "author_id": "PA-roster-46c1de13fd17",
+    "type": "selection",
+    "year": 1858,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/%D0%9C%D0%B0%D0%BB%D0%BE%D0%BC_%D0%96%D0%B0%D1%80%D0%BA%D1%83_%D0%BA%D0%B0%D0%B4_%D1%81%D0%BF%D0%B0%D0%B2%D0%B0",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Јован Суботић, умро 1886, пре 140 година.; Exact historical printed edition and page cited on transcription; date of composition September 1856.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-026fa78776f6",
+        "version_id": "PV-roster-6bc963d2f6664a93",
+        "position": 1,
+        "source_label": "Малом Жарку кад спава"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-657d7b1259bf",
+    "title": "Јован Суботић, Дѣла Јована Субботића, књ. I, Пѣсне лирске, Карловци 1858, стр. 2.",
+    "author_id": "PA-roster-46c1de13fd17",
+    "type": "selection",
+    "year": 1858,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/%D0%9C%D0%B0%D1%82%D0%B8_%D0%B1%D1%83%D0%B4%D0%B8_%D0%96%D0%B0%D1%80%D0%BA%D0%B0",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Јован Суботић, умро 1886, пре 140 година.; Exact historical printed edition and page cited on transcription; date of composition September 1856.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-39db5c718335",
+        "version_id": "PV-roster-9a1f23dbe273cd71",
+        "position": 1,
+        "source_label": "Мати буди Жарка"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-6831ddb3616e",
+    "title": "Pjesni razlike (Firenze, 1563), song 5; Wikisource transcription, editorial edition not indicated.",
+    "author_id": "PA-roster-1db7e9a27fe3",
+    "type": "selection",
+    "year": 1563,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/U_PRIMALJETO.",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Динко Рањина, умро 1607, пре 419 година.; Original publication confirmed by Croatian Encyclopedia https://enciklopedija.hr/clanak/ranjina-dinko ; original 1563 copy NUK Slovenija https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-AAOEBG3E .",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-ba41d69cfcfc",
+        "version_id": "PV-roster-aaa4f16b6d6192fd",
+        "position": 1,
+        "source_label": "U Primaljeto."
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-27919b2b6ea7",
+    "title": "Pjesni razlike (Firenze, 1563), song 6; Wikisource transcription, editorial edition not indicated.",
+    "author_id": "PA-roster-1db7e9a27fe3",
+    "type": "selection",
+    "year": 1563,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/U_ISTO_PROLITJE.",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Динко Рањина, умро 1607, пре 419 година.; Original publication confirmed by Croatian Encyclopedia https://enciklopedija.hr/clanak/ranjina-dinko ; original 1563 copy NUK Slovenija https://www.dlib.si/details/URN%3ANBN%3ASI%3ADOC-AAOEBG3E .",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-2d7af05e8c52",
+        "version_id": "PV-roster-d2a2ce995bc419de",
+        "position": 1,
+        "source_label": "U Isto Prolitje."
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-b84f9f2bda29",
+    "title": "Saltijer slovinski (Venice, 1729), Pjesan I; Wikisource transcription.",
+    "author_id": "PA-roster-af84d64b456f",
+    "type": "selection",
+    "year": 1729,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Pjesan_I_%28Saltijer_slovinski%29",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Игњат Ђурђевић, умро 1737, пре 289 година.; Original 1729 edition confirmed by NBS https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_215D2281C59130C3A8FE797DE70B0099 ; verse paraphrase of biblical psalm.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-3b086241e85a",
+        "version_id": "PV-roster-48af17ad19958b92",
+        "position": 1,
+        "source_label": "Pjesan I (Saltijer slovinski)"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-f31e03369e2d",
+    "title": "Saltijer slovinski (Venice, 1729), Pjesan II; Wikisource transcription.",
+    "author_id": "PA-roster-af84d64b456f",
+    "type": "selection",
+    "year": 1729,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Pjesan_II_%28Saltijer_slovinski%29",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Игњат Ђурђевић, умро 1737, пре 289 година.; Original 1729 edition confirmed by NBS https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_215D2281C59130C3A8FE797DE70B0099 ; verse paraphrase of biblical psalm.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-a9cd23e26578",
+        "version_id": "PV-roster-b105fd15291e71fb",
+        "position": 1,
+        "source_label": "Pjesan II (Saltijer slovinski)"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-d5728dfb0b14",
+    "title": "Pjesme Šiška Menčetića Vlahovića i Gjore Držića, JAZU Zagreb 1870, p.3",
+    "author_id": "PA-roster-b8da0c85c05c",
+    "type": "selection",
+    "year": 1870,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Koji_%C4%8Dti%C5%A1_sej_pjesni",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Шишко Менчетић, умро 1527, пре 499 година.; Exact historical edition p.3 cited by Wikisource; public domain scan https://upload.wikimedia.org/wikisource/sr/c/c9/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%A8%D0%B8%D1%88%D0%BA%D0%B0_%D0%9C%D0%B5%D0%BD%D1%87%D0%B5%D1%82%D0%B8%D1%9B%D0%B0_%D0%B8_%D0%8F%D0%BE%D1%80%D0%B0_%D0%94%D1%80%D0%B6%D0%B8%D1%9B%D0%B0.pdf#page=22",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-c000e2ea0af5",
+        "version_id": "PV-roster-43ea4fa4db7b12b8",
+        "position": 1,
+        "source_label": "Koji čtiš sej pjesni"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-25e253ac84e8",
+    "title": "Pjesme Šiška Menčetića Vlahovića i Gjore Držića, JAZU Zagreb 1870, pp.3–4",
+    "author_id": "PA-roster-b8da0c85c05c",
+    "type": "selection",
+    "year": 1870,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Zovije%C5%A1e_zora_dan_a_slavno_prolitje",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Шишко Менчетић, умро 1527, пре 499 година.; Exact historical edition pages cited by Wikisource; public domain scan https://upload.wikimedia.org/wikisource/sr/c/c9/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%A8%D0%B8%D1%88%D0%BA%D0%B0_%D0%9C%D0%B5%D0%BD%D1%87%D0%B5%D1%82%D0%B8%D1%9B%D0%B0_%D0%B8_%D0%8F%D0%BE%D1%80%D0%B0_%D0%94%D1%80%D0%B6%D0%B8%D1%9B%D0%B0.pdf#page=22",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-2bec69c2fdd9",
+        "version_id": "PV-roster-56ee4c0795f07ca3",
+        "position": 1,
+        "source_label": "Zoviješe zora dan a slavno prolitje"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-56efea0a0b3c",
+    "title": "Pjesni ljuvene, JAZU Zagreb 1965 p.22; historical print Pjesme Šiška Menčetića Vlahovića i Gjore Držića, JAZU Zagreb 1870, p.356",
+    "author_id": "PA-roster-1f67d478cadc",
+    "type": "selection",
+    "year": 1870,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Gdi_mo%C5%BEem_da_poju%2C_cvile%C4%87i_srda%C4%8Dcem",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Џоре Држић, умро 1501, пре 525 година.; Historical print scan explicitly identifies the opening couplet and attribution https://upload.wikimedia.org/wikisource/sr/c/c9/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%A8%D0%B8%D1%88%D0%BA%D0%B0_%D0%9C%D0%B5%D0%BD%D1%87%D0%B5%D1%82%D0%B8%D1%9B%D0%B0_%D0%B8_%D0%8F%D0%BE%D1%80%D0%B0_%D0%94%D1%80%D0%B6%D0%B8%D1%9B%D0%B0.pdf#page=375; only poem text, not editorial notes.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-8fed98f4b5f7",
+        "version_id": "PV-roster-0d8f1d9ebec1939b",
+        "position": 1,
+        "source_label": "Gdi možem da poju, cvileći srdačcem"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-262fc19e9f2d",
+    "title": "Ranjina manuscript variant only, Wikisource; Pjesni ljuvene, JAZU Zagreb 1965 p.13",
+    "author_id": "PA-roster-1f67d478cadc",
+    "type": "selection",
+    "year": 1870,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Oh_tu%C5%BEne_sej_pjesni_s_uzdahom_slo%C5%BEene",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Џоре Држић, умро 1501, пре 525 година.; Opening poem identified as Ranjina manuscript no.371 by https://ftpmirror.your.org/pub/wikimedia/images/wikisource/sr/a/ab/%D0%8F%D0%BE%D1%80%D0%B5_%D0%94%D1%80%D0%B6%D0%B8%D1%9B_-_%D0%9F%D1%98%D0%B5%D1%81%D0%BD%D0%B8_%D1%99%D1%83%D0%B2%D0%B5%D0%BD%D0%B5.pdf#page=110; first print of collection 1870 https://www.enciklopedija.hr/Clanak/ranjinin-zbornik?handler=ButtonSnimi; separate Dublin variant not merged.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-0a9787181299",
+        "version_id": "PV-roster-28dcd977013eef5d",
+        "position": 1,
+        "source_label": "Oh tužne sej pjesni s uzdahom složene"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-c963e8c15662",
+    "title": "Pjesme Mavra Vetranića Čavčića, JAZU Zagreb 1871, p.175 onwards; Wikisource transcription",
+    "author_id": "PA-roster-2756f0d9b41b",
+    "type": "selection",
+    "year": 1871,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Prava_mudrost",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Мавро Ветрановић, умро 1576, пре 450 година.; Historical edition table of contents identifies exact work and page https://dizbi.hazu.hr/d17b118n/main/6/ga/om4/6gaom4s4b3jg.pdf#page=19",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-6eedceee0d7b",
+        "version_id": "PV-roster-31e7b6fe20e1f826",
+        "position": 1,
+        "source_label": "Prava mudrost"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-dc0317ba8465",
+    "title": "Pjesme Mavra Vetranića Čavčića, JAZU Zagreb 1871; Wikisource transcription",
+    "author_id": "PA-roster-2756f0d9b41b",
+    "type": "selection",
+    "year": 1871,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Pjesanca_gospodi_krstjanskoj",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Мавро Ветрановић, умро 1576, пре 450 година.; Academic verse analysis directly cites historical 1871 print p.51 and 142 verse lines https://repozitorij.ffos.hr/islandora/object/ffos%3A1417/datastream/PDF/view#page=32",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-5d23afa9d9c6",
+        "version_id": "PV-roster-e19ef00b2cf45d95",
+        "position": 1,
+        "source_label": "Pjesanca gospodi krstjanskoj"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-ebe670094dcc",
+    "title": "Pjesni pokorne kralja Davida (Rome, 1621), Pjesan prva; Wikisource historical transcription",
+    "author_id": "PA-roster-e9baaf48a9b0",
+    "type": "selection",
+    "year": 1621,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Pjesni_pokorne_kralja_Davida/Pjesan_prva",
+    "rights": "Author died 1638; original 1621 collection publication explicitly confirmed by Croatian Encyclopedia https://enciklopedija.hr/clanak/gundulic-ivan and Wikisource collection index https://sr.wikisource.org/sr/Pjesni_pokorne_kralja_Davida . Complete standalone penitential psalm verse paraphrase. No modern paratext.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-630ad3cb427b",
+        "version_id": "PV-roster-c619c7462d744d2e",
+        "position": 1,
+        "source_label": "Pjesni pokorne kralja Davida: Pjesan prva"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-56bbfa3af182",
+    "title": "Pjesni pokorne kralja Davida (Rome, 1621), Pjesan druga; Wikisource historical transcription",
+    "author_id": "PA-roster-e9baaf48a9b0",
+    "type": "selection",
+    "year": 1621,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Pjesni_pokorne_kralja_Davida/Pjesan_druga",
+    "rights": "Author died 1638; original 1621 collection publication explicitly confirmed by Croatian Encyclopedia https://enciklopedija.hr/clanak/gundulic-ivan and Wikisource collection index https://sr.wikisource.org/sr/Pjesni_pokorne_kralja_Davida . Complete standalone penitential psalm verse paraphrase. No modern paratext.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-753ee9698094",
+        "version_id": "PV-roster-ba6c70991d26d228",
+        "position": 1,
+        "source_label": "Pjesni pokorne kralja Davida: Pjesan druga"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-3dc659415cc0",
+    "title": "Djela Dominika Zlatarića, JAZU, Stari pisci hrvatski XXI, Zagreb 1899, p.150",
+    "author_id": "PA-roster-db7a81e4030f",
+    "type": "selection",
+    "year": 1899,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/U_smrt_gospodina_Miha_Matufi%C4%87a",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Динко Златарић, умро 1613, пре 413 година.; Exact historical printed edition and page on Wiki source.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-cb0ff8f266eb",
+        "version_id": "PV-roster-d28692a51acc543a",
+        "position": 1,
+        "source_label": "U smrt gospodina Miha Matufića"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-d35f7a04230b",
+    "title": "Djela Dominika Zlatarića, JAZU, Stari pisci hrvatski XXI, Zagreb 1899, pp.176–177, Pjesan XIX",
+    "author_id": "PA-roster-db7a81e4030f",
+    "type": "selection",
+    "year": 1899,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Tu%C5%BEi_se_na_odvrtnos_svoje_vile",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Динко Златарић, умро 1613, пре 413 година.; Exact historical printed edition and page on Wiki source.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-1acb3592bbe7",
+        "version_id": "PV-roster-1b3b094a2fe3865b",
+        "position": 1,
+        "source_label": "Tuži se na odvrtnos svoje vile"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-092d0edefb20",
+    "title": "Pjesni ljuvene, Zagreb 1876, poem 3; Wikisource transcription",
+    "author_id": "PA-roster-303feb310a73",
+    "type": "selection",
+    "year": 1876,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Pjesan_3_%28Nikola_Nalje%C5%A1kovi%C4%87%29",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Никола Наљешковић, умро 1587, пре 439 година.; LZMK Encyclopedia confirms entire Pjesni ljuvene published 1876 https://enciklopedija.hr/clanak/naljeskovic-nikola ; numbered poem also independently catalogued https://www.hrlektire.com/wp-content/uploads/2018/11/naljeskovic_izabrane_pjesme.pdf#page=2 ; 1873 collection NBS https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_C9FADC8FD68BC31DBC3C94A4971EC9CD .",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-902580212437",
+        "version_id": "PV-roster-e39dbbdc601041c7",
+        "position": 1,
+        "source_label": "Pjesan 3"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-f430ee7eb4ee",
+    "title": "Pjesni ljuvene, Zagreb 1876, poem 112; Wikisource transcription",
+    "author_id": "PA-roster-303feb310a73",
+    "type": "selection",
+    "year": 1876,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/Pjesan_112_%28Nikola_Nalje%C5%A1kovi%C4%87%29",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Никола Наљешковић, умро 1587, пре 439 година.; LZMK Encyclopedia confirms entire Pjesni ljuvene published 1876 https://enciklopedija.hr/clanak/naljeskovic-nikola ; numbered poem also independently catalogued https://www.hrlektire.com/wp-content/uploads/2018/11/naljeskovic_izabrane_pjesme.pdf#page=2 ; 1873 collection NBS https://digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_C9FADC8FD68BC31DBC3C94A4971EC9CD .",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-215c702a11b9",
+        "version_id": "PV-roster-234e3e7e76347907",
+        "position": 1,
+        "source_label": "Pjesan 112"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-bef64c87eff4",
+    "title": "Pjesni Marina Držića ujedno stavljene s mnozim druzim lijepim stvarmi (Venice, 1551), Pjesni ljuvene",
+    "author_id": "PA-roster-6502125c988a",
+    "type": "selection",
+    "year": 1551,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/sr/O_koji_ljuvene_sej_pjesni_sli%C5%A1ate",
+    "rights": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Марин Држић, умро 1567, пре 459 година.; Both titles explicitly appear in historical 1551 collection contents per Dom Marina Držića museum lexicon https://leksikon.muzej-marindrzic.eu/pjesni-marina-drzica-ujedno-stavljene-s-mnozim-druzim-lijepim-stvarmi/ ; original printing date and publisher confirmed museum catalogue https://muzej-marindrzic.eu/wp-content/uploads/2019/02/2017_26_09-LUKSA-PEKO-MARIN-DRZIC-graf-mapa.pdf#page=5 .",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-93c1eca622ab",
+        "version_id": "PV-roster-e4ddefe4e80a60cb",
+        "position": 1,
+        "source_label": "O koji ljuvene sej pjesni slišate"
+      },
+      {
+        "poem_id": "PW-roster-50c17e006a1c",
+        "version_id": "PV-roster-dc3b8f94a38b0019",
+        "position": 2,
+        "source_label": "Od koli zgar s nebes odluka nemila"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-66106fe429cd",
+    "title": "Пјесме Меда Пуцића Дубровчанина. Наклада књижаре браће Јовановића, 1879, стр. 13–14.",
+    "author_id": "PA-roster-7f1c56149cf6",
+    "type": "selection",
+    "year": 1879,
+    "first_publication_year": null,
+    "source_url": "https://archive.org/details/pjesmemedapucia00pucigoog/page/n19/mode/2up",
+    "rights": "Аутор умро 1882; штампано 1879, изворни ауторски текст у јавном домену. Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT. Ручни препис проверен према факсимилу; нису преузете слике ни уредничке допуне.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-81e6e4939e4e",
+        "version_id": "PV-roster-967fba3077c1ce11",
+        "position": 1,
+        "source_label": "Словинац"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-cf8e7a72c003",
+    "title": "Пјесме Меда Пуцића Дубровчанина. Наклада књижаре браће Јовановића, 1879, стр. 15–16.",
+    "author_id": "PA-roster-7f1c56149cf6",
+    "type": "selection",
+    "year": 1879,
+    "first_publication_year": null,
+    "source_url": "https://archive.org/details/pjesmemedapucia00pucigoog/page/n21/mode/2up",
+    "rights": "Аутор умро 1882; штампано 1879, изворни ауторски текст у јавном домену. Internet Archive: possible-copyright-status NOT_IN_COPYRIGHT. Ручни препис проверен према факсимилу; нису преузете слике ни уредничке допуне.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-3942e1bb3f44",
+        "version_id": "PV-roster-fef559f1f3951494",
+        "position": 1,
+        "source_label": "Раднички лик"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-4780da25cec1",
+    "title": "Поповић, С. 1872. Божићни дар. Нови Сад: Српска народна задружна штампарија. стр. 48–50.",
+    "author_id": "PA-roster-6a4fe85d1fc1",
+    "type": "selection",
+    "year": 1872,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D0%B8%D1%9B_%28%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D1%80%D0%B0%D0%B3%D0%B0%D1%88%D0%B5%D0%B2%D0%B8%D1%9B%29&oldid=134522",
+    "rights": "Аутор умро 1915; штампа 1872. Изричита ознака ЈВ-аутор, препис Викизворника CC BY-SA 4.0. Трајна ревизija; није независно колациониран факсимил.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-227076a75f5d",
+        "version_id": "PV-roster-6ab13cdf9e33ae75",
+        "position": 1,
+        "source_label": "Царић"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-d1e3f3cd4442",
+    "title": "Песме Стевана Луковића. Београд: Штампарија Светозара Николића, 1903, стр. 16",
+    "author_id": "PA-roster-cb8a13f5e1d3",
+    "type": "selection",
+    "year": 1903,
+    "first_publication_year": null,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_DCD4B4A29E7B89A5D781263008271871",
+    "rights": "NBS catalogue item explicitly Public Domain Mark. Original poet died 1902; this exact edition published 1903, both historical terms elapsed. Independent manual transcription from scan, no digital facsimile republished. NBS terms restrict redistribution of digital objects; source citation retained. Wikisource exact parallel historical witness https://sr.wikisource.org/wiki/Special:PermanentLink/135415, collation follows printed facsimile punctuation.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-9a1ac43c36ef",
+        "version_id": "PV-roster-27284d5990675351",
+        "position": 1,
+        "source_label": "За душиним летом"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-c42d2c592f74",
+    "title": "Песме Стевана Луковића. Београд: Штампарија Светозара Николића, 1903, стр. 44",
+    "author_id": "PA-roster-cb8a13f5e1d3",
+    "type": "selection",
+    "year": 1903,
+    "first_publication_year": null,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_DCD4B4A29E7B89A5D781263008271871",
+    "rights": "NBS catalogue item explicitly Public Domain Mark. Original poet died 1902; this exact edition published 1903, both historical terms elapsed. Independent manual transcription from scan, no digital facsimile republished. NBS terms restrict redistribution of digital objects; source citation retained. Wikisource parallel historical witness https://sr.wikisource.org/wiki/Special:PermanentLink/140826; punctuation follows printed facsimile.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-7c30f18ba6ce",
+        "version_id": "PV-roster-752f01b78a470a5e",
+        "position": 1,
+        "source_label": "Сени"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-ba4848928d45",
+    "title": "Богдан Поповић (прир.), Антологија новије српске лирике, Београд: С. Б. Цвијановић, 1912, стр. 173, бр. CXL",
+    "author_id": "PA-roster-103679c16ca7",
+    "type": "selection",
+    "year": 1912,
+    "first_publication_year": null,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+    "rights": "NBS item explicit PDM. Author died 1944, original text published no later than this 1912 edition. Manual independent transcription from the actual printed pages; no digital facsimile republished, NBS attribution retained; post-1930 editorial material not used.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-02669e8482f5",
+        "version_id": "PV-roster-dd59c78c144a7c18",
+        "position": 1,
+        "source_label": "Пред крај лета"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-33bf61ea6813",
+    "title": "Богдан Поповић (прир.), Антологија новије српске лирике, Београд: С. Б. Цвијановић, 1912, стр. 174–176, бр. CXLII",
+    "author_id": "PA-roster-103679c16ca7",
+    "type": "selection",
+    "year": 1912,
+    "first_publication_year": null,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+    "rights": "NBS item explicit PDM. Author died 1944, original text published no later than this 1912 edition. Manual independent transcription from the actual printed pages; no digital facsimile republished, NBS attribution retained; post-1930 editorial material not used.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-40a081e11cda",
+        "version_id": "PV-roster-c4944321cbdbba79",
+        "position": 1,
+        "source_label": "Пролеће"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-ed60ec83cb49",
+    "title": "Доситејева задужбина, Wikisource transcription; Пјесна на инсурекцију Сербијанов (Venice 1804); reprinted Дела Доситеја Обрадовића, том I, Београд 1833.",
+    "author_id": "PA-f5c8cc3101fc",
+    "type": "selection",
+    "year": 1804,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/wiki/%D0%92%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B8_%D0%A1%D0%B5%D1%80%D0%B1%D0%B8%D1%98%D0%B5",
+    "rights": "Historic 1804 publication and 1833 reprint independently confirmed Belgrade City Library bibliography https://www.bgb.rs/nbc/NBC022-024.pdf#page=23 ; NBS digitized 1833 print catalogue https://digitalna.nb.rs/sf/NBS/RukopisiIKnjige?author=&language=&publisher=&sort=title&type=&year=1833 ; source retains abbreviated repetitions of refrain, no musical setting or modern lyrics.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-f5c250e93a1b",
+        "version_id": "PV-roster-8197ac46be7f918c",
+        "position": 1,
+        "source_label": "Востани, Сербије!"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  }
+]

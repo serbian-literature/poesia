@@ -1,15 +1,15 @@
 {
   "status": "published",
-  "poems": 1529,
-  "authors": 40,
-  "source_versions": 1551,
+  "poems": 1561,
+  "authors": 61,
+  "source_versions": 1583,
   "complete_translated_works": 932,
   "complete_translation_versions": 943,
   "external_translation_versions": 8,
   "digitally_complete_collections": 7,
   "multi_source_works": 22,
-  "source_lines": 52446,
-  "complete_text_files": 2512,
+  "source_lines": 53738,
+  "complete_text_files": 2544,
   "frontmatter_text_files": 1,
   "date": "2026-12-26",
   "glossed_source_lines": 22028,
@@ -21,5 +21,5 @@
   "complete_text_translation_versions": 961,
   "complete_translation_source_witnesses": 938,
   "complete_translation_definition": "Full English translation aligned to exact source and complete contextual word-by-word gloss for every hosted original source witness of the work; EN-text coverage separately recorded.",
-  "original_complete_source_witnesses": 1550
+  "original_complete_source_witnesses": 1582
 }

@@ -15636,27 +15636,153 @@
               {
                 "id": "PV-16707-b05ca80670806f66-l002",
                 "text": "Кô луталице које клетве прате,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "like",
+                    "sr": "Кô"
+                  },
+                  {
+                    "en": "wanderers",
+                    "sr": "луталице"
+                  },
+                  {
+                    "en": "whom",
+                    "sr": "које"
+                  },
+                  {
+                    "en": "curses",
+                    "sr": "клетве"
+                  },
+                  {
+                    "en": "follow",
+                    "sr": "прате,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l003",
                 "text": "С далеког југа, са судбином Јова,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "С"
+                  },
+                  {
+                    "en": "distant",
+                    "sr": "далеког"
+                  },
+                  {
+                    "en": "south",
+                    "sr": "југа,"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "fate",
+                    "sr": "судбином"
+                  },
+                  {
+                    "en": "of Job",
+                    "sr": "Јова,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l004",
                 "text": "Ево нас к теби, наш ледени брате!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "behold",
+                    "sr": "Ево"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "к"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби,"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наш"
+                  },
+                  {
+                    "en": "icy",
+                    "sr": "ледени"
+                  },
+                  {
+                    "en": "brother",
+                    "sr": "брате!"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l005",
                 "text": "Охоли, мада без рода и крова,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "proud",
+                    "sr": "Охоли,"
+                  },
+                  {
+                    "en": "although",
+                    "sr": "мада"
+                  },
+                  {
+                    "en": "without",
+                    "sr": "без"
+                  },
+                  {
+                    "en": "kin",
+                    "sr": "рода"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "roof",
+                    "sr": "крова,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l006",
                 "text": "Чекамо смели своја гробља нова.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "await",
+                    "sr": "Чекамо"
+                  },
+                  {
+                    "en": "bold",
+                    "sr": "смели"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "своја"
+                  },
+                  {
+                    "en": "graveyards",
+                    "sr": "гробља"
+                  },
+                  {
+                    "en": "new",
+                    "sr": "нова."
+                  }
+                ]
               }
             ]
           },
@@ -15666,27 +15792,145 @@
               {
                 "id": "PV-16707-b05ca80670806f66-l007",
                 "text": "Кроз векове смо крв нештедно лили:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "through",
+                    "sr": "Кроз"
+                  },
+                  {
+                    "en": "centuries",
+                    "sr": "векове"
+                  },
+                  {
+                    "en": "we have",
+                    "sr": "смо"
+                  },
+                  {
+                    "en": "blood",
+                    "sr": "крв"
+                  },
+                  {
+                    "en": "unsparingly",
+                    "sr": "нештедно"
+                  },
+                  {
+                    "en": "shed",
+                    "sr": "лили:"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l008",
                 "text": "Још ангорске су пољане румене",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "still",
+                    "sr": "Још"
+                  },
+                  {
+                    "en": "of Angora",
+                    "sr": "ангорске"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "plains",
+                    "sr": "пољане"
+                  },
+                  {
+                    "en": "ruddy",
+                    "sr": "румене"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l009",
                 "text": "И кланци Карста, што су крв нам пили:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "gorges",
+                    "sr": "кланци"
+                  },
+                  {
+                    "en": "of Karst",
+                    "sr": "Карста,"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "have",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "blood",
+                    "sr": "крв"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "drunk",
+                    "sr": "пили:"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l010",
                 "text": "Једренске сени, стидом обливене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of Adrianople",
+                    "sr": "Једренске"
+                  },
+                  {
+                    "en": "shadows",
+                    "sr": "сени,"
+                  },
+                  {
+                    "en": "with shame",
+                    "sr": "стидом"
+                  },
+                  {
+                    "en": "bathed",
+                    "sr": "обливене,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l011",
                 "text": "Панонске кличу ране затрвене.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Pannonian",
+                    "sr": "Панонске"
+                  },
+                  {
+                    "en": "call",
+                    "sr": "кличу"
+                  },
+                  {
+                    "en": "wounds",
+                    "sr": "ране"
+                  },
+                  {
+                    "en": "destroyed",
+                    "sr": "затрвене."
+                  }
+                ]
               }
             ]
           },
@@ -15696,27 +15940,161 @@
               {
                 "id": "PV-16707-b05ca80670806f66-l012",
                 "text": "И још се редом наше кости сеју",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "still",
+                    "sr": "још"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "in turn",
+                    "sr": "редом"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наше"
+                  },
+                  {
+                    "en": "bones",
+                    "sr": "кости"
+                  },
+                  {
+                    "en": "are sown",
+                    "sr": "сеју"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l013",
                 "text": "По острвима и у воде стране,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "across",
+                    "sr": "По"
+                  },
+                  {
+                    "en": "islands",
+                    "sr": "острвима"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "waters",
+                    "sr": "воде"
+                  },
+                  {
+                    "en": "foreign",
+                    "sr": "стране,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l014",
                 "text": "У пустињама, где самуми веју,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "deserts",
+                    "sr": "пустињама,"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "simooms",
+                    "sr": "самуми"
+                  },
+                  {
+                    "en": "blow",
+                    "sr": "веју,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l015",
                 "text": "И хладној степи. И, кад сунце стане,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "cold",
+                    "sr": "хладној"
+                  },
+                  {
+                    "en": "steppe",
+                    "sr": "степи."
+                  },
+                  {
+                    "en": "and",
+                    "sr": "И,"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунце"
+                  },
+                  {
+                    "en": "stops",
+                    "sr": "стане,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l016",
                 "text": "С лешина наших сите беже вране.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "С"
+                  },
+                  {
+                    "en": "corpses",
+                    "sr": "лешина"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наших"
+                  },
+                  {
+                    "en": "sated",
+                    "sr": "сите"
+                  },
+                  {
+                    "en": "flee",
+                    "sr": "беже"
+                  },
+                  {
+                    "en": "crows",
+                    "sr": "вране."
+                  }
+                ]
               }
             ]
           },
@@ -15726,27 +16104,141 @@
               {
                 "id": "PV-16707-b05ca80670806f66-l017",
                 "text": "А ватре древне, згашене и сиве,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "fires",
+                    "sr": "ватре"
+                  },
+                  {
+                    "en": "ancient",
+                    "sr": "древне,"
+                  },
+                  {
+                    "en": "extinguished",
+                    "sr": "згашене"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "grey",
+                    "sr": "сиве,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l018",
                 "text": "Уздахом шаљу посланице мукле.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with sigh",
+                    "sr": "Уздахом"
+                  },
+                  {
+                    "en": "send",
+                    "sr": "шаљу"
+                  },
+                  {
+                    "en": "epistles",
+                    "sr": "посланице"
+                  },
+                  {
+                    "en": "mute",
+                    "sr": "мукле."
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l019",
                 "text": "Мртваце тамо остависмо живе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dead",
+                    "sr": "Мртваце"
+                  },
+                  {
+                    "en": "there",
+                    "sr": "тамо"
+                  },
+                  {
+                    "en": "we left",
+                    "sr": "остависмо"
+                  },
+                  {
+                    "en": "alive",
+                    "sr": "живе."
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l020",
                 "text": "И кô Ахасфер, кога Господ укле,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кô"
+                  },
+                  {
+                    "en": "Ahasuerus",
+                    "sr": "Ахасфер,"
+                  },
+                  {
+                    "en": "whom",
+                    "sr": "кога"
+                  },
+                  {
+                    "en": "Lord",
+                    "sr": "Господ"
+                  },
+                  {
+                    "en": "cursed",
+                    "sr": "укле,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l021",
                 "text": "Тражимо равни до у бескрај пукле.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "seek",
+                    "sr": "Тражимо"
+                  },
+                  {
+                    "en": "plains",
+                    "sr": "равни"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "до"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "infinity",
+                    "sr": "бескрај"
+                  },
+                  {
+                    "en": "stretched",
+                    "sr": "пукле."
+                  }
+                ]
               }
             ]
           },
@@ -15756,27 +16248,161 @@
               {
                 "id": "PV-16707-b05ca80670806f66-l022",
                 "text": "И Васељена њива наша поста",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "Universe",
+                    "sr": "Васељена"
+                  },
+                  {
+                    "en": "field",
+                    "sr": "њива"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наша"
+                  },
+                  {
+                    "en": "became",
+                    "sr": "поста"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l023",
                 "text": "За семе части — које сунцу сиже.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "За"
+                  },
+                  {
+                    "en": "seed",
+                    "sr": "семе"
+                  },
+                  {
+                    "en": "of honor",
+                    "sr": "части"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "које"
+                  },
+                  {
+                    "en": "to sun",
+                    "sr": "сунцу"
+                  },
+                  {
+                    "en": "reach",
+                    "sr": "сиже."
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l024",
                 "text": "Господе, казне зар не беше доста?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Lord",
+                    "sr": "Господе,"
+                  },
+                  {
+                    "en": "of punishment",
+                    "sr": "казне"
+                  },
+                  {
+                    "en": "really",
+                    "sr": "зар"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "was",
+                    "sr": "беше"
+                  },
+                  {
+                    "en": "enough",
+                    "sr": "доста?"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l025",
                 "text": "Време је жетви, дан косидбе стиже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "time",
+                    "sr": "Време"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "for harvest",
+                    "sr": "жетви,"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "дан"
+                  },
+                  {
+                    "en": "of mowing",
+                    "sr": "косидбе"
+                  },
+                  {
+                    "en": "approaches",
+                    "sr": "стиже,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l026",
                 "text": "Време да плоча с гробова се диже.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "time",
+                    "sr": "Време"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "slab",
+                    "sr": "плоча"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "graves",
+                    "sr": "гробова"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "lifts",
+                    "sr": "диже."
+                  }
+                ]
               }
             ]
           },
@@ -15786,27 +16412,157 @@
               {
                 "id": "PV-16707-b05ca80670806f66-l027",
                 "text": "Кô луталице, које патње прате.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "like",
+                    "sr": "Кô"
+                  },
+                  {
+                    "en": "wanderers",
+                    "sr": "луталице,"
+                  },
+                  {
+                    "en": "whom",
+                    "sr": "које"
+                  },
+                  {
+                    "en": "sufferings",
+                    "sr": "патње"
+                  },
+                  {
+                    "en": "follow",
+                    "sr": "прате."
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l028",
                 "text": "С чежњивог југа, са судбином Јова,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "С"
+                  },
+                  {
+                    "en": "yearning",
+                    "sr": "чежњивог"
+                  },
+                  {
+                    "en": "south",
+                    "sr": "југа,"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "fate",
+                    "sr": "судбином"
+                  },
+                  {
+                    "en": "of Job",
+                    "sr": "Јова,"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l029",
                 "text": "Ево нас к теби, наш ледени брате!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "behold",
+                    "sr": "Ево"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "к"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби,"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наш"
+                  },
+                  {
+                    "en": "icy",
+                    "sr": "ледени"
+                  },
+                  {
+                    "en": "brother",
+                    "sr": "брате!"
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l030",
                 "text": "Охоли, мада без рода и крова.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "proud",
+                    "sr": "Охоли,"
+                  },
+                  {
+                    "en": "although",
+                    "sr": "мада"
+                  },
+                  {
+                    "en": "without",
+                    "sr": "без"
+                  },
+                  {
+                    "en": "kin",
+                    "sr": "рода"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "roof",
+                    "sr": "крова."
+                  }
+                ]
               },
               {
                 "id": "PV-16707-b05ca80670806f66-l031",
                 "text": "Спремни смо гробља да сејемо нова.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "ready",
+                    "sr": "Спремни"
+                  },
+                  {
+                    "en": "we are",
+                    "sr": "смо"
+                  },
+                  {
+                    "en": "graveyards",
+                    "sr": "гробља"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "sow",
+                    "sr": "сејемо"
+                  },
+                  {
+                    "en": "new",
+                    "sr": "нова."
+                  }
+                ]
               }
             ]
           }
@@ -15873,7 +16629,288 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1916) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1916) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1916) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-16707-8dab2a897698ac92",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D1%98%D0%B0%D1%87%D0%B8&oldid=127892",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-16707-8dab2a897698ac92-en-meaning-214a87366e.txt",
+        "text_sha256": "214a87366e2fbe3af9cfa23063b525678273376c7c345d763bc02f8bc648e778",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Sowers",
+        "card": {
+          "recordId": "poesia:PW-ws-16707",
+          "sourceVersionId": "PV-16707-8dab2a897698ac92",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D1%98%D0%B0%D1%87%D0%B8&oldid=127892",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e",
+          "sha256": "214a87366e2fbe3af9cfa23063b525678273376c7c345d763bc02f8bc648e778",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D1%98%D0%B0%D1%87%D0%B8&oldid=127892; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s001",
+            "lines": [
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s001-l001",
+                "text": "Like wanderers whom curses follow,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l002"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s001-l002",
+                "text": "From the distant south, with the fate of Job,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l003"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s001-l003",
+                "text": "Here we are before you, our icy brother!",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l004"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s001-l004",
+                "text": "Proud, although without kin or roof,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l005"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s001-l005",
+                "text": "We boldly await our new graveyards.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s002",
+            "lines": [
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s002-l001",
+                "text": "Through centuries we have poured out blood unsparingly:",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l007"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s002-l002",
+                "text": "The plains of Angora are still ruddy",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l008"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s002-l003",
+                "text": "And the gorges of the Karst that drank our blood:",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l009"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s002-l004",
+                "text": "Shadows of Adrianople, bathed in shame,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l010"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s002-l005",
+                "text": "Call to the destroyed Pannonian wounds.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s003",
+            "lines": [
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s003-l001",
+                "text": "And still our bones are sown one after another",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l012"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s003-l002",
+                "text": "Across islands and into foreign waters,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l013"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s003-l003",
+                "text": "In deserts, where simooms blow,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l014"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s003-l004",
+                "text": "And the cold steppe. And when the sun stops,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l015"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s003-l005",
+                "text": "Sated crows flee from our corpses.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s004",
+            "lines": [
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s004-l001",
+                "text": "And the ancient fires, extinguished and grey,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l017"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s004-l002",
+                "text": "Send mute epistles in a sigh.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l018"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s004-l003",
+                "text": "There we left the dead alive.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l019"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s004-l004",
+                "text": "And like Ahasuerus, whom the Lord cursed,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l020"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s004-l005",
+                "text": "We seek plains stretching to infinity.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s005",
+            "lines": [
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s005-l001",
+                "text": "And the Universe became our field",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l022"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s005-l002",
+                "text": "For seeds of honor — which reach the sun.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l023"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s005-l003",
+                "text": "Lord, has there not been punishment enough?",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l024"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s005-l004",
+                "text": "It is time to harvest, the mowing day approaches,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l025"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s005-l005",
+                "text": "Time for slabs to be lifted from the graves.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l026"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s006",
+            "lines": [
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s006-l001",
+                "text": "Like wanderers whom sufferings follow,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l027"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s006-l002",
+                "text": "From the yearning south, with the fate of Job,",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l028"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s006-l003",
+                "text": "Here we are before you, our icy brother!",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l029"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s006-l004",
+                "text": "Proud, although without kin or roof.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l030"
+                ]
+              },
+              {
+                "id": "PV-16707-8dab2a897698ac92-en-meaning-214a87366e-s006-l005",
+                "text": "We are ready to sow new graveyards.",
+                "source_line_ids": [
+                  "PV-16707-b05ca80670806f66-l031"
+                ]
+              }
+            ]
+          }
+        ],
+        "paratext": [
+          {
+            "role": "date",
+            "text": "1916",
+            "source_line_id": "PV-16707-b05ca80670806f66-l032",
+            "before_line_id": null
+          }
+        ]
       }
     ],
     "occurrences": [

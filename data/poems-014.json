@@ -979,22 +979,114 @@
               {
                 "id": "PV-60267-901baa43ee760812-l001",
                 "text": "Још да ми је мишца јака,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "мишца",
+                    "en": "arm"
+                  },
+                  {
+                    "sr": "јака,",
+                    "en": "strong"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l002",
                 "text": "Као срце што је,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "је,",
+                    "en": "is"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l003",
                 "text": "Та ишла би и ја тамо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "ишла",
+                    "en": "go"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "тамо,",
+                    "en": "there"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l004",
                 "text": "Да сʼ борим за своје.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "сʼ",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "борим",
+                    "en": "fight"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "своје.",
+                    "en": "my own"
+                  }
+                ]
               }
             ]
           },
@@ -1004,22 +1096,106 @@
               {
                 "id": "PV-60267-901baa43ee760812-l005",
                 "text": "Та ишла би — ни по часа",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "ишла",
+                    "en": "go"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "ни",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "half"
+                  },
+                  {
+                    "sr": "часа",
+                    "en": "hour"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l006",
                 "text": "Не бʼ часила овде,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "бʼ",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "часила",
+                    "en": "linger"
+                  },
+                  {
+                    "sr": "овде,",
+                    "en": "here"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l007",
                 "text": "Јер ме крвца теби вуче,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "крвца",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "теби",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "вуче,",
+                    "en": "draws"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l008",
                 "text": "Теби, мили роде!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Теби,",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "мили",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "роде!",
+                    "en": "people"
+                  }
+                ]
               }
             ]
           },
@@ -1029,22 +1205,94 @@
               {
                 "id": "PV-60267-901baa43ee760812-l009",
                 "text": "За крст часни, име Срба",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "крст",
+                    "en": "cross"
+                  },
+                  {
+                    "sr": "часни,",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "име",
+                    "en": "name"
+                  },
+                  {
+                    "sr": "Срба",
+                    "en": "Serbs"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l010",
                 "text": "Крвцу би пролила,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Крвцу",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "пролила,",
+                    "en": "shed"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l011",
                 "text": "А за милу Србску мајку",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "милу",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "Србску",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "мајку",
+                    "en": "mother"
+                  }
+                ]
               },
               {
                 "id": "PV-60267-901baa43ee760812-l012",
                 "text": "Радо би умрла.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Радо",
+                    "en": "gladly"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "умрла.",
+                    "en": "die"
+                  }
+                ]
               }
             ]
           }
@@ -1116,7 +1364,139 @@
         ],
         "previous_version_id": "PV-60267-901baa43ee760812",
         "previous_text_sha256": "901baa43ee7608122f117e6f5fb6d0d6d2eda2e34c73aa5ef583888712d424a9",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60267-f78700d9fa40cea2",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%BE%D1%88_%D0%B4%D0%B0_%D0%BC%D0%B8_%D1%98%D0%B5...&oldid=146616",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68.txt",
+        "text_sha256": "23d6595f68c0c076d2a80b292f3567edd7c4a693e0997b6fe533efd2a8c1cf8e",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "If Only I Had…",
+        "card": {
+          "recordId": "poesia:PW-ws-60267",
+          "sourceVersionId": "PV-60267-f78700d9fa40cea2",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%BE%D1%88_%D0%B4%D0%B0_%D0%BC%D0%B8_%D1%98%D0%B5...&oldid=146616",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68",
+          "sha256": "23d6595f68c0c076d2a80b292f3567edd7c4a693e0997b6fe533efd2a8c1cf8e",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks original public-domain; https://sr.wikisource.org/sr/%D0%88%D0%BE%D1%88_%D0%B4%D0%B0_%D0%BC%D0%B8_%D1%98%D0%B5.... Author index dates work to 1863; original print edition not independently established. Existing exact pinned transcription; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s001",
+            "lines": [
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s001-l001",
+                "text": "If only I had a strong arm,",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l001"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s001-l002",
+                "text": "As my heart is,",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l002"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s001-l003",
+                "text": "Then I too would go there",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l003"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s001-l004",
+                "text": "To fight for my own.",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s002",
+            "lines": [
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s002-l001",
+                "text": "Indeed I'd go — not half an hour",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l005"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s002-l002",
+                "text": "Would I linger here,",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l006"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s002-l003",
+                "text": "For my blood draws me to you,",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l007"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s002-l004",
+                "text": "To you, my dear people!",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s003",
+            "lines": [
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s003-l001",
+                "text": "For the sacred cross, the name of the Serbs",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l009"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s003-l002",
+                "text": "I would shed my blood,",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l010"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s003-l003",
+                "text": "And for dear Serbian mother",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l011"
+                ]
+              },
+              {
+                "id": "PV-60267-f78700d9fa40cea2-en-meaning-23d6595f68-s003-l004",
+                "text": "Gladly I would die.",
+                "source_line_ids": [
+                  "PV-60267-901baa43ee760812-l012"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

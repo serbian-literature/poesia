@@ -6842,22 +6842,126 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l002",
                 "text": "Нечујно пучина примиче се хриду,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "soundlessly",
+                    "sr": "Нечујно"
+                  },
+                  {
+                    "en": "open sea",
+                    "sr": "пучина"
+                  },
+                  {
+                    "en": "draws near",
+                    "sr": "примиче"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "to crag",
+                    "sr": "хриду,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l003",
                 "text": "Сањива у вео облачи се мрачни,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dreamily",
+                    "sr": "Сањива"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "veil",
+                    "sr": "вео"
+                  },
+                  {
+                    "en": "clothes",
+                    "sr": "облачи"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "dark",
+                    "sr": "мрачни,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l004",
                 "text": "Кô невеста бела, кад у чедном стиду",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "like",
+                    "sr": "Кô"
+                  },
+                  {
+                    "en": "bride",
+                    "sr": "невеста"
+                  },
+                  {
+                    "en": "white",
+                    "sr": "бела,"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "innocent",
+                    "sr": "чедном"
+                  },
+                  {
+                    "en": "modesty",
+                    "sr": "стиду"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l005",
                 "text": "Са трептањем чека на пољубац брачни.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "Са"
+                  },
+                  {
+                    "en": "trembling",
+                    "sr": "трептањем"
+                  },
+                  {
+                    "en": "awaits",
+                    "sr": "чека"
+                  },
+                  {
+                    "en": "the",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "kiss",
+                    "sr": "пољубац"
+                  },
+                  {
+                    "en": "bridal",
+                    "sr": "брачни."
+                  }
+                ]
               }
             ]
           },
@@ -6867,22 +6971,110 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l006",
                 "text": "Озбиљних чемпреса нежна шапутања",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of solemn",
+                    "sr": "Озбиљних"
+                  },
+                  {
+                    "en": "cypresses",
+                    "sr": "чемпреса"
+                  },
+                  {
+                    "en": "tender",
+                    "sr": "нежна"
+                  },
+                  {
+                    "en": "whisperings",
+                    "sr": "шапутања"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l007",
                 "text": "Прижељкују шумор кактуса и палме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "long for",
+                    "sr": "Прижељкују"
+                  },
+                  {
+                    "en": "murmur",
+                    "sr": "шумор"
+                  },
+                  {
+                    "en": "of cactus",
+                    "sr": "кактуса"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "palm",
+                    "sr": "палме,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l008",
                 "text": "А под густим хладом неранџина грања",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "beneath",
+                    "sr": "под"
+                  },
+                  {
+                    "en": "thick",
+                    "sr": "густим"
+                  },
+                  {
+                    "en": "shade",
+                    "sr": "хладом"
+                  },
+                  {
+                    "en": "of orange",
+                    "sr": "неранџина"
+                  },
+                  {
+                    "en": "boughs",
+                    "sr": "грања"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l009",
                 "text": "Млади љиљан пева богочасне псалме.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "young",
+                    "sr": "Млади"
+                  },
+                  {
+                    "en": "lily",
+                    "sr": "љиљан"
+                  },
+                  {
+                    "en": "sings",
+                    "sr": "пева"
+                  },
+                  {
+                    "en": "sacred",
+                    "sr": "богочасне"
+                  },
+                  {
+                    "en": "psalms",
+                    "sr": "псалме."
+                  }
+                ]
               }
             ]
           },
@@ -6892,22 +7084,138 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l010",
                 "text": "Само наша душа у ту вечер страсти",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "only",
+                    "sr": "Само"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наша"
+                  },
+                  {
+                    "en": "soul",
+                    "sr": "душа"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "ту"
+                  },
+                  {
+                    "en": "evening",
+                    "sr": "вечер"
+                  },
+                  {
+                    "en": "of passion",
+                    "sr": "страсти"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l011",
                 "text": "Мрка је и хладна кô недра дубина,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dark",
+                    "sr": "Мрка"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "cold",
+                    "sr": "хладна"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кô"
+                  },
+                  {
+                    "en": "bosom",
+                    "sr": "недра"
+                  },
+                  {
+                    "en": "of depths",
+                    "sr": "дубина,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l012",
                 "text": "Врх нас заман лоза просула је цвасти:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "over",
+                    "sr": "Врх"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "in vain",
+                    "sr": "заман"
+                  },
+                  {
+                    "en": "vine",
+                    "sr": "лоза"
+                  },
+                  {
+                    "en": "scattered",
+                    "sr": "просула"
+                  },
+                  {
+                    "en": "has",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "blossoms",
+                    "sr": "цвасти:"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l013",
                 "text": "Недирнут је гитар и пехари вина.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "untouched",
+                    "sr": "Недирнут"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "guitar",
+                    "sr": "гитар"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "cups",
+                    "sr": "пехари"
+                  },
+                  {
+                    "en": "of wine",
+                    "sr": "вина."
+                  }
+                ]
               }
             ]
           },
@@ -6917,22 +7225,134 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l014",
                 "text": "И алге се ноћас љубе сред оргија",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "algae",
+                    "sr": "алге"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "tonight",
+                    "sr": "ноћас"
+                  },
+                  {
+                    "en": "kiss",
+                    "sr": "љубе"
+                  },
+                  {
+                    "en": "amid",
+                    "sr": "сред"
+                  },
+                  {
+                    "en": "revelry",
+                    "sr": "оргија"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l015",
                 "text": "И окреци поје своје мадригале,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "little flowers [unclear окреци]",
+                    "sr": "окреци"
+                  },
+                  {
+                    "en": "sing",
+                    "sr": "поје"
+                  },
+                  {
+                    "en": "their own",
+                    "sr": "своје"
+                  },
+                  {
+                    "en": "madrigals",
+                    "sr": "мадригале,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l016",
                 "text": "Само за нас тренут славља не избија",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "only",
+                    "sr": "Само"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "moment",
+                    "sr": "тренут"
+                  },
+                  {
+                    "en": "of celebration",
+                    "sr": "славља"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "breaks forth",
+                    "sr": "избија"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l017",
                 "text": "И ноћ нам не поји љубавне кимвале.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћ"
+                  },
+                  {
+                    "en": "for us",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "sings",
+                    "sr": "поји"
+                  },
+                  {
+                    "en": "of love",
+                    "sr": "љубавне"
+                  },
+                  {
+                    "en": "cymbals",
+                    "sr": "кимвале."
+                  }
+                ]
               }
             ]
           },
@@ -6942,22 +7362,130 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l018",
                 "text": "Јер нас хвата језа и северац свира",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "Јер"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "seizes",
+                    "sr": "хвата"
+                  },
+                  {
+                    "en": "horror",
+                    "sr": "језа"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "north wind",
+                    "sr": "северац"
+                  },
+                  {
+                    "en": "whistles",
+                    "sr": "свира"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l019",
                 "text": "Кроз недра, где чама на згариште седа,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "through",
+                    "sr": "Кроз"
+                  },
+                  {
+                    "en": "breast",
+                    "sr": "недра,"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "despondency",
+                    "sr": "чама"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "ruins",
+                    "sr": "згариште"
+                  },
+                  {
+                    "en": "sits",
+                    "sr": "седа,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l020",
                 "text": "Јер храмови свети нашега свемира",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "Јер"
+                  },
+                  {
+                    "en": "temples",
+                    "sr": "храмови"
+                  },
+                  {
+                    "en": "sacred",
+                    "sr": "свети"
+                  },
+                  {
+                    "en": "of our",
+                    "sr": "нашега"
+                  },
+                  {
+                    "en": "universe",
+                    "sr": "свемира"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l021",
                 "text": "Остали су иза урвина и леда.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "remained",
+                    "sr": "Остали"
+                  },
+                  {
+                    "en": "have",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "behind",
+                    "sr": "иза"
+                  },
+                  {
+                    "en": "cliffs",
+                    "sr": "урвина"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "ice",
+                    "sr": "леда."
+                  }
+                ]
               }
             ]
           },
@@ -6967,22 +7495,122 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l022",
                 "text": "Опраштајте зато наше речи грубе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "forgive",
+                    "sr": "Опраштајте"
+                  },
+                  {
+                    "en": "therefore",
+                    "sr": "зато"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наше"
+                  },
+                  {
+                    "en": "words",
+                    "sr": "речи"
+                  },
+                  {
+                    "en": "harsh",
+                    "sr": "грубе."
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l023",
                 "text": "Опраштајте клетве и пирујте даље.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "forgive",
+                    "sr": "Опраштајте"
+                  },
+                  {
+                    "en": "curses",
+                    "sr": "клетве"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "revel",
+                    "sr": "пирујте"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "даље."
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l024",
                 "text": "Хвала вам, што наше освежисте трубе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "thank",
+                    "sr": "Хвала"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вам,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наше"
+                  },
+                  {
+                    "en": "you refreshed",
+                    "sr": "освежисте"
+                  },
+                  {
+                    "en": "trumpets",
+                    "sr": "трубе,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l025",
                 "text": "Нама које ветар у ваш кутак шаље.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "us",
+                    "sr": "Нама"
+                  },
+                  {
+                    "en": "whom",
+                    "sr": "које"
+                  },
+                  {
+                    "en": "wind",
+                    "sr": "ветар"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ваш"
+                  },
+                  {
+                    "en": "little corner",
+                    "sr": "кутак"
+                  },
+                  {
+                    "en": "sends",
+                    "sr": "шаље."
+                  }
+                ]
               }
             ]
           },
@@ -6992,22 +7620,126 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l026",
                 "text": "Ми ћемо отићи, носећи на шлему",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "we",
+                    "sr": "Ми"
+                  },
+                  {
+                    "en": "shall",
+                    "sr": "ћемо"
+                  },
+                  {
+                    "en": "go",
+                    "sr": "отићи,"
+                  },
+                  {
+                    "en": "bearing",
+                    "sr": "носећи"
+                  },
+                  {
+                    "en": "upon",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "helmet",
+                    "sr": "шлему"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l027",
                 "text": "Срму ваших ноћи палу по гранама,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "silver embroidery",
+                    "sr": "Срму"
+                  },
+                  {
+                    "en": "of your",
+                    "sr": "ваших"
+                  },
+                  {
+                    "en": "nights",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "fallen",
+                    "sr": "палу"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "по"
+                  },
+                  {
+                    "en": "branches",
+                    "sr": "гранама,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l028",
                 "text": "А кад Господ дође, поверите њему",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "Lord",
+                    "sr": "Господ"
+                  },
+                  {
+                    "en": "comes",
+                    "sr": "дође,"
+                  },
+                  {
+                    "en": "entrust",
+                    "sr": "поверите"
+                  },
+                  {
+                    "en": "to Him",
+                    "sr": "њему"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l029",
                 "text": "Звук песама наших осталих за нама.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "sound",
+                    "sr": "Звук"
+                  },
+                  {
+                    "en": "of songs",
+                    "sr": "песама"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наших"
+                  },
+                  {
+                    "en": "left",
+                    "sr": "осталих"
+                  },
+                  {
+                    "en": "behind",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нама."
+                  }
+                ]
               }
             ]
           },
@@ -7017,22 +7749,130 @@
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l030",
                 "text": "Опростите, што смо уморни се стекли,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "forgive",
+                    "sr": "Опростите,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "we have",
+                    "sr": "смо"
+                  },
+                  {
+                    "en": "weary",
+                    "sr": "уморни"
+                  },
+                  {
+                    "en": "ourselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "gathered",
+                    "sr": "стекли,"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l031",
                 "text": "Да ваш врт нам пружи сан и исцељења:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ваш"
+                  },
+                  {
+                    "en": "garden",
+                    "sr": "врт"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "grant",
+                    "sr": "пружи"
+                  },
+                  {
+                    "en": "sleep",
+                    "sr": "сан"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "healing",
+                    "sr": "исцељења:"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l032",
                 "text": "Ми идемо куд су богови прорекли:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "we",
+                    "sr": "Ми"
+                  },
+                  {
+                    "en": "go",
+                    "sr": "идемо"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "куд"
+                  },
+                  {
+                    "en": "have",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "gods",
+                    "sr": "богови"
+                  },
+                  {
+                    "en": "foretold",
+                    "sr": "прорекли:"
+                  }
+                ]
               },
               {
                 "id": "PV-19989-bd875a28d39ecf9f-l033",
                 "text": "Преко сланих гора путем васкрсења.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "across",
+                    "sr": "Преко"
+                  },
+                  {
+                    "en": "salt",
+                    "sr": "сланих"
+                  },
+                  {
+                    "en": "mountains",
+                    "sr": "гора"
+                  },
+                  {
+                    "en": "along path",
+                    "sr": "путем"
+                  },
+                  {
+                    "en": "of resurrection",
+                    "sr": "васкрсења."
+                  }
+                ]
               }
             ]
           }
@@ -7099,7 +7939,312 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1917) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1917) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1917) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-19989-e41ec75f35142493",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%B2%D1%83&oldid=127942",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364.txt",
+        "text_sha256": "6b2d8dc364f0bf05149ab7ca3b9c29d46804c9e26cb3a7c5a9a13b90461b87fe",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "On the Island",
+        "card": {
+          "recordId": "poesia:PW-ws-19989",
+          "sourceVersionId": "PV-19989-e41ec75f35142493",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%B2%D1%83&oldid=127942",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364",
+          "sha256": "6b2d8dc364f0bf05149ab7ca3b9c29d46804c9e26cb3a7c5a9a13b90461b87fe",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%B2%D1%83&oldid=127942; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s001",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s001-l001",
+                "text": "Soundlessly the open sea draws near the crag,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l002"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s001-l002",
+                "text": "Dreamily wraps itself in a dark veil,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l003"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s001-l003",
+                "text": "Like a white bride when, with innocent modesty,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l004"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s001-l004",
+                "text": "With trembling she awaits the wedding kiss.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s002",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s002-l001",
+                "text": "The tender whispering of solemn cypresses",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l006"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s002-l002",
+                "text": "Longs for the murmur of cactus and palm,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l007"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s002-l003",
+                "text": "And beneath the thick shade of orange boughs",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l008"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s002-l004",
+                "text": "A young lily sings sacred psalms.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s003",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s003-l001",
+                "text": "Only our soul on that passionate evening",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l010"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s003-l002",
+                "text": "Is dark and cold like the bosom of the depths,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l011"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s003-l003",
+                "text": "In vain the vine shed blossoms over us:",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l012"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s003-l004",
+                "text": "The guitar and cups of wine are untouched.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s004",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s004-l001",
+                "text": "And tonight the algae kiss amid revelry",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l014"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s004-l002",
+                "text": "And the little flowers sing their madrigals,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l015"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s004-l003",
+                "text": "Only for us no moment of celebration breaks forth",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l016"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s004-l004",
+                "text": "And the night sings no cymbals of love for us.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s005",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s005-l001",
+                "text": "For horror seizes us and the north wind whistles",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l018"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s005-l002",
+                "text": "Through our breasts, where despondency sits on ruins,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l019"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s005-l003",
+                "text": "For the sacred temples of our universe",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l020"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s005-l004",
+                "text": "Were left behind the cliffs and ice.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s006",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s006-l001",
+                "text": "Forgive our harsh words, therefore.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l022"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s006-l002",
+                "text": "Forgive curses and revel on.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l023"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s006-l003",
+                "text": "Thank you for refreshing our trumpets,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l024"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s006-l004",
+                "text": "Us whom the wind sends into your little corner.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l025"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s007",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s007-l001",
+                "text": "We shall go, bearing upon our helmets",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l026"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s007-l002",
+                "text": "The silver embroidery of your nights fallen on branches,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l027"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s007-l003",
+                "text": "And when the Lord comes, entrust to Him",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l028"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s007-l004",
+                "text": "The sound of our songs left behind us.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l029"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s008",
+            "lines": [
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s008-l001",
+                "text": "Forgive us for having arrived weary,",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l030"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s008-l002",
+                "text": "For your garden to grant us sleep and restoration:",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l031"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s008-l003",
+                "text": "We go where the gods foretold:",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l032"
+                ]
+              },
+              {
+                "id": "PV-19989-e41ec75f35142493-en-meaning-6b2d8dc364-s008-l004",
+                "text": "Across salt mountains, along the path of resurrection.",
+                "source_line_ids": [
+                  "PV-19989-bd875a28d39ecf9f-l033"
+                ]
+              }
+            ]
+          }
+        ],
+        "paratext": [
+          {
+            "role": "date",
+            "text": "1917",
+            "source_line_id": "PV-19989-bd875a28d39ecf9f-l034",
+            "before_line_id": null
+          }
+        ]
       }
     ],
     "occurrences": [

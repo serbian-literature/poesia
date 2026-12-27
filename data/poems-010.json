@@ -4381,22 +4381,106 @@
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l001",
                 "text": "Када звезде небом плове",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "звезде",
+                    "en": "stars"
+                  },
+                  {
+                    "sr": "небом",
+                    "en": "through sky"
+                  },
+                  {
+                    "sr": "плове",
+                    "en": "sail"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l002",
                 "text": "И спусти се тавна ноћ,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "спусти",
+                    "en": "descends"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "тавна",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "ноћ,",
+                    "en": "night"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l003",
                 "text": "Мир нека ти блажи снове",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мир",
+                    "en": "peace"
+                  },
+                  {
+                    "sr": "нека",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "блажи",
+                    "en": "soothe"
+                  },
+                  {
+                    "sr": "снове",
+                    "en": "dreams"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l004",
                 "text": "И буде ти на помоћ.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "буде",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "помоћ.",
+                    "en": "aid"
+                  }
+                ]
               }
             ]
           },
@@ -4406,22 +4490,98 @@
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l005",
                 "text": "Када сунца зрак заблиста,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "сунца",
+                    "en": "sun's"
+                  },
+                  {
+                    "sr": "зрак",
+                    "en": "ray"
+                  },
+                  {
+                    "sr": "заблиста,",
+                    "en": "shines"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l006",
                 "text": "Пробуди те из сна твог,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пробуди",
+                    "en": "awakens"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "сна",
+                    "en": "sleep"
+                  },
+                  {
+                    "sr": "твог,",
+                    "en": "your"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l007",
                 "text": "Жељу твога срца чиста",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Жељу",
+                    "en": "wish"
+                  },
+                  {
+                    "sr": "твога",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "срца",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "чиста",
+                    "en": "pure"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l008",
                 "text": "Нека чује вишњи Бог.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нека",
+                    "en": "may"
+                  },
+                  {
+                    "sr": "чује",
+                    "en": "hear"
+                  },
+                  {
+                    "sr": "вишњи",
+                    "en": "highest"
+                  },
+                  {
+                    "sr": "Бог.",
+                    "en": "God"
+                  }
+                ]
               }
             ]
           },
@@ -4431,22 +4591,98 @@
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l009",
                 "text": "Када сунце небом плане",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "небом",
+                    "en": "through sky"
+                  },
+                  {
+                    "sr": "плане",
+                    "en": "blazes"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l010",
                 "text": "И оживи цео свет,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "оживи",
+                    "en": "revives"
+                  },
+                  {
+                    "sr": "цео",
+                    "en": "whole"
+                  },
+                  {
+                    "sr": "свет,",
+                    "en": "world"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l011",
                 "text": "Весео данак некʼ ти сване",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Весео",
+                    "en": "merry"
+                  },
+                  {
+                    "sr": "данак",
+                    "en": "little day"
+                  },
+                  {
+                    "sr": "некʼ",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "for you"
+                  },
+                  {
+                    "sr": "сване",
+                    "en": "dawn"
+                  }
+                ]
               },
               {
                 "id": "PV-60266-2990ac7f12cb03cd-l012",
                 "text": "И донесе среће цвет.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "донесе",
+                    "en": "bring"
+                  },
+                  {
+                    "sr": "среће",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "цвет.",
+                    "en": "flower"
+                  }
+                ]
               }
             ]
           }
@@ -4478,7 +4714,139 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60266-2990ac7f12cb03cd",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D1%81%D1%82%D1%80%D0%B8_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146607",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b.txt",
+        "text_sha256": "30337cd83bb801b4bfd28dcb9341fb8bd89ac312ebf2cb35666db237e05820de",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To My Sister",
+        "card": {
+          "recordId": "poesia:PW-ws-60266",
+          "sourceVersionId": "PV-60266-2990ac7f12cb03cd",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D1%81%D1%82%D1%80%D0%B8_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146607",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b",
+          "sha256": "30337cd83bb801b4bfd28dcb9341fb8bd89ac312ebf2cb35666db237e05820de",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks original public-domain; https://sr.wikisource.org/sr/%D0%A1%D0%B5%D1%81%D1%82%D1%80%D0%B8_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B). Historical publication Danica, 20 January 1862 as cited on page. Existing exact pinned transcription; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s001",
+            "lines": [
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s001-l001",
+                "text": "When stars sail across the sky",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l001"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s001-l002",
+                "text": "And the dark night descends,",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l002"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s001-l003",
+                "text": "May peace soothe your dreams",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l003"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s001-l004",
+                "text": "And come to your aid.",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s002",
+            "lines": [
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s002-l001",
+                "text": "When the sun's ray shines,",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l005"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s002-l002",
+                "text": "Waking you from your sleep,",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l006"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s002-l003",
+                "text": "The wish of your pure heart",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l007"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s002-l004",
+                "text": "May the highest God hear.",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s003",
+            "lines": [
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s003-l001",
+                "text": "When the sun blazes across the sky",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l009"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s003-l002",
+                "text": "And the whole world comes alive,",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l010"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s003-l003",
+                "text": "May a merry little day dawn for you",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l011"
+                ]
+              },
+              {
+                "id": "PV-60266-2990ac7f12cb03cd-en-meaning-30337cd83b-s003-l004",
+                "text": "And bring you the flower of happiness.",
+                "source_line_ids": [
+                  "PV-60266-2990ac7f12cb03cd-l012"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

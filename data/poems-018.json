@@ -19040,22 +19040,106 @@
               {
                 "id": "PV-60585-937312ffcbff01f3-l001",
                 "text": "Ох, ал’ ти је коса твоја",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "коса",
+                    "en": "hair"
+                  },
+                  {
+                    "sr": "твоја",
+                    "en": "your"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l002",
                 "text": "Црна, као поноћ иста,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Црна,",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "иста,",
+                    "en": "same"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l003",
                 "text": "Па је сјајна, кано роса,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "сјајна,",
+                    "en": "shining"
+                  },
+                  {
+                    "sr": "кано",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "роса,",
+                    "en": "dew"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l004",
                 "text": "По цветићи кад заблиста.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "цветићи",
+                    "en": "little flowers"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "заблиста.",
+                    "en": "glitters"
+                  }
+                ]
               }
             ]
           },
@@ -19065,22 +19149,106 @@
               {
                 "id": "PV-60585-937312ffcbff01f3-l005",
                 "text": "Ал’ је црна коса твоја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "црна",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "коса",
+                    "en": "hair"
+                  },
+                  {
+                    "sr": "твоја,",
+                    "en": "your"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l006",
                 "text": "А мека је, кано свила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "мека",
+                    "en": "soft"
+                  },
+                  {
+                    "sr": "је,",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "кано",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "свила,",
+                    "en": "silk"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l007",
                 "text": "Па се ’нако нежно, лако,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "’нако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "нежно,",
+                    "en": "tenderly"
+                  },
+                  {
+                    "sr": "лако,",
+                    "en": "lightly"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l008",
                 "text": "Око срца мог савила.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Око",
+                    "en": "around"
+                  },
+                  {
+                    "sr": "срца",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "мог",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "савила.",
+                    "en": "twined"
+                  }
+                ]
               }
             ]
           },
@@ -19090,22 +19258,110 @@
               {
                 "id": "PV-60585-937312ffcbff01f3-l009",
                 "text": "Та за један само прамен",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "један",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "прамен",
+                    "en": "lock"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l010",
                 "text": "Сав би свијет жртвовала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сав",
+                    "en": "whole"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "свијет",
+                    "en": "world"
+                  },
+                  {
+                    "sr": "жртвовала,",
+                    "en": "sacrifice"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l011",
                 "text": "Па ако т’ је и то мало —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ако",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "т’",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "мало",
+                    "en": "little"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60585-937312ffcbff01f3-l012",
                 "text": "Животом би куповала.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Животом",
+                    "en": "with life"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "куповала.",
+                    "en": "buy"
+                  }
+                ]
               }
             ]
           }
@@ -19137,7 +19393,139 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60585-937312ffcbff01f3",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D1%81%D0%B0_%D1%82%D0%B2%D0%BE%D1%98%D0%B0&oldid=146629",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6.txt",
+        "text_sha256": "9f131bc9c634979b5eb3e5aed38716549f0a2f63ced0313ff8eb20257a8f18cc",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Your Hair",
+        "card": {
+          "recordId": "poesia:PW-ws-60585",
+          "sourceVersionId": "PV-60585-937312ffcbff01f3",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D1%81%D0%B0_%D1%82%D0%B2%D0%BE%D1%98%D0%B0&oldid=146629",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6",
+          "sha256": "9f131bc9c634979b5eb3e5aed38716549f0a2f63ced0313ff8eb20257a8f18cc",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks original public-domain; https://sr.wikisource.org/sr/%D0%9A%D0%BE%D1%81%D0%B0_%D1%82%D0%B2%D0%BE%D1%98%D0%B0. Historical publication Danica, 29 September 1863 as cited on page. Existing exact pinned transcription; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s001",
+            "lines": [
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s001-l001",
+                "text": "Oh, but your hair is",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l001"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s001-l002",
+                "text": "Black, just like midnight,",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l002"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s001-l003",
+                "text": "And shines like dew",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l003"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s001-l004",
+                "text": "When it glitters on little flowers.",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s002",
+            "lines": [
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s002-l001",
+                "text": "But your hair is black,",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l005"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s002-l002",
+                "text": "And it is soft, like silk,",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l006"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s002-l003",
+                "text": "And so tenderly, lightly,",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l007"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s002-l004",
+                "text": "It has twined around my heart.",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s003",
+            "lines": [
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s003-l001",
+                "text": "Why, for just one lock",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l009"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s003-l002",
+                "text": "I would sacrifice the whole world,",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l010"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s003-l003",
+                "text": "And if even that is too little for you —",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l011"
+                ]
+              },
+              {
+                "id": "PV-60585-937312ffcbff01f3-en-meaning-9f131bc9c6-s003-l004",
+                "text": "I would buy it with my life.",
+                "source_line_ids": [
+                  "PV-60585-937312ffcbff01f3-l012"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -23557,22 +23945,106 @@
               {
                 "id": "PV-60364-e1470cb109d99130-l001",
                 "text": "Јеси лʼ чула, душо моја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јеси",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "лʼ",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "чула,",
+                    "en": "heard"
+                  },
+                  {
+                    "sr": "душо",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "моја,",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l002",
                 "text": "Што ми неки људи веле:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "неки",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "људи",
+                    "en": "people"
+                  },
+                  {
+                    "sr": "веле:",
+                    "en": "say"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l003",
                 "text": "Да не певам песме теби",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "певам",
+                    "en": "sing"
+                  },
+                  {
+                    "sr": "песме",
+                    "en": "songs"
+                  },
+                  {
+                    "sr": "теби",
+                    "en": "to you"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l004",
                 "text": "И одселе, каʼ доселе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "одселе,",
+                    "en": "henceforth"
+                  },
+                  {
+                    "sr": "каʼ",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "доселе.",
+                    "en": "until now"
+                  }
+                ]
               }
             ]
           },
@@ -23582,22 +24054,106 @@
               {
                 "id": "PV-60364-e1470cb109d99130-l005",
                 "text": "Алʼ ја певам и певаћу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Алʼ",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "певам",
+                    "en": "sing"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "певаћу",
+                    "en": "will sing"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l006",
                 "text": "Само теби — само тебе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "теби",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "тебе,",
+                    "en": "you"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l007",
                 "text": "Јер у твојој лепој слици",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "твојој",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "лепој",
+                    "en": "lovely"
+                  },
+                  {
+                    "sr": "слици",
+                    "en": "image"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l008",
                 "text": "Ја налазим увек себе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "налазим",
+                    "en": "find"
+                  },
+                  {
+                    "sr": "увек",
+                    "en": "always"
+                  },
+                  {
+                    "sr": "себе.",
+                    "en": "myself"
+                  }
+                ]
               }
             ]
           },
@@ -23607,22 +24163,98 @@
               {
                 "id": "PV-60364-e1470cb109d99130-l009",
                 "text": "Па макар ми замерили",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "макар",
+                    "en": "even if"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "замерили",
+                    "en": "reproach"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l010",
                 "text": "Фарисеји наши стари,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Фарисеји",
+                    "en": "Pharisees"
+                  },
+                  {
+                    "sr": "наши",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "стари,",
+                    "en": "old"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l011",
                 "text": "Што ми срце тако жуди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "because"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "жуди,",
+                    "en": "yearns"
+                  }
+                ]
               },
               {
                 "id": "PV-60364-e1470cb109d99130-l012",
                 "text": "Што за тебе тако мари!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "because"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "тебе",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "тако",
+                    "en": "so"
+                  },
+                  {
+                    "sr": "мари!",
+                    "en": "cares"
+                  }
+                ]
               }
             ]
           }
@@ -23654,7 +24286,139 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60364-e1470cb109d99130",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%81%D0%B8_%D0%BB%CA%BC_%D1%87%D1%83%D0%BB%D0%B0&oldid=146630",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5.txt",
+        "text_sha256": "940cf1e5c5b90a224daaecc270c973d9d4b15285bddad0fff19ec204affdd131",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Have You Heard?",
+        "card": {
+          "recordId": "poesia:PW-ws-60364",
+          "sourceVersionId": "PV-60364-e1470cb109d99130",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%81%D0%B8_%D0%BB%CA%BC_%D1%87%D1%83%D0%BB%D0%B0&oldid=146630",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5",
+          "sha256": "940cf1e5c5b90a224daaecc270c973d9d4b15285bddad0fff19ec204affdd131",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks original public-domain; https://sr.wikisource.org/sr/%D0%88%D0%B5%D1%81%D0%B8_%D0%BB%CA%BC_%D1%87%D1%83%D0%BB%D0%B0. Author index dates work to 1863; original print edition not independently established. Existing exact pinned transcription; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s001",
+            "lines": [
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s001-l001",
+                "text": "Have you heard, my soul,",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l001"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s001-l002",
+                "text": "What some people say to me:",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l002"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s001-l003",
+                "text": "That I must not sing songs to you",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l003"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s001-l004",
+                "text": "From henceforth, as I have done till now.",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s002",
+            "lines": [
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s002-l001",
+                "text": "But I sing and I shall sing",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l005"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s002-l002",
+                "text": "Only to you — only of you,",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l006"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s002-l003",
+                "text": "For in your lovely image",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l007"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s002-l004",
+                "text": "I always find myself.",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s003",
+            "lines": [
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s003-l001",
+                "text": "And even though they reproach me,",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l009"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s003-l002",
+                "text": "Our old Pharisees,",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l010"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s003-l003",
+                "text": "Because my heart yearns so,",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l011"
+                ]
+              },
+              {
+                "id": "PV-60364-e1470cb109d99130-en-meaning-940cf1e5c5-s003-l004",
+                "text": "Because it cares so much for you!",
+                "source_line_ids": [
+                  "PV-60364-e1470cb109d99130-l012"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

@@ -641,22 +641,74 @@
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l001",
                 "text": "Дај ми, Боже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дај",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "ми,",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "Боже,",
+                    "en": "God"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l002",
                 "text": "Соколова крила,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Соколова",
+                    "en": "falcon's"
+                  },
+                  {
+                    "sr": "крила,",
+                    "en": "wings"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l003",
                 "text": "Ил’ бар реци,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил’",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "бар",
+                    "en": "at least"
+                  },
+                  {
+                    "sr": "реци,",
+                    "en": "say"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l004",
                 "text": "Да постанем вила.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "постанем",
+                    "en": "become"
+                  },
+                  {
+                    "sr": "вила.",
+                    "en": "fairy"
+                  }
+                ]
               }
             ]
           },
@@ -666,22 +718,70 @@
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l005",
                 "text": "Да пошетам",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "пошетам",
+                    "en": "stroll"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l006",
                 "text": "По најлепшем дану,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "across"
+                  },
+                  {
+                    "sr": "најлепшем",
+                    "en": "loveliest"
+                  },
+                  {
+                    "sr": "дану,",
+                    "en": "day"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l007",
                 "text": "У шареном, лепом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "шареном,",
+                    "en": "colourful"
+                  },
+                  {
+                    "sr": "лепом,",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l008",
                 "text": "Цветном вилистану.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Цветном",
+                    "en": "flowery"
+                  },
+                  {
+                    "sr": "вилистану.",
+                    "en": "fairy garden"
+                  }
+                ]
               }
             ]
           },
@@ -691,22 +791,82 @@
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l009",
                 "text": "Сви цветови туди",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "цветови",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "туди",
+                    "en": "there"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l010",
                 "text": "Шарени и мали,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Шарени",
+                    "en": "colourful"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "мали,",
+                    "en": "small"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l011",
                 "text": "Сви би мени радо",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "мени",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "радо",
+                    "en": "gladly"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l012",
                 "text": "Један стручак дали,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Један",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "стручак",
+                    "en": "little sprig"
+                  },
+                  {
+                    "sr": "дали,",
+                    "en": "give"
+                  }
+                ]
               }
             ]
           },
@@ -716,22 +876,74 @@
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l013",
                 "text": "Да оплетем венац",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "оплетем",
+                    "en": "weave"
+                  },
+                  {
+                    "sr": "венац",
+                    "en": "wreath"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l014",
                 "text": "На српском олтару,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "српском",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "олтару,",
+                    "en": "altar"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l015",
                 "text": "Те слободне земље",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "of that"
+                  },
+                  {
+                    "sr": "слободне",
+                    "en": "free"
+                  },
+                  {
+                    "sr": "земље",
+                    "en": "land"
+                  }
+                ]
               },
               {
                 "id": "PV-60584-d4b23b66f926c4ea-l016",
                 "text": "Српском господару.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Српском",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "господару.",
+                    "en": "ruler"
+                  }
+                ]
               }
             ]
           }
@@ -815,7 +1027,172 @@
         ],
         "previous_version_id": "PV-60584-d4b23b66f926c4ea",
         "previous_text_sha256": "d4b23b66f926c4eafdf5c600dc981d7d45f86fac7d8cfaac0187b372263d4fb0",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60584-31f07aa36e3f2b44",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B0%D1%98_%D0%BC%D0%B8,_%D0%91%D0%BE%D0%B6%D0%B5...&oldid=146631",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f.txt",
+        "text_sha256": "cfba124b6f8e7db66d07c4d04e404b9b9d9d931ec626f0d4fdc9a686afb0dfea",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Grant Me, God…",
+        "card": {
+          "recordId": "poesia:PW-ws-60584",
+          "sourceVersionId": "PV-60584-31f07aa36e3f2b44",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B0%D1%98_%D0%BC%D0%B8,_%D0%91%D0%BE%D0%B6%D0%B5...&oldid=146631",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f",
+          "sha256": "cfba124b6f8e7db66d07c4d04e404b9b9d9d931ec626f0d4fdc9a686afb0dfea",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks original public-domain; https://sr.wikisource.org/sr/%D0%94%D0%B0%D1%98_%D0%BC%D0%B8%2C_%D0%91%D0%BE%D0%B6%D0%B5.... Author index dates work to 1863; original print edition not independently established. Existing exact pinned transcription; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s001",
+            "lines": [
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s001-l001",
+                "text": "Grant me, God,",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l001"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s001-l002",
+                "text": "The falcon's wings,",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l002"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s001-l003",
+                "text": "Or at least say",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l003"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s001-l004",
+                "text": "That I become a fairy.",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s002",
+            "lines": [
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s002-l001",
+                "text": "That I might stroll",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l005"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s002-l002",
+                "text": "Across the loveliest day,",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l006"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s002-l003",
+                "text": "Within a colourful, lovely,",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l007"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s002-l004",
+                "text": "Flowery fairy garden.",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s003",
+            "lines": [
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s003-l001",
+                "text": "All the flowers there",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l009"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s003-l002",
+                "text": "Colourful and small,",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l010"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s003-l003",
+                "text": "Would all gladly give me",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l011"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s003-l004",
+                "text": "One little sprig,",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s004",
+            "lines": [
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s004-l001",
+                "text": "So that I might weave a wreath",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l013"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s004-l002",
+                "text": "Upon the Serbian altar,",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l014"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s004-l003",
+                "text": "For the Serbian ruler",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l015"
+                ]
+              },
+              {
+                "id": "PV-60584-31f07aa36e3f2b44-en-meaning-cfba124b6f-s004-l004",
+                "text": "Of that free land.",
+                "source_line_ids": [
+                  "PV-60584-d4b23b66f926c4ea-l016"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

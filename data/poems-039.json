@@ -1884,22 +1884,122 @@
               {
                 "id": "PV-19961-adf17eed1ce953b0-l002",
                 "text": "Чујте како вас зову из дубине",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "hear",
+                    "sr": "Чујте"
+                  },
+                  {
+                    "en": "how",
+                    "sr": "како"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "call",
+                    "sr": "зову"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "из"
+                  },
+                  {
+                    "en": "depths",
+                    "sr": "дубине"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l003",
                 "text": "Зелене кости ваше браће пале.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "green",
+                    "sr": "Зелене"
+                  },
+                  {
+                    "en": "bones",
+                    "sr": "кости"
+                  },
+                  {
+                    "en": "of your",
+                    "sr": "ваше"
+                  },
+                  {
+                    "en": "brothers",
+                    "sr": "браће"
+                  },
+                  {
+                    "en": "fallen",
+                    "sr": "пале."
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l004",
                 "text": "Оне вас куну, јер оне би знале",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "they",
+                    "sr": "Оне"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "curse",
+                    "sr": "куну,"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "јер"
+                  },
+                  {
+                    "en": "they",
+                    "sr": "оне"
+                  },
+                  {
+                    "en": "would",
+                    "sr": "би"
+                  },
+                  {
+                    "en": "know",
+                    "sr": "знале"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l005",
                 "text": "Поново пасти за част Исполина.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "again",
+                    "sr": "Поново"
+                  },
+                  {
+                    "en": "fall",
+                    "sr": "пасти"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "honor",
+                    "sr": "част"
+                  },
+                  {
+                    "en": "of giants",
+                    "sr": "Исполина."
+                  }
+                ]
               }
             ]
           },
@@ -1909,22 +2009,126 @@
               {
                 "id": "PV-19961-adf17eed1ce953b0-l006",
                 "text": "И чујте како сен за сеном јеца",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "hear",
+                    "sr": "чујте"
+                  },
+                  {
+                    "en": "how",
+                    "sr": "како"
+                  },
+                  {
+                    "en": "shadow",
+                    "sr": "сен"
+                  },
+                  {
+                    "en": "after",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "shadow",
+                    "sr": "сеном"
+                  },
+                  {
+                    "en": "sobs",
+                    "sr": "јеца"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l007",
                 "text": "На падинама крвавога Рила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "on",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "slopes",
+                    "sr": "падинама"
+                  },
+                  {
+                    "en": "of bloody",
+                    "sr": "крвавога"
+                  },
+                  {
+                    "en": "Rila",
+                    "sr": "Рила,"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l008",
                 "text": "Јер виде гробља где сад неми Сила;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "Јер"
+                  },
+                  {
+                    "en": "see",
+                    "sr": "виде"
+                  },
+                  {
+                    "en": "graveyards",
+                    "sr": "гробља"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "now",
+                    "sr": "сад"
+                  },
+                  {
+                    "en": "is mute",
+                    "sr": "неми"
+                  },
+                  {
+                    "en": "might",
+                    "sr": "Сила;"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l009",
                 "text": "И чујте старост којој нога клеца,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "hear",
+                    "sr": "чујте"
+                  },
+                  {
+                    "en": "old age",
+                    "sr": "старост"
+                  },
+                  {
+                    "en": "whose",
+                    "sr": "којој"
+                  },
+                  {
+                    "en": "leg",
+                    "sr": "нога"
+                  },
+                  {
+                    "en": "falters",
+                    "sr": "клеца,"
+                  }
+                ]
               }
             ]
           },
@@ -1934,22 +2138,118 @@
               {
                 "id": "PV-19961-adf17eed1ce953b0-l010",
                 "text": "Како вапије Господ, зове опет,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "how",
+                    "sr": "Како"
+                  },
+                  {
+                    "en": "cries",
+                    "sr": "вапије"
+                  },
+                  {
+                    "en": "Lord",
+                    "sr": "Господ,"
+                  },
+                  {
+                    "en": "calls",
+                    "sr": "зове"
+                  },
+                  {
+                    "en": "again",
+                    "sr": "опет,"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l011",
                 "text": "Да у сенкама збратимљена стега",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "shadows",
+                    "sr": "сенкама"
+                  },
+                  {
+                    "en": "of brotherly",
+                    "sr": "збратимљена"
+                  },
+                  {
+                    "en": "standard",
+                    "sr": "стега"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l012",
                 "text": "У звонкој ноћи избавите Њега",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "resounding",
+                    "sr": "звонкој"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "deliver",
+                    "sr": "избавите"
+                  },
+                  {
+                    "en": "Him",
+                    "sr": "Њега"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l013",
                 "text": "Који је подло на крст срама попет.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "who",
+                    "sr": "Који"
+                  },
+                  {
+                    "en": "was",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "ignobly",
+                    "sr": "подло"
+                  },
+                  {
+                    "en": "upon",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "cross",
+                    "sr": "крст"
+                  },
+                  {
+                    "en": "of shame",
+                    "sr": "срама"
+                  },
+                  {
+                    "en": "raised",
+                    "sr": "попет."
+                  }
+                ]
               }
             ]
           },
@@ -1959,22 +2259,130 @@
               {
                 "id": "PV-19961-adf17eed1ce953b0-l014",
                 "text": "Зову вас они што вам сунца даше",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "call",
+                    "sr": "Зову"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "those",
+                    "sr": "они"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вам"
+                  },
+                  {
+                    "en": "suns",
+                    "sr": "сунца"
+                  },
+                  {
+                    "en": "gave",
+                    "sr": "даше"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l015",
                 "text": "На гордој Плевни, под Једреном тврдим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "at",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "proud",
+                    "sr": "гордој"
+                  },
+                  {
+                    "en": "Plevna",
+                    "sr": "Плевни,"
+                  },
+                  {
+                    "en": "beneath",
+                    "sr": "под"
+                  },
+                  {
+                    "en": "Adrianople",
+                    "sr": "Једреном"
+                  },
+                  {
+                    "en": "stout",
+                    "sr": "тврдим,"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l016",
                 "text": "Док Јуда сикће: »Ја ћу да нагрдим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "while",
+                    "sr": "Док"
+                  },
+                  {
+                    "en": "Judas",
+                    "sr": "Јуда"
+                  },
+                  {
+                    "en": "hisses",
+                    "sr": "сикће:"
+                  },
+                  {
+                    "en": "I",
+                    "sr": "»Ја"
+                  },
+                  {
+                    "en": "shall",
+                    "sr": "ћу"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "disgrace",
+                    "sr": "нагрдим"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l017",
                 "text": "Сабратством мојим светле хумке ваше.«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with fraternity",
+                    "sr": "Сабратством"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "мојим"
+                  },
+                  {
+                    "en": "bright",
+                    "sr": "светле"
+                  },
+                  {
+                    "en": "mounds",
+                    "sr": "хумке"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ваше.«"
+                  }
+                ]
               }
             ]
           },
@@ -1984,22 +2392,118 @@
               {
                 "id": "PV-19961-adf17eed1ce953b0-l018",
                 "text": "Зову вас кланци, част, гробља предања,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "call",
+                    "sr": "Зову"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "gorges",
+                    "sr": "кланци,"
+                  },
+                  {
+                    "en": "honor",
+                    "sr": "част,"
+                  },
+                  {
+                    "en": "graveyards",
+                    "sr": "гробља"
+                  },
+                  {
+                    "en": "of tradition",
+                    "sr": "предања,"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l019",
                 "text": "Бирајте браћо, о бирајте путе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "choose",
+                    "sr": "Бирајте"
+                  },
+                  {
+                    "en": "brothers",
+                    "sr": "браћо,"
+                  },
+                  {
+                    "en": "oh",
+                    "sr": "о"
+                  },
+                  {
+                    "en": "choose",
+                    "sr": "бирајте"
+                  },
+                  {
+                    "en": "paths",
+                    "sr": "путе,"
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l020",
                 "text": "Великог дана последње минуте.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of great",
+                    "sr": "Великог"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "дана"
+                  },
+                  {
+                    "en": "final",
+                    "sr": "последње"
+                  },
+                  {
+                    "en": "minutes",
+                    "sr": "минуте."
+                  }
+                ]
               },
               {
                 "id": "PV-19961-adf17eed1ce953b0-l021",
                 "text": "Зову вас тамо за чим прошлост сања.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "call",
+                    "sr": "Зову"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "there",
+                    "sr": "тамо"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "чим"
+                  },
+                  {
+                    "en": "past",
+                    "sr": "прошлост"
+                  },
+                  {
+                    "en": "yearns",
+                    "sr": "сања."
+                  }
+                ]
               }
             ]
           },
@@ -2009,7 +2513,33 @@
               {
                 "id": "PV-19961-adf17eed1ce953b0-l022",
                 "text": "А ваша срца још ледено ћуте.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ваша"
+                  },
+                  {
+                    "en": "hearts",
+                    "sr": "срца"
+                  },
+                  {
+                    "en": "still",
+                    "sr": "још"
+                  },
+                  {
+                    "en": "icily",
+                    "sr": "ледено"
+                  },
+                  {
+                    "en": "silent",
+                    "sr": "ћуте."
+                  }
+                ]
               }
             ]
           }
@@ -2076,7 +2606,225 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1914) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1914) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1914) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-19961-4e4936a3b484fae1",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%D0%BC_%D0%BF%D0%BE%D1%82%D0%BE%D0%BC%D1%86%D0%B8%D0%BC%D0%B0&oldid=127914",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7.txt",
+        "text_sha256": "08a08d8ee756770c18bbb74ae670470e1591cd9f2217dafd151b1659240c8eb2",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To the Descendants of Krum",
+        "card": {
+          "recordId": "poesia:PW-ws-19961",
+          "sourceVersionId": "PV-19961-4e4936a3b484fae1",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%D0%BC_%D0%BF%D0%BE%D1%82%D0%BE%D0%BC%D1%86%D0%B8%D0%BC%D0%B0&oldid=127914",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7",
+          "sha256": "08a08d8ee756770c18bbb74ae670470e1591cd9f2217dafd151b1659240c8eb2",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D1%83%D0%BC%D0%BE%D0%B2%D0%B8%D0%BC_%D0%BF%D0%BE%D1%82%D0%BE%D0%BC%D1%86%D0%B8%D0%BC%D0%B0&oldid=127914; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s001",
+            "lines": [
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s001-l001",
+                "text": "Hear how they call you from the depths,",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l002"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s001-l002",
+                "text": "The green bones of your fallen brothers.",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l003"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s001-l003",
+                "text": "They curse you, for they would know how",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l004"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s001-l004",
+                "text": "To fall again for the honor of Giants.",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s002",
+            "lines": [
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s002-l001",
+                "text": "And hear how shadow after shadow sobs",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l006"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s002-l002",
+                "text": "On the slopes of bloody Rila,",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l007"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s002-l003",
+                "text": "For they see the graveyards where Might now stands mute;",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l008"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s002-l004",
+                "text": "And hear the old man whose leg falters,",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s003",
+            "lines": [
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s003-l001",
+                "text": "How he cries, the Lord calls again,",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l010"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s003-l002",
+                "text": "That under the shadow of a brotherly standard",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l011"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s003-l003",
+                "text": "In the resounding night you deliver Him",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l012"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s003-l004",
+                "text": "Who was ignobly raised upon the cross of shame.",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s004",
+            "lines": [
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s004-l001",
+                "text": "They call you, those who gave you suns",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l014"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s004-l002",
+                "text": "At proud Plevna, beneath stout Adrianople,",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l015"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s004-l003",
+                "text": "While Judas hisses: \"I shall disgrace",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l016"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s004-l004",
+                "text": "With my fraternity your bright mounds.\"",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s005",
+            "lines": [
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s005-l001",
+                "text": "The gorges call you, honor, graveyards of tradition,",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l018"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s005-l002",
+                "text": "Choose, brothers, oh, choose your paths,",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l019"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s005-l003",
+                "text": "In the final minutes of the great day.",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l020"
+                ]
+              },
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s005-l004",
+                "text": "They call you there where the past yearns.",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s006",
+            "lines": [
+              {
+                "id": "PV-19961-4e4936a3b484fae1-en-meaning-08a08d8ee7-s006-l001",
+                "text": "And your hearts remain icily silent.",
+                "source_line_ids": [
+                  "PV-19961-adf17eed1ce953b0-l022"
+                ]
+              }
+            ]
+          }
+        ],
+        "paratext": [
+          {
+            "role": "date",
+            "text": "1914",
+            "source_line_id": "PV-19961-adf17eed1ce953b0-l023",
+            "before_line_id": null
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -6262,22 +7010,150 @@
               {
                 "id": "PV-19968-a6cb1a27414e958c-l002",
                 "text": "Боже отаца наших, Господе деце моје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "God",
+                    "sr": "Боже"
+                  },
+                  {
+                    "en": "of fathers",
+                    "sr": "отаца"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наших,"
+                  },
+                  {
+                    "en": "Lord",
+                    "sr": "Господе"
+                  },
+                  {
+                    "en": "of children",
+                    "sr": "деце"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "моје,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l003",
                 "text": "Што си ме оставио и у прах све ми сруши?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "why",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "have You",
+                    "sr": "си"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ме"
+                  },
+                  {
+                    "en": "abandoned",
+                    "sr": "оставио"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "dust",
+                    "sr": "прах"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "ми"
+                  },
+                  {
+                    "en": "demolished",
+                    "sr": "сруши?"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l004",
                 "text": "Звоници моји мртве место часова броје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bell towers",
+                    "sr": "Звоници"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "моји"
+                  },
+                  {
+                    "en": "dead",
+                    "sr": "мртве"
+                  },
+                  {
+                    "en": "instead of",
+                    "sr": "место"
+                  },
+                  {
+                    "en": "hours",
+                    "sr": "часова"
+                  },
+                  {
+                    "en": "count",
+                    "sr": "броје,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l005",
                 "text": "И пред олтаром твојим моја се јетра пуши.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "before",
+                    "sr": "пред"
+                  },
+                  {
+                    "en": "altar",
+                    "sr": "олтаром"
+                  },
+                  {
+                    "en": "Yours",
+                    "sr": "твојим"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "моја"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "liver",
+                    "sr": "јетра"
+                  },
+                  {
+                    "en": "smokes",
+                    "sr": "пуши."
+                  }
+                ]
               }
             ]
           },
@@ -6287,22 +7163,134 @@
               {
                 "id": "PV-19968-a6cb1a27414e958c-l006",
                 "text": "Градови моји леже кô развалине старе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "cities",
+                    "sr": "Градови"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "моји"
+                  },
+                  {
+                    "en": "lie",
+                    "sr": "леже"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кô"
+                  },
+                  {
+                    "en": "ruins",
+                    "sr": "развалине"
+                  },
+                  {
+                    "en": "ancient",
+                    "sr": "старе,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l007",
                 "text": "Житнице моје пустош, а дворце сумор краси,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "granaries",
+                    "sr": "Житнице"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "моје"
+                  },
+                  {
+                    "en": "desolation",
+                    "sr": "пустош,"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "а"
+                  },
+                  {
+                    "en": "palaces",
+                    "sr": "дворце"
+                  },
+                  {
+                    "en": "gloom",
+                    "sr": "сумор"
+                  },
+                  {
+                    "en": "adorns",
+                    "sr": "краси,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l008",
                 "text": "Џелати друмом блатним спаљују и крстаре,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "executioners",
+                    "sr": "Џелати"
+                  },
+                  {
+                    "en": "along road",
+                    "sr": "друмом"
+                  },
+                  {
+                    "en": "muddy",
+                    "sr": "блатним"
+                  },
+                  {
+                    "en": "burn",
+                    "sr": "спаљују"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "prowl",
+                    "sr": "крстаре,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l009",
                 "text": "У затрвеном куту свети се пламен гаси.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "destroyed",
+                    "sr": "затрвеном"
+                  },
+                  {
+                    "en": "corner",
+                    "sr": "куту"
+                  },
+                  {
+                    "en": "holy",
+                    "sr": "свети"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "flame",
+                    "sr": "пламен"
+                  },
+                  {
+                    "en": "goes out",
+                    "sr": "гаси."
+                  }
+                ]
               }
             ]
           },
@@ -6312,22 +7300,158 @@
               {
                 "id": "PV-19968-a6cb1a27414e958c-l010",
                 "text": "Боже отаца наших, видиш ли моје кћери?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "God",
+                    "sr": "Боже"
+                  },
+                  {
+                    "en": "of fathers",
+                    "sr": "отаца"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наших,"
+                  },
+                  {
+                    "en": "see",
+                    "sr": "видиш"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "моје"
+                  },
+                  {
+                    "en": "daughters",
+                    "sr": "кћери?"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l011",
                 "text": "Најслађе то је воће и цвет за гозбе гнусне.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "sweetest",
+                    "sr": "Најслађе"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "то"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "fruit",
+                    "sr": "воће"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "flower",
+                    "sr": "цвет"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "feasts",
+                    "sr": "гозбе"
+                  },
+                  {
+                    "en": "vile",
+                    "sr": "гнусне."
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l012",
                 "text": "Ако сам грешан, њином чедношћу грех не пери;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "if",
+                    "sr": "Ако"
+                  },
+                  {
+                    "en": "I am",
+                    "sr": "сам"
+                  },
+                  {
+                    "en": "sinful",
+                    "sr": "грешан,"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "њином"
+                  },
+                  {
+                    "en": "with innocence",
+                    "sr": "чедношћу"
+                  },
+                  {
+                    "en": "sin",
+                    "sr": "грех"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "wash",
+                    "sr": "пери;"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l013",
                 "text": "Већ окужи им недра, већ разгубај им усне,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Већ"
+                  },
+                  {
+                    "en": "infect",
+                    "sr": "окужи"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "им"
+                  },
+                  {
+                    "en": "breasts",
+                    "sr": "недра,"
+                  },
+                  {
+                    "en": "but",
+                    "sr": "већ"
+                  },
+                  {
+                    "en": "make leprous",
+                    "sr": "разгубај"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "им"
+                  },
+                  {
+                    "en": "lips",
+                    "sr": "усне,"
+                  }
+                ]
               }
             ]
           },
@@ -6337,22 +7461,150 @@
               {
                 "id": "PV-19968-a6cb1a27414e958c-l014",
                 "text": "Унакази их, Творче, да њина тела млечна",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "disfigure",
+                    "sr": "Унакази"
+                  },
+                  {
+                    "en": "them",
+                    "sr": "их,"
+                  },
+                  {
+                    "en": "Creator",
+                    "sr": "Творче,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "њина"
+                  },
+                  {
+                    "en": "bodies",
+                    "sr": "тела"
+                  },
+                  {
+                    "en": "milky",
+                    "sr": "млечна"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l015",
                 "text": "За вино мог крвника не буду бистра купа.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "За"
+                  },
+                  {
+                    "en": "wine",
+                    "sr": "вино"
+                  },
+                  {
+                    "en": "of my",
+                    "sr": "мог"
+                  },
+                  {
+                    "en": "executioner",
+                    "sr": "крвника"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "be",
+                    "sr": "буду"
+                  },
+                  {
+                    "en": "clear",
+                    "sr": "бистра"
+                  },
+                  {
+                    "en": "cup",
+                    "sr": "купа."
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l016",
                 "text": "Авети нека буду и чудовишта речна,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "specters",
+                    "sr": "Авети"
+                  },
+                  {
+                    "en": "let",
+                    "sr": "нека"
+                  },
+                  {
+                    "en": "be",
+                    "sr": "буду"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "monsters",
+                    "sr": "чудовишта"
+                  },
+                  {
+                    "en": "of river",
+                    "sr": "речна,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l017",
                 "text": "На један кикот њихов, да враг мој косе чупа.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "at",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "one",
+                    "sr": "један"
+                  },
+                  {
+                    "en": "laugh",
+                    "sr": "кикот"
+                  },
+                  {
+                    "en": "theirs",
+                    "sr": "њихов,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "enemy",
+                    "sr": "враг"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "мој"
+                  },
+                  {
+                    "en": "hair",
+                    "sr": "косе"
+                  },
+                  {
+                    "en": "tears",
+                    "sr": "чупа."
+                  }
+                ]
               }
             ]
           },
@@ -6362,22 +7614,166 @@
               {
                 "id": "PV-19968-a6cb1a27414e958c-l018",
                 "text": "Невиној деци не дај, да очај крв им мори,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "innocent",
+                    "sr": "Невиној"
+                  },
+                  {
+                    "en": "children",
+                    "sr": "деци"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "let",
+                    "sr": "дај,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "despair",
+                    "sr": "очај"
+                  },
+                  {
+                    "en": "blood",
+                    "sr": "крв"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "им"
+                  },
+                  {
+                    "en": "torments",
+                    "sr": "мори,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l019",
                 "text": "Утробу мајке своје и дан свој да прокуну.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "womb",
+                    "sr": "Утробу"
+                  },
+                  {
+                    "en": "of mother",
+                    "sr": "мајке"
+                  },
+                  {
+                    "en": "their own",
+                    "sr": "своје"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "дан"
+                  },
+                  {
+                    "en": "theirs",
+                    "sr": "свој"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "curse",
+                    "sr": "прокуну."
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l020",
                 "text": "Милошћу снова ноћних тешки им дан одмори.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "by mercy",
+                    "sr": "Милошћу"
+                  },
+                  {
+                    "en": "of dreams",
+                    "sr": "снова"
+                  },
+                  {
+                    "en": "nightly",
+                    "sr": "ноћних"
+                  },
+                  {
+                    "en": "hard",
+                    "sr": "тешки"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "им"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "дан"
+                  },
+                  {
+                    "en": "rest",
+                    "sr": "одмори."
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l021",
                 "text": "Не дај, да на крв оца, на кости браће, пљуну.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "not",
+                    "sr": "Не"
+                  },
+                  {
+                    "en": "let",
+                    "sr": "дај,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "blood",
+                    "sr": "крв"
+                  },
+                  {
+                    "en": "of father",
+                    "sr": "оца,"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "bones",
+                    "sr": "кости"
+                  },
+                  {
+                    "en": "of brothers",
+                    "sr": "браће,"
+                  },
+                  {
+                    "en": "spit",
+                    "sr": "пљуну."
+                  }
+                ]
               }
             ]
           },
@@ -6387,22 +7783,166 @@
               {
                 "id": "PV-19968-a6cb1a27414e958c-l022",
                 "text": "Не дај, да остарина сина се свог одриче,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "not",
+                    "sr": "Не"
+                  },
+                  {
+                    "en": "let",
+                    "sr": "дај,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "old age",
+                    "sr": "остарина"
+                  },
+                  {
+                    "en": "son",
+                    "sr": "сина"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "its",
+                    "sr": "свог"
+                  },
+                  {
+                    "en": "disowns",
+                    "sr": "одриче,"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l023",
                 "text": "Веру у пород згази, уздање да погребе!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "faith",
+                    "sr": "Веру"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "offspring",
+                    "sr": "пород"
+                  },
+                  {
+                    "en": "tramples",
+                    "sr": "згази,"
+                  },
+                  {
+                    "en": "hope",
+                    "sr": "уздање"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "buries",
+                    "sr": "погребе!"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l024",
                 "text": "Човек је за ме мртав, демон ме к себи виче;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "man",
+                    "sr": "Човек"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ме"
+                  },
+                  {
+                    "en": "dead",
+                    "sr": "мртав,"
+                  },
+                  {
+                    "en": "demon",
+                    "sr": "демон"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ме"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "к"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "себи"
+                  },
+                  {
+                    "en": "calls",
+                    "sr": "виче;"
+                  }
+                ]
               },
               {
                 "id": "PV-19968-a6cb1a27414e958c-l025",
                 "text": "Дај ми, сред бола мога, да верујем у Тебе!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "grant",
+                    "sr": "Дај"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ми,"
+                  },
+                  {
+                    "en": "amid",
+                    "sr": "сред"
+                  },
+                  {
+                    "en": "pain",
+                    "sr": "бола"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "мога,"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "believe",
+                    "sr": "верујем"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "You",
+                    "sr": "Тебе!"
+                  }
+                ]
               }
             ]
           }
@@ -6469,7 +8009,246 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1916) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1916) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1916) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-19968-bd2b44e87f3ecbe9",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%B5_%D0%BC%D0%B8%D1%81%D0%BB%D0%B8&oldid=127921",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d.txt",
+        "text_sha256": "105092d48dab18f0820769ef5c2b5d99c0dd1db4a726b84199dd90a007cdd34e",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Unspoken Thoughts",
+        "card": {
+          "recordId": "poesia:PW-ws-19968",
+          "sourceVersionId": "PV-19968-bd2b44e87f3ecbe9",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%B5_%D0%BC%D0%B8%D1%81%D0%BB%D0%B8&oldid=127921",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d",
+          "sha256": "105092d48dab18f0820769ef5c2b5d99c0dd1db4a726b84199dd90a007cdd34e",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%B5_%D0%BC%D0%B8%D1%81%D0%BB%D0%B8&oldid=127921; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s001",
+            "lines": [
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s001-l001",
+                "text": "God of our fathers, Lord of my children,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l002"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s001-l002",
+                "text": "Why have You abandoned me and cast all I have to dust?",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l003"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s001-l003",
+                "text": "My bell towers count the dead instead of hours,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l004"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s001-l004",
+                "text": "And before Your altar my liver smokes.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s002",
+            "lines": [
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s002-l001",
+                "text": "My cities lie like ancient ruins,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l006"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s002-l002",
+                "text": "My granaries are adorned by desolation, my palaces by gloom,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l007"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s002-l003",
+                "text": "Executioners burn and prowl along muddy roads,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l008"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s002-l004",
+                "text": "In the destroyed corner the sacred flame goes out.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s003",
+            "lines": [
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s003-l001",
+                "text": "God of our fathers, do You see my daughters?",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l010"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s003-l002",
+                "text": "These are the sweetest fruit and blossom for vile feasts.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l011"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s003-l003",
+                "text": "If I am a sinner, do not cleanse the sin with their innocence;",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l012"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s003-l004",
+                "text": "Rather infect their breasts, cover their lips with leprosy,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s004",
+            "lines": [
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s004-l001",
+                "text": "Disfigure them, Creator, that their milky bodies",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l014"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s004-l002",
+                "text": "May not be a clear cup for my executioner's wine.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l015"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s004-l003",
+                "text": "Let them be specters and river monsters,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l016"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s004-l004",
+                "text": "So that at one laugh of theirs my enemy tears his hair out.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s005",
+            "lines": [
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s005-l001",
+                "text": "Do not allow the despair to torment innocent children's blood,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l018"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s005-l002",
+                "text": "That they curse their own mother's womb and their own day.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l019"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s005-l003",
+                "text": "By the mercy of nightly dreams bring them rest from their hard day.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l020"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s005-l004",
+                "text": "Do not allow them to spit on a father's blood, on brothers' bones.",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s006",
+            "lines": [
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s006-l001",
+                "text": "Do not allow old age to disown its own son,",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l022"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s006-l002",
+                "text": "Trample its faith in offspring and bury hope!",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l023"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s006-l003",
+                "text": "Man is dead to me, the demon calls me to himself;",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l024"
+                ]
+              },
+              {
+                "id": "PV-19968-bd2b44e87f3ecbe9-en-meaning-105092d48d-s006-l004",
+                "text": "Grant me, amid my pain, to believe in You!",
+                "source_line_ids": [
+                  "PV-19968-a6cb1a27414e958c-l025"
+                ]
+              }
+            ]
+          }
+        ],
+        "paratext": [
+          {
+            "role": "date",
+            "text": "1916",
+            "source_line_id": "PV-19968-a6cb1a27414e958c-l026",
+            "before_line_id": null
+          }
+        ]
       }
     ],
     "occurrences": [

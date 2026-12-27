@@ -274,22 +274,122 @@
               {
                 "id": "PV-19973-78bd72d579d333e9-l002",
                 "text": "Лутасмо пустињом одмереним ходом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "we wandered",
+                    "sr": "Лутасмо"
+                  },
+                  {
+                    "en": "through desert",
+                    "sr": "пустињом"
+                  },
+                  {
+                    "en": "with measured",
+                    "sr": "одмереним"
+                  },
+                  {
+                    "en": "step",
+                    "sr": "ходом"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l003",
                 "text": "Без огњишта свога, огољена раја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "without",
+                    "sr": "Без"
+                  },
+                  {
+                    "en": "hearth",
+                    "sr": "огњишта"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "свога,"
+                  },
+                  {
+                    "en": "of denuded",
+                    "sr": "огољена"
+                  },
+                  {
+                    "en": "paradise",
+                    "sr": "раја,"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l004",
                 "text": "Али сумња нашим не застре се сводом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Али"
+                  },
+                  {
+                    "en": "doubt",
+                    "sr": "сумња"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "нашим"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "covered",
+                    "sr": "застре"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "firmament",
+                    "sr": "сводом."
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l005",
                 "text": "Не тражисмо Бог да сиђе са Синаја.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "not",
+                    "sr": "Не"
+                  },
+                  {
+                    "en": "we sought",
+                    "sr": "тражисмо"
+                  },
+                  {
+                    "en": "God",
+                    "sr": "Бог"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "descend",
+                    "sr": "сиђе"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "Sinai",
+                    "sr": "Синаја."
+                  }
+                ]
               }
             ]
           },
@@ -299,22 +399,122 @@
               {
                 "id": "PV-19973-78bd72d579d333e9-l006",
                 "text": "Не тражисмо да нам пошље заповести,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "not",
+                    "sr": "Не"
+                  },
+                  {
+                    "en": "we sought",
+                    "sr": "тражисмо"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "send",
+                    "sr": "пошље"
+                  },
+                  {
+                    "en": "commandments",
+                    "sr": "заповести,"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l007",
                 "text": "Ни да Мојсеј плоче ломи разочаран,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "nor",
+                    "sr": "Ни"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "Moses",
+                    "sr": "Мојсеј"
+                  },
+                  {
+                    "en": "tablets",
+                    "sr": "плоче"
+                  },
+                  {
+                    "en": "breaks",
+                    "sr": "ломи"
+                  },
+                  {
+                    "en": "disappointed",
+                    "sr": "разочаран,"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l008",
                 "text": "Нити у сутону утрнуле свести",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "nor",
+                    "sr": "Нити"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "twilight",
+                    "sr": "сутону"
+                  },
+                  {
+                    "en": "of extinguished",
+                    "sr": "утрнуле"
+                  },
+                  {
+                    "en": "consciousness",
+                    "sr": "свести"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l009",
                 "text": "У стени је извор поуздања стваран.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "rock",
+                    "sr": "стени"
+                  },
+                  {
+                    "en": "was",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "source",
+                    "sr": "извор"
+                  },
+                  {
+                    "en": "of confidence",
+                    "sr": "поуздања"
+                  },
+                  {
+                    "en": "created",
+                    "sr": "стваран."
+                  }
+                ]
               }
             ]
           },
@@ -324,22 +524,118 @@
               {
                 "id": "PV-19973-78bd72d579d333e9-l010",
                 "text": "Пустиња је наша страшнија од оне",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "desert",
+                    "sr": "Пустиња"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наша"
+                  },
+                  {
+                    "en": "more dreadful",
+                    "sr": "страшнија"
+                  },
+                  {
+                    "en": "than",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "оне"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l011",
                 "text": "Којом ишао је народ изабрани.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "through which",
+                    "sr": "Којом"
+                  },
+                  {
+                    "en": "walked",
+                    "sr": "ишао"
+                  },
+                  {
+                    "en": "had",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "people",
+                    "sr": "народ"
+                  },
+                  {
+                    "en": "chosen",
+                    "sr": "изабрани."
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l012",
                 "text": "Појени смо крвљу вриштеће Горгоне,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "given to drink",
+                    "sr": "Појени"
+                  },
+                  {
+                    "en": "we have",
+                    "sr": "смо"
+                  },
+                  {
+                    "en": "with blood",
+                    "sr": "крвљу"
+                  },
+                  {
+                    "en": "of shrieking",
+                    "sr": "вриштеће"
+                  },
+                  {
+                    "en": "Gorgon",
+                    "sr": "Горгоне,"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l013",
                 "text": "Но сумњом нам нису затровани дани.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "yet",
+                    "sr": "Но"
+                  },
+                  {
+                    "en": "with doubt",
+                    "sr": "сумњом"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "have not",
+                    "sr": "нису"
+                  },
+                  {
+                    "en": "poisoned",
+                    "sr": "затровани"
+                  },
+                  {
+                    "en": "days",
+                    "sr": "дани."
+                  }
+                ]
               }
             ]
           },
@@ -349,22 +645,134 @@
               {
                 "id": "PV-19973-78bd72d579d333e9-l014",
                 "text": "И рекнеш ли ипак, да се мора стати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "say",
+                    "sr": "рекнеш"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли"
+                  },
+                  {
+                    "en": "nevertheless",
+                    "sr": "ипак,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "must",
+                    "sr": "мора"
+                  },
+                  {
+                    "en": "stop",
+                    "sr": "стати,"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l015",
                 "text": "Учињено биће, јер судија ти си;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "done",
+                    "sr": "Учињено"
+                  },
+                  {
+                    "en": "will be",
+                    "sr": "биће,"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "јер"
+                  },
+                  {
+                    "en": "judge",
+                    "sr": "судија"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "си;"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l016",
                 "text": "Последњу кап крви бесно ћемо дати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "last",
+                    "sr": "Последњу"
+                  },
+                  {
+                    "en": "drop",
+                    "sr": "кап"
+                  },
+                  {
+                    "en": "of blood",
+                    "sr": "крви"
+                  },
+                  {
+                    "en": "fiercely",
+                    "sr": "бесно"
+                  },
+                  {
+                    "en": "shall",
+                    "sr": "ћемо"
+                  },
+                  {
+                    "en": "give",
+                    "sr": "дати,"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l017",
                 "text": "Да се њом испишу грозни летописи.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "with it",
+                    "sr": "њом"
+                  },
+                  {
+                    "en": "are written",
+                    "sr": "испишу"
+                  },
+                  {
+                    "en": "dreadful",
+                    "sr": "грозни"
+                  },
+                  {
+                    "en": "chronicles",
+                    "sr": "летописи."
+                  }
+                ]
               }
             ]
           },
@@ -374,22 +782,134 @@
               {
                 "id": "PV-19973-78bd72d579d333e9-l018",
                 "text": "Но тада и твоје погрепшће се име;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "yet",
+                    "sr": "Но"
+                  },
+                  {
+                    "en": "then",
+                    "sr": "тада"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твоје"
+                  },
+                  {
+                    "en": "will be tarnished [unclear погрепшће]",
+                    "sr": "погрепшће"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "name",
+                    "sr": "име;"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l019",
                 "text": "И тад залуд плоче слаћеш са Синаја.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "then",
+                    "sr": "тад"
+                  },
+                  {
+                    "en": "in vain",
+                    "sr": "залуд"
+                  },
+                  {
+                    "en": "tablets",
+                    "sr": "плоче"
+                  },
+                  {
+                    "en": "you will send",
+                    "sr": "слаћеш"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "Sinai",
+                    "sr": "Синаја."
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l020",
                 "text": "Чиме славу своју доказаћеш, чиме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with what",
+                    "sr": "Чиме"
+                  },
+                  {
+                    "en": "glory",
+                    "sr": "славу"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "своју"
+                  },
+                  {
+                    "en": "you will prove",
+                    "sr": "доказаћеш,"
+                  },
+                  {
+                    "en": "with what",
+                    "sr": "чиме,"
+                  }
+                ]
               },
               {
                 "id": "PV-19973-78bd72d579d333e9-l021",
                 "text": "Оном коме смрт је игра сред сараја?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to him",
+                    "sr": "Оном"
+                  },
+                  {
+                    "en": "to whom",
+                    "sr": "коме"
+                  },
+                  {
+                    "en": "death",
+                    "sr": "смрт"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "game",
+                    "sr": "игра"
+                  },
+                  {
+                    "en": "amid",
+                    "sr": "сред"
+                  },
+                  {
+                    "en": "palace",
+                    "sr": "сараја?"
+                  }
+                ]
               }
             ]
           },
@@ -399,7 +919,33 @@
               {
                 "id": "PV-19973-78bd72d579d333e9-l022",
                 "text": "Тада залуд плоче слаћеш са Синаја!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "then",
+                    "sr": "Тада"
+                  },
+                  {
+                    "en": "in vain",
+                    "sr": "залуд"
+                  },
+                  {
+                    "en": "tablets",
+                    "sr": "плоче"
+                  },
+                  {
+                    "en": "you will send",
+                    "sr": "слаћеш"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "Sinai",
+                    "sr": "Синаја!"
+                  }
+                ]
               }
             ]
           }
@@ -466,7 +1012,225 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1915) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1915) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1915) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-19973-6d36d84e609e07fc",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%9A%D1%83&oldid=127926",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39.txt",
+        "text_sha256": "5dda350f39e68e14e39288dfd8f16055cd305308210299cfe2eddc7b447a9fb6",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Through the Desert",
+        "card": {
+          "recordId": "poesia:PW-ws-19973",
+          "sourceVersionId": "PV-19973-6d36d84e609e07fc",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%9A%D1%83&oldid=127926",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39",
+          "sha256": "5dda350f39e68e14e39288dfd8f16055cd305308210299cfe2eddc7b447a9fb6",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%9A%D1%83&oldid=127926; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s001",
+            "lines": [
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s001-l001",
+                "text": "We wandered through the desert with measured steps",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l002"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s001-l002",
+                "text": "Without our hearths, denuded of paradise,",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l003"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s001-l003",
+                "text": "But doubt did not cover our firmament.",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l004"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s001-l004",
+                "text": "We did not seek that God descend from Sinai.",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s002",
+            "lines": [
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s002-l001",
+                "text": "We did not ask Him to send us commandments,",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l006"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s002-l002",
+                "text": "Nor that Moses break the tablets in disappointment,",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l007"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s002-l003",
+                "text": "Nor in the twilight of extinguished consciousness",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l008"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s002-l004",
+                "text": "Was the source of confidence created within the rock.",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s003",
+            "lines": [
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s003-l001",
+                "text": "Our desert is more dreadful than the one",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l010"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s003-l002",
+                "text": "Through which the chosen people walked.",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l011"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s003-l003",
+                "text": "We have been given the shrieking Gorgon's blood to drink,",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l012"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s003-l004",
+                "text": "Yet our days have not been poisoned with doubt.",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s004",
+            "lines": [
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s004-l001",
+                "text": "And if you say nevertheless that we must stop,",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l014"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s004-l002",
+                "text": "It will be done, for you are the judge;",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l015"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s004-l003",
+                "text": "We shall fiercely give our last drop of blood,",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l016"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s004-l004",
+                "text": "That dreadful chronicles may be written with it.",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s005",
+            "lines": [
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s005-l001",
+                "text": "Yet then your own name will be tarnished too;",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l018"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s005-l002",
+                "text": "And then in vain will you send tablets from Sinai.",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l019"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s005-l003",
+                "text": "With what will you prove your glory, with what,",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l020"
+                ]
+              },
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s005-l004",
+                "text": "To him for whom death is a game in the midst of the palace?",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s006",
+            "lines": [
+              {
+                "id": "PV-19973-6d36d84e609e07fc-en-meaning-5dda350f39-s006-l001",
+                "text": "Then in vain will you send tablets from Sinai!",
+                "source_line_ids": [
+                  "PV-19973-78bd72d579d333e9-l022"
+                ]
+              }
+            ]
+          }
+        ],
+        "paratext": [
+          {
+            "role": "date",
+            "text": "1915",
+            "source_line_id": "PV-19973-78bd72d579d333e9-l023",
+            "before_line_id": null
+          }
+        ]
       }
     ],
     "occurrences": [

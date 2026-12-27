@@ -5461,22 +5461,130 @@
               {
                 "id": "PV-20015-fec86ce510aab7c0-l002",
                 "text": "Сваке ведре ноћи ја те видим, Граде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "every",
+                    "sr": "Сваке"
+                  },
+                  {
+                    "en": "serene",
+                    "sr": "ведре"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "I",
+                    "sr": "ја"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "see",
+                    "sr": "видим,"
+                  },
+                  {
+                    "en": "City",
+                    "sr": "Граде,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l003",
                 "text": "Чујем ти хероје што богове славе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I hear",
+                    "sr": "Чујем"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "heroes",
+                    "sr": "хероје"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "gods",
+                    "sr": "богове"
+                  },
+                  {
+                    "en": "glorify",
+                    "sr": "славе,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l004",
                 "text": "Док им вино кваси коврчасте браде",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "while",
+                    "sr": "Док"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "им"
+                  },
+                  {
+                    "en": "wine",
+                    "sr": "вино"
+                  },
+                  {
+                    "en": "moistens",
+                    "sr": "кваси"
+                  },
+                  {
+                    "en": "curly",
+                    "sr": "коврчасте"
+                  },
+                  {
+                    "en": "beards",
+                    "sr": "браде"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l005",
                 "text": "И док Седмоспратни Храм буктиње плаве.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "while",
+                    "sr": "док"
+                  },
+                  {
+                    "en": "seven-story",
+                    "sr": "Седмоспратни"
+                  },
+                  {
+                    "en": "temple",
+                    "sr": "Храм"
+                  },
+                  {
+                    "en": "torches",
+                    "sr": "буктиње"
+                  },
+                  {
+                    "en": "flood",
+                    "sr": "плаве."
+                  }
+                ]
               }
             ]
           },
@@ -5486,22 +5594,130 @@
               {
                 "id": "PV-20015-fec86ce510aab7c0-l006",
                 "text": "Видим просут бисер, крзна из Картаге,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I see",
+                    "sr": "Видим"
+                  },
+                  {
+                    "en": "scattered",
+                    "sr": "просут"
+                  },
+                  {
+                    "en": "pearls",
+                    "sr": "бисер,"
+                  },
+                  {
+                    "en": "furs",
+                    "sr": "крзна"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "из"
+                  },
+                  {
+                    "en": "Carthage",
+                    "sr": "Картаге,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l007",
                 "text": "И расуто вино и сажегле нарде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "spilled",
+                    "sr": "расуто"
+                  },
+                  {
+                    "en": "wine",
+                    "sr": "вино"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "burned",
+                    "sr": "сажегле"
+                  },
+                  {
+                    "en": "nard",
+                    "sr": "нарде,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l008",
                 "text": "Видим где се тегле твоје жене наге,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I see",
+                    "sr": "Видим"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "are hauled",
+                    "sr": "тегле"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твоје"
+                  },
+                  {
+                    "en": "women",
+                    "sr": "жене"
+                  },
+                  {
+                    "en": "naked",
+                    "sr": "наге,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l009",
                 "text": "Док оргије звоне кô јек алебарде.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "while",
+                    "sr": "Док"
+                  },
+                  {
+                    "en": "revelries",
+                    "sr": "оргије"
+                  },
+                  {
+                    "en": "ring",
+                    "sr": "звоне"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кô"
+                  },
+                  {
+                    "en": "clang",
+                    "sr": "јек"
+                  },
+                  {
+                    "en": "of halberd",
+                    "sr": "алебарде."
+                  }
+                ]
               }
             ]
           },
@@ -5511,22 +5727,134 @@
               {
                 "id": "PV-20015-fec86ce510aab7c0-l010",
                 "text": "О, како те ноћи, с пуно славе горде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "O",
+                    "sr": "О,"
+                  },
+                  {
+                    "en": "how",
+                    "sr": "како"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи,"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "fullness",
+                    "sr": "пуно"
+                  },
+                  {
+                    "en": "of glory",
+                    "sr": "славе"
+                  },
+                  {
+                    "en": "proud",
+                    "sr": "горде,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l011",
                 "text": "Трошио се живот у постељи смрти,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "was spent",
+                    "sr": "Трошио"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живот"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "bed",
+                    "sr": "постељи"
+                  },
+                  {
+                    "en": "of death",
+                    "sr": "смрти,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l012",
                 "text": "Док пред капијама урлале су хорде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "while",
+                    "sr": "Док"
+                  },
+                  {
+                    "en": "before",
+                    "sr": "пред"
+                  },
+                  {
+                    "en": "gateways",
+                    "sr": "капијама"
+                  },
+                  {
+                    "en": "howled",
+                    "sr": "урлале"
+                  },
+                  {
+                    "en": "have",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "hordes",
+                    "sr": "хорде,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l013",
                 "text": "И рзали вранци и вриштали хрти!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "neighed",
+                    "sr": "рзали"
+                  },
+                  {
+                    "en": "black horses",
+                    "sr": "вранци"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "shrieked",
+                    "sr": "вриштали"
+                  },
+                  {
+                    "en": "greyhounds",
+                    "sr": "хрти!"
+                  }
+                ]
               }
             ]
           },
@@ -5536,22 +5864,142 @@
               {
                 "id": "PV-20015-fec86ce510aab7c0-l014",
                 "text": "Још си вечан, Граде, разваљен и труо!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "still",
+                    "sr": "Још"
+                  },
+                  {
+                    "en": "you are",
+                    "sr": "си"
+                  },
+                  {
+                    "en": "eternal",
+                    "sr": "вечан,"
+                  },
+                  {
+                    "en": "City",
+                    "sr": "Граде,"
+                  },
+                  {
+                    "en": "ruined",
+                    "sr": "разваљен"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "rotten",
+                    "sr": "труо!"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l015",
                 "text": "Један зрео живот пун греха и сунца,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "one",
+                    "sr": "Један"
+                  },
+                  {
+                    "en": "mature",
+                    "sr": "зрео"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живот"
+                  },
+                  {
+                    "en": "full",
+                    "sr": "пун"
+                  },
+                  {
+                    "en": "of sin",
+                    "sr": "греха"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунца,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l016",
                 "text": "Како пева химну, те си ноћи чуо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "how",
+                    "sr": "Како"
+                  },
+                  {
+                    "en": "sings",
+                    "sr": "пева"
+                  },
+                  {
+                    "en": "hymn",
+                    "sr": "химну,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "you had",
+                    "sr": "си"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "heard",
+                    "sr": "чуо,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l017",
                 "text": "И с урликом пада са свога врхунца.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "howl",
+                    "sr": "урликом"
+                  },
+                  {
+                    "en": "falls",
+                    "sr": "пада"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "its own",
+                    "sr": "свога"
+                  },
+                  {
+                    "en": "pinnacle",
+                    "sr": "врхунца."
+                  }
+                ]
               }
             ]
           },
@@ -5561,22 +6009,130 @@
               {
                 "id": "PV-20015-fec86ce510aab7c0-l018",
                 "text": "Сваке ноћи слушам: Твоје трубе треште,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "every",
+                    "sr": "Сваке"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "listen",
+                    "sr": "слушам:"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "Твоје"
+                  },
+                  {
+                    "en": "trumpets",
+                    "sr": "трубе"
+                  },
+                  {
+                    "en": "blare",
+                    "sr": "треште,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l019",
                 "text": "На узбуну зове крик напуклих звона.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "alarm",
+                    "sr": "узбуну"
+                  },
+                  {
+                    "en": "calls",
+                    "sr": "зове"
+                  },
+                  {
+                    "en": "cry",
+                    "sr": "крик"
+                  },
+                  {
+                    "en": "of cracked",
+                    "sr": "напуклих"
+                  },
+                  {
+                    "en": "bells",
+                    "sr": "звона."
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l020",
                 "text": "— И врх мојих врата страшна слова блеште,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "above",
+                    "sr": "врх"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "мојих"
+                  },
+                  {
+                    "en": "door",
+                    "sr": "врата"
+                  },
+                  {
+                    "en": "dreadful",
+                    "sr": "страшна"
+                  },
+                  {
+                    "en": "letters",
+                    "sr": "слова"
+                  },
+                  {
+                    "en": "gleam",
+                    "sr": "блеште,"
+                  }
+                ]
               },
               {
                 "id": "PV-20015-fec86ce510aab7c0-l021",
                 "text": "Али нема ноћи пјаног Бабилона.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Али"
+                  },
+                  {
+                    "en": "there is no",
+                    "sr": "нема"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "of drunken",
+                    "sr": "пјаног"
+                  },
+                  {
+                    "en": "Babylon",
+                    "sr": "Бабилона."
+                  }
+                ]
               }
             ]
           }
@@ -5643,7 +6199,213 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1911) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1911) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1911) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-20015-c4a36096926707cf",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D0%BD%D0%B5,_%D1%82%D0%B5%D0%BA%D0%B5%D0%BB,_%D1%84%D0%B0%D1%80%D0%B5%D1%81&oldid=127961",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-20015-c4a36096926707cf-en-meaning-60bb59d736.txt",
+        "text_sha256": "60bb59d7366e1e6127769acb256a3673dac64c45e2c3b4be2617c1114b34fedf",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Mene, Tekel, Peres",
+        "card": {
+          "recordId": "poesia:PW-ws-20015",
+          "sourceVersionId": "PV-20015-c4a36096926707cf",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D0%BD%D0%B5,_%D1%82%D0%B5%D0%BA%D0%B5%D0%BB,_%D1%84%D0%B0%D1%80%D0%B5%D1%81&oldid=127961",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736",
+          "sha256": "60bb59d7366e1e6127769acb256a3673dac64c45e2c3b4be2617c1114b34fedf",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D0%BD%D0%B5,_%D1%82%D0%B5%D0%BA%D0%B5%D0%BB,_%D1%84%D0%B0%D1%80%D0%B5%D1%81&oldid=127961; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s001",
+            "lines": [
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s001-l001",
+                "text": "Every serene night I see you, City,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l002"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s001-l002",
+                "text": "I hear your heroes glorifying the gods,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l003"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s001-l003",
+                "text": "While wine moistens their curly beards",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l004"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s001-l004",
+                "text": "And the Seven-Story Temple is flooded by torches.",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s002",
+            "lines": [
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s002-l001",
+                "text": "I see scattered pearls, furs from Carthage,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l006"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s002-l002",
+                "text": "And spilled wine and burned nard,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l007"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s002-l003",
+                "text": "I see your naked women being hauled away,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l008"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s002-l004",
+                "text": "While revelries ring out like the clang of a halberd.",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s003",
+            "lines": [
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s003-l001",
+                "text": "O, how that night, full of proud glory,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l010"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s003-l002",
+                "text": "Life was spent upon the bed of death,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l011"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s003-l003",
+                "text": "While hordes howled before the gateways,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l012"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s003-l004",
+                "text": "And black chargers neighed and greyhounds shrieked!",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s004",
+            "lines": [
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s004-l001",
+                "text": "You are still eternal, City, ruined and rotten!",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l014"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s004-l002",
+                "text": "One mature life filled with sin and sun,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l015"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s004-l003",
+                "text": "Singing a hymn, you heard it that night,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l016"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s004-l004",
+                "text": "And with a howl it falls from its pinnacle.",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s005",
+            "lines": [
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s005-l001",
+                "text": "Every night I listen: your trumpets blare,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l018"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s005-l002",
+                "text": "The cry of cracked bells calls the alarm.",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l019"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s005-l003",
+                "text": "— And above my door dreadful letters gleam,",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l020"
+                ]
+              },
+              {
+                "id": "PV-20015-c4a36096926707cf-en-meaning-60bb59d736-s005-l004",
+                "text": "But there is no night of drunken Babylon.",
+                "source_line_ids": [
+                  "PV-20015-fec86ce510aab7c0-l021"
+                ]
+              }
+            ]
+          }
+        ],
+        "paratext": [
+          {
+            "role": "date",
+            "text": "1911",
+            "source_line_id": "PV-20015-fec86ce510aab7c0-l022",
+            "before_line_id": null
+          }
+        ]
       }
     ],
     "occurrences": [

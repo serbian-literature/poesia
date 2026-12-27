@@ -341,22 +341,82 @@
               {
                 "id": "PV-52840-54ec9227ea635991-l001",
                 "text": "О, расклопи трепавице,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "расклопи",
+                    "en": "open"
+                  },
+                  {
+                    "sr": "трепавице,",
+                    "en": "eyelashes"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l002",
                 "text": "Разведри ми дан!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Разведри",
+                    "en": "brighten"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "дан!",
+                    "en": "day"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l003",
                 "text": "Тешка туга у срцу ми",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тешка",
+                    "en": "heavy"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "срцу",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l004",
                 "text": "Настанила стан.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Настанила",
+                    "en": "made its home"
+                  },
+                  {
+                    "sr": "стан.",
+                    "en": "dwelling"
+                  }
+                ]
               }
             ]
           },
@@ -366,22 +426,90 @@
               {
                 "id": "PV-52840-54ec9227ea635991-l005",
                 "text": "Погледај ме, сунце моје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Погледај",
+                    "en": "look at"
+                  },
+                  {
+                    "sr": "ме,",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "моје,",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l006",
                 "text": "Омили ми свет!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Омили",
+                    "en": "make dear"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "свет!",
+                    "en": "world"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l007",
                 "text": "Та откада бол болујеш,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "откада",
+                    "en": "since"
+                  },
+                  {
+                    "sr": "бол",
+                    "en": "pain"
+                  },
+                  {
+                    "sr": "болујеш,",
+                    "en": "are suffering"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l008",
                 "text": "Пост’о ми је клет!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Пост’о",
+                    "en": "become"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "клет!",
+                    "en": "cursed"
+                  }
+                ]
               }
             ]
           },
@@ -391,22 +519,82 @@
               {
                 "id": "PV-52840-54ec9227ea635991-l009",
                 "text": "Погледај ме, разведри ме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Погледај",
+                    "en": "look at"
+                  },
+                  {
+                    "sr": "ме,",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "разведри",
+                    "en": "cheer up"
+                  },
+                  {
+                    "sr": "ме,",
+                    "en": "me"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l010",
                 "text": "Оживи ми над!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Оживи",
+                    "en": "revive"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "над!",
+                    "en": "hope"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l011",
                 "text": "Кажи оком души мојој",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кажи",
+                    "en": "tell"
+                  },
+                  {
+                    "sr": "оком",
+                    "en": "with eye"
+                  },
+                  {
+                    "sr": "души",
+                    "en": "to soul"
+                  },
+                  {
+                    "sr": "мојој",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l012",
                 "text": "Неисцрпну слад:",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Неисцрпну",
+                    "en": "inexhaustible"
+                  },
+                  {
+                    "sr": "слад:",
+                    "en": "sweetness"
+                  }
+                ]
               }
             ]
           },
@@ -416,22 +604,110 @@
               {
                 "id": "PV-52840-54ec9227ea635991-l013",
                 "text": "Ох, та да се здрављу нада",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "здрављу",
+                    "en": "for health"
+                  },
+                  {
+                    "sr": "нада",
+                    "en": "hope"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l014",
                 "text": "Твој златали век;",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Твој",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "златали",
+                    "en": "golden [printed zlatali]"
+                  },
+                  {
+                    "sr": "век;",
+                    "en": "lifetime"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l015",
                 "text": "Па је доста, — у том лежи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "доста,",
+                    "en": "enough"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "том",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "лежи",
+                    "en": "lies"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l016",
                 "text": "И за мене лек.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "лек.",
+                    "en": "cure"
+                  }
+                ]
               }
             ]
           },
@@ -441,22 +717,78 @@
               {
                 "id": "PV-52840-54ec9227ea635991-l017",
                 "text": "О, расклопи трепавице,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "расклопи",
+                    "en": "open"
+                  },
+                  {
+                    "sr": "трепавице,",
+                    "en": "eyelashes"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l018",
                 "text": "Пусти ока зрак,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Пусти",
+                    "en": "release"
+                  },
+                  {
+                    "sr": "ока",
+                    "en": "of eye"
+                  },
+                  {
+                    "sr": "зрак,",
+                    "en": "ray"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l019",
                 "text": "Јер утеху, срећу, живот",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "утеху,",
+                    "en": "comfort"
+                  },
+                  {
+                    "sr": "срећу,",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  }
+                ]
               },
               {
                 "id": "PV-52840-54ec9227ea635991-l020",
                 "text": "Прoгутаће мрак.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Прoгутаће",
+                    "en": "will swallow"
+                  },
+                  {
+                    "sr": "мрак.",
+                    "en": "darkness"
+                  }
+                ]
               }
             ]
           },
@@ -466,7 +798,21 @@
               {
                 "id": "PV-52840-54ec9227ea635991-l021",
                 "text": "(Из Слободе «.)",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "(Из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "Слободе",
+                    "en": "Sloboda"
+                  },
+                  {
+                    "sr": "«.)",
+                    "en": ".)"
+                  }
+                ]
               }
             ]
           }
@@ -562,7 +908,223 @@
         ],
         "previous_version_id": "PV-52840-54ec9227ea635991",
         "previous_text_sha256": "54ec9227ea635991724d70c97b6aceec54e2d339c6d4a8badb1671acd4f16a3c",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "historical_publication": {
+          "citation": "Даница, 1867, стр. 510",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": null,
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52840-2116776d0090bf75",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%BB%D0%BD%D0%BE%D0%BC_%D0%B7%D0%BB%D0%B0%D1%82%D1%83&oldid=115201",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-52840-2116776d0090bf75-en-meaning-397fa4dadd.txt",
+        "text_sha256": "397fa4dadd0fc89e407704c54e53482dfbd88af7ed2c1ea70903a170e44a15da",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To My Ailing Treasure",
+        "card": {
+          "recordId": "poesia:PW-ws-52840",
+          "sourceVersionId": "PV-52840-2116776d0090bf75",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%BB%D0%BD%D0%BE%D0%BC_%D0%B7%D0%BB%D0%B0%D1%82%D1%83&oldid=115201",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd",
+          "sha256": "397fa4dadd0fc89e407704c54e53482dfbd88af7ed2c1ea70903a170e44a15da",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Original work publication: Даница, 1867, стр. 510; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%BB%D0%BD%D0%BE%D0%BC_%D0%B7%D0%BB%D0%B0%D1%82%D1%83&oldid=115201; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s001",
+            "lines": [
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s001-l001",
+                "text": "Oh, open your eyelids,",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l001"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s001-l002",
+                "text": "Brighten my day!",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l002"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s001-l003",
+                "text": "Heavy sorrow within my heart",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l003"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s001-l004",
+                "text": "Has made its dwelling.",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s002",
+            "lines": [
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s002-l001",
+                "text": "Look at me, my sunshine,",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l005"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s002-l002",
+                "text": "Make the world dear to me!",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l006"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s002-l003",
+                "text": "Since you have been sick with pain,",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l007"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s002-l004",
+                "text": "It has become cursed for me!",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s003",
+            "lines": [
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s003-l001",
+                "text": "Look at me, cheer me up,",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l009"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s003-l002",
+                "text": "Revive my hope!",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l010"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s003-l003",
+                "text": "Tell my soul with your eyes",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l011"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s003-l004",
+                "text": "Inexhaustible sweetness:",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s004",
+            "lines": [
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s004-l001",
+                "text": "Oh, may your golden lifetime",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l013"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s004-l002",
+                "text": "Hope for health;",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l014"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s004-l003",
+                "text": "And that is enough — therein lies",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l015"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s004-l004",
+                "text": "A cure for me too.",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s005",
+            "lines": [
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s005-l001",
+                "text": "Oh, open your eyelids,",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l017"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s005-l002",
+                "text": "Release a ray from your eye,",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l018"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s005-l003",
+                "text": "For comfort, happiness, life",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l019"
+                ]
+              },
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s005-l004",
+                "text": "The darkness will swallow.",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s006",
+            "lines": [
+              {
+                "id": "PV-52840-2116776d0090bf75-en-meaning-397fa4dadd-s006-l001",
+                "text": "(From “Sloboda”.)",
+                "source_line_ids": [
+                  "PV-52840-54ec9227ea635991-l021"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -14560,17 +15122,99 @@
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l001",
                 "text": "Das Leben ist der Güter höchstes nicht.",
-                "indent": 12
+                "indent": 12,
+                "gloss": [
+                  {
+                    "sr": "Das",
+                    "en": "the"
+                  },
+                  {
+                    "sr": "Leben",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "ist",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "der",
+                    "en": "of the"
+                  },
+                  {
+                    "sr": "Güter",
+                    "en": "goods"
+                  },
+                  {
+                    "sr": "höchstes",
+                    "en": "highest"
+                  },
+                  {
+                    "sr": "nicht.",
+                    "en": "not"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l002",
                 "text": "Der Übel grösstes aber ist – die Schuld.",
-                "indent": 12
+                "indent": 12,
+                "gloss": [
+                  {
+                    "sr": "Der",
+                    "en": "of the"
+                  },
+                  {
+                    "sr": "Übel",
+                    "en": "evils"
+                  },
+                  {
+                    "sr": "grösstes",
+                    "en": "greatest"
+                  },
+                  {
+                    "sr": "aber",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ist",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "–",
+                    "en": "–"
+                  },
+                  {
+                    "sr": "die",
+                    "en": "the"
+                  },
+                  {
+                    "sr": "Schuld.",
+                    "en": "guilt"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l003",
                 "text": "Schiller, Braul von Messsina.",
-                "indent": 22
+                "indent": 22,
+                "gloss": [
+                  {
+                    "sr": "Schiller,",
+                    "en": "Schiller"
+                  },
+                  {
+                    "sr": "Braul",
+                    "en": "Bride [source typo]"
+                  },
+                  {
+                    "sr": "von",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "Messsina.",
+                    "en": "Messina [source typo]"
+                  }
+                ]
               }
             ]
           },
@@ -14580,22 +15224,110 @@
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l004",
                 "text": "Кривица, браћо, кривица, знајте,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кривица,",
+                    "en": "guilt"
+                  },
+                  {
+                    "sr": "браћо,",
+                    "en": "brothers"
+                  },
+                  {
+                    "sr": "кривица,",
+                    "en": "guilt"
+                  },
+                  {
+                    "sr": "знајте,",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l005",
                 "text": "На срце ва̑ља претешки кам;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "ва̑ља",
+                    "en": "rolls"
+                  },
+                  {
+                    "sr": "претешки",
+                    "en": "overheavy"
+                  },
+                  {
+                    "sr": "кам;",
+                    "en": "stone"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l006",
                 "text": "У грудма руши животну снагу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "грудма",
+                    "en": "breast"
+                  },
+                  {
+                    "sr": "руши",
+                    "en": "destroys"
+                  },
+                  {
+                    "sr": "животну",
+                    "en": "life's"
+                  },
+                  {
+                    "sr": "снагу,",
+                    "en": "vigour"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l007",
                 "text": "А рађа змије и отров сам!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "рађа",
+                    "en": "spawns"
+                  },
+                  {
+                    "sr": "змије",
+                    "en": "serpents"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "отров",
+                    "en": "poison"
+                  },
+                  {
+                    "sr": "сам!",
+                    "en": "itself"
+                  }
+                ]
               }
             ]
           },
@@ -14605,22 +15337,122 @@
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l008",
                 "text": "Срце је гробље кад снаге нема,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гробље",
+                    "en": "graveyard"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "снаге",
+                    "en": "strength"
+                  },
+                  {
+                    "sr": "нема,",
+                    "en": "there is not"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l009",
                 "text": "А пак’о: снага кад му је квар.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "пак’о:",
+                    "en": "hell"
+                  },
+                  {
+                    "sr": "снага",
+                    "en": "strength"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "квар.",
+                    "en": "corruption"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l010",
                 "text": "Пазимо, браћо, да роду милом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пазимо,",
+                    "en": "let us take care"
+                  },
+                  {
+                    "sr": "браћо,",
+                    "en": "brothers"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "роду",
+                    "en": "to people"
+                  },
+                  {
+                    "sr": "милом",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l011",
                 "text": "Не дамо снагом мекушки дар!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "дамо",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "снагом",
+                    "en": "with strength"
+                  },
+                  {
+                    "sr": "мекушки",
+                    "en": "weakling's"
+                  },
+                  {
+                    "sr": "дар!",
+                    "en": "gift"
+                  }
+                ]
               }
             ]
           },
@@ -14630,22 +15462,134 @@
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l012",
                 "text": "Занат је стари што га терамо, —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Занат",
+                    "en": "craft"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "стари",
+                    "en": "old"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "терамо,",
+                    "en": "pursue"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l013",
                 "text": "Неслога, то је старински крас;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Неслога,",
+                    "en": "discord"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "старински",
+                    "en": "ancient"
+                  },
+                  {
+                    "sr": "крас;",
+                    "en": "ornament"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l014",
                 "text": "Покаж’мо слогом — е, то је ново —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Покаж’мо",
+                    "en": "let us show"
+                  },
+                  {
+                    "sr": "слогом",
+                    "en": "with concord"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "е,",
+                    "en": "well"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "ново",
+                    "en": "new"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l015",
                 "text": "Да нам је мио србински спас.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "to us"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "мио",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "србински",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "спас.",
+                    "en": "salvation"
+                  }
+                ]
               }
             ]
           },
@@ -14655,22 +15599,126 @@
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l016",
                 "text": "Зар осмех први лањског усхита —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "shall"
+                  },
+                  {
+                    "sr": "осмех",
+                    "en": "smile"
+                  },
+                  {
+                    "sr": "први",
+                    "en": "first"
+                  },
+                  {
+                    "sr": "лањског",
+                    "en": "last year's"
+                  },
+                  {
+                    "sr": "усхита",
+                    "en": "exultation"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l017",
                 "text": "Што сину красно, к’о сунчев сјај —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "сину",
+                    "en": "shone"
+                  },
+                  {
+                    "sr": "красно,",
+                    "en": "beautifully"
+                  },
+                  {
+                    "sr": "к’о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "сунчев",
+                    "en": "sun's"
+                  },
+                  {
+                    "sr": "сјај",
+                    "en": "radiance"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l018",
                 "text": "Да буде гласник кобна немара,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "буде",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "гласник",
+                    "en": "herald"
+                  },
+                  {
+                    "sr": "кобна",
+                    "en": "fatal"
+                  },
+                  {
+                    "sr": "немара,",
+                    "en": "negligence"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l019",
                 "text": "Да буде суза, да буде вај?!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "буде",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "суза,",
+                    "en": "tear"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "буде",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "вај?!",
+                    "en": "woe"
+                  }
+                ]
               }
             ]
           },
@@ -14680,22 +15728,114 @@
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l020",
                 "text": "Тешка је клетва народне сузе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тешка",
+                    "en": "heavy"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "клетва",
+                    "en": "curse"
+                  },
+                  {
+                    "sr": "народне",
+                    "en": "people's"
+                  },
+                  {
+                    "sr": "сузе,",
+                    "en": "tear"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l021",
                 "text": "Још црње згађа својтину груд!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "црње",
+                    "en": "more darkly"
+                  },
+                  {
+                    "sr": "згађа",
+                    "en": "repels"
+                  },
+                  {
+                    "sr": "својтину",
+                    "en": "kindred's"
+                  },
+                  {
+                    "sr": "груд!",
+                    "en": "breast"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l022",
                 "text": "Зrазимо дакле неслогу — змију",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зrазимо",
+                    "en": "let us crush"
+                  },
+                  {
+                    "sr": "дакле",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "неслогу",
+                    "en": "discord"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "змију",
+                    "en": "serpent"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l023",
                 "text": "Што срче снагу, а пљује студ.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "срче",
+                    "en": "slurps"
+                  },
+                  {
+                    "sr": "снагу,",
+                    "en": "strength"
+                  },
+                  {
+                    "sr": "а",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "пљује",
+                    "en": "spits"
+                  },
+                  {
+                    "sr": "студ.",
+                    "en": "cold"
+                  }
+                ]
               }
             ]
           },
@@ -14705,22 +15845,114 @@
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l024",
                 "text": "Кривица, браћо, кривица, знајте,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кривица,",
+                    "en": "guilt"
+                  },
+                  {
+                    "sr": "браћо,",
+                    "en": "brothers"
+                  },
+                  {
+                    "sr": "кривица,",
+                    "en": "guilt"
+                  },
+                  {
+                    "sr": "знајте,",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l025",
                 "text": "На срце ваља ледени кам.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "ваља",
+                    "en": "rolls"
+                  },
+                  {
+                    "sr": "ледени",
+                    "en": "icy"
+                  },
+                  {
+                    "sr": "кам.",
+                    "en": "stone"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l026",
                 "text": "Румен на лицу, поносном, младом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Румен",
+                    "en": "blush"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "лицу,",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "поносном,",
+                    "en": "proud"
+                  },
+                  {
+                    "sr": "младом,",
+                    "en": "young"
+                  }
+                ]
               },
               {
                 "id": "PV-52845-fb780ae0cf3dd16e-l027",
                 "text": "Нек нам је здравље, нек није срам!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "здравље,",
+                    "en": "health"
+                  },
+                  {
+                    "sr": "нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "срам!",
+                    "en": "shame"
+                  }
+                ]
               }
             ]
           }
@@ -14791,7 +16023,270 @@
         ],
         "previous_version_id": "PV-52845-fb780ae0cf3dd16e",
         "previous_text_sha256": "fb780ae0cf3dd16ef7932051d5f4e59a98d21630b2c799ce253e1a0ff97af879",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "historical_publication": {
+          "citation": "Матица, 1867, стр. 348",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": null,
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52845-f4d43414d693ad75",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%B4%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%BE%D1%98_%D0%B1%D1%80%D0%B0%D1%9B%D0%B8&oldid=115209",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb.txt",
+        "text_sha256": "19c9bb0bdb04e2ece4acfb67553245bdf93a71390e6935fd9d56ce7970433fee",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To the Delighted Brethren",
+        "card": {
+          "recordId": "poesia:PW-ws-52845",
+          "sourceVersionId": "PV-52845-f4d43414d693ad75",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%B4%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%BE%D1%98_%D0%B1%D1%80%D0%B0%D1%9B%D0%B8&oldid=115209",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb",
+          "sha256": "19c9bb0bdb04e2ece4acfb67553245bdf93a71390e6935fd9d56ce7970433fee",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Original work publication: Матица, 1867, стр. 348; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%B4%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%BE%D1%98_%D0%B1%D1%80%D0%B0%D1%9B%D0%B8&oldid=115209; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s001",
+            "lines": [
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s001-l001",
+                "text": "Life is not the highest of goods.",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l001"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s001-l002",
+                "text": "But the greatest of evils is guilt.",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l002"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s001-l003",
+                "text": "Schiller, The Bride of Messina.",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l003"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s002",
+            "lines": [
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s002-l001",
+                "text": "Guilt, brothers, guilt, know this,",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l004"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s002-l002",
+                "text": "Rolls a heavy stone upon the heart;",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l005"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s002-l003",
+                "text": "In the breast it destroys life's vigour",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l006"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s002-l004",
+                "text": "And spawns serpents and sheer poison!",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l007"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s003",
+            "lines": [
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s003-l001",
+                "text": "The heart is a graveyard when strength is gone,",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l008"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s003-l002",
+                "text": "And hell when its strength is corrupted.",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l009"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s003-l003",
+                "text": "Let us take care, brothers, that to our dear people",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l010"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s003-l004",
+                "text": "We give not a weakling's gift for strength!",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s004",
+            "lines": [
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s004-l001",
+                "text": "The craft we practise is old, —",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l012"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s004-l002",
+                "text": "Discord, that is the ancient ornament;",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l013"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s004-l003",
+                "text": "Let us show through concord — that is new —",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l014"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s004-l004",
+                "text": "That Serbian salvation is dear to us.",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l015"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s005",
+            "lines": [
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s005-l001",
+                "text": "Shall the first smile of last year's exultation —",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l016"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s005-l002",
+                "text": "Which shone beautifully like sunlight —",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l017"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s005-l003",
+                "text": "Be a herald of fatal negligence,",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l018"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s005-l004",
+                "text": "Be a tear, be woe?!",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l019"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s006",
+            "lines": [
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s006-l001",
+                "text": "Heavy is the curse of a people's tear,",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l020"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s006-l002",
+                "text": "Still more darkly it repels the hearts of our kin!",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l021"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s006-l003",
+                "text": "Let us crush, then, discord — the serpent",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l022"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s006-l004",
+                "text": "That slurps up strength and spits out cold.",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l023"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s007",
+            "lines": [
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s007-l001",
+                "text": "Guilt, brothers, guilt, know this,",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l024"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s007-l002",
+                "text": "Rolls an icy stone upon the heart.",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l025"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s007-l003",
+                "text": "The blush upon our proud young face",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l026"
+                ]
+              },
+              {
+                "id": "PV-52845-f4d43414d693ad75-en-meaning-19c9bb0bdb-s007-l004",
+                "text": "Let it be our health, let it not be shame!",
+                "source_line_ids": [
+                  "PV-52845-fb780ae0cf3dd16e-l027"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

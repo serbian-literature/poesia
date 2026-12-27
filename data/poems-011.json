@@ -11857,7 +11857,17 @@
               {
                 "id": "PV-17662-6da19698fd12e2a5-l001",
                 "text": "Из »Слоге«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "»Слоге«",
+                    "en": "Sloga"
+                  }
+                ]
               }
             ]
           },
@@ -11867,22 +11877,94 @@
               {
                 "id": "PV-17662-6da19698fd12e2a5-l002",
                 "text": "Саплело се коло дивно",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Саплело",
+                    "en": "woven"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "дивно",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l003",
                 "text": "Од косовских младих тића,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "косовских",
+                    "en": "Kosovo's"
+                  },
+                  {
+                    "sr": "младих",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "тића,",
+                    "en": "birds"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l004",
                 "text": "Хеј, па како бурно лети",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Хеј,",
+                    "en": "hey"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "бурно",
+                    "en": "wildly"
+                  },
+                  {
+                    "sr": "лети",
+                    "en": "flies"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l005",
                 "text": "Ово коло соколића!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ово",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "соколића!",
+                    "en": "little falcons"
+                  }
+                ]
               }
             ]
           },
@@ -11892,22 +11974,90 @@
               {
                 "id": "PV-17662-6da19698fd12e2a5-l006",
                 "text": "Косовски им ветар свира,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Косовски",
+                    "en": "Kosovo's"
+                  },
+                  {
+                    "sr": "им",
+                    "en": "their"
+                  },
+                  {
+                    "sr": "ветар",
+                    "en": "wind"
+                  },
+                  {
+                    "sr": "свира,",
+                    "en": "plays"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l007",
                 "text": "Доноси им кола звуке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Доноси",
+                    "en": "brings"
+                  },
+                  {
+                    "sr": "им",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "кола",
+                    "en": "dance"
+                  },
+                  {
+                    "sr": "звуке,",
+                    "en": "sounds"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l008",
                 "text": "Уплеће им, свезује им",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уплеће",
+                    "en": "intertwines"
+                  },
+                  {
+                    "sr": "им,",
+                    "en": "their"
+                  },
+                  {
+                    "sr": "свезује",
+                    "en": "binds"
+                  },
+                  {
+                    "sr": "им",
+                    "en": "their"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l009",
                 "text": "Попружене братске руке.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Попружене",
+                    "en": "outstretched"
+                  },
+                  {
+                    "sr": "братске",
+                    "en": "brotherly"
+                  },
+                  {
+                    "sr": "руке.",
+                    "en": "hands"
+                  }
+                ]
               }
             ]
           },
@@ -11917,22 +12067,94 @@
               {
                 "id": "PV-17662-6da19698fd12e2a5-l010",
                 "text": "А они се, Богу хвала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "они",
+                    "en": "they"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "Богу",
+                    "en": "to God"
+                  },
+                  {
+                    "sr": "хвала,",
+                    "en": "thanks"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l011",
                 "text": "Мишицама братским грле,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мишицама",
+                    "en": "with arms"
+                  },
+                  {
+                    "sr": "братским",
+                    "en": "brotherly"
+                  },
+                  {
+                    "sr": "грле,",
+                    "en": "embrace"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l012",
                 "text": "А у недри, у јуначки,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "недри,",
+                    "en": "breasts"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "јуначки,",
+                    "en": "heroic"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l013",
                 "text": "Потхрањују жеље врле.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Потхрањују",
+                    "en": "nourish"
+                  },
+                  {
+                    "sr": "жеље",
+                    "en": "wishes"
+                  },
+                  {
+                    "sr": "врле.",
+                    "en": "virtuous"
+                  }
+                ]
               }
             ]
           },
@@ -11942,22 +12164,122 @@
               {
                 "id": "PV-17662-6da19698fd12e2a5-l014",
                 "text": "Све у хатар роду своме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "хатар",
+                    "en": "sake"
+                  },
+                  {
+                    "sr": "роду",
+                    "en": "people"
+                  },
+                  {
+                    "sr": "своме,",
+                    "en": "their"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l015",
                 "text": "Да му каку срећу даду, —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "каку",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "срећу",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "даду,",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l016",
                 "text": "Хеј, та како не би дали,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Хеј,",
+                    "en": "hey"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "дали,",
+                    "en": "give"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l017",
                 "text": "И душу би дали младу !",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "душу",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "дали",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "младу",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "!",
+                    "en": "!"
+                  }
+                ]
               }
             ]
           },
@@ -11967,22 +12289,94 @@
               {
                 "id": "PV-17662-6da19698fd12e2a5-l018",
                 "text": "Само тако, браћо драга,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "тако,",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "браћо",
+                    "en": "brethren"
+                  },
+                  {
+                    "sr": "драга,",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l019",
                 "text": "Притецимо сложном колу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Притецимо",
+                    "en": "let us hasten"
+                  },
+                  {
+                    "sr": "сложном",
+                    "en": "united"
+                  },
+                  {
+                    "sr": "колу,",
+                    "en": "kolo"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l020",
                 "text": "Па у слози наћи ћемо",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "слози",
+                    "en": "concord"
+                  },
+                  {
+                    "sr": "наћи",
+                    "en": "find"
+                  },
+                  {
+                    "sr": "ћемо",
+                    "en": "we shall"
+                  }
+                ]
               },
               {
                 "id": "PV-17662-6da19698fd12e2a5-l021",
                 "text": "Лека многом нашем болу!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Лека",
+                    "en": "cure"
+                  },
+                  {
+                    "sr": "многом",
+                    "en": "for much"
+                  },
+                  {
+                    "sr": "нашем",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "болу!",
+                    "en": "pain"
+                  }
+                ]
               }
             ]
           }
@@ -12014,7 +12408,223 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "historical_publication": {
+          "citation": "Даница, 1864, стр. 203",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": null,
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-17662-6da19698fd12e2a5",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B7%D0%B8&oldid=41644",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de.txt",
+        "text_sha256": "66cdb3e3de9bc0e4b5b0de79039409f589e21e2f5d08782c10b4a21294ae1b30",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To Concord",
+        "card": {
+          "recordId": "poesia:PW-ws-17662",
+          "sourceVersionId": "PV-17662-6da19698fd12e2a5",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B7%D0%B8&oldid=41644",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de",
+          "sha256": "66cdb3e3de9bc0e4b5b0de79039409f589e21e2f5d08782c10b4a21294ae1b30",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Original work publication: Даница, 1864, стр. 203; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B7%D0%B8&oldid=41644; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Ова песма је објављена у: Даница, 1864, стр. 203.; Јован Грчић Миленко: Целокупна дела, страна 5, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s001",
+            "lines": [
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s001-l001",
+                "text": "From “Sloga”.",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l001"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s002",
+            "lines": [
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s002-l001",
+                "text": "A lovely kolo has woven itself",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l002"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s002-l002",
+                "text": "Of the young birds of Kosovo,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l003"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s002-l003",
+                "text": "Hey, how wildly it flies,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l004"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s002-l004",
+                "text": "This kolo of little falcons!",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s003",
+            "lines": [
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s003-l001",
+                "text": "The Kosovo wind plays for them,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l006"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s003-l002",
+                "text": "Brings them the sounds of the dance,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l007"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s003-l003",
+                "text": "Intertwines and binds together",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l008"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s003-l004",
+                "text": "Their outstretched brotherly hands.",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s004",
+            "lines": [
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s004-l001",
+                "text": "And they, thanks be to God,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l010"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s004-l002",
+                "text": "Embrace with brotherly arms,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l011"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s004-l003",
+                "text": "And in their heroic breasts",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l012"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s004-l004",
+                "text": "Nourish virtuous wishes.",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s005",
+            "lines": [
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s005-l001",
+                "text": "All for the sake of their people,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l014"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s005-l002",
+                "text": "To give them some happiness, —",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l015"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s005-l003",
+                "text": "Hey, how could they not give,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l016"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s005-l004",
+                "text": "They would give even their young souls!",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s006",
+            "lines": [
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s006-l001",
+                "text": "Only thus, dear brethren,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l018"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s006-l002",
+                "text": "Let us hasten to the united kolo,",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l019"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s006-l003",
+                "text": "And in concord we shall find",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l020"
+                ]
+              },
+              {
+                "id": "PV-17662-6da19698fd12e2a5-en-meaning-66cdb3e3de-s006-l004",
+                "text": "A cure for much of our pain!",
+                "source_line_ids": [
+                  "PV-17662-6da19698fd12e2a5-l021"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

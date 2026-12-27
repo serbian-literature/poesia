@@ -10850,47 +10850,173 @@
               {
                 "id": "PV-31579-e157dc449ecfbc84-l001",
                 "text": "Сви ће ми свати",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "свати",
+                    "en": "wedding guests"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l002",
                 "text": "По ружу дати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "apiece"
+                  },
+                  {
+                    "sr": "ружу",
+                    "en": "rose"
+                  },
+                  {
+                    "sr": "дати,",
+                    "en": "give"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l003",
                 "text": "А врео пољуб",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "врео",
+                    "en": "warm"
+                  },
+                  {
+                    "sr": "пољуб",
+                    "en": "kiss"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l004",
                 "text": "Жалосна мати;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Жалосна",
+                    "en": "sorrowful"
+                  },
+                  {
+                    "sr": "мати;",
+                    "en": "mother"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l005",
                 "text": "Дражи ми пољуб",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дражи",
+                    "en": "dearer"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "пољуб",
+                    "en": "kiss"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l006",
                 "text": "И моја мати",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "мати",
+                    "en": "mother"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l007",
                 "text": "Нег цветне руже",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нег",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "цветне",
+                    "en": "blossoming"
+                  },
+                  {
+                    "sr": "руже",
+                    "en": "roses"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l008",
                 "text": "И мили свати!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "мили",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "свати!",
+                    "en": "wedding guests"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l009",
                 "text": "Одби се грана...",
-                "indent": 1
+                "indent": 1,
+                "gloss": [
+                  {
+                    "sr": "Одби",
+                    "en": "broke off"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "грана...",
+                    "en": "branch"
+                  }
+                ]
               }
             ]
           },
@@ -10900,47 +11026,173 @@
               {
                 "id": "PV-31579-e157dc449ecfbc84-l010",
                 "text": "Сви ће ми свати",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "свати",
+                    "en": "wedding guests"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l011",
                 "text": "По дукат дати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "apiece"
+                  },
+                  {
+                    "sr": "дукат",
+                    "en": "ducat"
+                  },
+                  {
+                    "sr": "дати,",
+                    "en": "give"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l012",
                 "text": "А горку сузу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "горку",
+                    "en": "bitter"
+                  },
+                  {
+                    "sr": "сузу",
+                    "en": "tear"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l013",
                 "text": "Жалосна мати;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Жалосна",
+                    "en": "sorrowful"
+                  },
+                  {
+                    "sr": "мати;",
+                    "en": "mother"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l014",
                 "text": "Дража ми суза",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дража",
+                    "en": "dearer"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "суза",
+                    "en": "tear"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l015",
                 "text": "И моја мати",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "мати",
+                    "en": "mother"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l016",
                 "text": "Нег’ скупи новци",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нег’",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "скупи",
+                    "en": "costly"
+                  },
+                  {
+                    "sr": "новци",
+                    "en": "coins"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l017",
                 "text": "И добри свати!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "добри",
+                    "en": "good"
+                  },
+                  {
+                    "sr": "свати!",
+                    "en": "wedding guests"
+                  }
+                ]
               },
               {
                 "id": "PV-31579-e157dc449ecfbc84-l018",
                 "text": "Одби се грана...",
-                "indent": 1
+                "indent": 1,
+                "gloss": [
+                  {
+                    "sr": "Одби",
+                    "en": "broke off"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "грана...",
+                    "en": "branch"
+                  }
+                ]
               }
             ]
           }
@@ -10973,7 +11225,182 @@
           "sectionMarkers": [],
           "edition_year": 1971
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "historical_publication": {
+          "citation": "Песме, Беч, 1869 (страница у каталогу: „4-4“; није потврђена)",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": "https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886",
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-31579-e157dc449ecfbc84",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B5%D0%B2%D0%BE%D1%98%D0%BA%D0%B8%D0%BD_%D1%81%D0%B2%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%86&oldid=115259",
+        "edition_id": "PC-e057f4eb0dde",
+        "text_path": "texts/PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86.txt",
+        "text_sha256": "214b0ada86dbdfa46889dd3e1f03ee757cc42ad265f0eba56b8df43d252bd95c",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Maiden's Wedding Song",
+        "card": {
+          "recordId": "poesia:PW-ws-31579",
+          "sourceVersionId": "PV-31579-e157dc449ecfbc84",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B5%D0%B2%D0%BE%D1%98%D0%BA%D0%B8%D0%BD_%D1%81%D0%B2%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%86&oldid=115259",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86",
+          "sha256": "214b0ada86dbdfa46889dd3e1f03ee757cc42ad265f0eba56b8df43d252bd95c",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869 (страница у каталогу: „4-4“; није потврђена); author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B5%D0%B2%D0%BE%D1%98%D0%BA%D0%B8%D0%BD_%D1%81%D0%B2%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%86&oldid=115259; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Петровић, Б. 1971. Српска књижевност у сто књига, књига 57: Песници 1. Нови Сад: Матица српска, Српска књижевна задруга. стр. 67."
+        },
+        "stanzas": [
+          {
+            "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001",
+            "lines": [
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l001",
+                "text": "All the wedding guests will",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l001"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l002",
+                "text": "Give me one rose apiece,",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l002"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l003",
+                "text": "And a warm kiss",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l003"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l004",
+                "text": "My sorrowful mother;",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l004"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l005",
+                "text": "Dearer to me is the kiss",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l005"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l006",
+                "text": "And my mother",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l006"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l007",
+                "text": "Than blossoming roses",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l007"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l008",
+                "text": "And dear wedding guests!",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l008"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s001-l009",
+                "text": "The branch breaks off…",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002",
+            "lines": [
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l001",
+                "text": "All the wedding guests will",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l010"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l002",
+                "text": "Give me a ducat apiece,",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l011"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l003",
+                "text": "And a bitter tear",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l012"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l004",
+                "text": "My sorrowful mother;",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l013"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l005",
+                "text": "Dearer to me is the tear",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l014"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l006",
+                "text": "And my mother",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l015"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l007",
+                "text": "Than costly coins",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l016"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l008",
+                "text": "And good wedding guests!",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l017"
+                ]
+              },
+              {
+                "id": "PV-31579-e157dc449ecfbc84-en-meaning-214b0ada86-s002-l009",
+                "text": "The branch breaks off…",
+                "source_line_ids": [
+                  "PV-31579-e157dc449ecfbc84-l018"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

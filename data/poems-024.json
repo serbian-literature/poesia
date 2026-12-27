@@ -7843,22 +7843,82 @@
               {
                 "id": "PV-52872-b37725000589caf9-l001",
                 "text": "Купала се два лабуда",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Купала",
+                    "en": "bathing"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "два",
+                    "en": "two"
+                  },
+                  {
+                    "sr": "лабуда",
+                    "en": "swans"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l002",
                 "text": "У језеру ’лађаноме;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "језеру",
+                    "en": "lake"
+                  },
+                  {
+                    "sr": "’лађаноме;",
+                    "en": "cool"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l003",
                 "text": "Њих гледала девојчица",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Њих",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "гледала",
+                    "en": "watched"
+                  },
+                  {
+                    "sr": "девојчица",
+                    "en": "little maiden"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l004",
                 "text": "У заносу слађаноме.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "заносу",
+                    "en": "rapture"
+                  },
+                  {
+                    "sr": "слађаноме.",
+                    "en": "sweet"
+                  }
+                ]
               }
             ]
           },
@@ -7868,22 +7928,94 @@
               {
                 "id": "PV-52872-b37725000589caf9-l005",
                 "text": "Ох, како је лепо тамо",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "лепо",
+                    "en": "lovely"
+                  },
+                  {
+                    "sr": "тамо",
+                    "en": "there"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l006",
                 "text": "У језеру ’лађаноме!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "језеру",
+                    "en": "lake"
+                  },
+                  {
+                    "sr": "’лађаноме!",
+                    "en": "cool"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l007",
                 "text": "Ал’ цури је лепше јоште",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "цури",
+                    "en": "to girl"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "лепше",
+                    "en": "lovelier"
+                  },
+                  {
+                    "sr": "јоште",
+                    "en": "still"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l008",
                 "text": "У заносу слађаноме!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "заносу",
+                    "en": "rapture"
+                  },
+                  {
+                    "sr": "слађаноме!",
+                    "en": "sweet"
+                  }
+                ]
               }
             ]
           },
@@ -7893,22 +8025,98 @@
               {
                 "id": "PV-52872-b37725000589caf9-l009",
                 "text": "... Дуго их је глала тако",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "...",
+                    "en": "…"
+                  },
+                  {
+                    "sr": "Дуго",
+                    "en": "long"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "глала",
+                    "en": "watched [glala]"
+                  },
+                  {
+                    "sr": "тако",
+                    "en": "thus"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l010",
                 "text": "У језеру ’лађаноме;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "језеру",
+                    "en": "lake"
+                  },
+                  {
+                    "sr": "’лађаноме;",
+                    "en": "cool"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l011",
                 "text": "Вурила им ђердан с врата",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Вурила",
+                    "en": "flung"
+                  },
+                  {
+                    "sr": "им",
+                    "en": "to them"
+                  },
+                  {
+                    "sr": "ђердан",
+                    "en": "necklace"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "врата",
+                    "en": "neck"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l012",
                 "text": "У заносу слађаноме.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "заносу",
+                    "en": "rapture"
+                  },
+                  {
+                    "sr": "слађаноме.",
+                    "en": "sweet"
+                  }
+                ]
               }
             ]
           },
@@ -7918,22 +8126,94 @@
               {
                 "id": "PV-52872-b37725000589caf9-l013",
                 "text": "Чудиле се птице томе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чудиле",
+                    "en": "marvelled"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "птице",
+                    "en": "birds"
+                  },
+                  {
+                    "sr": "томе",
+                    "en": "at this"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l014",
                 "text": "У језеру лађаноме;",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "језеру",
+                    "en": "lake"
+                  },
+                  {
+                    "sr": "лађаноме;",
+                    "en": "cool"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l015",
                 "text": "Ал’ c’ не чуди цура мила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "c’",
+                    "en": "herself"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "чуди",
+                    "en": "marvels"
+                  },
+                  {
+                    "sr": "цура",
+                    "en": "girl"
+                  },
+                  {
+                    "sr": "мила",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l016",
                 "text": "У заносу слађаноме.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "заносу",
+                    "en": "rapture"
+                  },
+                  {
+                    "sr": "слађаноме.",
+                    "en": "sweet"
+                  }
+                ]
               }
             ]
           },
@@ -7943,22 +8223,98 @@
               {
                 "id": "PV-52872-b37725000589caf9-l017",
                 "text": "Та ђердан јој на дну већем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "ђердан",
+                    "en": "necklace"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "дну",
+                    "en": "bottom"
+                  },
+                  {
+                    "sr": "већем",
+                    "en": "greater"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l018",
                 "text": "У језеру ’лађаноме;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "језеру",
+                    "en": "lake"
+                  },
+                  {
+                    "sr": "’лађаноме;",
+                    "en": "cool"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l019",
                 "text": "Ох, ал’ она још мирује",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "she"
+                  },
+                  {
+                    "sr": "још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "мирује",
+                    "en": "rests"
+                  }
+                ]
               },
               {
                 "id": "PV-52872-b37725000589caf9-l020",
                 "text": "У заносу слађаноме...",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "заносу",
+                    "en": "rapture"
+                  },
+                  {
+                    "sr": "слађаноме...",
+                    "en": "sweet"
+                  }
+                ]
               }
             ]
           }
@@ -8037,7 +8393,211 @@
         "previous_version_id": "PV-52872-b37725000589caf9",
         "previous_text_sha256": "b37725000589caf9095693fbb42207e9c237539e7ab56877e47172fefaa2afdd",
         "source_line_ids_preserved": true,
-        "collection_year_reference": 1869
+        "collection_year_reference": 1869,
+        "historical_publication": {
+          "citation": "Песме, Беч, 1869, стр. 29",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": "https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886",
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52872-b23bf7b02480664e",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0%D1%99%D1%83%D0%B1%D1%99%D0%B5%D0%BD%D0%B0_%D0%B4%D0%B5%D0%B2%D0%BE%D1%98%D1%87%D0%B8%D1%86%D0%B0&oldid=115249",
+        "edition_id": "PC-e057f4eb0dde",
+        "text_path": "texts/PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf.txt",
+        "text_sha256": "8c74f2afdf8d0870e0b5c6e88ff942be43073bbad566c22490fdf146cd87f753",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "A Little Girl in Love",
+        "card": {
+          "recordId": "poesia:PW-ws-52872",
+          "sourceVersionId": "PV-52872-b23bf7b02480664e",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0%D1%99%D1%83%D0%B1%D1%99%D0%B5%D0%BD%D0%B0_%D0%B4%D0%B5%D0%B2%D0%BE%D1%98%D1%87%D0%B8%D1%86%D0%B0&oldid=115249",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf",
+          "sha256": "8c74f2afdf8d0870e0b5c6e88ff942be43073bbad566c22490fdf146cd87f753",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869, стр. 29; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0%D1%99%D1%83%D0%B1%D1%99%D0%B5%D0%BD%D0%B0_%D0%B4%D0%B5%D0%B2%D0%BE%D1%98%D1%87%D0%B8%D1%86%D0%B0&oldid=115249; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s001",
+            "lines": [
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s001-l001",
+                "text": "Two swans were bathing",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l001"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s001-l002",
+                "text": "In a cool lake;",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l002"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s001-l003",
+                "text": "A young maiden watched them",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l003"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s001-l004",
+                "text": "In sweet rapture.",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s002",
+            "lines": [
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s002-l001",
+                "text": "Oh, how lovely it is there",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l005"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s002-l002",
+                "text": "In the cool lake!",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l006"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s002-l003",
+                "text": "But to the girl it is lovelier still",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l007"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s002-l004",
+                "text": "In sweet rapture!",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s003",
+            "lines": [
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s003-l001",
+                "text": "… She watched them long thus",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l009"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s003-l002",
+                "text": "In the cool lake;",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l010"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s003-l003",
+                "text": "She flung them the necklace from her neck",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l011"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s003-l004",
+                "text": "In sweet rapture.",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s004",
+            "lines": [
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s004-l001",
+                "text": "The birds marvelled at this",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l013"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s004-l002",
+                "text": "In the cool lake;",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l014"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s004-l003",
+                "text": "But the dear girl does not marvel",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l015"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s004-l004",
+                "text": "In sweet rapture.",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s005",
+            "lines": [
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s005-l001",
+                "text": "Indeed, her necklace is already on the very bottom",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l017"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s005-l002",
+                "text": "In the cool lake;",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l018"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s005-l003",
+                "text": "Oh, but she still remains at rest",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l019"
+                ]
+              },
+              {
+                "id": "PV-52872-b23bf7b02480664e-en-meaning-8c74f2afdf-s005-l004",
+                "text": "In sweet rapture…",
+                "source_line_ids": [
+                  "PV-52872-b37725000589caf9-l020"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

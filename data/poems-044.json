@@ -8265,22 +8265,126 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l001",
                 "text": "Остајте овдје!... Сунце туђег неба,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Остајте",
+                    "en": "stay"
+                  },
+                  {
+                    "sr": "овдје!...",
+                    "en": "here"
+                  },
+                  {
+                    "sr": "Сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "туђег",
+                    "en": "foreign"
+                  },
+                  {
+                    "sr": "неба,",
+                    "en": "sky"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l002",
                 "text": "Неће вас гријат кô што ово грије;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Неће",
+                    "en": "will not"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "гријат",
+                    "en": "warm"
+                  },
+                  {
+                    "sr": "кô",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "ово",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "грије;",
+                    "en": "warms"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l003",
                 "text": "Грки су тамо залогаји хљеба",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Грки",
+                    "en": "bitter"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "тамо",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "залогаји",
+                    "en": "morsels"
+                  },
+                  {
+                    "sr": "хљеба",
+                    "en": "bread"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l004",
                 "text": "Гдје свога нема и гдје брата није.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гдје",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "свога",
+                    "en": "your own"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is none"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гдје",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "брата",
+                    "en": "brother"
+                  },
+                  {
+                    "sr": "није.",
+                    "en": "there is none"
+                  }
+                ]
               }
             ]
           },
@@ -8290,22 +8394,130 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l005",
                 "text": "Од своје мајке ко ће наћи бољу?!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "своје",
+                    "en": "his own"
+                  },
+                  {
+                    "sr": "мајке",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "наћи",
+                    "en": "find"
+                  },
+                  {
+                    "sr": "бољу?!",
+                    "en": "better"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l006",
                 "text": "А мајка ваша земља вам је ова;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "ваша",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "земља",
+                    "en": "land"
+                  },
+                  {
+                    "sr": "вам",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "ова;",
+                    "en": "this"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l007",
                 "text": "Баците поглед по кршу и пољу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Баците",
+                    "en": "cast"
+                  },
+                  {
+                    "sr": "поглед",
+                    "en": "gaze"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "over"
+                  },
+                  {
+                    "sr": "кршу",
+                    "en": "crags"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "пољу,",
+                    "en": "fields"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l008",
                 "text": "Свуда су гробља ваших прадједова.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Свуда",
+                    "en": "everywhere"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "гробља",
+                    "en": "graves"
+                  },
+                  {
+                    "sr": "ваших",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "прадједова.",
+                    "en": "forefathers"
+                  }
+                ]
               }
             ]
           },
@@ -8315,22 +8527,130 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l009",
                 "text": "За ову земљу они бјеху диви,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "ову",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "земљу",
+                    "en": "land"
+                  },
+                  {
+                    "sr": "они",
+                    "en": "they"
+                  },
+                  {
+                    "sr": "бјеху",
+                    "en": "were"
+                  },
+                  {
+                    "sr": "диви,",
+                    "en": "giants"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l010",
                 "text": "Узори свијетли, што је бранит знаше,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Узори",
+                    "en": "examples"
+                  },
+                  {
+                    "sr": "свијетли,",
+                    "en": "shining"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "бранит",
+                    "en": "defend"
+                  },
+                  {
+                    "sr": "знаше,",
+                    "en": "knew"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l011",
                 "text": "У овој земљи останите и ви,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "овој",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "земљи",
+                    "en": "land"
+                  },
+                  {
+                    "sr": "останите",
+                    "en": "stay"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "ви,",
+                    "en": "you"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l012",
                 "text": "И за њу дајте врело крви ваше.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "њу",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "дајте",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "врело",
+                    "en": "wellspring"
+                  },
+                  {
+                    "sr": "крви",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "ваше.",
+                    "en": "your"
+                  }
+                ]
               }
             ]
           },
@@ -8340,22 +8660,126 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l013",
                 "text": "Кô пуста грана, кад јесења крила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кô",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "пуста",
+                    "en": "barren"
+                  },
+                  {
+                    "sr": "грана,",
+                    "en": "branch"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "јесења",
+                    "en": "autumn's"
+                  },
+                  {
+                    "sr": "крила",
+                    "en": "wings"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l014",
                 "text": "Тргну јој лисје и покосе ледом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тргну",
+                    "en": "tear"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "лисје",
+                    "en": "leaves"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "покосе",
+                    "en": "mow down"
+                  },
+                  {
+                    "sr": "ледом,",
+                    "en": "with frost"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l015",
                 "text": "Без вас би мајка домовина била;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Без",
+                    "en": "without"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "домовина",
+                    "en": "homeland"
+                  },
+                  {
+                    "sr": "била;",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l016",
                 "text": "А мајка плаче за својијем чедом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "плаче",
+                    "en": "weeps"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "својијем",
+                    "en": "her own"
+                  },
+                  {
+                    "sr": "чедом.",
+                    "en": "child"
+                  }
+                ]
               }
             ]
           },
@@ -8365,22 +8789,134 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l017",
                 "text": "Не дајте сузи да јој с ока лети,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "дајте",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "сузи",
+                    "en": "tear"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "ока",
+                    "en": "eye"
+                  },
+                  {
+                    "sr": "лети,",
+                    "en": "flies"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l018",
                 "text": "Врат'те се њојзи у наручју света;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Врат'те",
+                    "en": "return"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "yourselves"
+                  },
+                  {
+                    "sr": "њојзи",
+                    "en": "to her"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "наручју",
+                    "en": "embrace"
+                  },
+                  {
+                    "sr": "света;",
+                    "en": "sacred"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l019",
                 "text": "Живите зато да можете мријети",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Живите",
+                    "en": "live"
+                  },
+                  {
+                    "sr": "зато",
+                    "en": "so that"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "можете",
+                    "en": "you may"
+                  },
+                  {
+                    "sr": "мријети",
+                    "en": "die"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l020",
                 "text": "На њеном пољу гдје вас слава срета!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "њеном",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "пољу",
+                    "en": "field"
+                  },
+                  {
+                    "sr": "гдје",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "слава",
+                    "en": "glory"
+                  },
+                  {
+                    "sr": "срета!",
+                    "en": "meets"
+                  }
+                ]
               }
             ]
           },
@@ -8390,22 +8926,130 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l021",
                 "text": "Овдје вас свако познаје и воли,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Овдје",
+                    "en": "here"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "свако",
+                    "en": "everyone"
+                  },
+                  {
+                    "sr": "познаје",
+                    "en": "knows"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "воли,",
+                    "en": "loves"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l022",
                 "text": "А тамо нико познати вас неће;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тамо",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "нико",
+                    "en": "no one"
+                  },
+                  {
+                    "sr": "познати",
+                    "en": "know"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "неће;",
+                    "en": "will not"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l023",
                 "text": "Бољи су своји и кршеви голи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бољи",
+                    "en": "better"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "своји",
+                    "en": "your own"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "кршеви",
+                    "en": "crags"
+                  },
+                  {
+                    "sr": "голи",
+                    "en": "bare"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l024",
                 "text": "Но цвијетна поља куд се туђин креће.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Но",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "цвијетна",
+                    "en": "flowering"
+                  },
+                  {
+                    "sr": "поља",
+                    "en": "fields"
+                  },
+                  {
+                    "sr": "куд",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "туђин",
+                    "en": "stranger"
+                  },
+                  {
+                    "sr": "креће.",
+                    "en": "moves"
+                  }
+                ]
               }
             ]
           },
@@ -8415,22 +9059,146 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l025",
                 "text": "Овдје вам свако братску руку стеже —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Овдје",
+                    "en": "here"
+                  },
+                  {
+                    "sr": "вам",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "свако",
+                    "en": "everyone"
+                  },
+                  {
+                    "sr": "братску",
+                    "en": "brotherly"
+                  },
+                  {
+                    "sr": "руку",
+                    "en": "hand"
+                  },
+                  {
+                    "sr": "стеже",
+                    "en": "clasps"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l026",
                 "text": "У туђем свијету за вас пелен цвјета;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "туђем",
+                    "en": "foreign"
+                  },
+                  {
+                    "sr": "свијету",
+                    "en": "world"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "пелен",
+                    "en": "wormwood"
+                  },
+                  {
+                    "sr": "цвјета;",
+                    "en": "blossoms"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l027",
                 "text": "За ове крше све вас, све вас веже:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ове",
+                    "en": "these"
+                  },
+                  {
+                    "sr": "крше",
+                    "en": "crags"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "вас,",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "веже:",
+                    "en": "binds"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l028",
                 "text": "Име и језик, братство, и крв света,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Име",
+                    "en": "name"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "језик,",
+                    "en": "language"
+                  },
+                  {
+                    "sr": "братство,",
+                    "en": "brotherhood"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "крв",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "света,",
+                    "en": "sacred"
+                  }
+                ]
               }
             ]
           },
@@ -8440,22 +9208,130 @@
               {
                 "id": "PV-8869-0e0e3332195b566b-l029",
                 "text": "Остајте овдје!... Сунце туђег неба",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Остајте",
+                    "en": "stay"
+                  },
+                  {
+                    "sr": "овдје!...",
+                    "en": "here"
+                  },
+                  {
+                    "sr": "Сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "туђег",
+                    "en": "foreign"
+                  },
+                  {
+                    "sr": "неба",
+                    "en": "sky"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l030",
                 "text": "Неће вас гријат кô што ово грије —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Неће",
+                    "en": "will not"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "гријат",
+                    "en": "warm"
+                  },
+                  {
+                    "sr": "кô",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "ово",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "грије",
+                    "en": "warms"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l031",
                 "text": "Грки су тамо залогаји хљеба",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Грки",
+                    "en": "bitter"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "тамо",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "залогаји",
+                    "en": "morsels"
+                  },
+                  {
+                    "sr": "хљеба",
+                    "en": "bread"
+                  }
+                ]
               },
               {
                 "id": "PV-8869-0e0e3332195b566b-l032",
                 "text": "Гдје свога нема и гдје брата није...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гдје",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "свога",
+                    "en": "your own"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is none"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гдје",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "брата",
+                    "en": "brother"
+                  },
+                  {
+                    "sr": "није...",
+                    "en": "there is none"
+                  }
+                ]
               }
             ]
           }
@@ -8490,7 +9366,304 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1896) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1896) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1896) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historic text; not independently human reviewed."
+        }
+      },
+      {
+        "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-8869-0e0e3332195b566b",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%81%D1%82%D0%B0%D1%98%D1%82%D0%B5_%D0%BE%D0%B2%D0%B4%D1%98%D0%B5...&oldid=144516",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2.txt",
+        "text_sha256": "ffd23e0cb275396064d0d931a75cc76663e2ea22ba8dff377baa59e3c181e417",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "Stay Here…",
+        "stanzas": [
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s001",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s001-l001",
+                "text": "Stay here!... The sun of a foreign sky",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l001"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s001-l002",
+                "text": "Will not warm you as this one does;",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l002"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s001-l003",
+                "text": "Bitter are the morsels of bread there",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l003"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s001-l004",
+                "text": "Where you have no kin and no brother.",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s002",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s002-l001",
+                "text": "Who shall find a better mother than his own?!",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l005"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s002-l002",
+                "text": "And this land is your mother;",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l006"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s002-l003",
+                "text": "Cast your eyes over the crags and the fields,",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l007"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s002-l004",
+                "text": "Everywhere are the graves of your forefathers.",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s003",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s003-l001",
+                "text": "For this land they were giants,",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l009"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s003-l002",
+                "text": "Shining examples who knew how to defend it,",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l010"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s003-l003",
+                "text": "Remain in this land, you too,",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l011"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s003-l004",
+                "text": "And for it give the wellspring of your blood.",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s004",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s004-l001",
+                "text": "Like a barren branch when autumn's wings",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l013"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s004-l002",
+                "text": "Tear off its leaves and mow them down with frost,",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l014"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s004-l003",
+                "text": "Without you the mother homeland would be;",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l015"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s004-l004",
+                "text": "And a mother weeps for her own child.",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s005",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s005-l001",
+                "text": "Do not let a tear fly from her eye,",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l017"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s005-l002",
+                "text": "Return to her sacred embrace;",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l018"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s005-l003",
+                "text": "Live so that you may die",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l019"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s005-l004",
+                "text": "In her field where glory greets you!",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s006",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s006-l001",
+                "text": "Here everyone knows and loves you,",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l021"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s006-l002",
+                "text": "While there no one will know you;",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l022"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s006-l003",
+                "text": "Better are your own people and bare crags",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l023"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s006-l004",
+                "text": "Than flowering fields where a stranger moves.",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s007",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s007-l001",
+                "text": "Here everyone clasps your hand in brotherhood —",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l025"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s007-l002",
+                "text": "In a foreign world wormwood blossoms for you;",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l026"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s007-l003",
+                "text": "To these crags everything binds you, binds you:",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l027"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s007-l004",
+                "text": "Name and language, brotherhood, and sacred blood.",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l028"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s008",
+            "lines": [
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s008-l001",
+                "text": "Stay here!... The sun of a foreign sky",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l029"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s008-l002",
+                "text": "Will not warm you as this one does —",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l030"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s008-l003",
+                "text": "Bitter are the morsels of bread there",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l031"
+                ]
+              },
+              {
+                "id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2-s008-l004",
+                "text": "Where you have no kin and no brother...",
+                "source_line_ids": [
+                  "PV-8869-0e0e3332195b566b-l032"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-8869",
+          "sourceVersionId": "PV-8869-0e0e3332195b566b",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%81%D1%82%D0%B0%D1%98%D1%82%D0%B5_%D0%BE%D0%B2%D0%B4%D1%98%D0%B5...&oldid=144516",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2",
+          "sha256": "ffd23e0cb275396064d0d931a75cc76663e2ea22ba8dff377baa59e3c181e417",
+          "rightsEvidence": "Historical authorial work of Aleksa Šantić (d.1924), dated 1896 by Wikisource index and published in Zora 1896 no.1 p.1 according to https://sevdalinka.info/autori/aleksa-santic/ ; cited exact Wikisource witness explicitly marks public domain in Serbia and US, transcription attribution retained; print not independently collated."
+        }
       }
     ],
     "occurrences": [
@@ -8505,7 +9678,8 @@
     ],
     "source_dated_year": 1896,
     "source_date_kind": "author_index_date_not_print",
-    "stanza_ids": []
+    "stanza_ids": [],
+    "title_en": "Stay Here…"
   },
   {
     "id": "PW-ws-20789",

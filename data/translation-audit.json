@@ -1,8 +1,8 @@
 {
-  "accepted": 1087,
-  "distinct_translated": 1073,
+  "accepted": 1101,
+  "distinct_translated": 1087,
   "authors": 51,
-  "lines": 26480,
+  "lines": 26861,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -10806,6 +10806,132 @@
       "text_sha256": "41bb63eaee67174100a0caf4f2eaa030a91ba845225d5bb5dbe4f911fde2add9",
       "lines": 202,
       "author_id": "PA-roster-2756f0d9b41b",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9053",
+      "source_version_id": "PV-9053-fa74acabeb45f574",
+      "translation_id": "PV-9053-fa74acabeb45f574-en-meaning-43d2247231",
+      "text_sha256": "43d2247231a4713723f8554c650b4bdd74c0819c0fe8909366085604872f0487",
+      "lines": 24,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9046",
+      "source_version_id": "PV-9046-6983d91c7e111372",
+      "translation_id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b",
+      "text_sha256": "860e7cf98bb6c16b120f45938b9f777575c5473e08f90568fa0fc40fd8edffe8",
+      "lines": 24,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9056",
+      "source_version_id": "PV-9056-1b42bc8891e1634d",
+      "translation_id": "PV-9056-1b42bc8891e1634d-en-meaning-ac97fcba1a",
+      "text_sha256": "ac97fcba1a269cb0dec39bfc0f05d9151256807ce3665ea898dd15bf66c5e64f",
+      "lines": 24,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9042",
+      "source_version_id": "PV-9042-6e5ff56f2d5e2ea7",
+      "translation_id": "PV-9042-6e5ff56f2d5e2ea7-en-meaning-c47d8e2313",
+      "text_sha256": "c47d8e23132d798e58fa26c61540b32b69c1b86e3642e3da676a0932de12e19d",
+      "lines": 24,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9064",
+      "source_version_id": "PV-9064-683fe95a740fd526",
+      "translation_id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1",
+      "text_sha256": "89079d0cf145431dbc785e5aa90a49b32c2cb27c2c25bbb20f1c11749e211914",
+      "lines": 24,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9049",
+      "source_version_id": "PV-9049-23a54eba5870d44f",
+      "translation_id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8",
+      "text_sha256": "b7445f5bf84f97f6a66e1bfc5b60fbc9ea668cae0b9bd515e4a269966468fd75",
+      "lines": 25,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9051",
+      "source_version_id": "PV-9051-d8c620442a0a01c3",
+      "translation_id": "PV-9051-d8c620442a0a01c3-en-meaning-8680251390",
+      "text_sha256": "868025139074439759dbb083350529466e539cfdf0a865890336b2592ce91467",
+      "lines": 28,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9057",
+      "source_version_id": "PV-9057-e6acd8ab3d7edb12",
+      "translation_id": "PV-9057-e6acd8ab3d7edb12-en-meaning-a915a0cd4e",
+      "text_sha256": "a915a0cd4efcbf287831ddaa657280c68f588cd785452fbe50453c234af7ada9",
+      "lines": 28,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-2238",
+      "source_version_id": "PV-2238-622046c58a2c8e75",
+      "translation_id": "PV-2238-622046c58a2c8e75-en-meaning-2e851a8d1c",
+      "text_sha256": "2e851a8d1c1351c36a54978b63d8b1827a11d77f0b9f01e2b4d5d6af3a55de0c",
+      "lines": 28,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9041",
+      "source_version_id": "PV-9041-72cee5a86499b69e",
+      "translation_id": "PV-9041-72cee5a86499b69e-en-meaning-dbe42b6440",
+      "text_sha256": "dbe42b64408c5cc1878567fe79787721a317a5f835d7dc8fbc6df07d231e89c5",
+      "lines": 30,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-8869",
+      "source_version_id": "PV-8869-0e0e3332195b566b",
+      "translation_id": "PV-8869-0e0e3332195b566b-en-meaning-ffd23e0cb2",
+      "text_sha256": "ffd23e0cb275396064d0d931a75cc76663e2ea22ba8dff377baa59e3c181e417",
+      "lines": 32,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9036",
+      "source_version_id": "PV-9036-a97dcc726e3072f0",
+      "translation_id": "PV-9036-a97dcc726e3072f0-en-meaning-60a22760eb",
+      "text_sha256": "60a22760eb54d25dee0111440589fc08944132cb907d53374d779b21b279a736",
+      "lines": 28,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9002",
+      "source_version_id": "PV-9002-2cc7c4482d0220a2",
+      "translation_id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212",
+      "text_sha256": "59689cb21254b95022d020c06d3db4685f0a7d8410bfc7cfc6a72090c5e7a649",
+      "lines": 30,
+      "author_id": "PA-fc82dcf9dbe0",
+      "kind": "meaning"
+    },
+    {
+      "poem_id": "PW-ws-9050",
+      "source_version_id": "PV-9050-0450df1ef7085124",
+      "translation_id": "PV-9050-0450df1ef7085124-en-meaning-07dbddcce2",
+      "text_sha256": "07dbddcce2eeee39f6e68fea2631c70aabf57eb197d06ede264804ec477919aa",
+      "lines": 32,
+      "author_id": "PA-fc82dcf9dbe0",
       "kind": "meaning"
     }
   ],

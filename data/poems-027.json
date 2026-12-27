@@ -7066,32 +7066,160 @@
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l001",
                 "text": "Кад облаци небо скрију,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "облаци",
+                    "en": "clouds"
+                  },
+                  {
+                    "sr": "небо",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "скрију,",
+                    "en": "conceal"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l002",
                 "text": "И у црно све завију,",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "црно",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "everything"
+                  },
+                  {
+                    "sr": "завију,",
+                    "en": "wrap"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l003",
                 "text": "Па од данка створе ноћ,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "данка",
+                    "en": "day"
+                  },
+                  {
+                    "sr": "створе",
+                    "en": "make"
+                  },
+                  {
+                    "sr": "ноћ,",
+                    "en": "night"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l004",
                 "text": "Ко нам вели: \"Све ће минут,",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "вели:",
+                    "en": "says"
+                  },
+                  {
+                    "sr": "\"Све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "минут,",
+                    "en": "pass"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l005",
                 "text": "Кроз облак ће опет синут",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "облак",
+                    "en": "cloud"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "опет",
+                    "en": "again"
+                  },
+                  {
+                    "sr": "синут",
+                    "en": "shine"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l006",
                 "text": "Сунце свето, божја моћ\"?",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "свето,",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "божја",
+                    "en": "God's"
+                  },
+                  {
+                    "sr": "моћ\"?",
+                    "en": "power"
+                  }
+                ]
               }
             ]
           },
@@ -7101,32 +7229,148 @@
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l007",
                 "text": "Кад нам снијег доље скрије,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "снијег",
+                    "en": "snow"
+                  },
+                  {
+                    "sr": "доље",
+                    "en": "valleys"
+                  },
+                  {
+                    "sr": "скрије,",
+                    "en": "conceals"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l008",
                 "text": "Кад нас зима ледом бије",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "зима",
+                    "en": "winter"
+                  },
+                  {
+                    "sr": "ледом",
+                    "en": "with ice"
+                  },
+                  {
+                    "sr": "бије",
+                    "en": "strikes"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l009",
                 "text": "И срдито шири јед,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "срдито",
+                    "en": "angrily"
+                  },
+                  {
+                    "sr": "шири",
+                    "en": "spreads"
+                  },
+                  {
+                    "sr": "јед,",
+                    "en": "fury"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l010",
                 "text": "Ко нам души гласа креће:",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "души",
+                    "en": "to soul"
+                  },
+                  {
+                    "sr": "гласа",
+                    "en": "a voice"
+                  },
+                  {
+                    "sr": "креће:",
+                    "en": "sets in motion"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l011",
                 "text": "\"Доћ ће опет прамаљеће,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "\"Доћ",
+                    "en": "come"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "опет",
+                    "en": "again"
+                  },
+                  {
+                    "sr": "прамаљеће,",
+                    "en": "early spring"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l012",
                 "text": "Растопиће тврди лед\"?",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Растопиће",
+                    "en": "will melt"
+                  },
+                  {
+                    "sr": "тврди",
+                    "en": "hard"
+                  },
+                  {
+                    "sr": "лед\"?",
+                    "en": "ice"
+                  }
+                ]
               }
             ]
           },
@@ -7136,32 +7380,160 @@
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l013",
                 "text": "Па и старца, ком су дани",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "старца,",
+                    "en": "old man"
+                  },
+                  {
+                    "sr": "ком",
+                    "en": "whose"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "дани",
+                    "en": "days"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l014",
                 "text": "Већ живота избројани,",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "живота",
+                    "en": "of life"
+                  },
+                  {
+                    "sr": "избројани,",
+                    "en": "numbered"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l015",
                 "text": "Ком је гробак ископан,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ком",
+                    "en": "whose"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гробак",
+                    "en": "little grave"
+                  },
+                  {
+                    "sr": "ископан,",
+                    "en": "dug"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l016",
                 "text": "Ко га тјеши у тој биједи,",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "тјеши",
+                    "en": "comforts"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "тој",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "биједи,",
+                    "en": "misery"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l017",
                 "text": "Па му Шапће: \"Старче сиједи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "to him"
+                  },
+                  {
+                    "sr": "Шапће:",
+                    "en": "whispers"
+                  },
+                  {
+                    "sr": "\"Старче",
+                    "en": "old man"
+                  },
+                  {
+                    "sr": "сиједи,",
+                    "en": "grey-haired"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l018",
                 "text": "Још ћеш живјет који дан\"?",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "ћеш",
+                    "en": "you will"
+                  },
+                  {
+                    "sr": "живјет",
+                    "en": "live"
+                  },
+                  {
+                    "sr": "који",
+                    "en": "a few"
+                  },
+                  {
+                    "sr": "дан\"?",
+                    "en": "days"
+                  }
+                ]
               }
             ]
           },
@@ -7171,32 +7543,160 @@
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l019",
                 "text": "Кад нас судба бичем шине,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "судба",
+                    "en": "fate"
+                  },
+                  {
+                    "sr": "бичем",
+                    "en": "with whip"
+                  },
+                  {
+                    "sr": "шине,",
+                    "en": "lashes"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l020",
                 "text": "Па нам срећа нагло мине,",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "срећа",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "нагло",
+                    "en": "suddenly"
+                  },
+                  {
+                    "sr": "мине,",
+                    "en": "passes"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l021",
                 "text": "А душу нам стегне вај,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "душу",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "стегне",
+                    "en": "constricts"
+                  },
+                  {
+                    "sr": "вај,",
+                    "en": "sorrow"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l022",
                 "text": "Ко нам не да малаксати,",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "lets"
+                  },
+                  {
+                    "sr": "малаксати,",
+                    "en": "lose heart"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l023",
                 "text": "Ко нас милим гласом прати:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "милим",
+                    "en": "gentle"
+                  },
+                  {
+                    "sr": "гласом",
+                    "en": "voice"
+                  },
+                  {
+                    "sr": "прати:",
+                    "en": "follows"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l024",
                 "text": "\"Свакој биједи дође крај\"?",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "\"Свакој",
+                    "en": "to every"
+                  },
+                  {
+                    "sr": "биједи",
+                    "en": "misery"
+                  },
+                  {
+                    "sr": "дође",
+                    "en": "comes"
+                  },
+                  {
+                    "sr": "крај\"?",
+                    "en": "end"
+                  }
+                ]
               }
             ]
           },
@@ -7206,32 +7706,164 @@
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l025",
                 "text": "То је тајна сила света,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "тајна",
+                    "en": "secret"
+                  },
+                  {
+                    "sr": "сила",
+                    "en": "power"
+                  },
+                  {
+                    "sr": "света,",
+                    "en": "sacred"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l026",
                 "text": "Што око нас вјечно лијета;",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "око",
+                    "en": "around"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "вјечно",
+                    "en": "forever"
+                  },
+                  {
+                    "sr": "лијета;",
+                    "en": "flies"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l027",
                 "text": "То је нада - рајска моћ!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "нада",
+                    "en": "hope"
+                  },
+                  {
+                    "sr": "-",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "рајска",
+                    "en": "heavenly"
+                  },
+                  {
+                    "sr": "моћ!",
+                    "en": "power"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l028",
                 "text": "То је звијезда најмилија,",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "звијезда",
+                    "en": "star"
+                  },
+                  {
+                    "sr": "најмилија,",
+                    "en": "dearest"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l029",
                 "text": "Што нас кријепи, што нам сија",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "кријепи,",
+                    "en": "strengthens"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "for us"
+                  },
+                  {
+                    "sr": "сија",
+                    "en": "shines"
+                  }
+                ]
               },
               {
                 "id": "PV-9002-2cc7c4482d0220a2-l030",
                 "text": "Кроза мрклу тавну ноћ.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Кроза",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "мрклу",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "тавну",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "ноћ.",
+                    "en": "night"
+                  }
+                ]
               }
             ]
           }
@@ -7275,7 +7907,290 @@
             ]
           }
         ],
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historic text; not independently human reviewed."
+        }
+      },
+      {
+        "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-9002-2cc7c4482d0220a2",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4%D0%B0&oldid=11029",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212.txt",
+        "text_sha256": "59689cb21254b95022d020c06d3db4685f0a7d8410bfc7cfc6a72090c5e7a649",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "Hope",
+        "stanzas": [
+          {
+            "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s001",
+            "lines": [
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s001-l001",
+                "text": "When clouds conceal the sky,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l001"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s001-l002",
+                "text": "And wrap everything in black,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l002"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s001-l003",
+                "text": "Making night out of day,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l003"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s001-l004",
+                "text": "Who tells us: “All will pass,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l004"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s001-l005",
+                "text": "Through the cloud will shine again",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l005"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s001-l006",
+                "text": "The sacred sun, the power of God”?",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l006"
+                ],
+                "indent": 4
+              }
+            ]
+          },
+          {
+            "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s002",
+            "lines": [
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s002-l001",
+                "text": "When snow conceals our valleys,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l007"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s002-l002",
+                "text": "When winter strikes us with ice",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l008"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s002-l003",
+                "text": "And spreads its fury angrily,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l009"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s002-l004",
+                "text": "Who sends a voice to our soul:",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l010"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s002-l005",
+                "text": "“Early spring will come again,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l011"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s002-l006",
+                "text": "It will melt the hard ice”?",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l012"
+                ],
+                "indent": 4
+              }
+            ]
+          },
+          {
+            "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s003",
+            "lines": [
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s003-l001",
+                "text": "And even the old man whose days",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l013"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s003-l002",
+                "text": "Of life are already numbered,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l014"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s003-l003",
+                "text": "Whose little grave has been dug,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l015"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s003-l004",
+                "text": "Who comforts him in that misery,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l016"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s003-l005",
+                "text": "And whispers to him: “Grey-haired old man,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l017"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s003-l006",
+                "text": "You will live a few days more”?",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l018"
+                ],
+                "indent": 4
+              }
+            ]
+          },
+          {
+            "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s004",
+            "lines": [
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s004-l001",
+                "text": "When fate lashes us with a whip,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l019"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s004-l002",
+                "text": "And our happiness suddenly passes,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l020"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s004-l003",
+                "text": "And sorrow constricts our soul,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l021"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s004-l004",
+                "text": "Who does not let us lose heart,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l022"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s004-l005",
+                "text": "Who follows us with a gentle voice:",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l023"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s004-l006",
+                "text": "“Every misery comes to an end”?",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l024"
+                ],
+                "indent": 4
+              }
+            ]
+          },
+          {
+            "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s005",
+            "lines": [
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s005-l001",
+                "text": "It is a secret sacred power,",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l025"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s005-l002",
+                "text": "Which forever flies around us;",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l026"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s005-l003",
+                "text": "It is hope — a heavenly power!",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l027"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s005-l004",
+                "text": "It is the dearest star",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l028"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s005-l005",
+                "text": "That strengthens us, that shines for us",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l029"
+                ]
+              },
+              {
+                "id": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212-s005-l006",
+                "text": "Through the black dark night.",
+                "source_line_ids": [
+                  "PV-9002-2cc7c4482d0220a2-l030"
+                ],
+                "indent": 4
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-9002",
+          "sourceVersionId": "PV-9002-2cc7c4482d0220a2",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4%D0%B0&oldid=11029",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-9002-2cc7c4482d0220a2-en-meaning-59689cb212",
+          "sha256": "59689cb21254b95022d020c06d3db4685f0a7d8410bfc7cfc6a72090c5e7a649",
+          "rightsEvidence": "Historical authorial work of Aleksa Šantić (d.1924), cited Wikisource witness is nineteenth-century poem; exact transcript source link and CC BY-SA attribution retained. Composition date not independently collated."
+        }
       }
     ],
     "occurrences": [
@@ -7292,7 +8207,8 @@
     "source_date_kind": "source terminal date; composition/publication distinction not established",
     "stanza_ids": [
       "stanza-6"
-    ]
+    ],
+    "title_en": "Hope"
   },
   {
     "id": "PW-ws-24031",

@@ -15209,22 +15209,98 @@
               {
                 "id": "PV-9046-6983d91c7e111372-l001",
                 "text": "Ој ти горо, чарна горо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "горо,",
+                    "en": "mountain"
+                  },
+                  {
+                    "sr": "чарна",
+                    "en": "enchanting"
+                  },
+                  {
+                    "sr": "горо,",
+                    "en": "mountain"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l002",
                 "text": "Што те волим тако?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "тако?",
+                    "en": "so"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l003",
                 "text": "Из твога се не бих никад",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "твога",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "бих",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "никад",
+                    "en": "never"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l004",
                 "text": "Загрљаја мак'о.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Загрљаја",
+                    "en": "embrace"
+                  },
+                  {
+                    "sr": "мак'о.",
+                    "en": "move away"
+                  }
+                ]
               }
             ]
           },
@@ -15234,22 +15310,90 @@
               {
                 "id": "PV-9046-6983d91c7e111372-l005",
                 "text": "Ту би мојој младој души",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "мојој",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "младој",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "души",
+                    "en": "soul"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l006",
                 "text": "Најмилије било,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Најмилије",
+                    "en": "dearest"
+                  },
+                  {
+                    "sr": "било,",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l007",
                 "text": "Као чеду кад га мајка",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Као",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "чеду",
+                    "en": "to a child"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l008",
                 "text": "Постави на крило.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Постави",
+                    "en": "sets"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "крило.",
+                    "en": "lap"
+                  }
+                ]
               }
             ]
           },
@@ -15259,22 +15403,90 @@
               {
                 "id": "PV-9046-6983d91c7e111372-l009",
                 "text": "Ту би глед'о сурог орла",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "глед'о",
+                    "en": "watch"
+                  },
+                  {
+                    "sr": "сурог",
+                    "en": "tawny"
+                  },
+                  {
+                    "sr": "орла",
+                    "en": "eagle"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l010",
                 "text": "Са соколом сивим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "соколом",
+                    "en": "falcon"
+                  },
+                  {
+                    "sr": "сивим,",
+                    "en": "grey"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l011",
                 "text": "Како кликћу у слободи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "кликћу",
+                    "en": "they cry out"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "слободи,",
+                    "en": "freedom"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l012",
                 "text": "Са полетом живим.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "полетом",
+                    "en": "flight"
+                  },
+                  {
+                    "sr": "живим.",
+                    "en": "vigorous"
+                  }
+                ]
               }
             ]
           },
@@ -15284,22 +15496,90 @@
               {
                 "id": "PV-9046-6983d91c7e111372-l013",
                 "text": "Ту би срце запламтило",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "запламтило",
+                    "en": "catch fire"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l014",
                 "text": "Са твојом милином,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "твојом",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "милином,",
+                    "en": "loveliness"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l015",
                 "text": "А пјесма би хорила се",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "пјесма",
+                    "en": "song"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "хорила",
+                    "en": "echo"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l016",
                 "text": "Широм и даљином.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Широм",
+                    "en": "wide"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "даљином.",
+                    "en": "far"
+                  }
+                ]
               }
             ]
           },
@@ -15309,22 +15589,94 @@
               {
                 "id": "PV-9046-6983d91c7e111372-l017",
                 "text": "Ту би с' груди оснажиле,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "с'",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "груди",
+                    "en": "breast"
+                  },
+                  {
+                    "sr": "оснажиле,",
+                    "en": "grow strong"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l018",
                 "text": "Напиле се раја, -",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Напиле",
+                    "en": "drink their fill"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "раја,",
+                    "en": "of paradise"
+                  },
+                  {
+                    "sr": "-",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l019",
                 "text": "Нестало би њима бола,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нестало",
+                    "en": "would disappear"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "њима",
+                    "en": "from them"
+                  },
+                  {
+                    "sr": "бола,",
+                    "en": "pain"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l020",
                 "text": "Нестало би ваја...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нестало",
+                    "en": "would disappear"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "ваја...",
+                    "en": "sorrow"
+                  }
+                ]
               }
             ]
           },
@@ -15334,22 +15686,98 @@
               {
                 "id": "PV-9046-6983d91c7e111372-l021",
                 "text": "Ој ти горо, чарна горо!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "горо,",
+                    "en": "mountain"
+                  },
+                  {
+                    "sr": "чарна",
+                    "en": "enchanting"
+                  },
+                  {
+                    "sr": "горо!",
+                    "en": "mountain"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l022",
                 "text": "Ја те волим јако!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "волим",
+                    "en": "love"
+                  },
+                  {
+                    "sr": "јако!",
+                    "en": "deeply"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l023",
                 "text": "Из твога се не бих никад",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "твога",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "бих",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "никад",
+                    "en": "never"
+                  }
+                ]
               },
               {
                 "id": "PV-9046-6983d91c7e111372-l024",
                 "text": "Загрљаја мак'о.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Загрљаја",
+                    "en": "embrace"
+                  },
+                  {
+                    "sr": "мак'о.",
+                    "en": "move away"
+                  }
+                ]
               }
             ]
           }
@@ -15381,7 +15809,238 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historic text; not independently human reviewed."
+        }
+      },
+      {
+        "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-9046-6983d91c7e111372",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%93%D0%BE%D1%80%D0%B8&oldid=11085",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-9046-6983d91c7e111372-en-meaning-860e7cf98b.txt",
+        "text_sha256": "860e7cf98bb6c16b120f45938b9f777575c5473e08f90568fa0fc40fd8edffe8",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "To the Mountain",
+        "stanzas": [
+          {
+            "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s001",
+            "lines": [
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s001-l001",
+                "text": "Oh, you mountain, enchanting mountain,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l001"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s001-l002",
+                "text": "Why do I love you so?",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l002"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s001-l003",
+                "text": "From your embrace I would never",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l003"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s001-l004",
+                "text": "Move away.",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s002",
+            "lines": [
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s002-l001",
+                "text": "There, to my young soul,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l005"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s002-l002",
+                "text": "It would be dearest,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l006"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s002-l003",
+                "text": "As to a child when its mother",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l007"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s002-l004",
+                "text": "Sets it upon her lap.",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s003",
+            "lines": [
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s003-l001",
+                "text": "There I would watch the tawny eagle",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l009"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s003-l002",
+                "text": "With the grey falcon,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l010"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s003-l003",
+                "text": "As they cry out in freedom,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l011"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s003-l004",
+                "text": "With vigorous flight.",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s004",
+            "lines": [
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s004-l001",
+                "text": "There my heart would catch fire",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l013"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s004-l002",
+                "text": "With your loveliness,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l014"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s004-l003",
+                "text": "And a song would echo",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l015"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s004-l004",
+                "text": "Far and wide.",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s005",
+            "lines": [
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s005-l001",
+                "text": "There my breast would grow strong,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l017"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s005-l002",
+                "text": "Drink its fill of paradise, —",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l018"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s005-l003",
+                "text": "Pain would leave it,",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l019"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s005-l004",
+                "text": "Sorrow would disappear...",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s006",
+            "lines": [
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s006-l001",
+                "text": "Oh, you mountain, enchanting mountain!",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l021"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s006-l002",
+                "text": "I love you deeply!",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l022"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s006-l003",
+                "text": "From your embrace I would never",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l023"
+                ]
+              },
+              {
+                "id": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b-s006-l004",
+                "text": "Move away.",
+                "source_line_ids": [
+                  "PV-9046-6983d91c7e111372-l024"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-9046",
+          "sourceVersionId": "PV-9046-6983d91c7e111372",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%93%D0%BE%D1%80%D0%B8&oldid=11085",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-9046-6983d91c7e111372-en-meaning-860e7cf98b",
+          "sha256": "860e7cf98bb6c16b120f45938b9f777575c5473e08f90568fa0fc40fd8edffe8",
+          "rightsEvidence": "Historical authorial work of Aleksa Šantić (d.1924), exact source witness attributed under CC BY-SA; author index classifies the poem among 1888 works: https://sr.wikisource.org/wiki/Шантићеве_песме_1888. ; no modern editorial material copied."
+        }
       }
     ],
     "occurrences": [
@@ -15396,7 +16055,8 @@
     ],
     "stanza_ids": [
       "stanza-4"
-    ]
+    ],
+    "title_en": "To the Mountain"
   },
   {
     "id": "PW-ws-24010",

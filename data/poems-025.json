@@ -8602,12 +8602,64 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l001",
                 "text": "Поноћи је мирно доба, свако спава,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Поноћи",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "мирно",
+                    "en": "peaceful"
+                  },
+                  {
+                    "sr": "доба,",
+                    "en": "hour"
+                  },
+                  {
+                    "sr": "свако",
+                    "en": "everyone"
+                  },
+                  {
+                    "sr": "спава,",
+                    "en": "sleeps"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l002",
                 "text": "Ја будан, свијећа ми собу освјетљава.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "будан,",
+                    "en": "awake"
+                  },
+                  {
+                    "sr": "свијећа",
+                    "en": "candle"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "собу",
+                    "en": "room"
+                  },
+                  {
+                    "sr": "освјетљава.",
+                    "en": "lights"
+                  }
+                ]
               }
             ]
           },
@@ -8617,12 +8669,64 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l003",
                 "text": "За асталом на староме стоцу сједим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "асталом",
+                    "en": "table"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "староме",
+                    "en": "old"
+                  },
+                  {
+                    "sr": "стоцу",
+                    "en": "stool"
+                  },
+                  {
+                    "sr": "сједим,",
+                    "en": "I sit"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l004",
                 "text": "Растворио књиге многе, па их гледим.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Растворио",
+                    "en": "opened"
+                  },
+                  {
+                    "sr": "књиге",
+                    "en": "books"
+                  },
+                  {
+                    "sr": "многе,",
+                    "en": "many"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "гледим.",
+                    "en": "I look at"
+                  }
+                ]
               }
             ]
           },
@@ -8632,12 +8736,68 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l005",
                 "text": "Ево једне почетак јој: \"Поштен буди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ево",
+                    "en": "here"
+                  },
+                  {
+                    "sr": "једне",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "почетак",
+                    "en": "beginning"
+                  },
+                  {
+                    "sr": "јој:",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "\"Поштен",
+                    "en": "honest"
+                  },
+                  {
+                    "sr": "буди,",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l006",
                 "text": "Без порока мирне ће ти бити груди.\"",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Без",
+                    "en": "without"
+                  },
+                  {
+                    "sr": "порока",
+                    "en": "vice"
+                  },
+                  {
+                    "sr": "мирне",
+                    "en": "peaceful"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "бити",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "груди.\"",
+                    "en": "breast"
+                  }
+                ]
               }
             ]
           },
@@ -8647,12 +8807,68 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l007",
                 "text": "Друга књига дивно учи: \"Врлина је",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Друга",
+                    "en": "another"
+                  },
+                  {
+                    "sr": "књига",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "дивно",
+                    "en": "beautifully"
+                  },
+                  {
+                    "sr": "учи:",
+                    "en": "teaches"
+                  },
+                  {
+                    "sr": "\"Врлина",
+                    "en": "virtue"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l008",
                 "text": "Сунцу сестра, па и она вјечно сјаје!\"",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сунцу",
+                    "en": "to sun"
+                  },
+                  {
+                    "sr": "сестра,",
+                    "en": "sister"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "she"
+                  },
+                  {
+                    "sr": "вјечно",
+                    "en": "forever"
+                  },
+                  {
+                    "sr": "сјаје!\"",
+                    "en": "shines"
+                  }
+                ]
               }
             ]
           },
@@ -8662,12 +8878,72 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l009",
                 "text": "Трећа опет говори ми: \"Роду служи!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Трећа",
+                    "en": "third"
+                  },
+                  {
+                    "sr": "опет",
+                    "en": "in turn"
+                  },
+                  {
+                    "sr": "говори",
+                    "en": "tells"
+                  },
+                  {
+                    "sr": "ми:",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "\"Роду",
+                    "en": "people"
+                  },
+                  {
+                    "sr": "служи!",
+                    "en": "serve"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l010",
                 "text": "То си дужан, па се, брате, и одужи.\"",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "си",
+                    "en": "you are"
+                  },
+                  {
+                    "sr": "дужан,",
+                    "en": "indebted"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "so"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "брате,",
+                    "en": "brother"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "одужи.\"",
+                    "en": "repay"
+                  }
+                ]
               }
             ]
           },
@@ -8677,12 +8953,72 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l011",
                 "text": "А четврте слова веле: \"Учи с', труди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "четврте",
+                    "en": "of fourth"
+                  },
+                  {
+                    "sr": "слова",
+                    "en": "letters"
+                  },
+                  {
+                    "sr": "веле:",
+                    "en": "say"
+                  },
+                  {
+                    "sr": "\"Учи",
+                    "en": "learn"
+                  },
+                  {
+                    "sr": "с',",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "труди,",
+                    "en": "strive"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l012",
                 "text": "У старости да т' спокојства зора руди.\"",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "старости",
+                    "en": "old age"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "so that"
+                  },
+                  {
+                    "sr": "т'",
+                    "en": "for you"
+                  },
+                  {
+                    "sr": "спокојства",
+                    "en": "of peace"
+                  },
+                  {
+                    "sr": "зора",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "руди.\"",
+                    "en": "glows"
+                  }
+                ]
               }
             ]
           },
@@ -8692,12 +9028,72 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l013",
                 "text": "А сад пету књигу читам, ох милина!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "пету",
+                    "en": "fifth"
+                  },
+                  {
+                    "sr": "књигу",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "читам,",
+                    "en": "I read"
+                  },
+                  {
+                    "sr": "ох",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "милина!",
+                    "en": "delight"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l014",
                 "text": "У њојзи су пјесме саме српског сина.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "њојзи",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "пјесме",
+                    "en": "songs"
+                  },
+                  {
+                    "sr": "саме",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "српског",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "сина.",
+                    "en": "son"
+                  }
+                ]
               }
             ]
           },
@@ -8707,12 +9103,72 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l015",
                 "text": "Ал' вас волим, пјесме драге, као цв'јеће!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал'",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "волим,",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "пјесме",
+                    "en": "songs"
+                  },
+                  {
+                    "sr": "драге,",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "цв'јеће!",
+                    "en": "flowers"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l016",
                 "text": "Та пуне сте свјеже снаге, пуне среће.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "пуне",
+                    "en": "full"
+                  },
+                  {
+                    "sr": "сте",
+                    "en": "you are"
+                  },
+                  {
+                    "sr": "свјеже",
+                    "en": "fresh"
+                  },
+                  {
+                    "sr": "снаге,",
+                    "en": "strength"
+                  },
+                  {
+                    "sr": "пуне",
+                    "en": "full"
+                  },
+                  {
+                    "sr": "среће.",
+                    "en": "happiness"
+                  }
+                ]
               }
             ]
           },
@@ -8722,12 +9178,72 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l017",
                 "text": "Ја вас носим на срдашцу, ви сте моћи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "вас",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "носим",
+                    "en": "carry"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "срдашцу,",
+                    "en": "little heart"
+                  },
+                  {
+                    "sr": "ви",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "сте",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "моћи,",
+                    "en": "powers"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l018",
                 "text": "Што тјешите српског сина усред ноћи.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "тјешите",
+                    "en": "comfort"
+                  },
+                  {
+                    "sr": "српског",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "сина",
+                    "en": "son"
+                  },
+                  {
+                    "sr": "усред",
+                    "en": "amid"
+                  },
+                  {
+                    "sr": "ноћи.",
+                    "en": "night"
+                  }
+                ]
               }
             ]
           },
@@ -8737,12 +9253,68 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l019",
                 "text": "Али ево у чираку свијеће нема,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Али",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ево",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "чираку",
+                    "en": "candlestick"
+                  },
+                  {
+                    "sr": "свијеће",
+                    "en": "candle"
+                  },
+                  {
+                    "sr": "нема,",
+                    "en": "there is no"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l020",
                 "text": "Изгорела, а и мени већ се дрема.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Изгорела,",
+                    "en": "burnt out"
+                  },
+                  {
+                    "sr": "а",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "мени",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "дрема.",
+                    "en": "doze"
+                  }
+                ]
               }
             ]
           },
@@ -8752,12 +9324,68 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l021",
                 "text": "И у пећи жеравице нестало је,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "пећи",
+                    "en": "stove"
+                  },
+                  {
+                    "sr": "жеравице",
+                    "en": "embers"
+                  },
+                  {
+                    "sr": "нестало",
+                    "en": "gone"
+                  },
+                  {
+                    "sr": "је,",
+                    "en": "have"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l022",
                 "text": "Ал' је топло за спавање мјесто моје!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал'",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "топло",
+                    "en": "warm"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "спавање",
+                    "en": "sleeping"
+                  },
+                  {
+                    "sr": "мјесто",
+                    "en": "place"
+                  },
+                  {
+                    "sr": "моје!",
+                    "en": "my"
+                  }
+                ]
               }
             ]
           },
@@ -8767,12 +9395,76 @@
               {
                 "id": "PV-9064-683fe95a740fd526-l023",
                 "text": "Лаку ноћ вам, пјесме моје, света моћи!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Лаку",
+                    "en": "good"
+                  },
+                  {
+                    "sr": "ноћ",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "вам,",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "пјесме",
+                    "en": "songs"
+                  },
+                  {
+                    "sr": "моје,",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "света",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "моћи!",
+                    "en": "powers"
+                  }
+                ]
               },
               {
                 "id": "PV-9064-683fe95a740fd526-l024",
                 "text": "Сад ћу спават', Боже, буд ми у помоћи!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "ћу",
+                    "en": "I shall"
+                  },
+                  {
+                    "sr": "спават',",
+                    "en": "sleep"
+                  },
+                  {
+                    "sr": "Боже,",
+                    "en": "God"
+                  },
+                  {
+                    "sr": "буд",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "помоћи!",
+                    "en": "help"
+                  }
+                ]
               }
             ]
           }
@@ -8804,7 +9496,268 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historic text; not independently human reviewed."
+        }
+      },
+      {
+        "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-9064-683fe95a740fd526",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BD%D0%BE%D1%9B%D0%B8_%D1%98%D0%B5...&oldid=11104",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-9064-683fe95a740fd526-en-meaning-89079d0cf1.txt",
+        "text_sha256": "89079d0cf145431dbc785e5aa90a49b32c2cb27c2c25bbb20f1c11749e211914",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "It Is Midnight…",
+        "stanzas": [
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s001",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s001-l001",
+                "text": "It is the peaceful hour of midnight; everyone sleeps,",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l001"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s001-l002",
+                "text": "I am awake; a candle lights my room.",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l002"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s002",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s002-l001",
+                "text": "At the table I sit on an old stool,",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l003"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s002-l002",
+                "text": "I have opened many books and look at them.",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s003",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s003-l001",
+                "text": "Here is one; its beginning: “Be honest,",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l005"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s003-l002",
+                "text": "Without vice your breast will be at peace.”",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s004",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s004-l001",
+                "text": "Another book teaches beautifully: “Virtue is",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l007"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s004-l002",
+                "text": "The sun's sister, and she too shines forever!”",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s005",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s005-l001",
+                "text": "The third in turn tells me: “Serve your people!",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l009"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s005-l002",
+                "text": "You owe it, so, brother, pay your debt.”",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l010"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s006",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s006-l001",
+                "text": "And the letters of the fourth say: “Learn, strive,",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l011"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s006-l002",
+                "text": "So in old age a dawn of peace may rise for you.”",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s007",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s007-l001",
+                "text": "And now I read the fifth book, oh delight!",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l013"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s007-l002",
+                "text": "In it there are nothing but songs of a Serbian son.",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l014"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s008",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s008-l001",
+                "text": "But I love you, dear songs, like flowers!",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l015"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s008-l002",
+                "text": "For you are full of fresh strength, full of happiness.",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s009",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s009-l001",
+                "text": "I carry you upon my little heart, you are the powers",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l017"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s009-l002",
+                "text": "That comfort a Serbian son in the middle of the night.",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l018"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s010",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s010-l001",
+                "text": "But look, there is no candle in the candlestick,",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l019"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s010-l002",
+                "text": "It has burnt out; and I too am already dozing.",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s011",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s011-l001",
+                "text": "And the glowing embers in the stove have gone,",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l021"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s011-l002",
+                "text": "But my sleeping place is warm!",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l022"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s012",
+            "lines": [
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s012-l001",
+                "text": "Good night to you, my songs, sacred powers!",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l023"
+                ]
+              },
+              {
+                "id": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1-s012-l002",
+                "text": "Now I shall sleep; God, be my help!",
+                "source_line_ids": [
+                  "PV-9064-683fe95a740fd526-l024"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-9064",
+          "sourceVersionId": "PV-9064-683fe95a740fd526",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BD%D0%BE%D1%9B%D0%B8_%D1%98%D0%B5...&oldid=11104",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-9064-683fe95a740fd526-en-meaning-89079d0cf1",
+          "sha256": "89079d0cf145431dbc785e5aa90a49b32c2cb27c2c25bbb20f1c11749e211914",
+          "rightsEvidence": "Historical authorial work of Aleksa Šantić (d.1924), exact source witness attributed under CC BY-SA; author index classifies the poem among 1888 works: https://sr.wikisource.org/wiki/Шантићеве_песме_1888. ; no modern editorial material copied."
+        }
       }
     ],
     "occurrences": [
@@ -8819,7 +9772,8 @@
     ],
     "stanza_ids": [
       "stanza-2"
-    ]
+    ],
+    "title_en": "It Is Midnight…"
   },
   {
     "id": "PW-ws-24025",

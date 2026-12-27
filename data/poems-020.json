@@ -25624,127 +25624,633 @@
               {
                 "id": "PV-9049-23a54eba5870d44f-l001",
                 "text": "Гледајте их, браћо мила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гледајте",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "их,",
+                    "en": "at them"
+                  },
+                  {
+                    "sr": "браћо",
+                    "en": "brothers"
+                  },
+                  {
+                    "sr": "мила,",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l002",
                 "text": "Два јелена, храбра, чила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Два",
+                    "en": "two"
+                  },
+                  {
+                    "sr": "јелена,",
+                    "en": "stags"
+                  },
+                  {
+                    "sr": "храбра,",
+                    "en": "brave"
+                  },
+                  {
+                    "sr": "чила",
+                    "en": "spirited"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l003",
                 "text": "Како с' боре",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "с'",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "боре",
+                    "en": "struggle"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l004",
                 "text": "Усред горе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Усред",
+                    "en": "in midst"
+                  },
+                  {
+                    "sr": "горе.",
+                    "en": "of forest"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l005",
                 "text": "Род су једног завичаја.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Род",
+                    "en": "kin"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "једног",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "завичаја.",
+                    "en": "homeland"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l006",
                 "text": "Па што чине окршаја?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "чине",
+                    "en": "make"
+                  },
+                  {
+                    "sr": "окршаја?",
+                    "en": "clash"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l007",
                 "text": "Е па зашто? - ја ћу рећи:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Е",
+                    "en": "well"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "зашто?",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "-",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "ћу",
+                    "en": "shall"
+                  },
+                  {
+                    "sr": "рећи:",
+                    "en": "tell"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l008",
                 "text": "С л'јеве стране јелен већи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "С",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "л'јеве",
+                    "en": "left"
+                  },
+                  {
+                    "sr": "стране",
+                    "en": "side"
+                  },
+                  {
+                    "sr": "јелен",
+                    "en": "stag"
+                  },
+                  {
+                    "sr": "већи,",
+                    "en": "larger"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l009",
                 "text": "Примак'о се томе мањем,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Примак'о",
+                    "en": "drew near"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "томе",
+                    "en": "to that"
+                  },
+                  {
+                    "sr": "мањем,",
+                    "en": "smaller"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l010",
                 "text": "Са поскаком и играњем;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "поскаком",
+                    "en": "leap"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "играњем;",
+                    "en": "play"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l011",
                 "text": "[И пољубит' шћео га је;]",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "[И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "пољубит'",
+                    "en": "to kiss"
+                  },
+                  {
+                    "sr": "шћео",
+                    "en": "wished"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "је;]",
+                    "en": "he did"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l012",
                 "text": "- Али овај и не хаје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "-",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "Али",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "овај",
+                    "en": "this one"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "хаје,",
+                    "en": "heeds"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l013",
                 "text": "За то братско миловање,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "братско",
+                    "en": "brotherly"
+                  },
+                  {
+                    "sr": "миловање,",
+                    "en": "caress"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l014",
                 "text": "Него злобно роговима",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Него",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "злобно",
+                    "en": "maliciously"
+                  },
+                  {
+                    "sr": "роговима",
+                    "en": "with horns"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l015",
                 "text": "Играње му прима.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Играње",
+                    "en": "play"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "прима.",
+                    "en": "receives"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l016",
                 "text": "Тад и овај смјело стаде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тад",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "овај",
+                    "en": "this one"
+                  },
+                  {
+                    "sr": "смјело",
+                    "en": "boldly"
+                  },
+                  {
+                    "sr": "стаде,",
+                    "en": "stood"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l017",
                 "text": "У борбу се с њиме даде.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "борбу",
+                    "en": "combat"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "њиме",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "даде.",
+                    "en": "engaged"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l018",
                 "text": "Ал' гле тамо зв'јери -",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал'",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "гле",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "тамо",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "зв'јери",
+                    "en": "beast"
+                  },
+                  {
+                    "sr": "-",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l019",
                 "text": "Што се виде с десне стране,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "виде",
+                    "en": "is seen"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "десне",
+                    "en": "right"
+                  },
+                  {
+                    "sr": "стране,",
+                    "en": "side"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l020",
                 "text": "Како својим оком мјери:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "својим",
+                    "en": "with its own"
+                  },
+                  {
+                    "sr": "оком",
+                    "en": "eye"
+                  },
+                  {
+                    "sr": "мјери:",
+                    "en": "measures"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l021",
                 "text": "Ал' ће бити за њу хране,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал'",
+                    "en": "surely"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "бити",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "њу",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "хране,",
+                    "en": "food"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l022",
                 "text": "Ако они не сложе се,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ако",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "они",
+                    "en": "they"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "сложе",
+                    "en": "agree"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "themselves"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l023",
                 "text": "У љубави не смире се!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "љубави",
+                    "en": "love"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "смире",
+                    "en": "settle down"
+                  },
+                  {
+                    "sr": "се!",
+                    "en": "themselves"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l024",
                 "text": "Јер кад братство, љубав споји",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "братство,",
+                    "en": "brotherhood"
+                  },
+                  {
+                    "sr": "љубав",
+                    "en": "love"
+                  },
+                  {
+                    "sr": "споји",
+                    "en": "unites"
+                  }
+                ]
               },
               {
                 "id": "PV-9049-23a54eba5870d44f-l025",
                 "text": "Душмана се тад не боји.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Душмана",
+                    "en": "foe"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "тад",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "боји.",
+                    "en": "fears"
+                  }
+                ]
               }
             ]
           }
@@ -25776,7 +26282,220 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historic text; not independently human reviewed."
+        }
+      },
+      {
+        "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-9049-23a54eba5870d44f",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D1%80%D0%B1%D0%B0&oldid=11088",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8.txt",
+        "text_sha256": "b7445f5bf84f97f6a66e1bfc5b60fbc9ea668cae0b9bd515e4a269966468fd75",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "The Struggle",
+        "stanzas": [
+          {
+            "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001",
+            "lines": [
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l001",
+                "text": "Look at them, dear brothers,",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l001"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l002",
+                "text": "Two stags, brave and spirited,",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l002"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l003",
+                "text": "How they struggle",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l003"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l004",
+                "text": "In the midst of the forest.",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l004"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l005",
+                "text": "They are kin from one homeland.",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l005"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l006",
+                "text": "Then why do they clash?",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l006"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l007",
+                "text": "Well, why? — I shall tell you:",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l007"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l008",
+                "text": "On the left side, the larger stag",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l008"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l009",
+                "text": "Drew near to the smaller one,",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l009"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l010",
+                "text": "With a leap and playful gestures;",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l010"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l011",
+                "text": "[And he wished to kiss him;]",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l011"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l012",
+                "text": "— But this one paid no heed",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l012"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l013",
+                "text": "To that brotherly caress,",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l013"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l014",
+                "text": "But maliciously with his horns",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l014"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l015",
+                "text": "Receives his playfulness.",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l015"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l016",
+                "text": "Then the other stood boldly",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l016"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l017",
+                "text": "And engaged in combat with him.",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l017"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l018",
+                "text": "But look at that beast there —",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l018"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l019",
+                "text": "That can be seen on the right,",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l019"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l020",
+                "text": "How it sizes them up with its eye:",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l020"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l021",
+                "text": "There will surely be food for it",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l021"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l022",
+                "text": "If those two do not agree,",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l022"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l023",
+                "text": "And do not settle down in love!",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l023"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l024",
+                "text": "For when love unites brotherhood,",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l024"
+                ]
+              },
+              {
+                "id": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8-s001-l025",
+                "text": "Then it does not fear the foe.",
+                "source_line_ids": [
+                  "PV-9049-23a54eba5870d44f-l025"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-9049",
+          "sourceVersionId": "PV-9049-23a54eba5870d44f",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D1%80%D0%B1%D0%B0&oldid=11088",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-9049-23a54eba5870d44f-en-meaning-b7445f5bf8",
+          "sha256": "b7445f5bf84f97f6a66e1bfc5b60fbc9ea668cae0b9bd515e4a269966468fd75",
+          "rightsEvidence": "Historical authorial work of Aleksa Šantić (d.1924), exact source witness attributed under CC BY-SA; author index classifies the poem among 1888 works: https://sr.wikisource.org/wiki/Шантићеве_песме_1888. ; no modern editorial material copied."
+        }
       }
     ],
     "occurrences": [
@@ -25788,7 +26507,8 @@
         "source_label": "Борба",
         "source_occurrence_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D1%80%D0%B1%D0%B0&oldid=11088"
       }
-    ]
+    ],
+    "title_en": "The Struggle"
   },
   {
     "id": "PW-ws-24013",

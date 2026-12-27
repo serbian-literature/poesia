@@ -859,152 +859,812 @@
               {
                 "id": "PV-26583-c91b6e950dad830a-l002",
                 "text": "Лако ти је рећи, побро,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "easy",
+                    "sr": "Лако"
+                  },
+                  {
+                    "en": "to you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "say",
+                    "sr": "рећи,"
+                  },
+                  {
+                    "en": "brother",
+                    "sr": "побро,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l003",
                 "text": "»Нек ми нико већ не зја!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "»Нек"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ми"
+                  },
+                  {
+                    "en": "nobody",
+                    "sr": "нико"
+                  },
+                  {
+                    "en": "any longer",
+                    "sr": "већ"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "bother",
+                    "sr": "зја!"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l004",
                 "text": "Да по народ биће добро,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "по"
+                  },
+                  {
+                    "en": "people",
+                    "sr": "народ"
+                  },
+                  {
+                    "en": "will be",
+                    "sr": "биће"
+                  },
+                  {
+                    "en": "good",
+                    "sr": "добро,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l005",
                 "text": "Од цара се увдам ја.«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "emperor",
+                    "sr": "цара"
+                  },
+                  {
+                    "en": "myself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "hope",
+                    "sr": "увдам"
+                  },
+                  {
+                    "en": "I",
+                    "sr": "ја.«"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l006",
                 "text": "»Биће добро и ја велим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "will be",
+                    "sr": "»Биће"
+                  },
+                  {
+                    "en": "good",
+                    "sr": "добро"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "I",
+                    "sr": "ја"
+                  },
+                  {
+                    "en": "say",
+                    "sr": "велим,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l007",
                 "text": "Будемо ли вредни ми,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "we are",
+                    "sr": "Будемо"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли"
+                  },
+                  {
+                    "en": "diligent",
+                    "sr": "вредни"
+                  },
+                  {
+                    "en": "we",
+                    "sr": "ми,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l008",
                 "text": "То је што од срца желим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "То"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "what",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срца"
+                  },
+                  {
+                    "en": "I wish",
+                    "sr": "желим,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l009",
                 "text": "Да бдијемо скупа сви.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "we keep watch",
+                    "sr": "бдијемо"
+                  },
+                  {
+                    "en": "together",
+                    "sr": "скупа"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "сви."
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l010",
                 "text": "Јер када се крвца лије",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "Јер"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "када"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "blood",
+                    "sr": "крвца"
+                  },
+                  {
+                    "en": "sheds",
+                    "sr": "лије"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l011",
                 "text": "За свој живот, за свој храм,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "За"
+                  },
+                  {
+                    "en": "one's",
+                    "sr": "свој"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живот,"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "one's",
+                    "sr": "свој"
+                  },
+                  {
+                    "en": "temple",
+                    "sr": "храм,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l012",
                 "text": "Још ако се бодро бдије,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "still",
+                    "sr": "Још"
+                  },
+                  {
+                    "en": "if",
+                    "sr": "ако"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "bravely",
+                    "sr": "бодро"
+                  },
+                  {
+                    "en": "keeps watch",
+                    "sr": "бдије,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l013",
                 "text": "Онда, вјеруј, пада срам.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "then",
+                    "sr": "Онда,"
+                  },
+                  {
+                    "en": "believe",
+                    "sr": "вјеруј,"
+                  },
+                  {
+                    "en": "falls",
+                    "sr": "пада"
+                  },
+                  {
+                    "en": "shame",
+                    "sr": "срам."
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l014",
                 "text": "Та и сам знаш, сјећај с' само,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "indeed",
+                    "sr": "Та"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "yourself",
+                    "sr": "сам"
+                  },
+                  {
+                    "en": "you know",
+                    "sr": "знаш,"
+                  },
+                  {
+                    "en": "remember",
+                    "sr": "сјећај"
+                  },
+                  {
+                    "en": "yourself",
+                    "sr": "с'"
+                  },
+                  {
+                    "en": "only",
+                    "sr": "само,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l015",
                 "text": "Кад се за лов боре два,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "prey",
+                    "sr": "лов"
+                  },
+                  {
+                    "en": "fight",
+                    "sr": "боре"
+                  },
+                  {
+                    "en": "two",
+                    "sr": "два,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l016",
                 "text": "Лија, ђаво, дође л' тамо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "fox",
+                    "sr": "Лија,"
+                  },
+                  {
+                    "en": "devil",
+                    "sr": "ђаво,"
+                  },
+                  {
+                    "en": "comes",
+                    "sr": "дође"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "there",
+                    "sr": "тамо,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l017",
                 "text": "Залуду им мука сва!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in vain",
+                    "sr": "Залуду"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "им"
+                  },
+                  {
+                    "en": "toil",
+                    "sr": "мука"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "сва!"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l018",
                 "text": "И кад сунце мраци крију,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунце"
+                  },
+                  {
+                    "en": "darknesses",
+                    "sr": "мраци"
+                  },
+                  {
+                    "en": "hide",
+                    "sr": "крију,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l019",
                 "text": "Сијати нам може зар?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "shine",
+                    "sr": "Сијати"
+                  },
+                  {
+                    "en": "upon us",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "може"
+                  },
+                  {
+                    "en": "really",
+                    "sr": "зар?"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l020",
                 "text": "Гдје се врази плету, вију,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Гдје"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "devils",
+                    "sr": "врази"
+                  },
+                  {
+                    "en": "interweave",
+                    "sr": "плету,"
+                  },
+                  {
+                    "en": "coil",
+                    "sr": "вију,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l021",
                 "text": "Шта ту може чинит цар?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "what",
+                    "sr": "Шта"
+                  },
+                  {
+                    "en": "there",
+                    "sr": "ту"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "може"
+                  },
+                  {
+                    "en": "do",
+                    "sr": "чинит"
+                  },
+                  {
+                    "en": "emperor",
+                    "sr": "цар?"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l022",
                 "text": "Ђаволи су сви до један,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "devils",
+                    "sr": "Ђаволи"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "сви"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "до"
+                  },
+                  {
+                    "en": "one",
+                    "sr": "један,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l023",
                 "text": "Нек у пакла иду дно —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нек"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "hell",
+                    "sr": "пакла"
+                  },
+                  {
+                    "en": "go",
+                    "sr": "иду"
+                  },
+                  {
+                    "en": "bottom",
+                    "sr": "дно"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l024",
                 "text": "Да постане народ б'један",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "becomes",
+                    "sr": "постане"
+                  },
+                  {
+                    "en": "people",
+                    "sr": "народ"
+                  },
+                  {
+                    "en": "wretched",
+                    "sr": "б'један"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l025",
                 "text": "То је њино благо сво.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "То"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "њино"
+                  },
+                  {
+                    "en": "treasure",
+                    "sr": "благо"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "сво."
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l026",
                 "text": "Кад од старца праве јарца,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "old man",
+                    "sr": "старца"
+                  },
+                  {
+                    "en": "make",
+                    "sr": "праве"
+                  },
+                  {
+                    "en": "goat",
+                    "sr": "јарца,"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l027",
                 "text": "А од јарца магарца;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "goat",
+                    "sr": "јарца"
+                  },
+                  {
+                    "en": "donkey",
+                    "sr": "магарца;"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l028",
                 "text": "Кад нас — добрим кб бајаги —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "good",
+                    "sr": "добрим"
+                  },
+                  {
+                    "en": "as [reading кб]",
+                    "sr": "кб"
+                  },
+                  {
+                    "en": "supposedly",
+                    "sr": "бајаги"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l029",
                 "text": "Заједају као пси:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bite",
+                    "sr": "Заједају"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "као"
+                  },
+                  {
+                    "en": "dogs",
+                    "sr": "пси:"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l030",
                 "text": "Онда прости, брате драги!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "then",
+                    "sr": "Онда"
+                  },
+                  {
+                    "en": "forgive",
+                    "sr": "прости,"
+                  },
+                  {
+                    "en": "brother",
+                    "sr": "брате"
+                  },
+                  {
+                    "en": "dear",
+                    "sr": "драги!"
+                  }
+                ]
               },
               {
                 "id": "PV-26583-c91b6e950dad830a-l031",
                 "text": "Што не мислим као ти. —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "because",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "I think",
+                    "sr": "мислим"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "као"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "ти."
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               }
             ]
           }
@@ -1055,7 +1715,255 @@
         ],
         "previous_version_id": "PV-26583-c91b6e950dad830a",
         "previous_text_sha256": "c91b6e950dad830a0066d12942c4c3e098fe09e1b26b91d3193ea481c60c7c93",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-26583-8ecaacda259c175f",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5&oldid=128206",
+        "edition_id": "PC-374847bbe5df",
+        "text_path": "texts/PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b.txt",
+        "text_sha256": "e7bc96dc1b52e9a324dbc51219d501ad2d021573731f8028e15cdc67b5266720",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To Someone",
+        "card": {
+          "recordId": "poesia:PW-ws-26583",
+          "sourceVersionId": "PV-26583-8ecaacda259c175f",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5&oldid=128206",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b",
+          "sha256": "e7bc96dc1b52e9a324dbc51219d501ad2d021573731f8028e15cdc67b5266720",
+          "rightsEvidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Срп. Новине 1849, бр. 35.; Јован Илић: Целокупна дела, страна 71 , Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001",
+            "lines": [
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l001",
+                "text": "It is easy for you to say, brother,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l002"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l002",
+                "text": "\"Let nobody bother me any longer!",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l003"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l003",
+                "text": "That things will go well for the people,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l004"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l004",
+                "text": "In the emperor I place my hope.\"",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l005"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l005",
+                "text": "\"It will go well, I say so too,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l006"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l006",
+                "text": "If we prove diligent ourselves,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l007"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l007",
+                "text": "This is what I wish from my heart,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l008"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l008",
+                "text": "That all of us keep watch together.",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l009"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l009",
+                "text": "For when blood is shed",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l010"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l010",
+                "text": "For one's life, for one's temple,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l011"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l011",
+                "text": "And when the vigil is kept bravely,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l012"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l012",
+                "text": "Then, believe me, shame falls.",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l013"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l013",
+                "text": "You know this yourself, just remember,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l014"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l014",
+                "text": "When two contend for prey,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l015"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l015",
+                "text": "If the fox, the devil, comes there,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l016"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l016",
+                "text": "All their toil is in vain!",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l017"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l017",
+                "text": "And when darkness hides the sun,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l018"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l018",
+                "text": "Can it shine upon us then?",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l019"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l019",
+                "text": "Where devils interweave and coil,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l020"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l020",
+                "text": "What can the emperor do there?",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l021"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l021",
+                "text": "They are all devils to a man,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l022"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l022",
+                "text": "Let them go to the depths of hell —",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l023"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l023",
+                "text": "To make the people wretched",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l024"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l024",
+                "text": "Is all their treasure.",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l025"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l025",
+                "text": "When they make a goat of an old man,",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l026"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l026",
+                "text": "And of a goat a donkey;",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l027"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l027",
+                "text": "When they — supposedly good men —",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l028"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l028",
+                "text": "Bite us like dogs:",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l029"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l029",
+                "text": "Then forgive me, dear brother!",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l030"
+                ]
+              },
+              {
+                "id": "PV-26583-8ecaacda259c175f-en-meaning-e7bc96dc1b-s001-l030",
+                "text": "For not thinking as you do.\" —",
+                "source_line_ids": [
+                  "PV-26583-c91b6e950dad830a-l031"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

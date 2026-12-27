@@ -7104,7 +7104,21 @@
               {
                 "id": "PV-26540-ab90db6816789199-l002",
                 "text": "(При укопу говорено)",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "at",
+                    "sr": "(При"
+                  },
+                  {
+                    "en": "burial",
+                    "sr": "укопу"
+                  },
+                  {
+                    "en": "spoken",
+                    "sr": "говорено)"
+                  }
+                ]
               }
             ]
           },
@@ -7114,22 +7128,122 @@
               {
                 "id": "PV-26540-ab90db6816789199-l003",
                 "text": "Mрак наступи — крвна муња с'јевну",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "darkness [Latin M]",
+                    "sr": "Mрак"
+                  },
+                  {
+                    "en": "came",
+                    "sr": "наступи"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "bloody",
+                    "sr": "крвна"
+                  },
+                  {
+                    "en": "lightning",
+                    "sr": "муња"
+                  },
+                  {
+                    "en": "flashed",
+                    "sr": "с'јевну"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l004",
                 "text": "Авај стр'јело! зар у срце наше?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "alas",
+                    "sr": "Авај"
+                  },
+                  {
+                    "en": "arrow",
+                    "sr": "стр'јело!"
+                  },
+                  {
+                    "en": "really",
+                    "sr": "зар"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срце"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наше?"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l005",
                 "text": "Та докле ће злобне коби ваше,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "indeed",
+                    "sr": "Та"
+                  },
+                  {
+                    "en": "how long",
+                    "sr": "докле"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "malicious",
+                    "sr": "злобне"
+                  },
+                  {
+                    "en": "fates",
+                    "sr": "коби"
+                  },
+                  {
+                    "en": "yours",
+                    "sr": "ваше,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l006",
                 "text": "Ћуд над нама освећиват гњевну?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "will",
+                    "sr": "Ћуд"
+                  },
+                  {
+                    "en": "upon",
+                    "sr": "над"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нама"
+                  },
+                  {
+                    "en": "take vengeance",
+                    "sr": "освећиват"
+                  },
+                  {
+                    "en": "angry",
+                    "sr": "гњевну?"
+                  }
+                ]
               }
             ]
           },
@@ -7139,22 +7253,134 @@
               {
                 "id": "PV-26540-ab90db6816789199-l007",
                 "text": "Да ни Дана, ким се сав св'јет тјеши",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "not even",
+                    "sr": "ни"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "Дана,"
+                  },
+                  {
+                    "en": "with which",
+                    "sr": "ким"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "whole",
+                    "sr": "сав"
+                  },
+                  {
+                    "en": "world",
+                    "sr": "св'јет"
+                  },
+                  {
+                    "en": "comforts",
+                    "sr": "тјеши"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l008",
                 "text": "Мирно нама пробавити није;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "peacefully",
+                    "sr": "Мирно"
+                  },
+                  {
+                    "en": "by us",
+                    "sr": "нама"
+                  },
+                  {
+                    "en": "spend",
+                    "sr": "пробавити"
+                  },
+                  {
+                    "en": "is not",
+                    "sr": "није;"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l009",
                 "text": "Нав'јек горке Срб да сузе лије:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "forever",
+                    "sr": "Нав'јек"
+                  },
+                  {
+                    "en": "bitter",
+                    "sr": "горке"
+                  },
+                  {
+                    "en": "Serb",
+                    "sr": "Срб"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "tears",
+                    "sr": "сузе"
+                  },
+                  {
+                    "en": "sheds",
+                    "sr": "лије:"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l010",
                 "text": "То је, то је чим нам судба спјеши.!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "То"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "то"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "what",
+                    "sr": "чим"
+                  },
+                  {
+                    "en": "for us",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "fate",
+                    "sr": "судба"
+                  },
+                  {
+                    "en": "hastens",
+                    "sr": "спјеши.!"
+                  }
+                ]
               }
             ]
           },
@@ -7164,17 +7390,83 @@
               {
                 "id": "PV-26540-ab90db6816789199-l011",
                 "text": "Смртни! баци тамни поглед доље,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "mortal",
+                    "sr": "Смртни!"
+                  },
+                  {
+                    "en": "cast",
+                    "sr": "баци"
+                  },
+                  {
+                    "en": "dark",
+                    "sr": "тамни"
+                  },
+                  {
+                    "en": "gaze",
+                    "sr": "поглед"
+                  },
+                  {
+                    "en": "down",
+                    "sr": "доље,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l012",
                 "text": "Познај горку судбу твоју боље,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "recognize",
+                    "sr": "Познај"
+                  },
+                  {
+                    "en": "bitter",
+                    "sr": "горку"
+                  },
+                  {
+                    "en": "destiny",
+                    "sr": "судбу"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твоју"
+                  },
+                  {
+                    "en": "better",
+                    "sr": "боље,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l013",
                 "text": "И сујету трошног твога т'јела.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "vanity",
+                    "sr": "сујету"
+                  },
+                  {
+                    "en": "of frail",
+                    "sr": "трошног"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твога"
+                  },
+                  {
+                    "en": "body",
+                    "sr": "т'јела."
+                  }
+                ]
               }
             ]
           },
@@ -7184,17 +7476,91 @@
               {
                 "id": "PV-26540-ab90db6816789199-l014",
                 "text": "Сан и магла пред нама се пружа,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dream",
+                    "sr": "Сан"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "mist",
+                    "sr": "магла"
+                  },
+                  {
+                    "en": "before",
+                    "sr": "пред"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нама"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "extends",
+                    "sr": "пружа,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l015",
                 "text": "Самртности све обима стужа :",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of mortality",
+                    "sr": "Самртности"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "encloses",
+                    "sr": "обима"
+                  },
+                  {
+                    "en": "chill",
+                    "sr": "стужа"
+                  },
+                  {
+                    "en": ":",
+                    "sr": ":"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l016",
                 "text": "»Добра дјела тек остају ц'јела«.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "good",
+                    "sr": "»Добра"
+                  },
+                  {
+                    "en": "deeds",
+                    "sr": "дјела"
+                  },
+                  {
+                    "en": "alone",
+                    "sr": "тек"
+                  },
+                  {
+                    "en": "endure",
+                    "sr": "остају"
+                  },
+                  {
+                    "en": "whole",
+                    "sr": "ц'јела«."
+                  }
+                ]
               }
             ]
           },
@@ -7204,22 +7570,110 @@
               {
                 "id": "PV-26540-ab90db6816789199-l017",
                 "text": "Чим се гордиш, ти Србијо тужна?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of what",
+                    "sr": "Чим"
+                  },
+                  {
+                    "en": "yourself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "boast",
+                    "sr": "гордиш,"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "Serbia",
+                    "sr": "Србијо"
+                  },
+                  {
+                    "en": "sad",
+                    "sr": "тужна?"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l018",
                 "text": "Паде в'јенац дичне славе твоје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "fell",
+                    "sr": "Паде"
+                  },
+                  {
+                    "en": "wreath",
+                    "sr": "в'јенац"
+                  },
+                  {
+                    "en": "of noble",
+                    "sr": "дичне"
+                  },
+                  {
+                    "en": "glory",
+                    "sr": "славе"
+                  },
+                  {
+                    "en": "yours",
+                    "sr": "твоје,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l019",
                 "text": "Чојковића у окриље своје",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Čojković",
+                    "sr": "Чојковића"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "embrace",
+                    "sr": "окриље"
+                  },
+                  {
+                    "en": "its",
+                    "sr": "своје"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l020",
                 "text": "Смрт однесе кано роба сужна!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "death",
+                    "sr": "Смрт"
+                  },
+                  {
+                    "en": "carried away",
+                    "sr": "однесе"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кано"
+                  },
+                  {
+                    "en": "slave",
+                    "sr": "роба"
+                  },
+                  {
+                    "en": "captive",
+                    "sr": "сужна!"
+                  }
+                ]
               }
             ]
           },
@@ -7229,22 +7683,130 @@
               {
                 "id": "PV-26540-ab90db6816789199-l021",
                 "text": "Оног који небо с земљом споји,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "him",
+                    "sr": "Оног"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "који"
+                  },
+                  {
+                    "en": "heaven",
+                    "sr": "небо"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "earth",
+                    "sr": "земљом"
+                  },
+                  {
+                    "en": "joined",
+                    "sr": "споји,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l022",
                 "text": "Кој' се диже врх звјездана свода,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "who",
+                    "sr": "Кој'"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "rose",
+                    "sr": "диже"
+                  },
+                  {
+                    "en": "above",
+                    "sr": "врх"
+                  },
+                  {
+                    "en": "starry",
+                    "sr": "звјездана"
+                  },
+                  {
+                    "en": "vault",
+                    "sr": "свода,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l023",
                 "text": "А на дику свег српскога рода:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "pride",
+                    "sr": "дику"
+                  },
+                  {
+                    "en": "of whole",
+                    "sr": "свег"
+                  },
+                  {
+                    "en": "Serbian",
+                    "sr": "српскога"
+                  },
+                  {
+                    "en": "people",
+                    "sr": "рода:"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l024",
                 "text": "Прах и пепо сад пред нама стоји!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dust",
+                    "sr": "Прах"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "ashes",
+                    "sr": "пепо"
+                  },
+                  {
+                    "en": "now",
+                    "sr": "сад"
+                  },
+                  {
+                    "en": "before",
+                    "sr": "пред"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нама"
+                  },
+                  {
+                    "en": "stand",
+                    "sr": "стоји!"
+                  }
+                ]
               }
             ]
           },
@@ -7254,17 +7816,87 @@
               {
                 "id": "PV-26540-ab90db6816789199-l025",
                 "text": "Св'јећо славе, утрни, не гори,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "candle",
+                    "sr": "Св'јећо"
+                  },
+                  {
+                    "en": "of glory",
+                    "sr": "славе,"
+                  },
+                  {
+                    "en": "go out",
+                    "sr": "утрни,"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "burn",
+                    "sr": "гори,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l026",
                 "text": "Срце тужно у камен се створи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "heart",
+                    "sr": "Срце"
+                  },
+                  {
+                    "en": "sorrowful",
+                    "sr": "тужно"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "stone",
+                    "sr": "камен"
+                  },
+                  {
+                    "en": "yourself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "turn",
+                    "sr": "створи,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l027",
                 "text": "Јера нема, нема више њега.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "because",
+                    "sr": "Јера"
+                  },
+                  {
+                    "en": "there is no",
+                    "sr": "нема,"
+                  },
+                  {
+                    "en": "there is no",
+                    "sr": "нема"
+                  },
+                  {
+                    "en": "more",
+                    "sr": "више"
+                  },
+                  {
+                    "en": "him",
+                    "sr": "њега."
+                  }
+                ]
               }
             ]
           },
@@ -7274,17 +7906,79 @@
               {
                 "id": "PV-26540-ab90db6816789199-l028",
                 "text": "Чојковића изгубисмо славног,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Čojković",
+                    "sr": "Чојковића"
+                  },
+                  {
+                    "en": "we lost",
+                    "sr": "изгубисмо"
+                  },
+                  {
+                    "en": "glorious",
+                    "sr": "славног,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l029",
                 "text": "Коме земља не породи равног,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to whom",
+                    "sr": "Коме"
+                  },
+                  {
+                    "en": "earth",
+                    "sr": "земља"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "brought forth",
+                    "sr": "породи"
+                  },
+                  {
+                    "en": "equal",
+                    "sr": "равног,"
+                  }
+                ]
               },
               {
                 "id": "PV-26540-ab90db6816789199-l030",
                 "text": "Док је св'јета и сунца Божјега.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "as long as",
+                    "sr": "Док"
+                  },
+                  {
+                    "en": "there is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "world",
+                    "sr": "св'јета"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунца"
+                  },
+                  {
+                    "en": "God's",
+                    "sr": "Божјега."
+                  }
+                ]
               }
             ]
           }
@@ -7335,7 +8029,288 @@
         ],
         "previous_version_id": "PV-26540-ab90db6816789199",
         "previous_text_sha256": "ab90db6816789199f4b90d43175fe5ad5f028d9659f28ca2dfe94de67836f539",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-26540-197145bc363d8b90",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%BF%D0%BB%D0%B0%D1%87_%D0%A1%D0%B8%D0%BC%D0%B5_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0&oldid=128178",
+        "edition_id": "PC-374847bbe5df",
+        "text_path": "texts/PV-26540-197145bc363d8b90-en-meaning-dc44385674.txt",
+        "text_sha256": "dc443856749b6df23d9737676f8f8c683d8023395146719a0249860ccff14e78",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Lament for Sima Milutinović",
+        "card": {
+          "recordId": "poesia:PW-ws-26540",
+          "sourceVersionId": "PV-26540-197145bc363d8b90",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%BF%D0%BB%D0%B0%D1%87_%D0%A1%D0%B8%D0%BC%D0%B5_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0&oldid=128178",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-26540-197145bc363d8b90-en-meaning-dc44385674",
+          "sha256": "dc443856749b6df23d9737676f8f8c683d8023395146719a0249860ccff14e78",
+          "rightsEvidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Подунавка 1848, бр. 2; Пјесме 1854.; Јован Илић: Целокупна дела, страна 40 - 3741 , Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s001",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s001-l001",
+                "text": "(Spoken at the burial)",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l002"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s002",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s002-l001",
+                "text": "Darkness came — a bloody lightning flash",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l003"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s002-l002",
+                "text": "Alas, arrow! Into our very hearts?",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l004"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s002-l003",
+                "text": "How long shall your malicious fates",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l005"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s002-l004",
+                "text": "Exact their angry will upon us?",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s003",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s003-l001",
+                "text": "That not even the Day which comforts the world",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l007"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s003-l002",
+                "text": "Can be spent peacefully by us;",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l008"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s003-l003",
+                "text": "That the Serb may forever shed bitter tears:",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l009"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s003-l004",
+                "text": "That is what our fate hastens upon us!",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l010"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s004",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s004-l001",
+                "text": "Mortal! Cast your sombre gaze downwards,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l011"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s004-l002",
+                "text": "Understand better your bitter destiny,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l012"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s004-l003",
+                "text": "And the vanity of your frail body.",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s005",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s005-l001",
+                "text": "Dream and mist extend before us,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l014"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s005-l002",
+                "text": "The chill of mortality encloses everything:",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l015"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s005-l003",
+                "text": "\"Good deeds alone endure whole.\"",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s006",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s006-l001",
+                "text": "Of what can you be proud, sad Serbia?",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l017"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s006-l002",
+                "text": "The wreath of your noble glory has fallen,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l018"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s006-l003",
+                "text": "Death into its own embrace",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l019"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s006-l004",
+                "text": "Bore Čojković like a captive slave!",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s007",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s007-l001",
+                "text": "He who joined heaven to earth,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l021"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s007-l002",
+                "text": "Who rose above the starry vault,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l022"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s007-l003",
+                "text": "To the pride of the whole Serbian people:",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l023"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s007-l004",
+                "text": "Dust and ashes now stand before us!",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s008",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s008-l001",
+                "text": "Candle of glory, go out, do not burn,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l025"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s008-l002",
+                "text": "Sorrowful heart, turn into stone,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l026"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s008-l003",
+                "text": "For there is no more, no more of him.",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l027"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s009",
+            "lines": [
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s009-l001",
+                "text": "We have lost the glorious Čojković,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l028"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s009-l002",
+                "text": "Whose equal earth has not brought forth,",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l029"
+                ]
+              },
+              {
+                "id": "PV-26540-197145bc363d8b90-en-meaning-dc44385674-s009-l003",
+                "text": "For as long as the world and God's sun endure.",
+                "source_line_ids": [
+                  "PV-26540-ab90db6816789199-l030"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

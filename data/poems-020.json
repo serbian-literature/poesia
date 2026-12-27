@@ -28,22 +28,94 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l002",
                 "text": "Оде. Куд оде тако?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "gone",
+                    "sr": "Оде."
+                  },
+                  {
+                    "en": "whither",
+                    "sr": "Куд"
+                  },
+                  {
+                    "en": "gone",
+                    "sr": "оде"
+                  },
+                  {
+                    "en": "thus",
+                    "sr": "тако?"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l003",
                 "text": "Зар тужан приспје час,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "really",
+                    "sr": "Зар"
+                  },
+                  {
+                    "en": "sorrowful",
+                    "sr": "тужан"
+                  },
+                  {
+                    "en": "arrived",
+                    "sr": "приспје"
+                  },
+                  {
+                    "en": "hour",
+                    "sr": "час,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l004",
                 "text": "Да нав'јек твој нам јако",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "forever",
+                    "sr": "нав'јек"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твој"
+                  },
+                  {
+                    "en": "for us",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "utterly",
+                    "sr": "јако"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l005",
                 "text": "Зан'јеми лијеп глас?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "fell silent",
+                    "sr": "Зан'јеми"
+                  },
+                  {
+                    "en": "lovely",
+                    "sr": "лијеп"
+                  },
+                  {
+                    "en": "voice",
+                    "sr": "глас?"
+                  }
+                ]
               }
             ]
           },
@@ -53,22 +125,90 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l006",
                 "text": "И сунце које сину",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунце"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "које"
+                  },
+                  {
+                    "en": "shone",
+                    "sr": "сину"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l007",
                 "text": "Ко вјечни Божји рај,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "like",
+                    "sr": "Ко"
+                  },
+                  {
+                    "en": "eternal",
+                    "sr": "вјечни"
+                  },
+                  {
+                    "en": "God's",
+                    "sr": "Божји"
+                  },
+                  {
+                    "en": "paradise",
+                    "sr": "рај,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l008",
                 "text": "Зар тако нагло мину",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "really",
+                    "sr": "Зар"
+                  },
+                  {
+                    "en": "thus",
+                    "sr": "тако"
+                  },
+                  {
+                    "en": "swiftly",
+                    "sr": "нагло"
+                  },
+                  {
+                    "en": "vanished",
+                    "sr": "мину"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l009",
                 "text": "Живота твога крај?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "of life",
+                    "sr": "Живота"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твога"
+                  },
+                  {
+                    "en": "end",
+                    "sr": "крај?"
+                  }
+                ]
               }
             ]
           },
@@ -78,22 +218,102 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l010",
                 "text": "О добри друже, гдје си?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "O",
+                    "sr": "О"
+                  },
+                  {
+                    "en": "good",
+                    "sr": "добри"
+                  },
+                  {
+                    "en": "friend",
+                    "sr": "друже,"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "гдје"
+                  },
+                  {
+                    "en": "are you",
+                    "sr": "си?"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l011",
                 "text": "Гдје духа твога плам?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Гдје"
+                  },
+                  {
+                    "en": "of spirit",
+                    "sr": "духа"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твога"
+                  },
+                  {
+                    "en": "flame",
+                    "sr": "плам?"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l012",
                 "text": "За трнов в'јенац све си,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "За"
+                  },
+                  {
+                    "en": "thorny",
+                    "sr": "трнов"
+                  },
+                  {
+                    "en": "wreath",
+                    "sr": "в'јенац"
+                  },
+                  {
+                    "en": "everything",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "you have",
+                    "sr": "си,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l013",
                 "text": "И живот дао сам.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живот"
+                  },
+                  {
+                    "en": "gave",
+                    "sr": "дао"
+                  },
+                  {
+                    "en": "alone",
+                    "sr": "сам."
+                  }
+                ]
               }
             ]
           },
@@ -103,22 +323,86 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l014",
                 "text": "Орфеа лиром јасном",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of Orpheus",
+                    "sr": "Орфеа"
+                  },
+                  {
+                    "en": "with lyre",
+                    "sr": "лиром"
+                  },
+                  {
+                    "en": "clear",
+                    "sr": "јасном"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l015",
                 "text": "Тек поче јављат дан,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "just",
+                    "sr": "Тек"
+                  },
+                  {
+                    "en": "began",
+                    "sr": "поче"
+                  },
+                  {
+                    "en": "announce",
+                    "sr": "јављат"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "дан,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l016",
                 "text": "Ал' твојом пјесмом красном",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Ал'"
+                  },
+                  {
+                    "en": "with your",
+                    "sr": "твојом"
+                  },
+                  {
+                    "en": "song",
+                    "sr": "пјесмом"
+                  },
+                  {
+                    "en": "beautiful",
+                    "sr": "красном"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l017",
                 "text": "Завлада вјечни сан.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "gained dominion",
+                    "sr": "Завлада"
+                  },
+                  {
+                    "en": "eternal",
+                    "sr": "вјечни"
+                  },
+                  {
+                    "en": "sleep",
+                    "sr": "сан."
+                  }
+                ]
               }
             ]
           },
@@ -128,22 +412,94 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l018",
                 "text": "У дивном збору сада",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "wondrous",
+                    "sr": "дивном"
+                  },
+                  {
+                    "en": "assembly",
+                    "sr": "збору"
+                  },
+                  {
+                    "en": "now",
+                    "sr": "сада"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l019",
                 "text": "Анђелски гдјено лик,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "angelic",
+                    "sr": "Анђелски"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "гдјено"
+                  },
+                  {
+                    "en": "countenance",
+                    "sr": "лик,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l020",
                 "text": "Гдје вјечна љубав влада,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Гдје"
+                  },
+                  {
+                    "en": "eternal",
+                    "sr": "вјечна"
+                  },
+                  {
+                    "en": "love",
+                    "sr": "љубав"
+                  },
+                  {
+                    "en": "reigns",
+                    "sr": "влада,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l021",
                 "text": "Твој љупки ори с' клик.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "your",
+                    "sr": "Твој"
+                  },
+                  {
+                    "en": "gracious",
+                    "sr": "љупки"
+                  },
+                  {
+                    "en": "resounds",
+                    "sr": "ори"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "с'"
+                  },
+                  {
+                    "en": "cry",
+                    "sr": "клик."
+                  }
+                ]
               }
             ]
           },
@@ -153,22 +509,98 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l022",
                 "text": "Јуначе: збогом! збогом!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "hero",
+                    "sr": "Јуначе:"
+                  },
+                  {
+                    "en": "farewell",
+                    "sr": "збогом!"
+                  },
+                  {
+                    "en": "farewell",
+                    "sr": "збогом!"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l023",
                 "text": "У смрт, у тамни гроб,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "into",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "death",
+                    "sr": "смрт,"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "dark",
+                    "sr": "тамни"
+                  },
+                  {
+                    "en": "grave",
+                    "sr": "гроб,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l024",
                 "text": "Ко жељном скаче ногом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "who",
+                    "sr": "Ко"
+                  },
+                  {
+                    "en": "willing",
+                    "sr": "жељном"
+                  },
+                  {
+                    "en": "leaps",
+                    "sr": "скаче"
+                  },
+                  {
+                    "en": "with foot",
+                    "sr": "ногом,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l025",
                 "text": "Витез је а не роб.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "knight",
+                    "sr": "Витез"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "а"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "slave",
+                    "sr": "роб."
+                  }
+                ]
               }
             ]
           },
@@ -178,22 +610,102 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l026",
                 "text": "Крст свој ко прими на се,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "cross",
+                    "sr": "Крст"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "свој"
+                  },
+                  {
+                    "en": "whoever",
+                    "sr": "ко"
+                  },
+                  {
+                    "en": "takes",
+                    "sr": "прими"
+                  },
+                  {
+                    "en": "upon",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "се,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l027",
                 "text": "Господу он је драг;",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "to Lord",
+                    "sr": "Господу"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "dear",
+                    "sr": "драг;"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l028",
                 "text": "Крстом се свијет спасе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "by Cross",
+                    "sr": "Крстом"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "world",
+                    "sr": "свијет"
+                  },
+                  {
+                    "en": "saved",
+                    "sr": "спасе,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l029",
                 "text": "И силаи сломи враг.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "mighty [reading силаи]",
+                    "sr": "силаи"
+                  },
+                  {
+                    "en": "defeats",
+                    "sr": "сломи"
+                  },
+                  {
+                    "en": "enemy",
+                    "sr": "враг."
+                  }
+                ]
               }
             ]
           },
@@ -203,22 +715,98 @@
               {
                 "id": "PV-26541-66a54e580198d1eb-l030",
                 "text": "А Господ диже горе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "Lord",
+                    "sr": "Господ"
+                  },
+                  {
+                    "en": "raises",
+                    "sr": "диже"
+                  },
+                  {
+                    "en": "up",
+                    "sr": "горе,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l031",
                 "text": "Из гроба сина свог,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Из"
+                  },
+                  {
+                    "en": "grave",
+                    "sr": "гроба"
+                  },
+                  {
+                    "en": "son",
+                    "sr": "сина"
+                  },
+                  {
+                    "en": "His",
+                    "sr": "свог,"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l032",
                 "text": "Небеса силно с' оре:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "heavens",
+                    "sr": "Небеса"
+                  },
+                  {
+                    "en": "mightily",
+                    "sr": "силно"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "с'"
+                  },
+                  {
+                    "en": "resound",
+                    "sr": "оре:"
+                  }
+                ]
               },
               {
                 "id": "PV-26541-66a54e580198d1eb-l033",
                 "text": "Ко ће ко Господ Бог?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "who",
+                    "sr": "Ко"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "ко"
+                  },
+                  {
+                    "en": "Lord",
+                    "sr": "Господ"
+                  },
+                  {
+                    "en": "God",
+                    "sr": "Бог?"
+                  }
+                ]
               }
             ]
           }
@@ -269,7 +857,304 @@
         ],
         "previous_version_id": "PV-26541-66a54e580198d1eb",
         "previous_text_sha256": "66a54e580198d1ebcea2c3cd6e7dd252e36d660f965ce560849b3b4555687d2b",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-26541-62bda5863ed066e3",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%83%D0%B4%D0%B0&oldid=128179",
+        "edition_id": "PC-374847bbe5df",
+        "text_path": "texts/PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31.txt",
+        "text_sha256": "2c546f5e31c7ad82739b90ea422722e033b5ab0b4cc2c4c2fef0626f917828ff",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Whither?",
+        "card": {
+          "recordId": "poesia:PW-ws-26541",
+          "sourceVersionId": "PV-26541-62bda5863ed066e3",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%83%D0%B4%D0%B0&oldid=128179",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31",
+          "sha256": "2c546f5e31c7ad82739b90ea422722e033b5ab0b4cc2c4c2fef0626f917828ff",
+          "rightsEvidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Испевано 1848; Невен-Слоге 1849; Пјесме 1854; II рукопис.; Јован Илић: Целокупна дела, страна 42 - 43 , Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s001",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s001-l001",
+                "text": "Gone. Whither have you thus gone?",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l002"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s001-l002",
+                "text": "Has the sorrowful hour truly come,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l003"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s001-l003",
+                "text": "That your beloved voice has fallen forever",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l004"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s001-l004",
+                "text": "Silent?",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s002",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s002-l001",
+                "text": "And the sun which shone",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l006"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s002-l002",
+                "text": "Like God's eternal paradise,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l007"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s002-l003",
+                "text": "Has it so swiftly vanished",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l008"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s002-l004",
+                "text": "At your life's end?",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s003",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s003-l001",
+                "text": "O good friend, where are you?",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l010"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s003-l002",
+                "text": "Where is the flame of your spirit?",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l011"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s003-l003",
+                "text": "For a crown of thorns you gave everything,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l012"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s003-l004",
+                "text": "And your very life itself.",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s004",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s004-l001",
+                "text": "The day had only begun to announce itself",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l014"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s004-l002",
+                "text": "With Orpheus's bright lyre,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l015"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s004-l003",
+                "text": "But eternal sleep gained dominion",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l016"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s004-l004",
+                "text": "Over your lovely song.",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s005",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s005-l001",
+                "text": "In the wondrous assembly now",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l018"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s005-l002",
+                "text": "Where the angels are,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l019"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s005-l003",
+                "text": "Where eternal love reigns,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l020"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s005-l004",
+                "text": "Your gracious cry resounds.",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s006",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s006-l001",
+                "text": "Hero: farewell! farewell!",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l022"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s006-l002",
+                "text": "Into death, into the dark grave,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l023"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s006-l003",
+                "text": "Whoever leaps willingly,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l024"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s006-l004",
+                "text": "Is a knight, not a slave.",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l025"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s007",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s007-l001",
+                "text": "Whoever takes his cross upon himself",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l026"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s007-l002",
+                "text": "Is dear to the Lord;",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l027"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s007-l003",
+                "text": "By the Cross the world is saved,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l028"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s007-l004",
+                "text": "And the mighty enemy is defeated.",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l029"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s008",
+            "lines": [
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s008-l001",
+                "text": "And the Lord raises up",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l030"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s008-l002",
+                "text": "His own Son from the grave,",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l031"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s008-l003",
+                "text": "The heavens resound mightily:",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l032"
+                ]
+              },
+              {
+                "id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31-s008-l004",
+                "text": "Who is like the Lord God?",
+                "source_line_ids": [
+                  "PV-26541-66a54e580198d1eb-l033"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

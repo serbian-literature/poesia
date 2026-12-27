@@ -1,8 +1,8 @@
 {
-  "accepted": 807,
-  "distinct_translated": 793,
+  "accepted": 816,
+  "distinct_translated": 802,
   "authors": 26,
-  "lines": 16282,
+  "lines": 16627,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -7931,6 +7931,105 @@
       "author_id": "PA-5369f7a1f71e",
       "kind": "meaning",
       "rights_evidence": "Velimir Rajić died 1915; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија „Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-31578",
+      "source_version_id": "PV-31578-3bcb1fddecc939e6",
+      "translation_id": "PV-31578-3bcb1fddecc939e6-en-meaning-6309e7fb70",
+      "text_sha256": "6309e7fb70100cfd49fdf0022bcf64b35ded36ce3433ad7f5289b96d3d4f828c",
+      "source_text_sha256": "3bcb1fddecc939e643618cbccd356e0d7174d53593ef331c442cce23ca8e1747",
+      "lines": 40,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869, стр. 15; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D1%87%D0%B5%D1%81%D0%BC%D0%B8&oldid=74748; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Петровић, Б. 1971. Српска књижевност у сто књига, књига 57: Песници 1. Нови Сад: Матица српска, Српска књижевна задруга. стр. 65-66."
+    },
+    {
+      "poem_id": "PW-ws-52951",
+      "source_version_id": "PV-52951-dd7976137c3bdffe",
+      "translation_id": "PV-52951-dd7976137c3bdffe-en-meaning-ce7d0edd8b",
+      "text_sha256": "ce7d0edd8ba945a7b5e2f74ba913fe006d492fd9f8cf01d6591d78272eb8b664",
+      "source_text_sha256": "dd7976137c3bdffe50ad7183b42d04d0f5f69d97429a1cda23af832fd97cc1af",
+      "lines": 40,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869, стр. 197; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%B5%D0%B6%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0_%D1%83_%D0%BF%D1%80%D0%BE%D0%BB%D0%B5%D1%9B%D0%B5&oldid=115365; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52959",
+      "source_version_id": "PV-52959-170498cf8bec8c7c",
+      "translation_id": "PV-52959-170498cf8bec8c7c-en-meaning-6396cf5252",
+      "text_sha256": "6396cf5252e4696d3251db04609c984407f95502f9aa7b4aaceeb1656156044a",
+      "source_text_sha256": "170498cf8bec8c7c5ee6679d93302d5325659c53b82fdf43a61771ca00a19409",
+      "lines": 41,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Матица, 1868, стр. 5; Песме, Беч, 1869; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B3%D1%80%D0%BE%D0%B1%D1%83_%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D0%B8%D1%87%D0%B5%D0%B2%D0%B8%D1%9B%D0%B0&oldid=115375; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52878",
+      "source_version_id": "PV-52878-f78126d0c43e2822",
+      "translation_id": "PV-52878-f78126d0c43e2822-en-meaning-d0f4ab5537",
+      "text_sha256": "d0f4ab553757fb9ba88e694e112a7a17ec1006bf444694da771ae0b27012da56",
+      "source_text_sha256": "f78126d0c43e2822f3e74684f13d509259a63b382839f64b4baea69a25882114",
+      "lines": 42,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869, стр. 41; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%83%D0%BD%D1%86%D0%B5_%D0%B7%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%D0%BC&oldid=115257; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52875",
+      "source_version_id": "PV-52875-8f54927cd6ca13f4",
+      "translation_id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495",
+      "text_sha256": "0d4d49049590e7155a50c4f4c94ff1b0d0d48e30419fec399c7ae7ce72d06e26",
+      "source_text_sha256": "8f54927cd6ca13f42b23a61431cf6e8ff212f142a9818ff363e79333ad08885f",
+      "lines": 43,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869 (страница у каталогу „3-4“, вероватно 34; није потврђена); author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BB%D0%B0%D0%B4%D0%B8_%D0%92%D0%BE%D0%BB%D1%83%D1%98%D0%B0%D1%80&oldid=115253; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-16863",
+      "source_version_id": "PV-16863-1dbff1b456d65ab9",
+      "translation_id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df",
+      "text_sha256": "dbf964e5df87df91bb89cbf37897e13c451697f585fc140441af337748a6e862",
+      "source_text_sha256": "1dbff1b456d65ab9829db950422047a6f18db98c18807f69c506b41fa7861ba7",
+      "lines": 39,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је објављена у Подунавка 1845, бр. 33.; Јован Илић: Целокупна дела, страна 13-14, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-26541",
+      "source_version_id": "PV-26541-62bda5863ed066e3",
+      "translation_id": "PV-26541-62bda5863ed066e3-en-meaning-2c546f5e31",
+      "text_sha256": "2c546f5e31c7ad82739b90ea422722e033b5ab0b4cc2c4c2fef0626f917828ff",
+      "source_text_sha256": "62bda5863ed066e3dc38389a6cffd107cff496f60765d1aac680c01c2439094a",
+      "lines": 32,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Испевано 1848; Невен-Слоге 1849; Пјесме 1854; II рукопис.; Јован Илић: Целокупна дела, страна 42 - 43 , Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-26587",
+      "source_version_id": "PV-26587-eacf420f319a4da1",
+      "translation_id": "PV-26587-eacf420f319a4da1-en-meaning-c2bc236405",
+      "text_sha256": "c2bc236405721637b9b3ef8fbff10f52e9e3e405207620e8d7ae8a30a02a0de9",
+      "source_text_sha256": "eacf420f319a4da1be14c55a640af2b6e84e7169b0efdf8deff8a0929858d517",
+      "lines": 36,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Пјесме 1854 ; II рукопнс ; С. К. Задруга књ. 17.; Јован Илић: Целокупна дела, страна 79 - 80 , Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-26588",
+      "source_version_id": "PV-26588-f4fe3ce52519b399",
+      "translation_id": "PV-26588-f4fe3ce52519b399-en-meaning-41abf4721a",
+      "text_sha256": "41abf4721a6aaa5f66433df7482c0f856565c18fcb37ab362b1770e61910a727",
+      "source_text_sha256": "f4fe3ce52519b399bd8b7f71cd50297dbab95d633788468d4ccaceb7e3299cea",
+      "lines": 32,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Пјесме 1854.; Јован Илић: Целокупна дела, страна 81 - 82 , Библиотека српских писаца, Народна просвета."
     }
   ],
   "rejected": []

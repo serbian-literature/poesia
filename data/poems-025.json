@@ -7031,217 +7031,1135 @@
               {
                 "id": "PV-52875-421bfefb65f7c275-l001",
                 "text": "Пада киша каблом из облака,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пада",
+                    "en": "falls"
+                  },
+                  {
+                    "sr": "киша",
+                    "en": "rain"
+                  },
+                  {
+                    "sr": "каблом",
+                    "en": "by bucket"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "облака,",
+                    "en": "clouds"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l002",
                 "text": "Кваси лице младом волујару.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кваси",
+                    "en": "wets"
+                  },
+                  {
+                    "sr": "лице",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "младом",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "волујару.",
+                    "en": "oxherd"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l003",
                 "text": "Прокисла му нова кабаница,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Прокисла",
+                    "en": "soaked through"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "нова",
+                    "en": "new"
+                  },
+                  {
+                    "sr": "кабаница,",
+                    "en": "cloak"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l004",
                 "text": "С кабаницом платнена торбица,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "С",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "кабаницом",
+                    "en": "cloak"
+                  },
+                  {
+                    "sr": "платнена",
+                    "en": "linen"
+                  },
+                  {
+                    "sr": "торбица,",
+                    "en": "little bag"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l005",
                 "text": "У торбици — Милкино уздарје:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "торбици",
+                    "en": "little bag"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "Милкино",
+                    "en": "Milka's"
+                  },
+                  {
+                    "sr": "уздарје:",
+                    "en": "return gift"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l006",
                 "text": "Пол тањира и полак пешкира,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пол",
+                    "en": "half"
+                  },
+                  {
+                    "sr": "тањира",
+                    "en": "plate"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "полак",
+                    "en": "half"
+                  },
+                  {
+                    "sr": "пешкира,",
+                    "en": "towel"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l007",
                 "text": "У пешкиру патка — препечена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "пешкиру",
+                    "en": "towel"
+                  },
+                  {
+                    "sr": "патка",
+                    "en": "duck"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "препечена,",
+                    "en": "over-roasted"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l008",
                 "text": "ИтИиквица — водом наливена.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "ИтИиквица",
+                    "en": "and gourd [source fused corrupt]"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "водом",
+                    "en": "with water"
+                  },
+                  {
+                    "sr": "наливена.",
+                    "en": "filled"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l009",
                 "text": "Патка није сољу посољена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Патка",
+                    "en": "duck"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "сољу",
+                    "en": "with salt"
+                  },
+                  {
+                    "sr": "посољена,",
+                    "en": "salted"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l010",
                 "text": "Тиква није чепом зачепљена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тиква",
+                    "en": "gourd"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "чепом",
+                    "en": "with plug"
+                  },
+                  {
+                    "sr": "зачепљена,",
+                    "en": "stopped"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l011",
                 "text": "Па како их киша задесила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "киша",
+                    "en": "rain"
+                  },
+                  {
+                    "sr": "задесила,",
+                    "en": "befell"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l012",
                 "text": "То у води патка запливала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "води",
+                    "en": "water"
+                  },
+                  {
+                    "sr": "патка",
+                    "en": "duck"
+                  },
+                  {
+                    "sr": "запливала,",
+                    "en": "began swimming"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l013",
                 "text": "А тиква се кишом пресипала...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тиква",
+                    "en": "gourd"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "кишом",
+                    "en": "with rain"
+                  },
+                  {
+                    "sr": "пресипала...",
+                    "en": "overflowed"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l014",
                 "text": "То гледао млади волујару,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "гледао",
+                    "en": "watched"
+                  },
+                  {
+                    "sr": "млади",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "волујару,",
+                    "en": "oxherd"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l015",
                 "text": "Па кроз брке ‘вако беседио:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "брке",
+                    "en": "moustache"
+                  },
+                  {
+                    "sr": "‘вако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "беседио:",
+                    "en": "spoke"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l016",
                 "text": "»Падај, кишо, каблом из облака,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Падај,",
+                    "en": "fall"
+                  },
+                  {
+                    "sr": "кишо,",
+                    "en": "rain"
+                  },
+                  {
+                    "sr": "каблом",
+                    "en": "by bucket"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "облака,",
+                    "en": "clouds"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l017",
                 "text": "Опери ми Ревку ’ртењачу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Опери",
+                    "en": "wash"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "Ревку",
+                    "en": "Revka"
+                  },
+                  {
+                    "sr": "’ртењачу",
+                    "en": "backbone"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l018",
                 "text": "И Бацики рогове од рифа;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "Бацики",
+                    "en": "Baćika's"
+                  },
+                  {
+                    "sr": "рогове",
+                    "en": "horns"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "рифа;",
+                    "en": "ell"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l019",
                 "text": "Покваси ми нову кабаницу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Покваси",
+                    "en": "wet"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "нову",
+                    "en": "new"
+                  },
+                  {
+                    "sr": "кабаницу,",
+                    "en": "cloak"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l020",
                 "text": "С кабаницом платнену торбицу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "С",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "кабаницом",
+                    "en": "cloak"
+                  },
+                  {
+                    "sr": "платнену",
+                    "en": "linen"
+                  },
+                  {
+                    "sr": "торбицу,",
+                    "en": "little bag"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l021",
                 "text": "У торбинци жалосно уздарје:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "торбинци",
+                    "en": "little bag"
+                  },
+                  {
+                    "sr": "жалосно",
+                    "en": "sorrowful"
+                  },
+                  {
+                    "sr": "уздарје:",
+                    "en": "return gift"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l022",
                 "text": "Пол тањира и полак пешкира...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пол",
+                    "en": "half"
+                  },
+                  {
+                    "sr": "тањира",
+                    "en": "plate"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "полак",
+                    "en": "half"
+                  },
+                  {
+                    "sr": "пешкира...",
+                    "en": "towel"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l023",
                 "text": "Растопи ми патку — препечену,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Растопи",
+                    "en": "dissolve"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "патку",
+                    "en": "duck"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "препечену,",
+                    "en": "over-roasted"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l024",
                 "text": "Препечену, сољу несољену;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Препечену,",
+                    "en": "over-roasted"
+                  },
+                  {
+                    "sr": "сољу",
+                    "en": "with salt"
+                  },
+                  {
+                    "sr": "несољену;",
+                    "en": "unsalted"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l025",
                 "text": "И разнеси тикву нечепљену,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "разнеси",
+                    "en": "scatter"
+                  },
+                  {
+                    "sr": "тикву",
+                    "en": "gourd"
+                  },
+                  {
+                    "sr": "нечепљену,",
+                    "en": "unstoppered"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l026",
                 "text": "Нечепљену — водом наточену...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нечепљену",
+                    "en": "unstoppered"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "водом",
+                    "en": "with water"
+                  },
+                  {
+                    "sr": "наточену...",
+                    "en": "filled"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l027",
                 "text": "Кваси редом што год ти је драго,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кваси",
+                    "en": "wet"
+                  },
+                  {
+                    "sr": "редом",
+                    "en": "in turn"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "whatever"
+                  },
+                  {
+                    "sr": "год",
+                    "en": "ever"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "драго,",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l028",
                 "text": "Само једно да ми не поквасиш!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "једно",
+                    "en": "one thing"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "поквасиш!",
+                    "en": "wet"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l029",
                 "text": "Можеш квасит’ амбар у шогора,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Можеш",
+                    "en": "can"
+                  },
+                  {
+                    "sr": "квасит’",
+                    "en": "wet"
+                  },
+                  {
+                    "sr": "амбар",
+                    "en": "granary"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "шогора,",
+                    "en": "brother-in-law"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l030",
                 "text": "И стринино сено на ливади,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "стринино",
+                    "en": "aunt's"
+                  },
+                  {
+                    "sr": "сено",
+                    "en": "hay"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "ливади,",
+                    "en": "meadow"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l031",
                 "text": "И теткову кућу прокисаву,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "теткову",
+                    "en": "uncle's"
+                  },
+                  {
+                    "sr": "кућу",
+                    "en": "house"
+                  },
+                  {
+                    "sr": "прокисаву,",
+                    "en": "leaky"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l032",
                 "text": "Ал’ не кваси Милкино рукавље,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "кваси",
+                    "en": "wet"
+                  },
+                  {
+                    "sr": "Милкино",
+                    "en": "Milka's"
+                  },
+                  {
+                    "sr": "рукавље,",
+                    "en": "sleeves"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l033",
                 "text": "И кошуље вешто сашивене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "кошуље",
+                    "en": "shirts"
+                  },
+                  {
+                    "sr": "вешто",
+                    "en": "skilfully"
+                  },
+                  {
+                    "sr": "сашивене,",
+                    "en": "sewn"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l034",
                 "text": "И чарапе плавo прeпрeдене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "чарапе",
+                    "en": "stockings"
+                  },
+                  {
+                    "sr": "плавo",
+                    "en": "blue"
+                  },
+                  {
+                    "sr": "прeпрeдене,",
+                    "en": "spun"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l035",
                 "text": "И мараме ситно порубљене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "мараме",
+                    "en": "kerchiefs"
+                  },
+                  {
+                    "sr": "ситно",
+                    "en": "finely"
+                  },
+                  {
+                    "sr": "порубљене,",
+                    "en": "hemmed"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l036",
                 "text": "Што ’но их је на једек изнела,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "’но",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "једек",
+                    "en": "yard"
+                  },
+                  {
+                    "sr": "изнела,",
+                    "en": "taken out"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l037",
                 "text": "Јер се теби, кишо, не надала;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "herself"
+                  },
+                  {
+                    "sr": "теби,",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "кишо,",
+                    "en": "rain"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "надала;",
+                    "en": "expected"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l038",
                 "text": "Не кваси их, већма је не срди!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "кваси",
+                    "en": "wet"
+                  },
+                  {
+                    "sr": "их,",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "већма",
+                    "en": "more"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "срди!",
+                    "en": "anger"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l039",
                 "text": "И тако је доста расрђена",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "доста",
+                    "en": "enough"
+                  },
+                  {
+                    "sr": "расрђена",
+                    "en": "angered"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l040",
                 "text": "Што сам Драгу кметову уштин’о.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "because"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "I did"
+                  },
+                  {
+                    "sr": "Драгу",
+                    "en": "Draga"
+                  },
+                  {
+                    "sr": "кметову",
+                    "en": "village headman's"
+                  },
+                  {
+                    "sr": "уштин’о.",
+                    "en": "pinch"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l041",
                 "text": "Ви’ш какву ми ужину донела:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ви’ш",
+                    "en": "you see"
+                  },
+                  {
+                    "sr": "какву",
+                    "en": "what kind"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "ужину",
+                    "en": "snack"
+                  },
+                  {
+                    "sr": "донела:",
+                    "en": "brought"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l042",
                 "text": "Баш к’о да ме од срца не мари,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Баш",
+                    "en": "just"
+                  },
+                  {
+                    "sr": "к’о",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "срца",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "мари,",
+                    "en": "cares"
+                  }
+                ]
               },
               {
                 "id": "PV-52875-421bfefb65f7c275-l043",
                 "text": "Ил’ с гурбетом да ме барабари!...«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил’",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "гурбетом",
+                    "en": "vagabond"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "барабари!...«",
+                    "en": "make a vagabond"
+                  }
+                ]
               }
             ]
           }
@@ -7294,7 +8212,352 @@
         "previous_version_id": "PV-52875-421bfefb65f7c275",
         "previous_text_sha256": "421bfefb65f7c2753f5f9a81b9cd01055eea98bf505e6e0aea677c4a19e1bd11",
         "source_line_ids_preserved": true,
-        "collection_year_reference": 1869
+        "collection_year_reference": 1869,
+        "historical_publication": {
+          "citation": "Песме, Беч, 1869 (страница у каталогу „3-4“, вероватно 34; није потврђена)",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": "https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886",
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52875-8f54927cd6ca13f4",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BB%D0%B0%D0%B4%D0%B8_%D0%92%D0%BE%D0%BB%D1%83%D1%98%D0%B0%D1%80&oldid=115253",
+        "edition_id": "PC-e057f4eb0dde",
+        "text_path": "texts/PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495.txt",
+        "text_sha256": "0d4d49049590e7155a50c4f4c94ff1b0d0d48e30419fec399c7ae7ce72d06e26",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Young Oxherd",
+        "card": {
+          "recordId": "poesia:PW-ws-52875",
+          "sourceVersionId": "PV-52875-8f54927cd6ca13f4",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BB%D0%B0%D0%B4%D0%B8_%D0%92%D0%BE%D0%BB%D1%83%D1%98%D0%B0%D1%80&oldid=115253",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495",
+          "sha256": "0d4d49049590e7155a50c4f4c94ff1b0d0d48e30419fec399c7ae7ce72d06e26",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869 (страница у каталогу „3-4“, вероватно 34; није потврђена); author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BB%D0%B0%D0%B4%D0%B8_%D0%92%D0%BE%D0%BB%D1%83%D1%98%D0%B0%D1%80&oldid=115253; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001",
+            "lines": [
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l001",
+                "text": "Rain is falling in buckets from the clouds,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l001"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l002",
+                "text": "Wets the young oxherd's face.",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l002"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l003",
+                "text": "His new cloak is soaked through,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l003"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l004",
+                "text": "With his cloak, his little linen bag,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l004"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l005",
+                "text": "And in his bag — Milka's return gift:",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l005"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l006",
+                "text": "Half a plate and half a towel,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l006"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l007",
+                "text": "In the towel a duck — over-roasted,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l007"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l008",
+                "text": "And a little gourd — filled with water.",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l008"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l009",
+                "text": "The duck has not been salted with salt,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l009"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l010",
+                "text": "The little gourd not stoppered with a plug,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l010"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l011",
+                "text": "And as the rain came upon them,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l011"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l012",
+                "text": "The duck swam about in the water,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l012"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l013",
+                "text": "And the gourd overflowed with rain…",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l013"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l014",
+                "text": "The young oxherd watched it",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l014"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l015",
+                "text": "And through his moustache spoke thus:",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l015"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l016",
+                "text": "“Fall, rain, in buckets from the clouds,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l016"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l017",
+                "text": "Wash Revka's backbone for me",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l017"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l018",
+                "text": "And Baćika's ell-long horns;",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l018"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l019",
+                "text": "Wet my new cloak,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l019"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l020",
+                "text": "And with the cloak the little linen bag,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l020"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l021",
+                "text": "In the bag the sorrowful return gift:",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l021"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l022",
+                "text": "Half a plate and half a towel…",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l022"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l023",
+                "text": "Dissolve my duck — over-roasted,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l023"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l024",
+                "text": "Over-roasted, unsalted with salt;",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l024"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l025",
+                "text": "And scatter the unstoppered gourd,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l025"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l026",
+                "text": "Unstoppered — filled with water…",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l026"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l027",
+                "text": "Wet everything in turn you please,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l027"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l028",
+                "text": "Only do not wet one thing for me!",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l028"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l029",
+                "text": "You can wet my brother-in-law's granary,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l029"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l030",
+                "text": "And my aunt's hay in the meadow,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l030"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l031",
+                "text": "And my uncle's leaky house,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l031"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l032",
+                "text": "But do not wet Milka's sleeves",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l032"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l033",
+                "text": "And skilfully sewn shirts,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l033"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l034",
+                "text": "And stockings spun with blue thread,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l034"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l035",
+                "text": "And finely hemmed kerchiefs,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l035"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l036",
+                "text": "Which she took out into the yard,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l036"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l037",
+                "text": "For she had not expected you, rain;",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l037"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l038",
+                "text": "Do not wet them, do not anger her more!",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l038"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l039",
+                "text": "She is angry enough already",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l039"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l040",
+                "text": "Because I pinched the village headman's Draga.",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l040"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l041",
+                "text": "You see what snack she brought me:",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l041"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l042",
+                "text": "Just as if she cared not for me at heart,",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l042"
+                ]
+              },
+              {
+                "id": "PV-52875-8f54927cd6ca13f4-en-meaning-0d4d490495-s001-l043",
+                "text": "Or meant to make a vagabond of me!”",
+                "source_line_ids": [
+                  "PV-52875-421bfefb65f7c275-l043"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

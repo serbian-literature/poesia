@@ -11812,197 +11812,1087 @@
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l001",
                 "text": "Еј! и ти нам дични врте цвјетну!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "ah",
+                    "sr": "Еј!"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "splendid",
+                    "sr": "дични"
+                  },
+                  {
+                    "en": "garden",
+                    "sr": "врте"
+                  },
+                  {
+                    "en": "flowering",
+                    "sr": "цвјетну!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l002",
                 "text": "С пунослављем блажености рајске,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "С"
+                  },
+                  {
+                    "en": "full glory",
+                    "sr": "пунослављем"
+                  },
+                  {
+                    "en": "of bliss",
+                    "sr": "блажености"
+                  },
+                  {
+                    "en": "paradisal",
+                    "sr": "рајске,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l003",
                 "text": "А под сунцем што не прж нигда; —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "under",
+                    "sr": "под"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунцем"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "scorches",
+                    "sr": "прж"
+                  },
+                  {
+                    "en": "ever",
+                    "sr": "нигда;"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l004",
                 "text": "Већ и тобом Срб се наслађава,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "already",
+                    "sr": "Већ"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "in you",
+                    "sr": "тобом"
+                  },
+                  {
+                    "en": "Serb",
+                    "sr": "Срб"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "delights",
+                    "sr": "наслађава,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l005",
                 "text": "О, утјехе и радости наше!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "O",
+                    "sr": "О,"
+                  },
+                  {
+                    "en": "consolations",
+                    "sr": "утјехе"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "joys",
+                    "sr": "радости"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наше!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l006",
                 "text": "Гледајући у облику твоме",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "looking",
+                    "sr": "Гледајући"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "form",
+                    "sr": "облику"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твоме"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l007",
                 "text": "Миле слике величија свога,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "lovely",
+                    "sr": "Миле"
+                  },
+                  {
+                    "en": "images",
+                    "sr": "слике"
+                  },
+                  {
+                    "en": "of greatness",
+                    "sr": "величија"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "свога,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l008",
                 "text": "Цвјетај, цвјетај дично и поносно",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blossom",
+                    "sr": "Цвјетај,"
+                  },
+                  {
+                    "en": "blossom",
+                    "sr": "цвјетај"
+                  },
+                  {
+                    "en": "splendidly",
+                    "sr": "дично"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "proudly",
+                    "sr": "поносно"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l009",
                 "text": "Роду своме небројених љета!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for people",
+                    "sr": "Роду"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "своме"
+                  },
+                  {
+                    "en": "countless",
+                    "sr": "небројених"
+                  },
+                  {
+                    "en": "summers",
+                    "sr": "љета!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l010",
                 "text": "Цвјетај мило смиље и босиље!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blossom",
+                    "sr": "Цвјетај"
+                  },
+                  {
+                    "en": "dear",
+                    "sr": "мило"
+                  },
+                  {
+                    "en": "everlasting flower",
+                    "sr": "смиље"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "basil",
+                    "sr": "босиље!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l011",
                 "text": "Нек се твојим мирисима драгим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нек"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "with your",
+                    "sr": "твојим"
+                  },
+                  {
+                    "en": "fragrances",
+                    "sr": "мирисима"
+                  },
+                  {
+                    "en": "dear",
+                    "sr": "драгим"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l012",
                 "text": "Сви слав-дуси напајају редом! —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "all",
+                    "sr": "Сви"
+                  },
+                  {
+                    "en": "Slavic souls",
+                    "sr": "слав-дуси"
+                  },
+                  {
+                    "en": "be nourished",
+                    "sr": "напајају"
+                  },
+                  {
+                    "en": "in turn",
+                    "sr": "редом!"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l013",
                 "text": "Благо оном ко те први заче,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blessed",
+                    "sr": "Благо"
+                  },
+                  {
+                    "en": "to him",
+                    "sr": "оном"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "ко"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "first",
+                    "sr": "први"
+                  },
+                  {
+                    "en": "conceived",
+                    "sr": "заче,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l014",
                 "text": "Још блажије том што те одгаји,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "still",
+                    "sr": "Још"
+                  },
+                  {
+                    "en": "more blessed",
+                    "sr": "блажије"
+                  },
+                  {
+                    "en": "to him",
+                    "sr": "том"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "nurtured",
+                    "sr": "одгаји,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l015",
                 "text": "Те сад можеш тако л'јепо цвасти! —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "so",
+                    "sr": "Те"
+                  },
+                  {
+                    "en": "now",
+                    "sr": "сад"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "можеш"
+                  },
+                  {
+                    "en": "thus",
+                    "sr": "тако"
+                  },
+                  {
+                    "en": "beautifully",
+                    "sr": "л'јепо"
+                  },
+                  {
+                    "en": "blossom",
+                    "sr": "цвасти!"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l016",
                 "text": "Бог нек живи књаза Александра,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "God",
+                    "sr": "Бог"
+                  },
+                  {
+                    "en": "let",
+                    "sr": "нек"
+                  },
+                  {
+                    "en": "preserve",
+                    "sr": "живи"
+                  },
+                  {
+                    "en": "prince",
+                    "sr": "књаза"
+                  },
+                  {
+                    "en": "Aleksandar",
+                    "sr": "Александра,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l017",
                 "text": "Што се брине у дну и у ноћи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "who",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "takes care",
+                    "sr": "брине"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "дну"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l018",
                 "text": "А за добро народа својега!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "good",
+                    "sr": "добро"
+                  },
+                  {
+                    "en": "of people",
+                    "sr": "народа"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "својега!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l019",
                 "text": "Он ни тебе заборавит не шће,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "he",
+                    "sr": "Он"
+                  },
+                  {
+                    "en": "even",
+                    "sr": "ни"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "тебе"
+                  },
+                  {
+                    "en": "forget",
+                    "sr": "заборавит"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "wished",
+                    "sr": "шће,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l020",
                 "text": "Већ те обли росом благодети,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Већ"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "bathed",
+                    "sr": "обли"
+                  },
+                  {
+                    "en": "with dew",
+                    "sr": "росом"
+                  },
+                  {
+                    "en": "of grace",
+                    "sr": "благодети,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l021",
                 "text": "А закрили надмоћијем благим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "sheltered",
+                    "sr": "закрили"
+                  },
+                  {
+                    "en": "with superior power",
+                    "sr": "надмоћијем"
+                  },
+                  {
+                    "en": "gracious",
+                    "sr": "благим"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l022",
                 "text": "Од ударца непогоде сваке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "blow",
+                    "sr": "ударца"
+                  },
+                  {
+                    "en": "of ill weather",
+                    "sr": "непогоде"
+                  },
+                  {
+                    "en": "every",
+                    "sr": "сваке,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l023",
                 "text": "Ол' од грозе олујина дивљих,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "or",
+                    "sr": "Ол'"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "terror",
+                    "sr": "грозе"
+                  },
+                  {
+                    "en": "of storms",
+                    "sr": "олујина"
+                  },
+                  {
+                    "en": "wild",
+                    "sr": "дивљих,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l024",
                 "text": "Да ти мирно процвјетају плоди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "so that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "peacefully",
+                    "sr": "мирно"
+                  },
+                  {
+                    "en": "flourish",
+                    "sr": "процвјетају"
+                  },
+                  {
+                    "en": "fruits",
+                    "sr": "плоди,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l025",
                 "text": "И оките блажености крило.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "adorn",
+                    "sr": "оките"
+                  },
+                  {
+                    "en": "of blessedness",
+                    "sr": "блажености"
+                  },
+                  {
+                    "en": "wing",
+                    "sr": "крило."
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l026",
                 "text": "Да срб-виле одсада не цвиле",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "Serbian fairies",
+                    "sr": "срб-виле"
+                  },
+                  {
+                    "en": "henceforth",
+                    "sr": "одсада"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "lament",
+                    "sr": "цвиле"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l027",
                 "text": "Забачене и заборављене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "forsaken",
+                    "sr": "Забачене"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "forgotten",
+                    "sr": "заборављене,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l028",
                 "text": "Већ да тобом његују с' и блаже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Већ"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "by you",
+                    "sr": "тобом"
+                  },
+                  {
+                    "en": "nurture",
+                    "sr": "његују"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "с'"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "console",
+                    "sr": "блаже,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l029",
                 "text": "Српском лику на понос и дику,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for Serbian",
+                    "sr": "Српском"
+                  },
+                  {
+                    "en": "countenance",
+                    "sr": "лику"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "pride",
+                    "sr": "понос"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "glory",
+                    "sr": "дику,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l030",
                 "text": "А на радост роду свеславскому!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "joy",
+                    "sr": "радост"
+                  },
+                  {
+                    "en": "of people",
+                    "sr": "роду"
+                  },
+                  {
+                    "en": "all-Slavic",
+                    "sr": "свеславскому!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l031",
                 "text": "Благо, благо и онима свима,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blessed",
+                    "sr": "Благо,"
+                  },
+                  {
+                    "en": "blessed",
+                    "sr": "благо"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "to those",
+                    "sr": "онима"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "свима,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l032",
                 "text": "Твом у кругу што дјејствоват могу!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "your",
+                    "sr": "Твом"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "circle",
+                    "sr": "кругу"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "work",
+                    "sr": "дјејствоват"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "могу!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l033",
                 "text": "Најмилијим драгостима срца",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with dearest",
+                    "sr": "Најмилијим"
+                  },
+                  {
+                    "en": "delights",
+                    "sr": "драгостима"
+                  },
+                  {
+                    "en": "of heart",
+                    "sr": "срца"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l034",
                 "text": "Они ће се наслађиват срећни,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "they",
+                    "sr": "Они"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "delight",
+                    "sr": "наслађиват"
+                  },
+                  {
+                    "en": "happy",
+                    "sr": "срећни,"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l035",
                 "text": "Твојој слави, а у труду своме",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in your",
+                    "sr": "Твојој"
+                  },
+                  {
+                    "en": "glory",
+                    "sr": "слави,"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "а"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "labor",
+                    "sr": "труду"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "своме"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l036",
                 "text": "Гледећ славу српскога рода општу!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "beholding",
+                    "sr": "Гледећ"
+                  },
+                  {
+                    "en": "glory",
+                    "sr": "славу"
+                  },
+                  {
+                    "en": "of Serbian",
+                    "sr": "српскога"
+                  },
+                  {
+                    "en": "people",
+                    "sr": "рода"
+                  },
+                  {
+                    "en": "common",
+                    "sr": "општу!"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l037",
                 "text": "Ти јер ползе које обећаваш",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "you",
+                    "sr": "Ти"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "јер"
+                  },
+                  {
+                    "en": "benefits",
+                    "sr": "ползе"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "које"
+                  },
+                  {
+                    "en": "promise",
+                    "sr": "обећаваш"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l038",
                 "text": "Васколиком милом роду нашем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to entire",
+                    "sr": "Васколиком"
+                  },
+                  {
+                    "en": "dear",
+                    "sr": "милом"
+                  },
+                  {
+                    "en": "people",
+                    "sr": "роду"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "нашем"
+                  }
+                ]
               },
               {
                 "id": "PV-16863-1dbff1b456d65ab9-l039",
                 "text": "Срб најбоље тек осјећат може. —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Serb",
+                    "sr": "Срб"
+                  },
+                  {
+                    "en": "best",
+                    "sr": "најбоље"
+                  },
+                  {
+                    "en": "alone",
+                    "sr": "тек"
+                  },
+                  {
+                    "en": "appreciate",
+                    "sr": "осјећат"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "може."
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               }
             ]
           }
@@ -12034,7 +12924,318 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-16863-1dbff1b456d65ab9",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%94%D1%80%D1%83%D1%88%D1%82%D0%B2%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B5_%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8&oldid=128160",
+        "edition_id": "PC-374847bbe5df",
+        "text_path": "texts/PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df.txt",
+        "text_sha256": "dbf964e5df87df91bb89cbf37897e13c451697f585fc140441af337748a6e862",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To the Society of Serbian Letters",
+        "card": {
+          "recordId": "poesia:PW-ws-16863",
+          "sourceVersionId": "PV-16863-1dbff1b456d65ab9",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%94%D1%80%D1%83%D1%88%D1%82%D0%B2%D1%83_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B5_%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8&oldid=128160",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df",
+          "sha256": "dbf964e5df87df91bb89cbf37897e13c451697f585fc140441af337748a6e862",
+          "rightsEvidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је објављена у Подунавка 1845, бр. 33.; Јован Илић: Целокупна дела, страна 13-14, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001",
+            "lines": [
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l001",
+                "text": "Ah, you too are ours, splendid flowering garden!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l001"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l002",
+                "text": "In the fullness of glory of paradisal bliss,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l002"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l003",
+                "text": "And under a sun which never scorches; —",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l003"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l004",
+                "text": "In you too the Serb now takes delight,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l004"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l005",
+                "text": "O our consolation and joy!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l005"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l006",
+                "text": "Looking in your form",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l006"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l007",
+                "text": "At lovely images of his own greatness,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l007"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l008",
+                "text": "Blossom, blossom splendidly and proudly",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l008"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l009",
+                "text": "For your people for countless summers!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l009"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l010",
+                "text": "Blossom, dear everlasting flower and basil!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l010"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l011",
+                "text": "Let all Slavic souls be nourished",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l011"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l012",
+                "text": "In turn by your sweet fragrances! —",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l012"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l013",
+                "text": "Blessed is he who first conceived you,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l013"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l014",
+                "text": "More blessed still he who nurtured you,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l014"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l015",
+                "text": "So that now you can blossom so beautifully! —",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l015"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l016",
+                "text": "May God preserve Prince Aleksandar,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l016"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l017",
+                "text": "Who takes care both day and night,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l017"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l018",
+                "text": "For the good of his people!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l018"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l019",
+                "text": "He did not wish to forget even you,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l019"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l020",
+                "text": "But bathed you in the dew of grace,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l020"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l021",
+                "text": "And sheltered you with gracious power",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l021"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l022",
+                "text": "From the blow of every ill weather,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l022"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l023",
+                "text": "Or from the terror of wild storms,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l023"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l024",
+                "text": "That your fruits may flourish peacefully,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l024"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l025",
+                "text": "And adorn the wings of blessedness.",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l025"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l026",
+                "text": "That Serbian fairies may lament no more",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l026"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l027",
+                "text": "Forsaken and forgotten,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l027"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l028",
+                "text": "But be nurtured and consoled by you,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l028"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l029",
+                "text": "To the pride and glory of the Serbian countenance,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l029"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l030",
+                "text": "And for the joy of the whole Slavic people!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l030"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l031",
+                "text": "Blessed, blessed also all those",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l031"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l032",
+                "text": "Who are able to work within your circle!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l032"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l033",
+                "text": "With the dearest delights of the heart",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l033"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l034",
+                "text": "They shall happily take delight,",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l034"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l035",
+                "text": "In your glory, and in their own labor",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l035"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l036",
+                "text": "Beholding the common glory of the Serbian people!",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l036"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l037",
+                "text": "For the benefits you promise",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l037"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l038",
+                "text": "To our entire dear nation",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l038"
+                ]
+              },
+              {
+                "id": "PV-16863-1dbff1b456d65ab9-en-meaning-dbf964e5df-s001-l039",
+                "text": "The Serb alone can best appreciate. —",
+                "source_line_ids": [
+                  "PV-16863-1dbff1b456d65ab9-l039"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

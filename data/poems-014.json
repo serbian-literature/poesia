@@ -1762,42 +1762,218 @@
               {
                 "id": "PV-16864-71988819ccfccf46-l001",
                 "text": "О како је красно твоје лице,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "oh",
+                    "sr": "О"
+                  },
+                  {
+                    "en": "how",
+                    "sr": "како"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "lovely",
+                    "sr": "красно"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твоје"
+                  },
+                  {
+                    "en": "face",
+                    "sr": "лице,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l002",
                 "text": "Мајко наша, мила шћери славе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "mother",
+                    "sr": "Мајко"
+                  },
+                  {
+                    "en": "ours",
+                    "sr": "наша,"
+                  },
+                  {
+                    "en": "dear",
+                    "sr": "мила"
+                  },
+                  {
+                    "en": "daughter",
+                    "sr": "шћери"
+                  },
+                  {
+                    "en": "of glory",
+                    "sr": "славе"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l003",
                 "text": "Јасног јутра мајове зорице",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of clear",
+                    "sr": "Јасног"
+                  },
+                  {
+                    "en": "morning",
+                    "sr": "јутра"
+                  },
+                  {
+                    "en": "May",
+                    "sr": "мајове"
+                  },
+                  {
+                    "en": "dawn",
+                    "sr": "зорице"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l004",
                 "text": "Све дивоте у теби бораве.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "all",
+                    "sr": "Све"
+                  },
+                  {
+                    "en": "beauties",
+                    "sr": "дивоте"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби"
+                  },
+                  {
+                    "en": "dwell",
+                    "sr": "бораве."
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l005",
                 "text": "И кô цвјетне, бисерне росице.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кô"
+                  },
+                  {
+                    "en": "flowery",
+                    "sr": "цвјетне,"
+                  },
+                  {
+                    "en": "pearly",
+                    "sr": "бисерне"
+                  },
+                  {
+                    "en": "little dewdrops",
+                    "sr": "росице."
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l006",
                 "text": "Како трепте очи твоје плаве!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "how",
+                    "sr": "Како"
+                  },
+                  {
+                    "en": "sparkle",
+                    "sr": "трепте"
+                  },
+                  {
+                    "en": "eyes",
+                    "sr": "очи"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твоје"
+                  },
+                  {
+                    "en": "blue",
+                    "sr": "плаве!"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l007",
                 "text": "Двʼје зјенице, двʼје звʼјезде данице,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "two",
+                    "sr": "Двʼје"
+                  },
+                  {
+                    "en": "pupils",
+                    "sr": "зјенице,"
+                  },
+                  {
+                    "en": "two",
+                    "sr": "двʼје"
+                  },
+                  {
+                    "en": "stars",
+                    "sr": "звʼјезде"
+                  },
+                  {
+                    "en": "morning stars",
+                    "sr": "данице,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l008",
                 "text": "Љепотицу над свима те праве.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "beauty",
+                    "sr": "Љепотицу"
+                  },
+                  {
+                    "en": "above",
+                    "sr": "над"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "свима"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "make",
+                    "sr": "праве."
+                  }
+                ]
               }
             ]
           },
@@ -1807,102 +1983,586 @@
               {
                 "id": "PV-16864-71988819ccfccf46-l009",
                 "text": "Стас вилински, здатне власи твоје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "stature",
+                    "sr": "Стас"
+                  },
+                  {
+                    "en": "fairy-like",
+                    "sr": "вилински,"
+                  },
+                  {
+                    "en": "luxuriant",
+                    "sr": "здатне"
+                  },
+                  {
+                    "en": "locks",
+                    "sr": "власи"
+                  },
+                  {
+                    "en": "yours",
+                    "sr": "твоје,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l010",
                 "text": "Рујно лице, жар младосни то је,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "rosy",
+                    "sr": "Рујно"
+                  },
+                  {
+                    "en": "face",
+                    "sr": "лице,"
+                  },
+                  {
+                    "en": "glow",
+                    "sr": "жар"
+                  },
+                  {
+                    "en": "youthful",
+                    "sr": "младосни"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "то"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l011",
                 "text": "Што милину красотамʼ придаје.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "sweetness",
+                    "sr": "милину"
+                  },
+                  {
+                    "en": "to beauties",
+                    "sr": "красотамʼ"
+                  },
+                  {
+                    "en": "imparts",
+                    "sr": "придаје."
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l012",
                 "text": "Истина ми све ово свједочи:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "truth",
+                    "sr": "Истина"
+                  },
+                  {
+                    "en": "to me",
+                    "sr": "ми"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "this",
+                    "sr": "ово"
+                  },
+                  {
+                    "en": "testifies",
+                    "sr": "свједочи:"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l013",
                 "text": "Чело ти је сунце од источи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "brow",
+                    "sr": "Чело"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунце"
+                  },
+                  {
+                    "en": "of",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "east",
+                    "sr": "источи,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l014",
                 "text": "Ким ти слава на далеко сија.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with which",
+                    "sr": "Ким"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "glory",
+                    "sr": "слава"
+                  },
+                  {
+                    "en": "far",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "afar",
+                    "sr": "далеко"
+                  },
+                  {
+                    "en": "shines",
+                    "sr": "сија."
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l015",
                 "text": "Што је мјесец усред ноћи тавне",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "what",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "moon",
+                    "sr": "мјесец"
+                  },
+                  {
+                    "en": "amidst",
+                    "sr": "усред"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "dark",
+                    "sr": "тавне"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l016",
                 "text": "И даница међʼ звʼјездама својим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "morning star",
+                    "sr": "даница"
+                  },
+                  {
+                    "en": "among",
+                    "sr": "међʼ"
+                  },
+                  {
+                    "en": "stars",
+                    "sr": "звʼјездама"
+                  },
+                  {
+                    "en": "its",
+                    "sr": "својим,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l017",
                 "text": "Сјајним оком и љупкошћу којим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with shining",
+                    "sr": "Сјајним"
+                  },
+                  {
+                    "en": "eye",
+                    "sr": "оком"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "loveliness",
+                    "sr": "љупкошћу"
+                  },
+                  {
+                    "en": "with which",
+                    "sr": "којим,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l018",
                 "text": "Мами луче дијаманту равне.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "draws",
+                    "sr": "Мами"
+                  },
+                  {
+                    "en": "rays",
+                    "sr": "луче"
+                  },
+                  {
+                    "en": "to diamond",
+                    "sr": "дијаманту"
+                  },
+                  {
+                    "en": "equal",
+                    "sr": "равне."
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l019",
                 "text": "Што су птицамʼ горице дубравне,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "what",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "for birds",
+                    "sr": "птицамʼ"
+                  },
+                  {
+                    "en": "groves",
+                    "sr": "горице"
+                  },
+                  {
+                    "en": "of oak",
+                    "sr": "дубравне,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l020",
                 "text": "Што лʼ пролетње сунашце обојим:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "what",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "indeed",
+                    "sr": "лʼ"
+                  },
+                  {
+                    "en": "springtime",
+                    "sr": "пролетње"
+                  },
+                  {
+                    "en": "little sun",
+                    "sr": "сунашце"
+                  },
+                  {
+                    "en": "to both",
+                    "sr": "обојим:"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l021",
                 "text": "То, о то си ти синовʼма твојим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "То,"
+                  },
+                  {
+                    "en": "oh",
+                    "sr": "о"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "то"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "си"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "to sons",
+                    "sr": "синовʼма"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твојим,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l022",
                 "text": "Свʼјетла круно од старине давне.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bright",
+                    "sr": "Свʼјетла"
+                  },
+                  {
+                    "en": "crown",
+                    "sr": "круно"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "antiquity",
+                    "sr": "старине"
+                  },
+                  {
+                    "en": "distant",
+                    "sr": "давне."
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l023",
                 "text": "Бисер, злато на теби не блиста,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "pearls",
+                    "sr": "Бисер,"
+                  },
+                  {
+                    "en": "gold",
+                    "sr": "злато"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "glitter",
+                    "sr": "блиста,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l024",
                 "text": "Алʼ природа невина и чиста,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Алʼ"
+                  },
+                  {
+                    "en": "nature",
+                    "sr": "природа"
+                  },
+                  {
+                    "en": "innocent",
+                    "sr": "невина"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "pure",
+                    "sr": "чиста,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l025",
                 "text": "Врх свих украса красоту ти даје.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "above",
+                    "sr": "Врх"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "свих"
+                  },
+                  {
+                    "en": "ornaments",
+                    "sr": "украса"
+                  },
+                  {
+                    "en": "beauty",
+                    "sr": "красоту"
+                  },
+                  {
+                    "en": "to you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "gives",
+                    "sr": "даје."
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l026",
                 "text": "Па ко може да не кликне јавно:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "Па"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "ко"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "може"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "cry",
+                    "sr": "кликне"
+                  },
+                  {
+                    "en": "aloud",
+                    "sr": "јавно:"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l027",
                 "text": "Царуј дично, поносно и славно,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "reign",
+                    "sr": "Царуј"
+                  },
+                  {
+                    "en": "nobly",
+                    "sr": "дично,"
+                  },
+                  {
+                    "en": "proudly",
+                    "sr": "поносно"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "gloriously",
+                    "sr": "славно,"
+                  }
+                ]
               },
               {
                 "id": "PV-16864-71988819ccfccf46-l028",
                 "text": "Срб ће тʼ служит, док му крвца траје.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Serb",
+                    "sr": "Срб"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "тʼ"
+                  },
+                  {
+                    "en": "serve",
+                    "sr": "служит,"
+                  },
+                  {
+                    "en": "while",
+                    "sr": "док"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "му"
+                  },
+                  {
+                    "en": "blood",
+                    "sr": "крвца"
+                  },
+                  {
+                    "en": "lasts",
+                    "sr": "траје."
+                  }
+                ]
               }
             ]
           }
@@ -1934,7 +2594,246 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-16864-71988819ccfccf46",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%BE%D0%BF%D1%98%D0%B5%D0%B2_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8&oldid=145493",
+        "edition_id": "PC-374847bbe5df",
+        "text_path": "texts/PV-16864-71988819ccfccf46-en-meaning-c724587cd7.txt",
+        "text_sha256": "c724587cd776c9869e0ce01b6de4e7815c5dd947aa747827dc46b971628746cf",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "A Song of Love to Serbia",
+        "card": {
+          "recordId": "poesia:PW-ws-16864",
+          "sourceVersionId": "PV-16864-71988819ccfccf46",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%BE%D0%BF%D1%98%D0%B5%D0%B2_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8&oldid=145493",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7",
+          "sha256": "c724587cd776c9869e0ce01b6de4e7815c5dd947aa747827dc46b971628746cf",
+          "rightsEvidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је објављена у Подунаека 1845. бр. 48 ; Пјесме 1854.; Јован Илић: Целокупна дела, страна 14-15, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001",
+            "lines": [
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l001",
+                "text": "Oh, how lovely your face is,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l001"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l002",
+                "text": "Mother of ours, dear daughter of glory,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l002"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l003",
+                "text": "All the beauty of the clear May dawn",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l003"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l004",
+                "text": "Dwells within you.",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l004"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l005",
+                "text": "And like flowers' pearly dewdrops,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l005"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l006",
+                "text": "How your blue eyes sparkle!",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l006"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l007",
+                "text": "Two pupils, two morning stars,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l007"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s001-l008",
+                "text": "Make you the fairest of them all.",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002",
+            "lines": [
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l001",
+                "text": "Your fairy-like stature, your luxuriant locks,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l009"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l002",
+                "text": "Your rosy face, the glow of youth, that",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l010"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l003",
+                "text": "Lends sweetness to beauty.",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l011"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l004",
+                "text": "Truth testifies to all this for me:",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l012"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l005",
+                "text": "Your brow is the sun of the east,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l013"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l006",
+                "text": "With which your glory shines afar.",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l014"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l007",
+                "text": "What the moon is in the midst of dark night,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l015"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l008",
+                "text": "And the morning star among its stars,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l016"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l009",
+                "text": "With its shining eye and loveliness with which",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l017"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l010",
+                "text": "It draws forth diamond-like rays,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l018"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l011",
+                "text": "What oak groves are for birds,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l019"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l012",
+                "text": "Or what the little spring sun is for both:",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l020"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l013",
+                "text": "That, oh that you are to your sons,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l021"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l014",
+                "text": "Bright crown from ancient days.",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l022"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l015",
+                "text": "Pearls and gold do not glitter upon you,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l023"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l016",
+                "text": "But nature, innocent and pure,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l024"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l017",
+                "text": "Above all ornaments bestows beauty upon you.",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l025"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l018",
+                "text": "And who could fail to cry aloud:",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l026"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l019",
+                "text": "Reign proudly, nobly and gloriously,",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l027"
+                ]
+              },
+              {
+                "id": "PV-16864-71988819ccfccf46-en-meaning-c724587cd7-s002-l020",
+                "text": "The Serb shall serve you while his lifeblood lasts.",
+                "source_line_ids": [
+                  "PV-16864-71988819ccfccf46-l028"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

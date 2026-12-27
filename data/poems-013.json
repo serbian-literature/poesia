@@ -13278,52 +13278,260 @@
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l002",
                 "text": "Кад у ноћи моја мила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "ноћи",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "мила",
+                    "en": "darling"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l003",
                 "text": "Златокриле санке дрема,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Златокриле",
+                    "en": "golden-winged"
+                  },
+                  {
+                    "sr": "санке",
+                    "en": "little dreams"
+                  },
+                  {
+                    "sr": "дрема,",
+                    "en": "slumbers"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l004",
                 "text": "Ја кроз поноћ песме певам",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "песме",
+                    "en": "songs"
+                  },
+                  {
+                    "sr": "певам",
+                    "en": "sing"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l005",
                 "text": "Црње него поноћ нема.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Црње",
+                    "en": "darker"
+                  },
+                  {
+                    "sr": "него",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "нема.",
+                    "en": "there is not"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l006",
                 "text": "Та црна је судба рода,",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "црна",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "судба",
+                    "en": "fate"
+                  },
+                  {
+                    "sr": "рода,",
+                    "en": "people"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l007",
                 "text": "Зато црне песме вијем,",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Зато",
+                    "en": "therefore"
+                  },
+                  {
+                    "sr": "црне",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "песме",
+                    "en": "songs"
+                  },
+                  {
+                    "sr": "вијем,",
+                    "en": "weave"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l008",
                 "text": "Зато горке сузе лијем,",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Зато",
+                    "en": "therefore"
+                  },
+                  {
+                    "sr": "горке",
+                    "en": "bitter"
+                  },
+                  {
+                    "sr": "сузе",
+                    "en": "tears"
+                  },
+                  {
+                    "sr": "лијем,",
+                    "en": "shed"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l009",
                 "text": "А туга ми срце пара;",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "пара;",
+                    "en": "tears"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l010",
                 "text": "Српска туга — она стара —",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Српска",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "стара",
+                    "en": "old"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l011",
                 "text": "И ноћом ми мира не да!",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "ноћом",
+                    "en": "at night"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "мира",
+                    "en": "peace"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "да!",
+                    "en": "gives"
+                  }
+                ]
               }
             ]
           },
@@ -13333,52 +13541,256 @@
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l012",
                 "text": "Јесте л' вид'ли месец онај",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јесте",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "л'",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "вид'ли",
+                    "en": "seen"
+                  },
+                  {
+                    "sr": "месец",
+                    "en": "moon"
+                  },
+                  {
+                    "sr": "онај",
+                    "en": "that"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l013",
                 "text": "У одећи сребра чиста?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "одећи",
+                    "en": "garment"
+                  },
+                  {
+                    "sr": "сребра",
+                    "en": "silver"
+                  },
+                  {
+                    "sr": "чиста?",
+                    "en": "pure"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l014",
                 "text": "Јесте л' вид'ли како поноћ",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јесте",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "л'",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "вид'ли",
+                    "en": "seen"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l015",
                 "text": "Од његова сјаја блиста?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "његова",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "сјаја",
+                    "en": "radiance"
+                  },
+                  {
+                    "sr": "блиста?",
+                    "en": "glitters"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l016",
                 "text": "Јер и поноћ пробио је",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "пробио",
+                    "en": "pierced"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l017",
                 "text": "Зраком својом сјај-месече,",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Зраком",
+                    "en": "with ray"
+                  },
+                  {
+                    "sr": "својом",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "сјај-месече,",
+                    "en": "shining moon"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l018",
                 "text": "Само тугу не просече",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "тугу",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "просече",
+                    "en": "cuts through"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l019",
                 "text": "Што ми срце давно пара;",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "давно",
+                    "en": "long"
+                  },
+                  {
+                    "sr": "пара;",
+                    "en": "tears"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l020",
                 "text": "Српска туга — она стара —",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Српска",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "стара",
+                    "en": "old"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l021",
                 "text": "Осветлит' се не да лако!",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Осветлит'",
+                    "en": "illuminate"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "gives"
+                  },
+                  {
+                    "sr": "лако!",
+                    "en": "easily"
+                  }
+                ]
               }
             ]
           },
@@ -13388,52 +13800,256 @@
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l022",
                 "text": "Јесте л' вид'ли капљу ону",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јесте",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "л'",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "вид'ли",
+                    "en": "seen"
+                  },
+                  {
+                    "sr": "капљу",
+                    "en": "drop"
+                  },
+                  {
+                    "sr": "ону",
+                    "en": "that"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l023",
                 "text": "Што с' у недра руже свила?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "с'",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "недра",
+                    "en": "bosom"
+                  },
+                  {
+                    "sr": "руже",
+                    "en": "rose"
+                  },
+                  {
+                    "sr": "свила?",
+                    "en": "nestled"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l024",
                 "text": "Е, тако се тешка туга",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Е,",
+                    "en": "well"
+                  },
+                  {
+                    "sr": "тако",
+                    "en": "so"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "тешка",
+                    "en": "heavy"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l025",
                 "text": "У срдашце моје скрила.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "срдашце",
+                    "en": "little heart"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "скрила.",
+                    "en": "hidden"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l026",
                 "text": "Али кап ће ружи зато",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Али",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "кап",
+                    "en": "drop"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ружи",
+                    "en": "to rose"
+                  },
+                  {
+                    "sr": "зато",
+                    "en": "therefore"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l027",
                 "text": "Продужити коло дана,",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Продужити",
+                    "en": "prolong"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "cycle"
+                  },
+                  {
+                    "sr": "дана,",
+                    "en": "days"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l028",
                 "text": "Мени туга устајана",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Мени",
+                    "en": "in me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "устајана",
+                    "en": "stale"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l029",
                 "text": "За награду срце пара;",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "награду",
+                    "en": "reward"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "пара;",
+                    "en": "tears"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l030",
                 "text": "Српска туга — она стара —",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Српска",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "стара",
+                    "en": "old"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l031",
                 "text": "Тако ми се младом свети!",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "младом",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "свети!",
+                    "en": "avenges"
+                  }
+                ]
               }
             ]
           },
@@ -13443,52 +14059,260 @@
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l032",
                 "text": "Без утехе сада стојим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Без",
+                    "en": "without"
+                  },
+                  {
+                    "sr": "утехе",
+                    "en": "comfort"
+                  },
+                  {
+                    "sr": "сада",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "стојим",
+                    "en": "stand"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l033",
                 "text": "У средини јада веља,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "средини",
+                    "en": "middle"
+                  },
+                  {
+                    "sr": "јада",
+                    "en": "miseries"
+                  },
+                  {
+                    "sr": "веља,",
+                    "en": "great"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l034",
                 "text": "Што ми срећу рода мога",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "срећу",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "рода",
+                    "en": "people"
+                  },
+                  {
+                    "sr": "мога",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l035",
                 "text": "Кроз варљиве бајке стреља.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "sr": "Кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "варљиве",
+                    "en": "deceptive"
+                  },
+                  {
+                    "sr": "бајке",
+                    "en": "fairy tales"
+                  },
+                  {
+                    "sr": "стреља.",
+                    "en": "shoots"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l036",
                 "text": "Докле ће ју стрељат', не знам!",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Докле",
+                    "en": "how long"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ју",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "стрељат',",
+                    "en": "shoot"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "знам!",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l037",
                 "text": "Зато ће ме, тужног цвета,",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Зато",
+                    "en": "therefore"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ме,",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "тужног",
+                    "en": "sorrowful"
+                  },
+                  {
+                    "sr": "цвета,",
+                    "en": "flower"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l038",
                 "text": "Први вијор бурна лета",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Први",
+                    "en": "first"
+                  },
+                  {
+                    "sr": "вијор",
+                    "en": "whirlwind"
+                  },
+                  {
+                    "sr": "бурна",
+                    "en": "stormy"
+                  },
+                  {
+                    "sr": "лета",
+                    "en": "summer"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l039",
                 "text": "Да умртви, да пропара...",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "умртви,",
+                    "en": "kill"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "пропара...",
+                    "en": "tear apart"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l040",
                 "text": "Као и она туга стара,",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "стара,",
+                    "en": "old"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l041",
                 "text": "Што ће гробу да ме прати.",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "гробу",
+                    "en": "to grave"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "прати.",
+                    "en": "follow"
+                  }
+                ]
               }
             ]
           },
@@ -13498,22 +14322,114 @@
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l042",
                 "text": "Ој, па нека, нек ме прати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "well"
+                  },
+                  {
+                    "sr": "нека,",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "прати,",
+                    "en": "follow"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l043",
                 "text": "Нека, нек ми жиће свене, —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нека,",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "жиће",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "свене,",
+                    "en": "wither"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l044",
                 "text": "Када нема среће роду,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "since"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is not"
+                  },
+                  {
+                    "sr": "среће",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "роду,",
+                    "en": "for people"
+                  }
+                ]
               },
               {
                 "id": "PV-24507-c31c3f5b4e6a1779-l045",
                 "text": "Нека нема тад и мене!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нека",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is not"
+                  },
+                  {
+                    "sr": "тад",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "мене!",
+                    "en": "me"
+                  }
+                ]
               }
             ]
           }
@@ -13577,7 +14493,379 @@
         ],
         "previous_version_id": "PV-24507-c31c3f5b4e6a1779",
         "previous_text_sha256": "c31c3f5b4e6a1779c9f1e8e3e835421bef672c7cae567301033c87809a93f923",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "historical_publication": {
+          "citation": "Даница, 1865, стр. 188–189",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": null,
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-24507-72411bd35c0688e9",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A3_%D0%BF%D0%BE%D0%BD%D0%BE%D1%9B%D0%B8&oldid=57467",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8.txt",
+        "text_sha256": "a63b3ab8e87cfdd2dd5284177996aa26f2aa10acc3f796a098f8311506dd4fb4",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "At Midnight",
+        "card": {
+          "recordId": "poesia:PW-ws-24507",
+          "sourceVersionId": "PV-24507-72411bd35c0688e9",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A3_%D0%BF%D0%BE%D0%BD%D0%BE%D1%9B%D0%B8&oldid=57467",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8",
+          "sha256": "a63b3ab8e87cfdd2dd5284177996aa26f2aa10acc3f796a098f8311506dd4fb4",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Historical publication: Даница, 1865, стр. 188–189; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A3_%D0%BF%D0%BE%D0%BD%D0%BE%D1%9B%D0%B8&oldid=57467; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Ова песма је објављена у: Даница, 1865, стр. 188—189.; Јован Грчић Миленко: Целокупна дела, страна 15-16, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001",
+            "lines": [
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l001",
+                "text": "When in the night my darling",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l002"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l002",
+                "text": "Slumbers in golden-winged dreams,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l003"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l003",
+                "text": "I sing songs through midnight",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l004"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l004",
+                "text": "Than which midnight has no darker.",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l005"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l005",
+                "text": "For black is the fate of my people,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l006"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l006",
+                "text": "That is why I weave black songs,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l007"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l007",
+                "text": "That is why I shed bitter tears,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l008"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l008",
+                "text": "And sorrow tears my heart;",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l009"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l009",
+                "text": "Serbian sorrow — that ancient sorrow —",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l010"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s001-l010",
+                "text": "Gives me no peace even by night!",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002",
+            "lines": [
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l001",
+                "text": "Have you seen that moon",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l012"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l002",
+                "text": "In a garment of pure silver?",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l013"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l003",
+                "text": "Have you seen how midnight",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l014"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l004",
+                "text": "Glitters from its radiance?",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l015"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l005",
+                "text": "For even midnight the shining moon",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l016"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l006",
+                "text": "Has pierced with its own ray,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l017"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l007",
+                "text": "Only it cannot cut through the sorrow",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l018"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l008",
+                "text": "That has long torn my heart;",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l019"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l009",
+                "text": "Serbian sorrow — that ancient sorrow —",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l020"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s002-l010",
+                "text": "Cannot easily be illuminated!",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003",
+            "lines": [
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l001",
+                "text": "Have you seen that drop",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l022"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l002",
+                "text": "Which nestled in the bosom of a rose?",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l023"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l003",
+                "text": "Well, so has heavy sorrow",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l024"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l004",
+                "text": "Hidden itself in my little heart.",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l025"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l005",
+                "text": "But that drop will give the rose",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l026"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l006",
+                "text": "A longer span of days,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l027"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l007",
+                "text": "While in me stale sorrow",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l028"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l008",
+                "text": "As a reward tears my heart;",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l029"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l009",
+                "text": "Serbian sorrow — that ancient sorrow —",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l030"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s003-l010",
+                "text": "Thus takes vengeance on my youth!",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l031"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004",
+            "lines": [
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l001",
+                "text": "Without comfort I now stand",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l032"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l002",
+                "text": "Amid great miseries",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l033"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l003",
+                "text": "That shoot at my people's happiness",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l034"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l004",
+                "text": "Through deceptive fairy tales.",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l035"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l005",
+                "text": "How long they will shoot at it, I know not!",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l036"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l006",
+                "text": "Therefore me, a sorrowful flower,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l037"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l007",
+                "text": "The first whirlwind of stormy summer",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l038"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l008",
+                "text": "Will kill and tear apart…",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l039"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l009",
+                "text": "Like that ancient sorrow",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l040"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s004-l010",
+                "text": "Which will follow me to the grave.",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l041"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s005",
+            "lines": [
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s005-l001",
+                "text": "Oh, let it, let it follow me,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l042"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s005-l002",
+                "text": "Let my life, let it wither, —",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l043"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s005-l003",
+                "text": "Since there is no happiness for my people,",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l044"
+                ]
+              },
+              {
+                "id": "PV-24507-72411bd35c0688e9-en-meaning-a63b3ab8e8-s005-l004",
+                "text": "Then let there be no me either!",
+                "source_line_ids": [
+                  "PV-24507-c31c3f5b4e6a1779-l045"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

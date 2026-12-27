@@ -2676,22 +2676,102 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l001",
                 "text": "Ко то ситно коло води",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "ситно",
+                    "en": "dainty"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "води",
+                    "en": "leads"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l002",
                 "text": "Под прозори Иванови?",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "прозори",
+                    "en": "windows"
+                  },
+                  {
+                    "sr": "Иванови?",
+                    "en": "Ivan's"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l003",
                 "text": "Чија ли се слава чује?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чија",
+                    "en": "whose"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "слава",
+                    "en": "celebration"
+                  },
+                  {
+                    "sr": "чује?",
+                    "en": "heard"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l004",
                 "text": "Чији ли су свати ови?",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Чији",
+                    "en": "whose"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "свати",
+                    "en": "wedding guests"
+                  },
+                  {
+                    "sr": "ови?",
+                    "en": "these"
+                  }
+                ]
               }
             ]
           },
@@ -2701,22 +2781,90 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l005",
                 "text": "Срдан ситно коло води",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Срдан",
+                    "en": "Srđan"
+                  },
+                  {
+                    "sr": "ситно",
+                    "en": "dainty"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "води",
+                    "en": "leads"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l006",
                 "text": "Под прозори Иванови!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "прозори",
+                    "en": "windows"
+                  },
+                  {
+                    "sr": "Иванови!",
+                    "en": "Ivan's"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l007",
                 "text": "Његова се слава чује!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Његова",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "слава",
+                    "en": "celebration"
+                  },
+                  {
+                    "sr": "чује!",
+                    "en": "heard"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l008",
                 "text": "Његови су свати ови!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Његови",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "свати",
+                    "en": "wedding guests"
+                  },
+                  {
+                    "sr": "ови!",
+                    "en": "these"
+                  }
+                ]
               }
             ]
           },
@@ -2726,22 +2874,94 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l009",
                 "text": "Венчао се, срећан, данас.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Венчао",
+                    "en": "married"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "срећан,",
+                    "en": "happy"
+                  },
+                  {
+                    "sr": "данас.",
+                    "en": "today"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l010",
                 "text": "Невесту му Смиљком зову.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Невесту",
+                    "en": "bride"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "Смиљком",
+                    "en": "Smiljka"
+                  },
+                  {
+                    "sr": "зову.",
+                    "en": "call"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l011",
                 "text": "Узео је — нуто јада —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Узео",
+                    "en": "taken"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "нуто",
+                    "en": "behold"
+                  },
+                  {
+                    "sr": "јада",
+                    "en": "misery"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l012",
                 "text": "Миленицу Иванову!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Миленицу",
+                    "en": "beloved"
+                  },
+                  {
+                    "sr": "Иванову!",
+                    "en": "Ivan's"
+                  }
+                ]
               }
             ]
           },
@@ -2751,22 +2971,106 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l013",
                 "text": "A Срдан је срца злога,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "A",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "Срдан",
+                    "en": "Srđan"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "срца",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "злога,",
+                    "en": "evil"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l014",
                 "text": "Па и свате на зло зове:",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "свате",
+                    "en": "wedding guests"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "зло",
+                    "en": "evil"
+                  },
+                  {
+                    "sr": "зове:",
+                    "en": "calls"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l015",
                 "text": "Да поведу с њиме коло",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "поведу",
+                    "en": "lead"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "њиме",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l016",
                 "text": "Уз дворове Иванове.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Уз",
+                    "en": "along"
+                  },
+                  {
+                    "sr": "дворове",
+                    "en": "dwelling"
+                  },
+                  {
+                    "sr": "Иванове.",
+                    "en": "Ivan's"
+                  }
+                ]
               }
             ]
           },
@@ -2776,22 +3080,94 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l017",
                 "text": "Не морају свати знати",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "морају",
+                    "en": "must"
+                  },
+                  {
+                    "sr": "свати",
+                    "en": "wedding guests"
+                  },
+                  {
+                    "sr": "знати",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l018",
                 "text": "За пакосну пизму ову,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "пакосну",
+                    "en": "spiteful"
+                  },
+                  {
+                    "sr": "пизму",
+                    "en": "rancour"
+                  },
+                  {
+                    "sr": "ову,",
+                    "en": "this"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l019",
                 "text": "Те повели коло лако.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "so"
+                  },
+                  {
+                    "sr": "повели",
+                    "en": "led"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "лако.",
+                    "en": "light"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l020",
                 "text": "А на жељу Срданову.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "жељу",
+                    "en": "wish"
+                  },
+                  {
+                    "sr": "Срданову.",
+                    "en": "Srđan's"
+                  }
+                ]
               }
             ]
           },
@@ -2801,22 +3177,90 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l021",
                 "text": "Он најжешће поцупкује",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Он",
+                    "en": "he"
+                  },
+                  {
+                    "sr": "најжешће",
+                    "en": "most fiercely"
+                  },
+                  {
+                    "sr": "поцупкује",
+                    "en": "dances"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l022",
                 "text": "Под прозори Иванови,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "прозори",
+                    "en": "windows"
+                  },
+                  {
+                    "sr": "Иванови,",
+                    "en": "Ivan's"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l023",
                 "text": "Па још кличе поносито",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "кличе",
+                    "en": "cheers"
+                  },
+                  {
+                    "sr": "поносито",
+                    "en": "proudly"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l024",
                 "text": "Како ’но му игра гози!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "’но",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "игра",
+                    "en": "dance"
+                  },
+                  {
+                    "sr": "гози!",
+                    "en": "pleases"
+                  }
+                ]
               }
             ]
           },
@@ -2826,22 +3270,110 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l025",
                 "text": "»Ко то под ноћ коло води",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "под",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "ноћ",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "води",
+                    "en": "leads"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l026",
                 "text": "Уз прозоре Иванове?",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Уз",
+                    "en": "beside"
+                  },
+                  {
+                    "sr": "прозоре",
+                    "en": "windows"
+                  },
+                  {
+                    "sr": "Иванове?",
+                    "en": "Ivan's"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l027",
                 "text": "Ако му је до тог стало,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ако",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "до",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "тог",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "стало,",
+                    "en": "matters"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l028",
                 "text": "Нек и мене колу зове!«",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "колу",
+                    "en": "to kolo"
+                  },
+                  {
+                    "sr": "зове!«",
+                    "en": "invite"
+                  }
+                ]
               }
             ]
           },
@@ -2851,22 +3383,98 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l029",
                 "text": "»Ја доведох коло лако",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "доведох",
+                    "en": "brought"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "лако",
+                    "en": "light"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l030",
                 "text": "Под прозоре Иванове,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "прозоре",
+                    "en": "windows"
+                  },
+                  {
+                    "sr": "Иванове,",
+                    "en": "Ivan's"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l031",
                 "text": "Ал’ ми Иво не требује,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "Иво",
+                    "en": "Ivo"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "требује,",
+                    "en": "need"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l032",
                 "text": "Јер Смиљка се моја зове!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "Смиљка",
+                    "en": "Smiljka"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "herself"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "mine"
+                  },
+                  {
+                    "sr": "зове!",
+                    "en": "called"
+                  }
+                ]
               }
             ]
           },
@@ -2876,22 +3484,94 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l033",
                 "text": "»Јесам ли ти рек’о, море:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Јесам",
+                    "en": "did"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "рек’о,",
+                    "en": "tell"
+                  },
+                  {
+                    "sr": "море:",
+                    "en": "man"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l034",
                 "text": "Дочекаћеш срећу ову!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Дочекаћеш",
+                    "en": "you will see"
+                  },
+                  {
+                    "sr": "срећу",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "ову!",
+                    "en": "this"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l035",
                 "text": "Хајде, коло, лако, лако,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Хајде,",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "коло,",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "лако,",
+                    "en": "lightly"
+                  },
+                  {
+                    "sr": "лако,",
+                    "en": "lightly"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l036",
                 "text": "А на радост Срданову!«",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "радост",
+                    "en": "joy"
+                  },
+                  {
+                    "sr": "Срданову!«",
+                    "en": "Srđan's"
+                  }
+                ]
               }
             ]
           },
@@ -2901,22 +3581,78 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l037",
                 "text": "Запиштало срце врело",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Запиштало",
+                    "en": "shrieked"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "врело",
+                    "en": "burning"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l038",
                 "text": "Кад саслуша поздрав ови,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "саслуша",
+                    "en": "heard out"
+                  },
+                  {
+                    "sr": "поздрав",
+                    "en": "greeting"
+                  },
+                  {
+                    "sr": "ови,",
+                    "en": "this"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l039",
                 "text": "У рукама заблисташе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "рукама",
+                    "en": "hands"
+                  },
+                  {
+                    "sr": "заблисташе",
+                    "en": "gleamed"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l040",
                 "text": "Пиштољићи Иванови.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Пиштољићи",
+                    "en": "little pistols"
+                  },
+                  {
+                    "sr": "Иванови.",
+                    "en": "Ivan's"
+                  }
+                ]
               }
             ]
           },
@@ -2926,22 +3662,94 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l041",
                 "text": "»Хе, кад Иво играт’ не сме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Хе,",
+                    "en": "well"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "since"
+                  },
+                  {
+                    "sr": "Иво",
+                    "en": "Ivo"
+                  },
+                  {
+                    "sr": "играт’",
+                    "en": "dance"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "сме,",
+                    "en": "may"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l042",
                 "text": "Нек дeвeри цупну ови!«",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "дeвeри",
+                    "en": "wedding attendants"
+                  },
+                  {
+                    "sr": "цупну",
+                    "en": "dance"
+                  },
+                  {
+                    "sr": "ови!«",
+                    "en": "these"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l043",
                 "text": "Огањ кресну, а прозори",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Огањ",
+                    "en": "fire"
+                  },
+                  {
+                    "sr": "кресну,",
+                    "en": "flashed"
+                  },
+                  {
+                    "sr": "а",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "прозори",
+                    "en": "windows"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l044",
                 "text": "Запршташе Иванови.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Запршташе",
+                    "en": "shattered"
+                  },
+                  {
+                    "sr": "Иванови.",
+                    "en": "Ivan's"
+                  }
+                ]
               }
             ]
           },
@@ -2951,22 +3759,102 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l045",
                 "text": "Још се коло не упита",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Још",
+                    "en": "yet"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "упита",
+                    "en": "asked"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l046",
                 "text": "Ко у колу птице лови,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "колу",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "птице",
+                    "en": "birds"
+                  },
+                  {
+                    "sr": "лови,",
+                    "en": "hunts"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l047",
                 "text": "Ал’ у крви Срдан лежи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "крви",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "Срдан",
+                    "en": "Srđan"
+                  },
+                  {
+                    "sr": "лежи",
+                    "en": "lies"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l048",
                 "text": "Под прозори Иванови.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "прозори",
+                    "en": "windows"
+                  },
+                  {
+                    "sr": "Иванови.",
+                    "en": "Ivan's"
+                  }
+                ]
               }
             ]
           },
@@ -2976,22 +3864,90 @@
               {
                 "id": "PV-52851-a31df339ce7fc522-l049",
                 "text": "Сви цикнуше уплашено:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "цикнуше",
+                    "en": "cried"
+                  },
+                  {
+                    "sr": "уплашено:",
+                    "en": "terrified"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l050",
                 "text": "»Хеј, жалосни свати ови!«",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "»Хеј,",
+                    "en": "hey"
+                  },
+                  {
+                    "sr": "жалосни",
+                    "en": "sorrowful"
+                  },
+                  {
+                    "sr": "свати",
+                    "en": "wedding guests"
+                  },
+                  {
+                    "sr": "ови!«",
+                    "en": "these"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l051",
                 "text": "Али коло сад не игра",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Али",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "коло",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "игра",
+                    "en": "dances"
+                  }
+                ]
               },
               {
                 "id": "PV-52851-a31df339ce7fc522-l052",
                 "text": "Под прозори Иванови.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "прозори",
+                    "en": "windows"
+                  },
+                  {
+                    "sr": "Иванови.",
+                    "en": "Ivan's"
+                  }
+                ]
               }
             ]
           }
@@ -3188,7 +4144,475 @@
         ],
         "previous_version_id": "PV-52851-a31df339ce7fc522",
         "previous_text_sha256": "a31df339ce7fc5227fd1567765055d6be77c73aef65214f464d9dc73a6798adb",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "historical_publication": {
+          "citation": "Матица, 1868, стр. 580–581",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": null,
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52851-ef30d85cfd4d0f23",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D0%BB%D0%BE_%D0%A1%D1%80%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE&oldid=115217",
+        "edition_id": "PC-4a5afaaf0d25",
+        "text_path": "texts/PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215.txt",
+        "text_sha256": "6d479dc215c6cdf37e4a8c9efc9bb17ef80e53136cf237e19f4cc664153a47cc",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Srđan's Kolo",
+        "card": {
+          "recordId": "poesia:PW-ws-52851",
+          "sourceVersionId": "PV-52851-ef30d85cfd4d0f23",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D0%BB%D0%BE_%D0%A1%D1%80%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE&oldid=115217",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215",
+          "sha256": "6d479dc215c6cdf37e4a8c9efc9bb17ef80e53136cf237e19f4cc664153a47cc",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Historical publication: Матица, 1868, стр. 580–581; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D0%BB%D0%BE_%D0%A1%D1%80%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE&oldid=115217; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s001",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s001-l001",
+                "text": "Who leads that dainty kolo",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l001"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s001-l002",
+                "text": "Beneath Ivan's windows?",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l002"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s001-l003",
+                "text": "Whose celebration can be heard?",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l003"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s001-l004",
+                "text": "Whose wedding guests are these?",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s002",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s002-l001",
+                "text": "Srđan leads the dainty kolo",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l005"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s002-l002",
+                "text": "Beneath Ivan's windows!",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l006"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s002-l003",
+                "text": "His celebration can be heard!",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l007"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s002-l004",
+                "text": "His are these wedding guests!",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s003",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s003-l001",
+                "text": "He married today, happy man.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l009"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s003-l002",
+                "text": "His bride is called Smiljka.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l010"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s003-l003",
+                "text": "He has taken — behold the misery —",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l011"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s003-l004",
+                "text": "Ivan's beloved!",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s004",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s004-l001",
+                "text": "And Srđan has an evil heart,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l013"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s004-l002",
+                "text": "And calls even his wedding guests to evil:",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l014"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s004-l003",
+                "text": "To lead a kolo with him",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l015"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s004-l004",
+                "text": "Along Ivan's dwelling.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s005",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s005-l001",
+                "text": "The wedding guests need not know",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l017"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s005-l002",
+                "text": "Of this spiteful rancour,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l018"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s005-l003",
+                "text": "So they led a light kolo",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l019"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s005-l004",
+                "text": "At Srđan's wish.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s006",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s006-l001",
+                "text": "He dances most fiercely",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l021"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s006-l002",
+                "text": "Beneath Ivan's windows,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l022"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s006-l003",
+                "text": "And still cheers proudly",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l023"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s006-l004",
+                "text": "How dancing pleases him!",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s007",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s007-l001",
+                "text": "“Who is leading a kolo by night",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l025"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s007-l002",
+                "text": "Beside Ivan's windows?",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l026"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s007-l003",
+                "text": "If he's so intent upon it,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l027"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s007-l004",
+                "text": "Let him invite me to the kolo too!”",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l028"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s008",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s008-l001",
+                "text": "“I brought the light kolo",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l029"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s008-l002",
+                "text": "Beneath Ivan's windows,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l030"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s008-l003",
+                "text": "But I have no need of Ivo,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l031"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s008-l004",
+                "text": "For Smiljka is called mine!",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l032"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s009",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s009-l001",
+                "text": "“Didn't I tell you, man:",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l033"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s009-l002",
+                "text": "You would live to see this happiness!",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l034"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s009-l003",
+                "text": "On, kolo, lightly, lightly,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l035"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s009-l004",
+                "text": "To Srđan's joy!”",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l036"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s010",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s010-l001",
+                "text": "The burning heart shrieked",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l037"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s010-l002",
+                "text": "When it heard this greeting,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l038"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s010-l003",
+                "text": "In his hands gleamed",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l039"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s010-l004",
+                "text": "Ivan's little pistols.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l040"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s011",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s011-l001",
+                "text": "“Well, since Ivo may not dance,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l041"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s011-l002",
+                "text": "Let these wedding attendants dance!”",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l042"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s011-l003",
+                "text": "Fire flashed, and Ivan's",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l043"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s011-l004",
+                "text": "Windows shattered.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l044"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s012",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s012-l001",
+                "text": "Before the dancing group could even ask",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l045"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s012-l002",
+                "text": "Who in the dance was hunting birds,",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l046"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s012-l003",
+                "text": "Srđan lay in his blood",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l047"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s012-l004",
+                "text": "Beneath Ivan's windows.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l048"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s013",
+            "lines": [
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s013-l001",
+                "text": "All cried out in terror:",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l049"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s013-l002",
+                "text": "“Hey, these are sorrowful wedding guests!”",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l050"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s013-l003",
+                "text": "But the kolo now dances no more",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l051"
+                ]
+              },
+              {
+                "id": "PV-52851-ef30d85cfd4d0f23-en-meaning-6d479dc215-s013-l004",
+                "text": "Beneath Ivan's windows.",
+                "source_line_ids": [
+                  "PV-52851-a31df339ce7fc522-l052"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -5968,22 +7392,98 @@
               {
                 "id": "PV-52981-8d097727d34ea9ff-l001",
                 "text": "Једно момче црна ока,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "a certain",
+                    "sr": "Једно"
+                  },
+                  {
+                    "en": "young man",
+                    "sr": "момче"
+                  },
+                  {
+                    "en": "of black",
+                    "sr": "црна"
+                  },
+                  {
+                    "en": "eye",
+                    "sr": "ока,"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l002",
                 "text": "Наусница мали,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of mustache",
+                    "sr": "Наусница"
+                  },
+                  {
+                    "en": "little",
+                    "sr": "мали,"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l003",
                 "text": "Допало се срцу моме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "pleased",
+                    "sr": "Допало"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срцу"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "моме,"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l004",
                 "text": "Ал’ он — не знам, зна ли!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Ал’"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "I know",
+                    "sr": "знам,"
+                  },
+                  {
+                    "en": "knows",
+                    "sr": "зна"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли!"
+                  }
+                ]
               }
             ]
           },
@@ -5993,22 +7493,106 @@
               {
                 "id": "PV-52981-8d097727d34ea9ff-l005",
                 "text": "Дође к мени, погледа ме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "comes",
+                    "sr": "Дође"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "к"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "мени,"
+                  },
+                  {
+                    "en": "looks at",
+                    "sr": "погледа"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ме,"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l006",
                 "text": "Погледи му вали,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "glances",
+                    "sr": "Погледи"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "му"
+                  },
+                  {
+                    "en": "waves",
+                    "sr": "вали,"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l007",
                 "text": "Раздроби се срце моје",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "shatters",
+                    "sr": "Раздроби"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срце"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "моје"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l008",
                 "text": "Ал’ он — не знам, зна ли!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Ал’"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "I know",
+                    "sr": "знам,"
+                  },
+                  {
+                    "en": "knows",
+                    "sr": "зна"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли!"
+                  }
+                ]
               }
             ]
           },
@@ -6018,22 +7602,110 @@
               {
                 "id": "PV-52981-8d097727d34ea9ff-l009",
                 "text": "Радо би’ му рекла: душо!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "gladly",
+                    "sr": "Радо"
+                  },
+                  {
+                    "en": "would I",
+                    "sr": "би’"
+                  },
+                  {
+                    "en": "to him",
+                    "sr": "му"
+                  },
+                  {
+                    "en": "say",
+                    "sr": "рекла:"
+                  },
+                  {
+                    "en": "dear heart",
+                    "sr": "душо!"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l010",
                 "text": "Анђели те дали,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "angels",
+                    "sr": "Анђели"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "gave",
+                    "sr": "дали,"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l011",
                 "text": "Да те љубим као живот!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "love",
+                    "sr": "љубим"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "као"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живот!"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l012",
                 "text": "Ал’ он — не знам, зна ли!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Ал’"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "I know",
+                    "sr": "знам,"
+                  },
+                  {
+                    "en": "knows",
+                    "sr": "зна"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли!"
+                  }
+                ]
               }
             ]
           },
@@ -6043,22 +7715,118 @@
               {
                 "id": "PV-52981-8d097727d34ea9ff-l013",
                 "text": "Ја уздишем дању, ноћу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I",
+                    "sr": "Ја"
+                  },
+                  {
+                    "en": "sigh",
+                    "sr": "уздишем"
+                  },
+                  {
+                    "en": "by day",
+                    "sr": "дању,"
+                  },
+                  {
+                    "en": "by night",
+                    "sr": "ноћу,"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l014",
                 "text": "Туга да ме свали;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "sorrow",
+                    "sr": "Туга"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ме"
+                  },
+                  {
+                    "en": "fell",
+                    "sr": "свали;"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l015",
                 "text": "Ја га љубим из све душе —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I",
+                    "sr": "Ја"
+                  },
+                  {
+                    "en": "him",
+                    "sr": "га"
+                  },
+                  {
+                    "en": "love",
+                    "sr": "љубим"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "из"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "my soul",
+                    "sr": "душе"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52981-8d097727d34ea9ff-l016",
                 "text": "Ал’ он — не знам, зна ли!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Ал’"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "I know",
+                    "sr": "знам,"
+                  },
+                  {
+                    "en": "knows",
+                    "sr": "зна"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли!"
+                  }
+                ]
               }
             ]
           }
@@ -6090,7 +7858,172 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52981-8d097727d34ea9ff",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5_%D0%B7%D0%BD%D0%B0%D0%BC_%D0%B7%D0%BD%D0%B0_%D0%BB%D0%B8&oldid=146632",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9.txt",
+        "text_sha256": "518f8740b9941ee9d27dab49593f2c93bc9d53d47dd725abf8cfc7acad60956b",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "I Do Not Know If He Knows",
+        "card": {
+          "recordId": "poesia:PW-ws-52981",
+          "sourceVersionId": "PV-52981-8d097727d34ea9ff",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5_%D0%B7%D0%BD%D0%B0%D0%BC_%D0%B7%D0%BD%D0%B0_%D0%BB%D0%B8&oldid=146632",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9",
+          "sha256": "518f8740b9941ee9d27dab49593f2c93bc9d53d47dd725abf8cfc7acad60956b",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871; historical periodical; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Даница, 5. јануар 1864. Број 1. Година V, стр. 9–10."
+        },
+        "stanzas": [
+          {
+            "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s001",
+            "lines": [
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s001-l001",
+                "text": "A certain dark-eyed young man",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l001"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s001-l002",
+                "text": "With a little mustache,",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l002"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s001-l003",
+                "text": "Has pleased my heart,",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l003"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s001-l004",
+                "text": "But he — I do not know if he knows!",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s002",
+            "lines": [
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s002-l001",
+                "text": "He comes to me, looks at me,",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l005"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s002-l002",
+                "text": "His glances like waves,",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l006"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s002-l003",
+                "text": "My heart is broken to pieces",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l007"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s002-l004",
+                "text": "But he — I do not know if he knows!",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s003",
+            "lines": [
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s003-l001",
+                "text": "Gladly would I tell him: my love!",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l009"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s003-l002",
+                "text": "The angels gave you",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l010"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s003-l003",
+                "text": "That I might love you as my life!",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l011"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s003-l004",
+                "text": "But he — I do not know if he knows!",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s004",
+            "lines": [
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s004-l001",
+                "text": "I sigh by day and by night,",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l013"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s004-l002",
+                "text": "Sorrow threatens to fell me;",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l014"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s004-l003",
+                "text": "I love him with all my soul —",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l015"
+                ]
+              },
+              {
+                "id": "PV-52981-8d097727d34ea9ff-en-meaning-518f8740b9-s004-l004",
+                "text": "But he — I do not know if he knows!",
+                "source_line_ids": [
+                  "PV-52981-8d097727d34ea9ff-l016"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

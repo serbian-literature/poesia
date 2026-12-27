@@ -8741,27 +8741,113 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l002",
                 "text": "РЕГРУТОВА ПЕСМА.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "РЕГРУТОВА",
+                    "en": "recruit's"
+                  },
+                  {
+                    "sr": "ПЕСМА.",
+                    "en": "song"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l003",
                 "text": "Ој, мој царе, грдна царства,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "мој",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "царе,",
+                    "en": "emperor"
+                  },
+                  {
+                    "sr": "грдна",
+                    "en": "huge"
+                  },
+                  {
+                    "sr": "царства,",
+                    "en": "empire"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l004",
                 "text": "Далеки му пути!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Далеки",
+                    "en": "distant"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "пути!",
+                    "en": "roads"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l005",
                 "text": "Све ћу редом да их прођем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "ћу",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "редом",
+                    "en": "in turn"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "прођем",
+                    "en": "traverse"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l006",
                 "text": "С лагани регрути!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "С",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "лагани",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "регрути!",
+                    "en": "recruits"
+                  }
+                ]
               }
             ]
           },
@@ -8771,22 +8857,90 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l007",
                 "text": "Пратиће ме шоца дуга,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пратиће",
+                    "en": "will accompany"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "шоца",
+                    "en": "rifle"
+                  },
+                  {
+                    "sr": "дуга,",
+                    "en": "long"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l008",
                 "text": "Нова моја те́та,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Нова",
+                    "en": "new"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "те́та,",
+                    "en": "cap"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l009",
                 "text": "Ал’ ће красно да звекеће",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "красно",
+                    "en": "beautifully"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "звекеће",
+                    "en": "ring"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l010",
                 "text": "По врх панганета!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "врх",
+                    "en": "tip"
+                  },
+                  {
+                    "sr": "панганета!",
+                    "en": "bayonet"
+                  }
+                ]
               }
             ]
           },
@@ -8796,22 +8950,98 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l011",
                 "text": "Па како ће да ми сија",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "сија",
+                    "en": "shine"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l012",
                 "text": "Ружа са клобука!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Ружа",
+                    "en": "rose"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "клобука!",
+                    "en": "hat"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l013",
                 "text": "Сваки дан ће да је чисти",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сваки",
+                    "en": "every"
+                  },
+                  {
+                    "sr": "дан",
+                    "en": "day"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "чисти",
+                    "en": "clean"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l014",
                 "text": "Војакова рука.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Војакова",
+                    "en": "soldier's"
+                  },
+                  {
+                    "sr": "рука.",
+                    "en": "hand"
+                  }
+                ]
               }
             ]
           },
@@ -8821,22 +9051,98 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l015",
                 "text": "Хеј, димшићу, што нас чекаш,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Хеј,",
+                    "en": "hey"
+                  },
+                  {
+                    "sr": "димшићу,",
+                    "en": "steamboat"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "чекаш,",
+                    "en": "waits"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l016",
                 "text": "Под Варадин-градом:",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "Варадин-градом:",
+                    "en": "Petrovaradin town"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l017",
                 "text": "Стан’ још мало, да с опростим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Стан’",
+                    "en": "stop"
+                  },
+                  {
+                    "sr": "још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "мало,",
+                    "en": "little"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "опростим",
+                    "en": "farewell"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l018",
                 "text": "С белим Новим Садом.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "С",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "белим",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "Новим",
+                    "en": "Novi"
+                  },
+                  {
+                    "sr": "Садом.",
+                    "en": "Sad"
+                  }
+                ]
               }
             ]
           },
@@ -8846,22 +9152,90 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l019",
                 "text": "Да попијем у њемука",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "попијем",
+                    "en": "drink"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "њемука",
+                    "en": "there"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l020",
                 "text": "Све Врушкино винце:",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "Врушкино",
+                    "en": "Vruška's"
+                  },
+                  {
+                    "sr": "винце:",
+                    "en": "little wine"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l021",
                 "text": "Нек’ се панти кад сам от’ш’о",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек’",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "панти",
+                    "en": "remembered"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "I did"
+                  },
+                  {
+                    "sr": "от’ш’о",
+                    "en": "went"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l022",
                 "text": "Међу Коронинце!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Међу",
+                    "en": "among"
+                  },
+                  {
+                    "sr": "Коронинце!",
+                    "en": "crown men"
+                  }
+                ]
               }
             ]
           },
@@ -8871,22 +9245,102 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l023",
                 "text": "Нек се знаде да ћу радо",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "знаде",
+                    "en": "known"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "ћу",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "радо",
+                    "en": "gladly"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l024",
                 "text": "У штурму да севнем;",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "штурму",
+                    "en": "assault"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "севнем;",
+                    "en": "flash"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l025",
                 "text": "Шалај, далај, ал’ пре штурме",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Шалај,",
+                    "en": "come"
+                  },
+                  {
+                    "sr": "далај,",
+                    "en": "go"
+                  },
+                  {
+                    "sr": "ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "пре",
+                    "en": "before"
+                  },
+                  {
+                    "sr": "штурме",
+                    "en": "assault"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l026",
                 "text": "Овако да певнем:",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Овако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "певнем:",
+                    "en": "sing"
+                  }
+                ]
               }
             ]
           },
@@ -8896,22 +9350,94 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l027",
                 "text": "»Мени није села жао,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Мени",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "села",
+                    "en": "village"
+                  },
+                  {
+                    "sr": "жао,",
+                    "en": "regret"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l028",
                 "text": "Тог села без мане,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "Тог",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "села",
+                    "en": "village"
+                  },
+                  {
+                    "sr": "без",
+                    "en": "without"
+                  },
+                  {
+                    "sr": "мане,",
+                    "en": "fault"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l029",
                 "text": "Већ је мени сестре жао",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "rather"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "мени",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "сестре",
+                    "en": "sister"
+                  },
+                  {
+                    "sr": "жао",
+                    "en": "regret"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l030",
                 "text": "И болесне нане!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "болесне",
+                    "en": "ailing"
+                  },
+                  {
+                    "sr": "нане!",
+                    "en": "mother"
+                  }
+                ]
               }
             ]
           },
@@ -8921,27 +9447,121 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l031",
                 "text": "Мени није вруле жао",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мени",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "вруле",
+                    "en": "flute"
+                  },
+                  {
+                    "sr": "жао",
+                    "en": "regret"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l032",
                 "text": "И миле јој свирке,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "миле",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "свирке,",
+                    "en": "music"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l033",
                 "text": "Већ је мени »кола« жао —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "rather"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "мени",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "»кола«",
+                    "en": "kolo"
+                  },
+                  {
+                    "sr": "жао",
+                    "en": "regret"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l034",
                 "text": "И Маре, пастирке!«",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "Маре,",
+                    "en": "Mara"
+                  },
+                  {
+                    "sr": "пастирке!«",
+                    "en": "shepherdess"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l035",
                 "text": "Ију, ју, ју, ју!...",
-                "indent": 8
+                "indent": 8,
+                "gloss": [
+                  {
+                    "sr": "Ију,",
+                    "en": "yoo"
+                  },
+                  {
+                    "sr": "ју,",
+                    "en": "yoo"
+                  },
+                  {
+                    "sr": "ју,",
+                    "en": "yoo"
+                  },
+                  {
+                    "sr": "ју!...",
+                    "en": "yoo"
+                  }
+                ]
               }
             ]
           },
@@ -8951,37 +9571,203 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l037",
                 "text": "ДЕВОЈКА И ПОШТАРЧЕ.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "ДЕВОЈКА",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "ПОШТАРЧЕ.",
+                    "en": "little postman"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l038",
                 "text": "Стан’ поштарче, дуни: Откуда си?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Стан’",
+                    "en": "stop"
+                  },
+                  {
+                    "sr": "поштарче,",
+                    "en": "little postman"
+                  },
+                  {
+                    "sr": "дуни:",
+                    "en": "blow"
+                  },
+                  {
+                    "sr": "Откуда",
+                    "en": "whence"
+                  },
+                  {
+                    "sr": "си?",
+                    "en": "are"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l039",
                 "text": "Какви су ти у торбици гласи?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Какви",
+                    "en": "what kind"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "торбици",
+                    "en": "little bag"
+                  },
+                  {
+                    "sr": "гласи?",
+                    "en": "tidings"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l040",
                 "text": "Пише л’ војно из царева града:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пише",
+                    "en": "writes"
+                  },
+                  {
+                    "sr": "л’",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "војно",
+                    "en": "sweetheart"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "царева",
+                    "en": "emperor's"
+                  },
+                  {
+                    "sr": "града:",
+                    "en": "city"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l041",
                 "text": "»Мара моја нека ми се нада!«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Мара",
+                    "en": "Mara"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "нека",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "for me"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "herself"
+                  },
+                  {
+                    "sr": "нада!«",
+                    "en": "hope"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l042",
                 "text": "Ил’ не лише — убиле те силе!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил’",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "лише",
+                    "en": "writes [source lishes]"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "убиле",
+                    "en": "may kill"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "силе!",
+                    "en": "powers"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l043",
                 "text": "Чезе ти се тада поломиле!!...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чезе",
+                    "en": "carriage"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "тада",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "поломиле!!...",
+                    "en": "break"
+                  }
+                ]
               }
             ]
           },
@@ -8991,27 +9777,117 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l045",
                 "text": "РЕГРУТОВА МАЈКА.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "РЕГРУТОВА",
+                    "en": "recruit's"
+                  },
+                  {
+                    "sr": "МАЈКА.",
+                    "en": "mother"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l046",
                 "text": "Ох, како је пољуб врео",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "пољуб",
+                    "en": "kiss"
+                  },
+                  {
+                    "sr": "врео",
+                    "en": "warm"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l047",
                 "text": "Којим мајка чедо буди:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Којим",
+                    "en": "with which"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "чедо",
+                    "en": "child"
+                  },
+                  {
+                    "sr": "буди:",
+                    "en": "wakens"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l048",
                 "text": "Та њиме би живот цео",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "њиме",
+                    "en": "with it"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "цео",
+                    "en": "whole"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l049",
                 "text": "У детиње вргла груди!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "детиње",
+                    "en": "child's"
+                  },
+                  {
+                    "sr": "вргла",
+                    "en": "cast"
+                  },
+                  {
+                    "sr": "груди!",
+                    "en": "breast"
+                  }
+                ]
               }
             ]
           },
@@ -9021,22 +9897,106 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l050",
                 "text": "Па како је речца мила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "речца",
+                    "en": "little word"
+                  },
+                  {
+                    "sr": "мила",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l051",
                 "text": "Којом мајка чедо кара:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Којом",
+                    "en": "with which"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "чедо",
+                    "en": "child"
+                  },
+                  {
+                    "sr": "кара:",
+                    "en": "reproaches"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l052",
                 "text": "Та у њој је тајно скрила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "њој",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "тајно",
+                    "en": "secretly"
+                  },
+                  {
+                    "sr": "скрила",
+                    "en": "concealed"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l053",
                 "text": "Своју љубав из недара...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Своју",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "љубав",
+                    "en": "love"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "недара...",
+                    "en": "bosom"
+                  }
+                ]
               }
             ]
           },
@@ -9046,22 +10006,106 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l054",
                 "text": "Но како је брига веља",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Но",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "брига",
+                    "en": "concern"
+                  },
+                  {
+                    "sr": "веља",
+                    "en": "great"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l055",
                 "text": "Која мајци чело мути:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Која",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "мајци",
+                    "en": "mother's"
+                  },
+                  {
+                    "sr": "чело",
+                    "en": "brow"
+                  },
+                  {
+                    "sr": "мути:",
+                    "en": "clouds"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l056",
                 "text": "Ах! муња јој срце стреља",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ах!",
+                    "en": "ah"
+                  },
+                  {
+                    "sr": "муња",
+                    "en": "lightning"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "стреља",
+                    "en": "strikes"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l057",
                 "text": "И најмање што кад слути.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "најмање",
+                    "en": "smallest"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "thing"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "ever"
+                  },
+                  {
+                    "sr": "слути.",
+                    "en": "forebodes"
+                  }
+                ]
               }
             ]
           },
@@ -9071,22 +10115,98 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l058",
                 "text": "Ал’ у кол’ко већма јоште",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "by"
+                  },
+                  {
+                    "sr": "кол’ко",
+                    "en": "how much"
+                  },
+                  {
+                    "sr": "већма",
+                    "en": "more"
+                  },
+                  {
+                    "sr": "јоште",
+                    "en": "still"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l059",
                 "text": "Потресају мајку сузе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Потресају",
+                    "en": "shake"
+                  },
+                  {
+                    "sr": "мајку",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "сузе,",
+                    "en": "tears"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l060",
                 "text": "Кад проучи црне поште",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "проучи",
+                    "en": "reads"
+                  },
+                  {
+                    "sr": "црне",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "поште",
+                    "en": "tidings"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l061",
                 "text": "Да јој пушка сина узе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "пушка",
+                    "en": "rifle"
+                  },
+                  {
+                    "sr": "сина",
+                    "en": "son"
+                  },
+                  {
+                    "sr": "узе.",
+                    "en": "took"
+                  }
+                ]
               }
             ]
           },
@@ -9096,22 +10216,118 @@
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l062",
                 "text": "Ту јој нада пала њена!...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "нада",
+                    "en": "hope"
+                  },
+                  {
+                    "sr": "пала",
+                    "en": "fell"
+                  },
+                  {
+                    "sr": "њена!...",
+                    "en": "hers"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l063",
                 "text": "Па се гробу гиба јаче...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "herself"
+                  },
+                  {
+                    "sr": "гробу",
+                    "en": "towards grave"
+                  },
+                  {
+                    "sr": "гиба",
+                    "en": "bends"
+                  },
+                  {
+                    "sr": "јаче...",
+                    "en": "more"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l064",
                 "text": "Та жива је са’рањена; —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "жива",
+                    "en": "alive"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "са’рањена;",
+                    "en": "buried"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52882-bbc608a253fa2bcd-l065",
                 "text": "А теши се тим што — плаче...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "теши",
+                    "en": "consoles"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "herself"
+                  },
+                  {
+                    "sr": "тим",
+                    "en": "with that"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "плаче...",
+                    "en": "weeps"
+                  }
+                ]
               }
             ]
           }
@@ -9377,7 +10593,550 @@
         "previous_version_id": "PV-52882-bbc608a253fa2bcd",
         "previous_text_sha256": "bbc608a253fa2bcd7ee1162e89563961c5c66919fc9dbcaedcd5a862ba6fd7cc",
         "source_line_ids_preserved": true,
-        "collection_year_reference": 1869
+        "collection_year_reference": 1869,
+        "historical_publication": {
+          "citation": "Песме, Беч, 1869, стр. 52",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": "https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886",
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52882-5bbc3e87ee430061",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B5%D0%B3%D1%80%D1%83%D1%82&oldid=115262",
+        "edition_id": "PC-e057f4eb0dde",
+        "text_path": "texts/PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e.txt",
+        "text_sha256": "1dad6a3b3e18ad8206a1a22992674493f9eecfcdb29d8c869837132459460e91",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Recruit",
+        "card": {
+          "recordId": "poesia:PW-ws-52882",
+          "sourceVersionId": "PV-52882-5bbc3e87ee430061",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B5%D0%B3%D1%80%D1%83%D1%82&oldid=115262",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e",
+          "sha256": "1dad6a3b3e18ad8206a1a22992674493f9eecfcdb29d8c869837132459460e91",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869, стр. 52; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B5%D0%B3%D1%80%D1%83%D1%82&oldid=115262; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s001",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s001-l001",
+                "text": "THE RECRUIT'S SONG.",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l002"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s001-l002",
+                "text": "Oh, my emperor of a huge empire,",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l003"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s001-l003",
+                "text": "Its long roads!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l004"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s001-l004",
+                "text": "I shall traverse them all in turn",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l005"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s001-l005",
+                "text": "With the light-footed recruits!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s002",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s002-l001",
+                "text": "My long rifle will accompany me,",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l007"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s002-l002",
+                "text": "My new cap,",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l008"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s002-l003",
+                "text": "But how beautifully it will ring",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l009"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s002-l004",
+                "text": "Along the edge of the bayonet!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l010"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s003",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s003-l001",
+                "text": "And how my rose will shine",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l011"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s003-l002",
+                "text": "From my hat!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l012"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s003-l003",
+                "text": "Every day it will be cleaned",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l013"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s003-l004",
+                "text": "By a soldier's hand.",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l014"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s004",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s004-l001",
+                "text": "Hey, steamboat waiting for us",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l015"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s004-l002",
+                "text": "Beneath Petrovaradin town:",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l016"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s004-l003",
+                "text": "Stop a little longer, that I may say farewell",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l017"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s004-l004",
+                "text": "To white Novi Sad.",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l018"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s005",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s005-l001",
+                "text": "That I may drink there",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l019"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s005-l002",
+                "text": "All Vruška's little wine:",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l020"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s005-l003",
+                "text": "Let it be remembered when I went",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l021"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s005-l004",
+                "text": "Among the men of the crown!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l022"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s006",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s006-l001",
+                "text": "Let it be known that gladly",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l023"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s006-l002",
+                "text": "I'll flash in the assault;",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l024"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s006-l003",
+                "text": "Come, go, but before the assault",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l025"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s006-l004",
+                "text": "Let me sing thus:",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l026"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s007",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s007-l001",
+                "text": "“I do not mourn my village,",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l027"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s007-l002",
+                "text": "That faultless village,",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l028"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s007-l003",
+                "text": "But I sorrow for my sister",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l029"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s007-l004",
+                "text": "And ailing mother!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l030"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s008",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s008-l001",
+                "text": "I do not sorrow for the flute",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l031"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s008-l002",
+                "text": "And its dear music,",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l032"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s008-l003",
+                "text": "But I sorrow for the kolo —",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l033"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s008-l004",
+                "text": "And Mara, the shepherd girl!”",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l034"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s008-l005",
+                "text": "Yoo, yoo, yoo, yoo!…",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l035"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009-l001",
+                "text": "THE MAIDEN AND THE LITTLE POSTMAN.",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l037"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009-l002",
+                "text": "Stop, little postman, sound your horn: Where are you from?",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l038"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009-l003",
+                "text": "What tidings have you in your little bag?",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l039"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009-l004",
+                "text": "Does my sweetheart write from the emperor's city:",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l040"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009-l005",
+                "text": "“Let my Mara hope for me!”",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l041"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009-l006",
+                "text": "Or does he not — may the powers strike you down!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l042"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s009-l007",
+                "text": "May your carriage then break apart!!…",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l043"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s010",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s010-l001",
+                "text": "THE RECRUIT'S MOTHER.",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l045"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s010-l002",
+                "text": "Oh, how warm is the kiss",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l046"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s010-l003",
+                "text": "With which a mother awakens her child:",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l047"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s010-l004",
+                "text": "Why, with it she would place all life",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l048"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s010-l005",
+                "text": "Within her child's breast!",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l049"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s011",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s011-l001",
+                "text": "And how dear is the little word",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l050"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s011-l002",
+                "text": "With which a mother reproaches a child:",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l051"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s011-l003",
+                "text": "Why, in it she has secretly concealed",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l052"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s011-l004",
+                "text": "Her love from within her bosom…",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l053"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s012",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s012-l001",
+                "text": "But how great is the concern",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l054"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s012-l002",
+                "text": "That clouds the mother's brow:",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l055"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s012-l003",
+                "text": "Ah, lightning strikes her heart",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l056"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s012-l004",
+                "text": "At the least thing she forebodes.",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l057"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s013",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s013-l001",
+                "text": "But by how much more still",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l058"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s013-l002",
+                "text": "Tears shake the mother",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l059"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s013-l003",
+                "text": "When she reads the black tidings",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l060"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s013-l004",
+                "text": "That a rifle took her son.",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l061"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s014",
+            "lines": [
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s014-l001",
+                "text": "Then her hope fell!…",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l062"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s014-l002",
+                "text": "And she bends towards the grave still more…",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l063"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s014-l003",
+                "text": "Why, she is buried alive; —",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l064"
+                ]
+              },
+              {
+                "id": "PV-52882-5bbc3e87ee430061-en-meaning-1dad6a3b3e-s014-l004",
+                "text": "And consoles herself by weeping…",
+                "source_line_ids": [
+                  "PV-52882-bbc608a253fa2bcd-l065"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

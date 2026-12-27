@@ -338,7 +338,12 @@
     "id": "PA-roster-122464c29289",
     "name": "Милан Кујунџић Абердар",
     "birth": 1842,
-    "death": 1893
+    "death": 1893,
+    "portrait": "/theoria/art/authors/milan-kujundzic-aberdar.jpg",
+    "portrait_credit": "Знаменити Срби 19. века III (1904), Библиотека града Београда",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Milan_Kujund%C5%BEic_Aberdar.pdf",
+    "portrait_license": "CC BY-SA 4.0",
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   {
     "id": "PA-roster-a1bb06129935",
@@ -599,7 +604,14 @@
     "id": "PA-roster-7f1c56149cf6",
     "name": "Медо Пуцић",
     "birth": 1821,
-    "death": 1882
+    "death": 1882,
+    "bio_sr": "Дубровачки песник, публициста и преводилац (1821–1882). Његов књижевни рад обележило је словенско културно повезивање; у Београду је објавио Споменике српске и био васпитач младог кнеза Милана Обреновића.",
+    "bio_en": "A Dubrovnik poet, publicist and translator (1821–1882), closely associated with Slavic cultural cooperation. In Belgrade he published Spomenici srpske and became tutor to the young Prince Milan Obrenović.",
+    "bio_source": "https://enciklopedija.hr/clanak/pucic-medo",
+    "portrait": "art/portraits/medo-pucic-historical.jpg",
+    "portrait_credit": "Непознати цртач, портрет уз насловни лист издања Пјесме Меда Пуцића Дубровчанина, Панчево, 1879. Скен Oxford University / Google, Internet Archive; исечак портрета.",
+    "portrait_source": "https://archive.org/details/pjesmemedapucia00pucigoog/page/n6/mode/2up",
+    "portrait_license": "Public domain (1879 published portrait, artist unknown; IA NOT_IN_COPYRIGHT)"
   },
   {
     "id": "PA-roster-6a4fe85d1fc1",
@@ -611,12 +623,159 @@
     "id": "PA-roster-cb8a13f5e1d3",
     "name": "Стеван Луковић",
     "birth": 1877,
-    "death": 1902
+    "death": 1902,
+    "bio_source": "https://digitalna.nb.rs/view/URN:NB:RS:SD_DCD4B4A29E7B89A5D781263008271871"
   },
   {
     "id": "PA-roster-103679c16ca7",
     "name": "Светислав Стефановић",
     "birth": 1877,
-    "death": 1944
+    "death": 1944,
+    "bio_source": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9"
+  },
+  {
+    "id": "PA-roster-97cdb9268e51",
+    "name": "Милан Ракић",
+    "birth": 1876,
+    "death": 1938,
+    "bio_source": "https://www.sanu.ac.rs/clan/rakic-milan/"
+  },
+  {
+    "id": "PA-roster-63c157a944c7",
+    "name": "Осман Ђикић",
+    "birth": 1879,
+    "death": 1912,
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-dj/page/djikic-osman"
+  },
+  {
+    "id": "PA-roster-2b534e482986",
+    "name": "Даница Марковић",
+    "birth": 1879,
+    "death": 1932,
+    "bio_source": "https://www.muzejpoezije.rs/sr/author/danica-markovic/"
+  },
+  {
+    "id": "PA-roster-c59223711916",
+    "name": "Јуније Палмотић",
+    "birth": 1607,
+    "death": 1657
+  },
+  {
+    "id": "PA-roster-02b02c9fd1c9",
+    "name": "Мита Поповић",
+    "birth": 1841,
+    "death": 1888
+  },
+  {
+    "id": "PA-roster-48fad1d24625",
+    "name": "Никола I Петровић Његош",
+    "birth": 1841,
+    "death": 1921
+  },
+  {
+    "id": "PA-roster-2e5b55fa5698",
+    "name": "Владимир Станимировић",
+    "birth": 1881,
+    "death": 1956,
+    "bio_source": "https://pretraziva.rs/browse/izgnanici-albanska-odiseja"
+  },
+  {
+    "id": "PA-roster-2b39c152a103",
+    "name": "Прока Јовкић",
+    "birth": 1886,
+    "death": 1915,
+    "bio_source": "https://pseudonimi.unilib.rs/pregled-lat/auth-3940711"
+  },
+  {
+    "id": "PA-roster-53e0d24084cd",
+    "name": "Милорад М. Петровић Сељанчица",
+    "birth": 1875,
+    "death": 1921,
+    "bio_source": "https://www.rts.rs/lat/radio/radio-beograd-1/5581389/milorad-petrovic-seljancica.html"
+  },
+  {
+    "id": "PA-roster-a13015a400ed",
+    "name": "Стеван Бешевић",
+    "birth": 1868,
+    "death": 1942,
+    "bio_source": "https://enciklopedija.hr/clanak/besevic-stevan-p"
+  },
+  {
+    "id": "PA-roster-cc03c5f99d91",
+    "name": "Димитрије Митриновић",
+    "birth": 1887,
+    "death": 1953,
+    "bio_source": "https://www.bradford.ac.uk/library/special-collections/our-collections/collections/mitrinovic-library-and-archive",
+    "portrait": "/theoria/art/authors/dimitrije-mitrinovic.jpg",
+    "portrait_credit": "Анонимна фотографија, 1920; РТС / Wikimedia Commons.",
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Dimitrije_Mitrinovi%C4%87%2C_1920.jpg"
+  },
+  {
+    "id": "PA-roster-22d3ba87a587",
+    "name": "Милош Видаковић",
+    "birth": 1891,
+    "death": 1915,
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-v/page/vidakovic-milos"
+  },
+  {
+    "id": "PA-roster-f516a53f3383",
+    "name": "Душан Васиљев",
+    "birth": 1900,
+    "death": 1924,
+    "bio_source": "https://sr.wikisource.org/wiki/Аутор:Душан_Васиљев"
+  },
+  {
+    "id": "PA-roster-1427abe35213",
+    "name": "Раде Драинац",
+    "birth": 1899,
+    "death": 1943,
+    "bio_source": "https://plus-legacy.cobiss.net/cobiss/sr/sr/bib/174748679"
+  },
+  {
+    "id": "PA-roster-a7d69811b0be",
+    "name": "Станислав Винавер",
+    "birth": 1891,
+    "death": 1955,
+    "bio_source": "https://pseudonimi.unilib.rs/pregled/auth-10672231"
+  },
+  {
+    "id": "PA-roster-b7ff15bb7cf7",
+    "name": "Бранко Ве Пољански",
+    "birth": 1898,
+    "death": 1947,
+    "bio_source": "https://pseudonimi.unilib.rs/pregled-lat/auth-23407207"
+  },
+  {
+    "id": "PA-roster-333a9af88267",
+    "name": "Сибе Миличић",
+    "birth": 1886,
+    "death": 1944,
+    "bio_source": "https://www.ikum.org.rs/files/biblioteka/sibe.pdf#page=8"
+  },
+  {
+    "id": "PA-roster-c39aaa71dd33",
+    "name": "Ристо Ратковић",
+    "birth": 1903,
+    "death": 1954,
+    "bio_source": "https://berane.me/vece-posveceno-pjesniku-ristu-ratkovicu/"
+  },
+  {
+    "id": "PA-roster-4815e9a6dbec",
+    "name": "Јован Поповић",
+    "birth": 1905,
+    "death": 1952,
+    "bio_source": "https://pseudonimi.unilib.rs/pregled-lat/auth-8031335"
+  },
+  {
+    "id": "PA-roster-b95941cb0ced",
+    "name": "Васа Живковић",
+    "birth": 1819,
+    "death": 1891
+  },
+  {
+    "id": "PA-roster-1a3e15316b14",
+    "name": "Владимир М. Јовановић",
+    "birth": 1859,
+    "death": 1898
   }
 ]

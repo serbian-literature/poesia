@@ -1,0 +1,302 @@
+[
+  {
+    "id": "PC-roster-eb630fd8476e",
+    "title": "Српски књижевни гласник, 1. фебруар 1905, књ. XIV, бр. 3, стр. 190–191.",
+    "author_id": "PA-roster-97cdb9268e51",
+    "type": "selection",
+    "year": 1905,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=140934",
+    "rights": "Original author item explicitly marked PD Serbia/US, pre-1931 publication proved; Wikisource CC BY-SA transcription, not independently print-collated",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-430ebf68e698",
+        "version_id": "PV-roster-19c91fda8cbed69b",
+        "position": 1,
+        "source_label": "Варијације"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-45eb7df5385e",
+    "title": "Нове песме (1912), циклус На Косову; нап. 1907. Exact original publication independently documented by scholarly work; digital transcript does not identify printed edition.",
+    "author_id": "PA-roster-97cdb9268e51",
+    "type": "selection",
+    "year": 1912,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=139890",
+    "rights": "Original author item explicitly marked PD Serbia/US, pre-1931 publication proved; Wikisource CC BY-SA transcription, not independently print-collated",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-cc7341b0086e",
+        "version_id": "PV-roster-31de37bbc24883df",
+        "position": 1,
+        "source_label": "На Гази-Местану"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-7119e3a46439",
+    "title": "Зора, год. I (1896), стр. 144.",
+    "author_id": "PA-roster-63c157a944c7",
+    "type": "selection",
+    "year": 1896,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=69803",
+    "rights": "Original author item explicitly marked PD Serbia/US, pre-1931 publication proved; Wikisource CC BY-SA transcription, not independently print-collated",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-8de558b69dd5",
+        "version_id": "PV-roster-fd2e4c8c92b35bb9",
+        "position": 1,
+        "source_label": "На растанку"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-847cfa8b3380",
+    "title": "Зора, год. III (1898), стр. 9.",
+    "author_id": "PA-roster-63c157a944c7",
+    "type": "selection",
+    "year": 1898,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?oldid=74868",
+    "rights": "Original author item explicitly marked PD Serbia/US, pre-1931 publication proved; Wikisource CC BY-SA transcription, not independently print-collated",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-da38bf01a5e5",
+        "version_id": "PV-roster-baa7ea06744f910e",
+        "position": 1,
+        "source_label": "Пред освит"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-964d11c27653",
+    "title": "Тренуци : 1904, Д. Марковић, Београд, 1904, стр. 3.",
+    "author_id": "PA-roster-2b534e482986",
+    "type": "selection",
+    "year": 1904,
+    "first_publication_year": null,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_15FD62490E6DD95E57401A2B4B379A87",
+    "rights": "NBS source explicitly PDM; 1904 printed original author text, d1932, verified printed pages visually; original transcription not scan republication.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-ae6ae26c1e70",
+        "version_id": "PV-roster-cb5c1056674a604c",
+        "position": 1,
+        "source_label": "Ноћна идила"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-95cf17b73c6b",
+    "title": "Тренуци : 1904, Д. Марковић, Београд, 1904, стр. 6–7.",
+    "author_id": "PA-roster-2b534e482986",
+    "type": "selection",
+    "year": 1904,
+    "first_publication_year": null,
+    "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_15FD62490E6DD95E57401A2B4B379A87",
+    "rights": "NBS source explicitly PDM; 1904 printed original author text, d1932, verified printed pages visually; original transcription not scan republication.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-578eebab8188",
+        "version_id": "PV-roster-651aa7c69e3b4f5c",
+        "position": 1,
+        "source_label": "Априлска елегија"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-3b7a0c43319a",
+    "title": "Djela Gjona Gjora Palmotića, Dio III, Stari pisci hrvatski XIV, JAZU Zagreb 1884, pp. 237–238",
+    "author_id": "PA-roster-c59223711916",
+    "type": "selection",
+    "year": 1884,
+    "first_publication_year": null,
+    "source_url": "https://upload.wikimedia.org/wikisource/sr/2/26/%D0%94%D0%B5%D0%BB%D0%B0_%D0%8F%D0%BE%D0%BD%D0%B5_%28%D0%88%D1%83%D0%BD%D0%B8%D1%98%D0%B0%29_%D0%9F%D0%B0%D0%BB%D0%BC%D0%BE%D1%82%D0%B8%D1%9B%D0%B0_%28%D0%BF%D0%B5%D1%81%D0%BC%D0%B5%29.pdf#page=255",
+    "rights": "Direct manual transcription from inspected original 1884 printed facsimile; author died 1657, editor nineteenth century. Unicode ļ and ń represent the historical printed single letters, no modernization.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-619541b1f701",
+        "version_id": "PV-roster-c80301bb6e8e57c1",
+        "position": 1,
+        "source_label": "Vrhu porodjenja gospodinova"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-e94debfa5982",
+    "title": "Djela Gjona Gjora Palmotića, Dio III, Stari pisci hrvatski XIV, JAZU Zagreb 1884, pp. 238",
+    "author_id": "PA-roster-c59223711916",
+    "type": "selection",
+    "year": 1884,
+    "first_publication_year": null,
+    "source_url": "https://upload.wikimedia.org/wikisource/sr/2/26/%D0%94%D0%B5%D0%BB%D0%B0_%D0%8F%D0%BE%D0%BD%D0%B5_%28%D0%88%D1%83%D0%BD%D0%B8%D1%98%D0%B0%29_%D0%9F%D0%B0%D0%BB%D0%BC%D0%BE%D1%82%D0%B8%D1%9B%D0%B0_%28%D0%BF%D0%B5%D1%81%D0%BC%D0%B5%29.pdf#page=256",
+    "rights": "Direct manual transcription from inspected original 1884 printed facsimile; author died 1657, editor nineteenth century. Unicode ļ and ń represent the historical printed single letters, no modernization.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-b00f2684c416",
+        "version_id": "PV-roster-afe55f04beae07ad",
+        "position": 1,
+        "source_label": "U hvalu ga. Iva Bona"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-1ffe6e27bd50",
+    "title": "Одабране песме Мите Поповића, Панчево: браћа Јовановићи, 1874, стр. 31–33.",
+    "author_id": "PA-roster-02b02c9fd1c9",
+    "type": "selection",
+    "year": 1874,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%90%D0%A0%D0%94%D0%90%D0%9D%D0%90%D0%9F%D0%90%D0%9B&oldid=71837",
+    "rights": "Аутор умро 1888; изричита ознака ЈВ-аутор на Викизворнику. Текст преписа је CC BY-SA 4.0; трајна ревизија 71837. Нема независне колације факсимила.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-50d4e43a2b5a",
+        "version_id": "PV-roster-7b531aa8dd5823e5",
+        "position": 1,
+        "source_label": "Сарданапал"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-912c7ec15836",
+    "title": "Одабране песме Мите Поповића, Панчево: браћа Јовановићи, 1874, стр. 89–96.",
+    "author_id": "PA-roster-02b02c9fd1c9",
+    "type": "selection",
+    "year": 1874,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%90%D0%A1%D0%A2%D0%98%D0%A0%D0%9E%D0%92%D0%90_%D0%92%D0%A0%D0%A3%D0%9B%D0%90&oldid=101092",
+    "rights": "Аутор умро 1888; изричита ознака ЈВ-аутор на Викизворнику. Текст преписа је CC BY-SA 4.0; трајна ревизија 101092. Нема независне колације факсимила.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-55a93724d561",
+        "version_id": "PV-roster-07f37e48a2a784e8",
+        "position": 1,
+        "source_label": "Пастирова врула"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-ac78dea80baf",
+    "title": "Викизворник, према препису Njegos.org (http://www.njegos.org/petrovics/nikpjesme.htm#vino); конкретно штампано издање није наведено. Датовано 27. априла 1859.",
+    "author_id": "PA-roster-48fad1d24625",
+    "type": "selection",
+    "year": 1866,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%98%D0%BC%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE_%21&oldid=144532",
+    "rights": "Аутор умро 1921; изричита ознака ЈВ-аутор на Викизворнику. Текст преписа је CC BY-SA 4.0; трајна ревизија 144532. Нема независне колације факсимила.; CANU literary lexicon confirms publication in Orlić 1866 https://leks.canu.ac.me/web/lcd.php?OID=5475; exact pinned transcription, not print-collated.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-ab8581ce9e8a",
+        "version_id": "PV-roster-bc1c489dec6766a0",
+        "position": 1,
+        "source_label": "Пијмо вино!"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  },
+  {
+    "id": "PC-roster-a6964376428c",
+    "title": "Викизворник, према препису Njegos.org (http://www.njegos.org/onam.htm); конкретно штампано издање није наведено. Датовано 1867.",
+    "author_id": "PA-roster-48fad1d24625",
+    "type": "selection",
+    "year": 1867,
+    "first_publication_year": null,
+    "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%BD%D0%B0%D0%BC%D0%BE%2C_%27%D0%BD%D0%B0%D0%BC%D0%BE&oldid=144533",
+    "rights": "Аутор умро 1921; изричита ознака ЈВ-аутор на Викизворнику. Текст преписа је CC BY-SA 4.0; трајна ревизија 144533. Нема независне колације факсимила.; CANU literary lexicon confirms publication in Orlić 1867 under pseudonym Mladi Drago Dragović https://leks.canu.ac.me/web/lcd.php?OID=5475; exact pinned transcription, not print-collated.",
+    "complete": false,
+    "digital_content_complete": false,
+    "expected_count": null,
+    "contents": [
+      {
+        "poem_id": "PW-roster-c9250927fef6",
+        "version_id": "PV-roster-ef0005403b3191dc",
+        "position": 1,
+        "source_label": "Онамо, 'намо"
+      }
+    ],
+    "frontmatter": {
+      "source_note": "Selected historical authorial poems; not a complete collection. Edition and historical printing independently distinguished."
+    },
+    "missing": []
+  }
+]

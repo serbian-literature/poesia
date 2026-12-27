@@ -1,8 +1,8 @@
 {
-  "accepted": 961,
-  "distinct_translated": 947,
-  "authors": 27,
-  "lines": 22452,
+  "accepted": 971,
+  "distinct_translated": 957,
+  "authors": 32,
+  "lines": 22585,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -9625,6 +9625,116 @@
       "author_id": "PA-fadc99a7b3f7",
       "kind": "meaning",
       "rights_evidence": "Jovan Sterija Popović died 1856. Authorial poem in expressly cited historical publication; source-specific citation Ова песма је објављена: Седмица 1855 бр. 8 - Даворје, СКЗ, књига 3, Београд, 1892 стр.115.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 110-111, Библиотека српских писаца, Народна просвета.. Existing pinned Wikisource transcription CC BY-SA 4.0, exact source hash verified. Later editorial notes excluded; print not independently collated.; edition reference: Ова песма је објављена: Седмица 1855 бр. 8 - Даворје, СКЗ, књига 3, Београд, 1892 стр.115.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 110-111, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-roster-945211f15b30",
+      "source_version_id": "PV-roster-6b2aca012584dee4",
+      "translation_id": "PV-roster-6b2aca012584dee4-en-meaning-362b192e55",
+      "text_sha256": "362b192e5544d06ad5f6f467b636bc255a403532301e3d4f2f2154898f037e43",
+      "source_text_sha256": "6b2aca012584dee46196219133095059607f5d8c4bf4309224f90a39598d2f88",
+      "lines": 6,
+      "author_id": "PA-roster-8dfe5d5a6062",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1890, штампани извор 1870; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 74755; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Матица, лист за књижевност и забаву, година 5, 1870, стр. 25."
+    },
+    {
+      "poem_id": "PW-roster-68841de9ec35",
+      "source_version_id": "PV-roster-33b2e42fc7a90b2c",
+      "translation_id": "PV-roster-33b2e42fc7a90b2c-en-meaning-8bfdd8f970",
+      "text_sha256": "8bfdd8f9704bd392a1b929704ed30631d08b410c158c5a3248ed3b3fcbe60b33",
+      "source_text_sha256": "33b2e42fc7a90b2c16c4ab18a71e11183089782d362f9245b045a80b26858249",
+      "lines": 9,
+      "author_id": "PA-roster-8dfe5d5a6062",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1890, штампани извор 1870; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 74756; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Матица, лист за књижевност и забаву, година 5, 1870, стр. 25."
+    },
+    {
+      "poem_id": "PW-roster-8e1ff99633a4",
+      "source_version_id": "PV-roster-fcdbb7fe8b3b9f69",
+      "translation_id": "PV-roster-fcdbb7fe8b3b9f69-en-meaning-e088ea4690",
+      "text_sha256": "e088ea4690ea3cded7fc74e16021e5891afa20d2bb9647d1a561bbe3b4da30c7",
+      "source_text_sha256": "fcdbb7fe8b3b9f69f8726afe48491047cad0a5dde6c15a76cecb43cffee69bb0",
+      "lines": 8,
+      "author_id": "PA-roster-0e59e3b073af",
+      "kind": "meaning",
+      "rights_evidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated; identical source version and SHA-256 verified; cited historical print.; edition reference: Песме, СКЗ, Београд, 1922, стр. 12."
+    },
+    {
+      "poem_id": "PW-roster-070e03bfff39",
+      "source_version_id": "PV-roster-8a9c88222f5f56a7",
+      "translation_id": "PV-roster-8a9c88222f5f56a7-en-meaning-9206cce162",
+      "text_sha256": "9206cce162f48460103858f139723222bb3d6ad1fa3e2692706888363c657f92",
+      "source_text_sha256": "8a9c88222f5f56a783077d3858e704dba83c0e833a2c4207ba76240fa1df65f9",
+      "lines": 12,
+      "author_id": "PA-roster-0e59e3b073af",
+      "kind": "meaning",
+      "rights_evidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated; identical source version and SHA-256 verified; cited historical print.; edition reference: Песме, СКЗ, Београд, 1922, стр. 9."
+    },
+    {
+      "poem_id": "PW-roster-0afd2bccb02a",
+      "source_version_id": "PV-roster-346eae081b059ac8",
+      "translation_id": "PV-roster-346eae081b059ac8-en-meaning-6ea0930173",
+      "text_sha256": "6ea0930173eab8563f7f273f8cf260592352c7dab561588933f1cbdbe260cbd2",
+      "source_text_sha256": "346eae081b059ac835e73856204b0fb0044d8cee033d5e6326632b51b12af2fc",
+      "lines": 12,
+      "author_id": "PA-roster-92e00b6b0ef0",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1900, штампани извор 1889; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 53545; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 16."
+    },
+    {
+      "poem_id": "PW-roster-c8c50a45c412",
+      "source_version_id": "PV-roster-0a8e2d6954127c08",
+      "translation_id": "PV-roster-0a8e2d6954127c08-en-meaning-517c31f5d2",
+      "text_sha256": "517c31f5d23d2cc88763f119a482f3587b296cb763d8358f031959a03361fb98",
+      "source_text_sha256": "0a8e2d6954127c08d2d7bf7c36ecdcca0e75ab6b980f2e53c12373df148351fc",
+      "lines": 14,
+      "author_id": "PA-roster-92e00b6b0ef0",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1900, штампани извор 1889; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 64888; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 9."
+    },
+    {
+      "poem_id": "PW-roster-07f6c1452a18",
+      "source_version_id": "PV-roster-0e2c2c687103db5c",
+      "translation_id": "PV-roster-0e2c2c687103db5c-en-meaning-1d31d7c350",
+      "text_sha256": "1d31d7c350791e83d1cf86d2b572fc52a6867da1c66c46e771371f7f2e3a5f24",
+      "source_text_sha256": "0e2c2c687103db5c4afece069e4ac72300dfb072d47381ab9105fae8d1382366",
+      "lines": 16,
+      "author_id": "PA-roster-d29d10e5d04a",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1903, штампани извор 1892; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 127863; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 5."
+    },
+    {
+      "poem_id": "PW-roster-7506668ca422",
+      "source_version_id": "PV-roster-30ff38506dffdd70",
+      "translation_id": "PV-roster-30ff38506dffdd70-en-meaning-0936c21ff7",
+      "text_sha256": "0936c21ff7daecad043163a2867dc761458cbd3b3e5b267dc7431d40bc65f170",
+      "source_text_sha256": "30ff38506dffdd706029d1299811af6e5ca570532740f4999e0cb907460dacec",
+      "lines": 20,
+      "author_id": "PA-roster-d29d10e5d04a",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1903, штампани извор 1892; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 127855; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 7."
+    },
+    {
+      "poem_id": "PW-roster-00ad7f4cdce8",
+      "source_version_id": "PV-roster-e93e43308c248205",
+      "translation_id": "PV-roster-e93e43308c248205-en-meaning-ad7c6ed581",
+      "text_sha256": "ad7c6ed581efea06c36284017b4349f82c5cbb7bbdf3b92156a1146a9e1eee15",
+      "source_text_sha256": "e93e43308c248205666e201aa0ba87d5a81caacb6e1ae722d0a72c6e58f1da58",
+      "lines": 16,
+      "author_id": "PA-roster-481be9cf257e",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1864, штампани извор 1865; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 111823; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 31."
+    },
+    {
+      "poem_id": "PW-roster-3b232372523e",
+      "source_version_id": "PV-roster-a5183124a7555fe9",
+      "translation_id": "PV-roster-a5183124a7555fe9-en-meaning-5a8b9241b5",
+      "text_sha256": "5a8b9241b50db48cd77a123c41d098f64c86fce34af5db7be25624544945161c",
+      "source_text_sha256": "a5183124a7555fe9c6f2db613c725121213ca313f0afd0b2c81d490070529da2",
+      "lines": 20,
+      "author_id": "PA-roster-481be9cf257e",
+      "kind": "meaning",
+      "rights_evidence": "Аутор умро 1864, штампани извор 1865; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 115487; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 21–22."
     }
   ],
   "rejected": []

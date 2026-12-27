@@ -1,8 +1,8 @@
 {
-  "accepted": 748,
-  "distinct_translated": 738,
+  "accepted": 758,
+  "distinct_translated": 748,
   "authors": 26,
-  "lines": 14201,
+  "lines": 14770,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -7282,6 +7282,116 @@
       "author_id": "PA-83b00f3f247f",
       "kind": "meaning",
       "rights_evidence": "Milorad Mitrović died 1907; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 77-32"
+    },
+    {
+      "poem_id": "PW-ws-24410",
+      "source_version_id": "PV-24410-1db47e2b0f9af82d",
+      "translation_id": "PV-24410-1db47e2b0f9af82d-en-meaning-47616f8d92",
+      "text_sha256": "47616f8d923856846e72cb56ac16c6c7f6f82f70c54494ac5b11ed078caa58b0",
+      "source_text_sha256": "1db47e2b0f9af82d1b470638513dfb6cbb753b4b4380adff2eed7bf58ea58961",
+      "lines": 216,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B0%D0%BF%D1%83%D1%87%D0%B8%D1%86%D0%B0&oldid=142963; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 34-40"
+    },
+    {
+      "poem_id": "PW-ws-26596",
+      "source_version_id": "PV-26596-1490148bdf10a4d9",
+      "translation_id": "PV-26596-1490148bdf10a4d9-en-meaning-f97cfde2c5",
+      "text_sha256": "f97cfde2c597c174c78153e28f5daafcf305e1ec05ce5c98bf7e1cf36dc918ab",
+      "source_text_sha256": "1490148bdf10a4d908f56d7425875631c1e56355f4de6f973d9d19b744b842d4",
+      "lines": 240,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%83%D1%81%D1%82%D0%B8%D0%BD%D0%B8%D0%BA&oldid=62608; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 70-77"
+    },
+    {
+      "poem_id": "PW-ws-24238",
+      "source_version_id": "PV-24238-67660e44df423409",
+      "translation_id": "PV-24238-67660e44df423409-en-meaning-b2cae236a2",
+      "text_sha256": "b2cae236a262d4edee15acf3a9ce69d764b3ebef9b68b118057b98d0b31268e4",
+      "source_text_sha256": "67660e44df42340971c542f514f5e2fe0b0403d819a298763600d4465885640b",
+      "lines": 14,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија„Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24237",
+      "source_version_id": "PV-24237-8f4412603b2f9901",
+      "translation_id": "PV-24237-8f4412603b2f9901-en-meaning-e689bb33d3",
+      "text_sha256": "e689bb33d37d9ed0a4878d85e14801769b61e420d4ce594b4967fb592a7fdffb",
+      "source_text_sha256": "8f4412603b2f990195cee4c9b4d7cf3a6a681cd0cc3d5ac49044607eaf710f37",
+      "lines": 14,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија„Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24239",
+      "source_version_id": "PV-24239-c518e83fbed8408b",
+      "translation_id": "PV-24239-c518e83fbed8408b-en-meaning-81e1e1aebb",
+      "text_sha256": "81e1e1aebbc5927b8946cb02a5f1492b437af6be4a1cde33254262be07e37213",
+      "source_text_sha256": "c518e83fbed8408bc9421d0b95b8120343e543ce1a334186ca46131982939b11",
+      "lines": 14,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија„Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24246",
+      "source_version_id": "PV-24246-efd952ea5994f511",
+      "translation_id": "PV-24246-efd952ea5994f511-en-meaning-631c149ebd",
+      "text_sha256": "631c149ebd60c3e1ccfeb88b6bd1d1017ce746c2c183d8dbeb8a628f4b1ad5b1",
+      "source_text_sha256": "efd952ea5994f5112057d113cbe7f530927f2561b5f487fb05e6f0708c90cc6e",
+      "lines": 15,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија „Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24242",
+      "source_version_id": "PV-24242-46a1cdde33b6e40b",
+      "translation_id": "PV-24242-46a1cdde33b6e40b-en-meaning-acb453eec3",
+      "text_sha256": "acb453eec3df42bb597406b0104627bf71b7c45797c7d1726b1eff24b33adc0e",
+      "source_text_sha256": "46a1cdde33b6e40b1fbf50b730cb37bc4270a8781ee47c0e6911072e003add74",
+      "lines": 14,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија „Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24249",
+      "source_version_id": "PV-24249-3ccd0d705853c732",
+      "translation_id": "PV-24249-3ccd0d705853c732-en-meaning-6551b8d35e",
+      "text_sha256": "6551b8d35e6add1eff826ed945d88079052d423b2aac0ea86ad72832bfc48108",
+      "source_text_sha256": "3ccd0d705853c732d5087ef4a3db2e78a6e4e5053c92f83d53bebefde188112e",
+      "lines": 14,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија „Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24235",
+      "source_version_id": "PV-24235-be08a77383ab5b4c",
+      "translation_id": "PV-24235-be08a77383ab5b4c-en-meaning-e6d0623b27",
+      "text_sha256": "e6d0623b2714234b2c494ecd7979e108515f2387add9df0df1d75f11ea4b0559",
+      "source_text_sha256": "be08a77383ab5b4c31c74ec126fb952f9c0e39a833009d0bfcecf036f394efad",
+      "lines": 14,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија„Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24245",
+      "source_version_id": "PV-24245-1c4058263537ad73",
+      "translation_id": "PV-24245-1c4058263537ad73-en-meaning-7a10333b53",
+      "text_sha256": "7a10333b53b908ec649528e1ad802a0b80d7698c7dbebcce6c9a7a8ed065ffbb",
+      "source_text_sha256": "1c4058263537ad732f70aa3395043b22bf4954c1cb920f17af1ca2ddc7b958b2",
+      "lines": 14,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited authorial 1908 collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија„Давидовић\", 1908."
     }
   ],
   "rejected": []

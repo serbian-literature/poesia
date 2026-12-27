@@ -15739,142 +15739,570 @@
               {
                 "id": "PV-52880-58be4af6255d7c0c-l001",
                 "text": "Заостала груда снега",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Заостала",
+                    "en": "remained"
+                  },
+                  {
+                    "sr": "груда",
+                    "en": "lump"
+                  },
+                  {
+                    "sr": "снега",
+                    "en": "snow"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l002",
                 "text": "По врх планине,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "врх",
+                    "en": "top"
+                  },
+                  {
+                    "sr": "планине,",
+                    "en": "mountain"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l003",
                 "text": "Па пркоси врелом сунцу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "пркоси",
+                    "en": "defies"
+                  },
+                  {
+                    "sr": "врелом",
+                    "en": "burning"
+                  },
+                  {
+                    "sr": "сунцу",
+                    "en": "sun"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l004",
                 "text": "С плаве даљине...",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "С",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "плаве",
+                    "en": "blue"
+                  },
+                  {
+                    "sr": "даљине...",
+                    "en": "distance"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l005",
                 "text": "То гледало пастир-момче,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "гледало",
+                    "en": "watched"
+                  },
+                  {
+                    "sr": "пастир-момче,",
+                    "en": "shepherd lad"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l006",
                 "text": "Чило, млађано,",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Чило,",
+                    "en": "lively"
+                  },
+                  {
+                    "sr": "млађано,",
+                    "en": "youthful"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l007",
                 "text": "Па зборило ’вако тужно,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "зборило",
+                    "en": "spoke"
+                  },
+                  {
+                    "sr": "’вако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "тужно,",
+                    "en": "sorrowfully"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l008",
                 "text": "’Вако јађано:",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "’Вако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "јађано:",
+                    "en": "mournfully"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l009",
                 "text": "»Оно није груда снега",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Оно",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "is not"
+                  },
+                  {
+                    "sr": "груда",
+                    "en": "lump"
+                  },
+                  {
+                    "sr": "снега",
+                    "en": "snow"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l010",
                 "text": "По врх планине,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "врх",
+                    "en": "top"
+                  },
+                  {
+                    "sr": "планине,",
+                    "en": "mountain"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l011",
                 "text": "Што пркоси врелом сунцу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "пркоси",
+                    "en": "defies"
+                  },
+                  {
+                    "sr": "врелом",
+                    "en": "burning"
+                  },
+                  {
+                    "sr": "сунцу",
+                    "en": "sun"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l012",
                 "text": "Сплаве даљине:",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Сплаве",
+                    "en": "from blue [fused]"
+                  },
+                  {
+                    "sr": "даљине:",
+                    "en": "distance"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l013",
                 "text": "Већ марама снежно-бела",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "rather"
+                  },
+                  {
+                    "sr": "марама",
+                    "en": "kerchief"
+                  },
+                  {
+                    "sr": "снежно-бела",
+                    "en": "snow-white"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l014",
                 "text": "Моје Дадице,",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "Дадице,",
+                    "en": "little Dada"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l015",
                 "text": "Што јој с крила ветар одне",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "крила",
+                    "en": "lap"
+                  },
+                  {
+                    "sr": "ветар",
+                    "en": "wind"
+                  },
+                  {
+                    "sr": "одне",
+                    "en": "took"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l016",
                 "text": "Јуче крадице!",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Јуче",
+                    "en": "yesterday"
+                  },
+                  {
+                    "sr": "крадице!",
+                    "en": "stealthily"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l017",
                 "text": "У њојзи је бурма мала",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "њојзи",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "бурма",
+                    "en": "wedding ring"
+                  },
+                  {
+                    "sr": "мала",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l018",
                 "text": "Чисто злаћена,",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Чисто",
+                    "en": "purely"
+                  },
+                  {
+                    "sr": "злаћена,",
+                    "en": "gilded"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l019",
                 "text": "На пијаци звучним сребром",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "пијаци",
+                    "en": "market"
+                  },
+                  {
+                    "sr": "звучним",
+                    "en": "jingling"
+                  },
+                  {
+                    "sr": "сребром",
+                    "en": "silver"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l020",
                 "text": "Скупо плаћена!",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Скупо",
+                    "en": "dearly"
+                  },
+                  {
+                    "sr": "плаћена!",
+                    "en": "bought"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l021",
                 "text": "Злобни ветре, не шали се",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Злобни",
+                    "en": "spiteful"
+                  },
+                  {
+                    "sr": "ветре,",
+                    "en": "wind"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "шали",
+                    "en": "play"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "yourself"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l022",
                 "text": "С бурмом злаћеном,",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "С",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "бурмом",
+                    "en": "wedding ring"
+                  },
+                  {
+                    "sr": "злаћеном,",
+                    "en": "gilded"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l023",
                 "text": "На пијаци звучним сребром",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "пијаци",
+                    "en": "market"
+                  },
+                  {
+                    "sr": "звучним",
+                    "en": "jingling"
+                  },
+                  {
+                    "sr": "сребром",
+                    "en": "silver"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l024",
                 "text": "Скупо плаћеног —",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Скупо",
+                    "en": "dearly"
+                  },
+                  {
+                    "sr": "плаћеног",
+                    "en": "bought"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l025",
                 "text": "Не шали се, већ је снеси",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "шали",
+                    "en": "play"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "већ",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "снеси",
+                    "en": "bring down"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l026",
                 "text": "Опет крадице:",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Опет",
+                    "en": "again"
+                  },
+                  {
+                    "sr": "крадице:",
+                    "en": "stealthily"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l027",
                 "text": "Да не плаче срце мало",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "плаче",
+                    "en": "weeps"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "мало",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-52880-58be4af6255d7c0c-l028",
                 "text": "Моје Дадице!«",
-                "indent": 10
+                "indent": 10,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "Дадице!«",
+                    "en": "little Dada"
+                  }
+                ]
               }
             ]
           }
@@ -16001,7 +16429,247 @@
         "previous_version_id": "PV-52880-58be4af6255d7c0c",
         "previous_text_sha256": "58be4af6255d7c0cd521cd86fdf9abd67e1f5f4a7ee4255eba435ba867a07ccd",
         "source_line_ids_preserved": true,
-        "collection_year_reference": 1869
+        "collection_year_reference": 1869,
+        "historical_publication": {
+          "citation": "Песме, Беч, 1869, стр. 45",
+          "source_url": "https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко",
+          "original_book_facsimile": "https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886",
+          "scope": "Original work publication cited in author catalogue. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-52880-2627a6cc4d8efdb1",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D1%83%D0%B4%D0%B0_%D1%81%D0%BD%D0%B5%D0%B3%D0%B0_%D0%BF%D0%BE%D0%B2%D1%80%D1%85_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B5&oldid=115260",
+        "edition_id": "PC-e057f4eb0dde",
+        "text_path": "texts/PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd.txt",
+        "text_sha256": "87f0bc86dd3c83146b61711e8807d8116553f5eb86551caabe869dac7aa9663e",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "A Lump of Snow upon the Mountain",
+        "card": {
+          "recordId": "poesia:PW-ws-52880",
+          "sourceVersionId": "PV-52880-2627a6cc4d8efdb1",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D1%83%D0%B4%D0%B0_%D1%81%D0%BD%D0%B5%D0%B3%D0%B0_%D0%BF%D0%BE%D0%B2%D1%80%D1%85_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B5&oldid=115260",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd",
+          "sha256": "87f0bc86dd3c83146b61711e8807d8116553f5eb86551caabe869dac7aa9663e",
+          "rightsEvidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869, стр. 45; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D1%83%D0%B4%D0%B0_%D1%81%D0%BD%D0%B5%D0%B3%D0%B0_%D0%BF%D0%BE%D0%B2%D1%80%D1%85_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B5&oldid=115260; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001",
+            "lines": [
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l001",
+                "text": "A lump of snow remained",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l001"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l002",
+                "text": "Upon the top of the mountain,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l002"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l003",
+                "text": "And defies the burning sun",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l003"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l004",
+                "text": "From the blue distance…",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l004"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l005",
+                "text": "A shepherd lad watched it,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l005"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l006",
+                "text": "Lively and youthful,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l006"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l007",
+                "text": "And spoke thus sorrowfully,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l007"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l008",
+                "text": "Thus mournfully:",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l008"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l009",
+                "text": "“That is no lump of snow",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l009"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l010",
+                "text": "Upon the top of the mountain,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l010"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l011",
+                "text": "Defying the burning sun",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l011"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l012",
+                "text": "From the blue distance:",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l012"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l013",
+                "text": "It is the snow-white kerchief",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l013"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l014",
+                "text": "Of my little Dada,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l014"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l015",
+                "text": "Which the wind took from her lap",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l015"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l016",
+                "text": "Stealthily yesterday!",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l016"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l017",
+                "text": "In it is a little wedding ring",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l017"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l018",
+                "text": "Of pure gold,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l018"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l019",
+                "text": "Bought with jingling silver",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l019"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l020",
+                "text": "At a high price!",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l020"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l021",
+                "text": "Spiteful wind, do not play",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l021"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l022",
+                "text": "With the golden wedding ring,",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l022"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l023",
+                "text": "Bought with jingling silver",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l023"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l024",
+                "text": "At a high price —",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l024"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l025",
+                "text": "Do not play; bring it down",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l025"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l026",
+                "text": "Stealthily once again:",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l026"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l027",
+                "text": "So that the little heart may not weep",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l027"
+                ]
+              },
+              {
+                "id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd-s001-l028",
+                "text": "Of my little Dada!”",
+                "source_line_ids": [
+                  "PV-52880-58be4af6255d7c0c-l028"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

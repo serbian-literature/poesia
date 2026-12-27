@@ -1,8 +1,8 @@
 {
-  "accepted": 788,
-  "distinct_translated": 774,
+  "accepted": 807,
+  "distinct_translated": 793,
   "authors": 26,
-  "lines": 15659,
+  "lines": 16282,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -7722,6 +7722,215 @@
       "author_id": "PA-9d93f0db8a9a",
       "kind": "meaning",
       "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Матица, 1867, стр. 348; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%B4%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D0%BE%D1%98_%D0%B1%D1%80%D0%B0%D1%9B%D0%B8&oldid=115209; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52870",
+      "source_version_id": "PV-52870-70e0e1cba1c13ee5",
+      "translation_id": "PV-52870-70e0e1cba1c13ee5-en-meaning-3ce6346355",
+      "text_sha256": "3ce63463555835088e47e80eea57f8aa85d76bfad2cb1800f3159381749a20c5",
+      "source_text_sha256": "70e0e1cba1c13ee5b0b13d0bd1afdaee4d545fcae1d33d02a72b205912d626ac",
+      "lines": 27,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869, стр. 25; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D1%81%D1%82%D0%B0%D1%88%D0%BD%D0%B0_%D0%B4%D0%B5%D0%B2%D0%BE%D1%98%D0%BA%D0%B0&oldid=115245; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52946",
+      "source_version_id": "PV-52946-8d08c983caa825a9",
+      "translation_id": "PV-52946-8d08c983caa825a9-en-meaning-2d525cb0b7",
+      "text_sha256": "2d525cb0b71062567c549807ea1407cdc4c74696664b591a32bc72bd3a71507a",
+      "source_text_sha256": "8d08c983caa825a9d45251b9df6870f7588c7f84a130213fcc558812e9755564",
+      "lines": 27,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Матица, 1868, стр. 749; Песме, Беч, 1869, стр. 183; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B0%D1%98%D0%B4%D1%83%D1%86%D0%B8_%D0%BD%D0%B0_%D1%80%D0%BE%D1%87%D0%B8%D1%88%D1%82%D1%83&oldid=115355; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52864",
+      "source_version_id": "PV-52864-0e1723fa4d079737",
+      "translation_id": "PV-52864-0e1723fa4d079737-en-meaning-bb68cbc1c1",
+      "text_sha256": "bb68cbc1c1ce475281f76e8fc070d6322227b29e513a77d5ed47dce08d24ba6c",
+      "source_text_sha256": "0e1723fa4d079737b8ed54b5e1c6a31a269b655fa868920d49a177bf62329c1b",
+      "lines": 28,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869, стр. 13; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B5_%D1%81%D0%B5%D0%BB%D0%B0%D0%BD%D1%86%D0%B5&oldid=115237; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52869",
+      "source_version_id": "PV-52869-e122c56be259c254",
+      "translation_id": "PV-52869-e122c56be259c254-en-meaning-5bbe2bbc65",
+      "text_sha256": "5bbe2bbc65fc017e976834a685cf2981089b661a3f64b0839b4163a2d391d208",
+      "source_text_sha256": "e122c56be259c25448c3b87a7c6fad05f4e4b3cd1020932dab67b11abb4817b3",
+      "lines": 28,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869, стр. 23; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%83%D1%82%D0%BD%D0%B8%D0%BA_(%D0%88.%D0%93._%D0%9C%D0%B8%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE)&oldid=115244; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52871",
+      "source_version_id": "PV-52871-fb31c2569d479991",
+      "translation_id": "PV-52871-fb31c2569d479991-en-meaning-cc5aada7a7",
+      "text_sha256": "cc5aada7a7bbe44b592b484fd7b162157db2a5e764d99505adb43ffb27b6d62a",
+      "source_text_sha256": "fb31c2569d479991af9bd7a433fd8762f81eed3ccc05c7dc3fb9565f9dee4da1",
+      "lines": 28,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869, стр. 27; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B7%D0%B2%D0%BE%D0%BD%D0%B0%D1%80&oldid=115248; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52880",
+      "source_version_id": "PV-52880-2627a6cc4d8efdb1",
+      "translation_id": "PV-52880-2627a6cc4d8efdb1-en-meaning-87f0bc86dd",
+      "text_sha256": "87f0bc86dd3c83146b61711e8807d8116553f5eb86551caabe869dac7aa9663e",
+      "source_text_sha256": "2627a6cc4d8efdb1064bae369dc0c7b1bde3595e223455d3575f63adfca5e0cc",
+      "lines": 28,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Песме, Беч, 1869, стр. 45; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D1%83%D0%B4%D0%B0_%D1%81%D0%BD%D0%B5%D0%B3%D0%B0_%D0%BF%D0%BE%D0%B2%D1%80%D1%85_%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B5&oldid=115260; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52831",
+      "source_version_id": "PV-52831-bfad8b437b59475f",
+      "translation_id": "PV-52831-bfad8b437b59475f-en-meaning-baaba4e20b",
+      "text_sha256": "baaba4e20b348bbf15b258a76778986f2701bdbd43873d931c73c0fb39917b81",
+      "source_text_sha256": "bfad8b437b59475f5b92a48e3456544a7ba1e9c5b62a59859e264e95bad759e3",
+      "lines": 29,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Даница, 1866, стр. 409; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%89%D1%83%D0%B1%D0%B8%D1%87%D0%B8%D1%86%D0%B5&oldid=115174; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52837",
+      "source_version_id": "PV-52837-dfe411e0e0f2a7f2",
+      "translation_id": "PV-52837-dfe411e0e0f2a7f2-en-meaning-1d51e84bd6",
+      "text_sha256": "1d51e84bd6a4fe0eed2af77be31482f7515c5ed42298096fa0dfc6fae64d6edd",
+      "source_text_sha256": "dfe411e0e0f2a7f2b71ffa194b309f1f709eaea66d80e82bf74066207eb1c70f",
+      "lines": 30,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Даница, 1867, стр. 344; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%92%D1%80%D0%B0%D0%B3%D0%BE%D0%BB%D0%B0%D0%BD_%D1%81%D0%BB%D0%B0%D0%B2%D1%83%D1%98&oldid=115198; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52916",
+      "source_version_id": "PV-52916-245435db2a80d5f6",
+      "translation_id": "PV-52916-245435db2a80d5f6-en-meaning-01a4a1461f",
+      "text_sha256": "01a4a1461f02bfc029427eb525e7a4ed2ed1d5592ff0bae288e6f03c17d7774d",
+      "source_text_sha256": "245435db2a80d5f697db950f9b964bd74727cd1cc79bc30b02519992219fd3eb",
+      "lines": 32,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Даница, 1867, стр. 86–87; Песме, Беч, 1869, стр. 128; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BD%D0%B4%D0%B8%D1%98%D0%BE%D1%82&oldid=115313; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52947",
+      "source_version_id": "PV-52947-d1cdcaef97fd6794",
+      "translation_id": "PV-52947-d1cdcaef97fd6794-en-meaning-6ea17dc67f",
+      "text_sha256": "6ea17dc67f5c2c141f1b4c2774a078a56c6b244a4e8dd528b1b10bd5dba950c6",
+      "source_text_sha256": "d1cdcaef97fd679484b947ffb8e35578cd0ff3005797f33a1febc00a7ca4a00d",
+      "lines": 32,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Матица, 1868, стр. 729; Песме, Беч, 1869, стр. 185; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B0%D1%81%D1%82%D0%B5_(%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%93%D1%80%D1%87%D0%B8%D1%9B_%D0%9C%D0%B8%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE)&oldid=115357; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52932",
+      "source_version_id": "PV-52932-9fba84995d092038",
+      "translation_id": "PV-52932-9fba84995d092038-en-meaning-09a7497ac4",
+      "text_sha256": "09a7497ac423e0e29cf956c9127f556c3b3ed3dd789f94f0def3864937882038",
+      "source_text_sha256": "9fba84995d092038c96bb8d190273aa22a89c552e6b5a3def864028dfc2b0b4e",
+      "lines": 35,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Матица, 1868, стр. 634; Песме, Беч, 1869, стр. 160; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D0%BB%D0%B5%D1%82%D1%9A%D0%B8_%D0%B4%D0%B0%D0%BD&oldid=115333; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52832",
+      "source_version_id": "PV-52832-26dc2dad22bf35c7",
+      "translation_id": "PV-52832-26dc2dad22bf35c7-en-meaning-52f06d802d",
+      "text_sha256": "52f06d802d4629590465159489655b4f1b20313c0026957a140fedb870d3f75c",
+      "source_text_sha256": "26dc2dad22bf35c7eb518dea8f466142e84e42ef90d29fdb5d15bfa19c4347a8",
+      "lines": 36,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Original work publication: Даница, 1867, стр. 1; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B0%D0%BD%D0%B8%D1%86%D0%B8_%D0%BD%D0%B0_%D0%BD%D0%BE%D0%B2%D1%83_%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D1%83&oldid=115178; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52863",
+      "source_version_id": "PV-52863-7803ed2a5d7fdf60",
+      "translation_id": "PV-52863-7803ed2a5d7fdf60-en-meaning-6c88be2389",
+      "text_sha256": "6c88be238900ed7842c4676b84deff2ad7efb51bae8dbb1372a693a7e937b4f0",
+      "source_text_sha256": "7803ed2a5d7fdf604a427eed3362ee95d3b7b45ce9fe1cf0fd54e8790a6b731b",
+      "lines": 36,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869, стр. 7; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0_%D1%81%D1%80%D0%B5%D1%9B%D0%B0&oldid=140733; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52868",
+      "source_version_id": "PV-52868-ab730e38ce58c376",
+      "translation_id": "PV-52868-ab730e38ce58c376-en-meaning-d7c51c4ff0",
+      "text_sha256": "d7c51c4ff0add8ee60f12dfbc058559fe7dd0806e73b612b388eaec660aadc5a",
+      "source_text_sha256": "ab730e38ce58c37665e8565eba1917a7b96083f44ea0972d21c61e153136dc99",
+      "lines": 36,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Даница, 1865, стр. 5; Песме, Беч, 1869, стр. 21; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%85,_%D0%BA%D0%B0%D0%BA%D0%BE_%D1%81%D0%B0%D0%BC_%D1%81%D1%80%D0%B5%D1%9B%D0%B0%D0%BD_%D0%B1%D0%B8%D0%BE&oldid=115243; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-31091",
+      "source_version_id": "PV-31091-5bfddc0833200c20",
+      "translation_id": "PV-31091-5bfddc0833200c20-en-meaning-11c6233b12",
+      "text_sha256": "11c6233b123f2054c8065986284f8ce83bf5495fc26c1a9adcc92261a84cbf53",
+      "source_text_sha256": "5bfddc0833200c208cbf3f4e9c3973b75e2087a8b0fb74b7008bef322f8c8917",
+      "lines": 36,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Стражилово, 1885, стр. 97–98; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B2%D0%B5_%D0%B3%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%86%D0%B5&oldid=74823; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52917",
+      "source_version_id": "PV-52917-8958f4664a1c22d4",
+      "translation_id": "PV-52917-8958f4664a1c22d4-en-meaning-ba0e840580",
+      "text_sha256": "ba0e8405802581276831a6bf37823ba9b6f0ec38a24b5b35df1fe0c19ec7a817",
+      "source_text_sha256": "8958f4664a1c22d40173cc379e8e770b2212e699149286b4bb74fdf83873aad3",
+      "lines": 37,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869, стр. 130; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B8_%D0%BA%D0%BE%D0%B2%D0%B0%D1%87%D0%B0&oldid=115314; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52873",
+      "source_version_id": "PV-52873-60105fa907f8c5c0",
+      "translation_id": "PV-52873-60105fa907f8c5c0-en-meaning-bd114ea50f",
+      "text_sha256": "bd114ea50ff192882b54f5b83df1e8daa6d72ed384892b9b925e21697ecba05a",
+      "source_text_sha256": "60105fa907f8c5c0714d5722bfa473fba608c77afba9b429c5620ddc757e9538",
+      "lines": 38,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Песме, Беч, 1869, стр. 31; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B4%D0%B1%D0%B8%D1%98%D0%B5%D0%BD%D0%B0_%D0%B3%D1%80%D0%B0%D0%BD%D0%B0&oldid=115251; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-24232",
+      "source_version_id": "PV-24232-26c66b2d31a168b1",
+      "translation_id": "PV-24232-26c66b2d31a168b1-en-meaning-4d48d2cfe3",
+      "text_sha256": "4d48d2cfe3c47cd996357eca131da5c04c7b5b9b0f690b32c98722ce111c4ff5",
+      "source_text_sha256": "26c66b2d31a168b15ed754972c92a5e18e5ea72138a089480a52d51ad8f7a16a",
+      "lines": 40,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија„Давидовић\", 1908."
+    },
+    {
+      "poem_id": "PW-ws-24248",
+      "source_version_id": "PV-24248-12b93ffc021a5dae",
+      "translation_id": "PV-24248-12b93ffc021a5dae-en-meaning-f95b32c031",
+      "text_sha256": "f95b32c0319974770220267cb3fb820cb8b5fc4deee31e4289254323001fce0f",
+      "source_text_sha256": "12b93ffc021a5dae5b987a4d3821eb4b7963ae48e7d0467f597ec5634cb0062e",
+      "lines": 40,
+      "author_id": "PA-5369f7a1f71e",
+      "kind": "meaning",
+      "rights_evidence": "Velimir Rajić died 1915; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Велимир Рајић: Песме и проза, Нова штампарија „Давидовић\", 1908."
     }
   ],
   "rejected": []

@@ -8108,22 +8108,122 @@
               {
                 "id": "PV-16738-64a28a57bd673827-l001",
                 "text": "Љубичастом паром дише Земља сана,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with violet",
+                    "sr": "Љубичастом"
+                  },
+                  {
+                    "en": "vapor",
+                    "sr": "паром"
+                  },
+                  {
+                    "en": "breathes",
+                    "sr": "дише"
+                  },
+                  {
+                    "en": "Earth",
+                    "sr": "Земља"
+                  },
+                  {
+                    "en": "dreaming",
+                    "sr": "сана,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l002",
                 "text": "Модри су чемпреси сагли главе тужно,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blue",
+                    "sr": "Модри"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "cypresses",
+                    "sr": "чемпреси"
+                  },
+                  {
+                    "en": "bowed",
+                    "sr": "сагли"
+                  },
+                  {
+                    "en": "heads",
+                    "sr": "главе"
+                  },
+                  {
+                    "en": "sadly",
+                    "sr": "тужно,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l003",
                 "text": "Врх мртвога мора крикне која врана,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "above",
+                    "sr": "Врх"
+                  },
+                  {
+                    "en": "dead",
+                    "sr": "мртвога"
+                  },
+                  {
+                    "en": "sea",
+                    "sr": "мора"
+                  },
+                  {
+                    "en": "cries",
+                    "sr": "крикне"
+                  },
+                  {
+                    "en": "some",
+                    "sr": "која"
+                  },
+                  {
+                    "en": "crow",
+                    "sr": "врана,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l004",
                 "text": "У златноме бакру тоне сунце јужно.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "golden",
+                    "sr": "златноме"
+                  },
+                  {
+                    "en": "copper",
+                    "sr": "бакру"
+                  },
+                  {
+                    "en": "sinks",
+                    "sr": "тоне"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунце"
+                  },
+                  {
+                    "en": "southern",
+                    "sr": "јужно."
+                  }
+                ]
               }
             ]
           },
@@ -8133,22 +8233,126 @@
               {
                 "id": "PV-16738-64a28a57bd673827-l005",
                 "text": "Усијан се песак бели и прелива,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "glowing",
+                    "sr": "Усијан"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "sand",
+                    "sr": "песак"
+                  },
+                  {
+                    "en": "whitens",
+                    "sr": "бели"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "shimmers",
+                    "sr": "прелива,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l006",
                 "text": "Задрев у небеса ред планина спава,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "protruding",
+                    "sr": "Задрев"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "skies",
+                    "sr": "небеса"
+                  },
+                  {
+                    "en": "range",
+                    "sr": "ред"
+                  },
+                  {
+                    "en": "of mountains",
+                    "sr": "планина"
+                  },
+                  {
+                    "en": "sleeps",
+                    "sr": "спава,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l007",
                 "text": "На црвеном жалу слет ждралова снива,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "on",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "red",
+                    "sr": "црвеном"
+                  },
+                  {
+                    "en": "shore",
+                    "sr": "жалу"
+                  },
+                  {
+                    "en": "flock",
+                    "sr": "слет"
+                  },
+                  {
+                    "en": "of cranes",
+                    "sr": "ждралова"
+                  },
+                  {
+                    "en": "dreams",
+                    "sr": "снива,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l008",
                 "text": "Рој мушица дршће изнад речних става.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "swarm",
+                    "sr": "Рој"
+                  },
+                  {
+                    "en": "of gnats",
+                    "sr": "мушица"
+                  },
+                  {
+                    "en": "quivers",
+                    "sr": "дршће"
+                  },
+                  {
+                    "en": "above",
+                    "sr": "изнад"
+                  },
+                  {
+                    "en": "river",
+                    "sr": "речних"
+                  },
+                  {
+                    "en": "confluences",
+                    "sr": "става."
+                  }
+                ]
               }
             ]
           },
@@ -8158,22 +8362,142 @@
               {
                 "id": "PV-16738-64a28a57bd673827-l009",
                 "text": "Врућ, запахнут миром и музиком боја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "hot",
+                    "sr": "Врућ,"
+                  },
+                  {
+                    "en": "imbued",
+                    "sr": "запахнут"
+                  },
+                  {
+                    "en": "with stillness",
+                    "sr": "миром"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "music",
+                    "sr": "музиком"
+                  },
+                  {
+                    "en": "of colors",
+                    "sr": "боја,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l010",
                 "text": "Са досадом Човек сву ту раскош мотри,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "Са"
+                  },
+                  {
+                    "en": "boredom",
+                    "sr": "досадом"
+                  },
+                  {
+                    "en": "man",
+                    "sr": "Човек"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "сву"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "ту"
+                  },
+                  {
+                    "en": "splendor",
+                    "sr": "раскош"
+                  },
+                  {
+                    "en": "watches",
+                    "sr": "мотри,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l011",
                 "text": "Лежи сиров, крвав, пун длаке и зноја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "lies",
+                    "sr": "Лежи"
+                  },
+                  {
+                    "en": "coarse",
+                    "sr": "сиров,"
+                  },
+                  {
+                    "en": "bloody",
+                    "sr": "крвав,"
+                  },
+                  {
+                    "en": "full",
+                    "sr": "пун"
+                  },
+                  {
+                    "en": "of hair",
+                    "sr": "длаке"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "sweat",
+                    "sr": "зноја,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l012",
                 "text": "И тражи у сунцу да свој одглед смотри.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "seeks",
+                    "sr": "тражи"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунцу"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "свој"
+                  },
+                  {
+                    "en": "reflection",
+                    "sr": "одглед"
+                  },
+                  {
+                    "en": "discern",
+                    "sr": "смотри."
+                  }
+                ]
               }
             ]
           },
@@ -8183,22 +8507,130 @@
               {
                 "id": "PV-16738-64a28a57bd673827-l013",
                 "text": "Зрелост једрог дана празна му је сена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "ripeness",
+                    "sr": "Зрелост"
+                  },
+                  {
+                    "en": "of full",
+                    "sr": "једрог"
+                  },
+                  {
+                    "en": "day",
+                    "sr": "дана"
+                  },
+                  {
+                    "en": "empty",
+                    "sr": "празна"
+                  },
+                  {
+                    "en": "to him",
+                    "sr": "му"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "shadow",
+                    "sr": "сена,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l014",
                 "text": "Нејасних облика једно Ново чека,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of indistinct",
+                    "sr": "Нејасних"
+                  },
+                  {
+                    "en": "shapes",
+                    "sr": "облика"
+                  },
+                  {
+                    "en": "one",
+                    "sr": "једно"
+                  },
+                  {
+                    "en": "New",
+                    "sr": "Ново"
+                  },
+                  {
+                    "en": "awaits",
+                    "sr": "чека,"
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l015",
                 "text": "Скуп раскоши, сунца, нестално ко пена.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "assemblage",
+                    "sr": "Скуп"
+                  },
+                  {
+                    "en": "of splendor",
+                    "sr": "раскоши,"
+                  },
+                  {
+                    "en": "of sun",
+                    "sr": "сунца,"
+                  },
+                  {
+                    "en": "inconstant",
+                    "sr": "нестално"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "ко"
+                  },
+                  {
+                    "en": "foam",
+                    "sr": "пена."
+                  }
+                ]
               },
               {
                 "id": "PV-16738-64a28a57bd673827-l016",
                 "text": "— и одједном он се страшћу зацерека.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "suddenly",
+                    "sr": "одједном"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "with passion",
+                    "sr": "страшћу"
+                  },
+                  {
+                    "en": "bursts into laughter",
+                    "sr": "зацерека."
+                  }
+                ]
               }
             ]
           },
@@ -8208,7 +8640,33 @@
               {
                 "id": "PV-16738-64a28a57bd673827-l017",
                 "text": "Са јелових гора слазила је Жена.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Са"
+                  },
+                  {
+                    "en": "fir",
+                    "sr": "јелових"
+                  },
+                  {
+                    "en": "mountains",
+                    "sr": "гора"
+                  },
+                  {
+                    "en": "descended",
+                    "sr": "слазила"
+                  },
+                  {
+                    "en": "was",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "Woman",
+                    "sr": "Жена."
+                  }
+                ]
               }
             ]
           }
@@ -8255,7 +8713,184 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1911) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1911) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1911) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-16738-64a28a57bd673827",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B0%D1%98%D0%BA%D0%B0_%D0%BE_%D0%B6%D0%B5%D0%BD%D0%B8&oldid=45106",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-16738-64a28a57bd673827-en-meaning-4b3d03321a.txt",
+        "text_sha256": "4b3d03321a64c1815a1ce6e5885a19b53842d8887aa612c67f5929a21ce494dd",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "A Fairy Tale of Woman",
+        "card": {
+          "recordId": "poesia:PW-ws-16738",
+          "sourceVersionId": "PV-16738-64a28a57bd673827",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B0%D1%98%D0%BA%D0%B0_%D0%BE_%D0%B6%D0%B5%D0%BD%D0%B8&oldid=45106",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a",
+          "sha256": "4b3d03321a64c1815a1ce6e5885a19b53842d8887aa612c67f5929a21ce494dd",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B0%D1%98%D0%BA%D0%B0_%D0%BE_%D0%B6%D0%B5%D0%BD%D0%B8&oldid=45106; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s001",
+            "lines": [
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s001-l001",
+                "text": "The dreaming Earth breathes violet vapor,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l001"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s001-l002",
+                "text": "Blue cypresses bow their heads in sorrow,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l002"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s001-l003",
+                "text": "Above the dead sea a crow cries out at times,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l003"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s001-l004",
+                "text": "In golden copper sinks the southern sun.",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s002",
+            "lines": [
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s002-l001",
+                "text": "The glowing sand whitens and shimmers,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l005"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s002-l002",
+                "text": "Protruding into the skies, a range of mountains sleeps,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l006"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s002-l003",
+                "text": "On the red shore a flock of cranes dreams,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l007"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s002-l004",
+                "text": "A swarm of gnats quivers above the rivers' confluence.",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s003",
+            "lines": [
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s003-l001",
+                "text": "Hot, imbued with stillness and the music of colors,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l009"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s003-l002",
+                "text": "Man watches all that splendor with boredom,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l010"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s003-l003",
+                "text": "He lies coarse, bloody, full of hair and sweat,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l011"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s003-l004",
+                "text": "And seeks to discern his reflection in the sun.",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s004",
+            "lines": [
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s004-l001",
+                "text": "The ripeness of the full day is but an empty shadow to him,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l013"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s004-l002",
+                "text": "He waits for something New whose shapes are indistinct,",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l014"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s004-l003",
+                "text": "An assemblage of splendor and sunlight, inconstant as foam.",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l015"
+                ]
+              },
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s004-l004",
+                "text": "— And suddenly he bursts into passionate laughter.",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s005",
+            "lines": [
+              {
+                "id": "PV-16738-64a28a57bd673827-en-meaning-4b3d03321a-s005-l001",
+                "text": "From the fir-covered mountains Woman descended.",
+                "source_line_ids": [
+                  "PV-16738-64a28a57bd673827-l017"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -8659,22 +9294,146 @@
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l001",
                 "text": "Жедан сам те, Сласти, јер у души чујем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "thirsty",
+                    "sr": "Жедан"
+                  },
+                  {
+                    "en": "I am",
+                    "sr": "сам"
+                  },
+                  {
+                    "en": "for you",
+                    "sr": "те,"
+                  },
+                  {
+                    "en": "delight",
+                    "sr": "Сласти,"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "јер"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "soul",
+                    "sr": "души"
+                  },
+                  {
+                    "en": "hear",
+                    "sr": "чујем"
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l002",
                 "text": "Крик вечите жудње, и, кô идол свети,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "cry",
+                    "sr": "Крик"
+                  },
+                  {
+                    "en": "of eternal",
+                    "sr": "вечите"
+                  },
+                  {
+                    "en": "desire",
+                    "sr": "жудње,"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и,"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кô"
+                  },
+                  {
+                    "en": "idol",
+                    "sr": "идол"
+                  },
+                  {
+                    "en": "holy",
+                    "sr": "свети,"
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l003",
                 "text": "Постала си симбол у болу, у сети.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "become",
+                    "sr": "Постала"
+                  },
+                  {
+                    "en": "you have",
+                    "sr": "си"
+                  },
+                  {
+                    "en": "symbol",
+                    "sr": "симбол"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "pain",
+                    "sr": "болу,"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "melancholy",
+                    "sr": "сети."
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l004",
                 "text": "Хоћу те, Животе, и страсно те штујем,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I want",
+                    "sr": "Хоћу"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те,"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "Животе,"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "passionately",
+                    "sr": "страсно"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "worship",
+                    "sr": "штујем,"
+                  }
+                ]
               }
             ]
           },
@@ -8684,22 +9443,142 @@
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l005",
                 "text": "У вртлогу страха ја о теби снујем.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "vortex",
+                    "sr": "вртлогу"
+                  },
+                  {
+                    "en": "of fear",
+                    "sr": "страха"
+                  },
+                  {
+                    "en": "I",
+                    "sr": "ја"
+                  },
+                  {
+                    "en": "of",
+                    "sr": "о"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби"
+                  },
+                  {
+                    "en": "dream",
+                    "sr": "снујем."
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l006",
                 "text": "Рођен сам да будем пророк оној чети,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "born",
+                    "sr": "Рођен"
+                  },
+                  {
+                    "en": "I was",
+                    "sr": "сам"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "be",
+                    "sr": "будем"
+                  },
+                  {
+                    "en": "prophet",
+                    "sr": "пророк"
+                  },
+                  {
+                    "en": "to that",
+                    "sr": "оној"
+                  },
+                  {
+                    "en": "company",
+                    "sr": "чети,"
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l007",
                 "text": "Што ће ведра чела силно тебе хтети.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "which",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "radiant",
+                    "sr": "ведра"
+                  },
+                  {
+                    "en": "foreheads",
+                    "sr": "чела"
+                  },
+                  {
+                    "en": "ardently",
+                    "sr": "силно"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "тебе"
+                  },
+                  {
+                    "en": "desire",
+                    "sr": "хтети."
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l008",
                 "text": "Љубави н Срећо, кô кобац вас кљујем!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "love",
+                    "sr": "Љубави"
+                  },
+                  {
+                    "en": "and [reading н]",
+                    "sr": "н"
+                  },
+                  {
+                    "en": "happiness",
+                    "sr": "Срећо,"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кô"
+                  },
+                  {
+                    "en": "hawk",
+                    "sr": "кобац"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "peck at",
+                    "sr": "кљујем!"
+                  }
+                ]
               }
             ]
           },
@@ -8709,17 +9588,99 @@
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l009",
                 "text": "Док дамари прште и играју жиле",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "while",
+                    "sr": "Док"
+                  },
+                  {
+                    "en": "pulses",
+                    "sr": "дамари"
+                  },
+                  {
+                    "en": "burst",
+                    "sr": "прште"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "dance",
+                    "sr": "играју"
+                  },
+                  {
+                    "en": "veins",
+                    "sr": "жиле"
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l010",
                 "text": "Тонем у дубине, где се свесно скриле",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I sink",
+                    "sr": "Тонем"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "depths",
+                    "sr": "дубине,"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "consciously",
+                    "sr": "свесно"
+                  },
+                  {
+                    "en": "hid",
+                    "sr": "скриле"
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l011",
                 "text": "У дремежу тихом снене кћери Тајне.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "drowsiness",
+                    "sr": "дремежу"
+                  },
+                  {
+                    "en": "quiet",
+                    "sr": "тихом"
+                  },
+                  {
+                    "en": "sleepy",
+                    "sr": "снене"
+                  },
+                  {
+                    "en": "daughters",
+                    "sr": "кћери"
+                  },
+                  {
+                    "en": "of mystery",
+                    "sr": "Тајне."
+                  }
+                ]
               }
             ]
           },
@@ -8729,17 +9690,79 @@
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l012",
                 "text": "Тад врлине певам дубоким опелом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "then",
+                    "sr": "Тад"
+                  },
+                  {
+                    "en": "virtues",
+                    "sr": "врлине"
+                  },
+                  {
+                    "en": "sing",
+                    "sr": "певам"
+                  },
+                  {
+                    "en": "with deep",
+                    "sr": "дубоким"
+                  },
+                  {
+                    "en": "requiem",
+                    "sr": "опелом,"
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l013",
                 "text": "Истурених уста пијем снагом целом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of thrust forward",
+                    "sr": "Истурених"
+                  },
+                  {
+                    "en": "lips",
+                    "sr": "уста"
+                  },
+                  {
+                    "en": "I drink",
+                    "sr": "пијем"
+                  },
+                  {
+                    "en": "with strength",
+                    "sr": "снагом"
+                  },
+                  {
+                    "en": "entire",
+                    "sr": "целом"
+                  }
+                ]
               },
               {
                 "id": "PV-16740-9b5f30b64fe264fe-l014",
                 "text": "Сласти, сласти дубоке, бескрајне.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "delights",
+                    "sr": "Сласти,"
+                  },
+                  {
+                    "en": "delights",
+                    "sr": "сласти"
+                  },
+                  {
+                    "en": "deep",
+                    "sr": "дубоке,"
+                  },
+                  {
+                    "en": "endless",
+                    "sr": "бескрајне."
+                  }
+                ]
               }
             ]
           }
@@ -8786,7 +9809,158 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1911) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1911) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1911) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-16740-9b5f30b64fe264fe",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D0%BC%D0%BD%D0%B0_(%D0%91%D0%BE%D1%98%D0%B8%D1%9B)&oldid=45104",
+        "edition_id": "PC-9074c7f7f330",
+        "text_path": "texts/PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7.txt",
+        "text_sha256": "d13e5e63d799352dc82134d94cf988e9f1f43b2dab107f55a5fd2dbcdcefd189",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Hymn",
+        "card": {
+          "recordId": "poesia:PW-ws-16740",
+          "sourceVersionId": "PV-16740-9b5f30b64fe264fe",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D0%BC%D0%BD%D0%B0_(%D0%91%D0%BE%D1%98%D0%B8%D1%9B)&oldid=45104",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7",
+          "sha256": "d13e5e63d799352dc82134d94cf988e9f1f43b2dab107f55a5fd2dbcdcefd189",
+          "rightsEvidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D0%BC%D0%BD%D0%B0_(%D0%91%D0%BE%D1%98%D0%B8%D1%9B)&oldid=45104; edition reference: Cited digital source; printed-publication date unverified."
+        },
+        "stanzas": [
+          {
+            "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s001",
+            "lines": [
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s001-l001",
+                "text": "I thirst for you, Delight, for in my soul I hear",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l001"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s001-l002",
+                "text": "The cry of eternal desire, and, like a holy idol,",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l002"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s001-l003",
+                "text": "You have become a symbol in pain, in melancholy.",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l003"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s001-l004",
+                "text": "I want you, Life, and passionately worship you,",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s002",
+            "lines": [
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s002-l001",
+                "text": "In the vortex of fear I dream of you.",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l005"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s002-l002",
+                "text": "I was born to be a prophet to that company,",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l006"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s002-l003",
+                "text": "That will, with radiant foreheads, ardently desire you.",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l007"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s002-l004",
+                "text": "Love and Happiness, like a hawk I peck at you!",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s003",
+            "lines": [
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s003-l001",
+                "text": "While pulses burst and veins dance,",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l009"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s003-l002",
+                "text": "I sink into the depths where consciously hidden",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l010"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s003-l003",
+                "text": "In tranquil drowsiness are the sleepy daughters of Mystery.",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s004",
+            "lines": [
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s004-l001",
+                "text": "Then I sing of virtues with a solemn requiem,",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l012"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s004-l002",
+                "text": "With lips thrust forward I drink with all my might",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l013"
+                ]
+              },
+              {
+                "id": "PV-16740-9b5f30b64fe264fe-en-meaning-d13e5e63d7-s004-l003",
+                "text": "Delights, deep, endless delights.",
+                "source_line_ids": [
+                  "PV-16740-9b5f30b64fe264fe-l014"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

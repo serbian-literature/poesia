@@ -2300,137 +2300,743 @@
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l001",
                 "text": "Шта се сјаји кроз гору зелену,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "what",
+                    "sr": "Шта"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "shines",
+                    "sr": "сјаји"
+                  },
+                  {
+                    "en": "through",
+                    "sr": "кроз"
+                  },
+                  {
+                    "en": "mountain wood",
+                    "sr": "гору"
+                  },
+                  {
+                    "en": "green",
+                    "sr": "зелену,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l002",
                 "text": "Да л' је мјесец, јал' сунашце јарко?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "whether",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "indeed",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "moon",
+                    "sr": "мјесец,"
+                  },
+                  {
+                    "en": "or",
+                    "sr": "јал'"
+                  },
+                  {
+                    "en": "little sun",
+                    "sr": "сунашце"
+                  },
+                  {
+                    "en": "bright",
+                    "sr": "јарко?"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l003",
                 "text": "Није мјесец, ни сунашце јарко,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "is not",
+                    "sr": "Није"
+                  },
+                  {
+                    "en": "moon",
+                    "sr": "мјесец,"
+                  },
+                  {
+                    "en": "nor",
+                    "sr": "ни"
+                  },
+                  {
+                    "en": "little sun",
+                    "sr": "сунашце"
+                  },
+                  {
+                    "en": "bright",
+                    "sr": "јарко,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l004",
                 "text": "Но су оно кићени сватови,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Но"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "those",
+                    "sr": "оно"
+                  },
+                  {
+                    "en": "adorned",
+                    "sr": "кићени"
+                  },
+                  {
+                    "en": "wedding guests",
+                    "sr": "сватови,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l005",
                 "text": "Дивни јесу, ал' су несуђени.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "lovely",
+                    "sr": "Дивни"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "јесу,"
+                  },
+                  {
+                    "en": "but",
+                    "sr": "ал'"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "not destined",
+                    "sr": "несуђени."
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l006",
                 "text": "Пред њима је ђувегија млади,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "before",
+                    "sr": "Пред"
+                  },
+                  {
+                    "en": "them",
+                    "sr": "њима"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "bridegroom",
+                    "sr": "ђувегија"
+                  },
+                  {
+                    "en": "young",
+                    "sr": "млади,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l007",
                 "text": "Диван јесте, ма је несуђени.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "lovely",
+                    "sr": "Диван"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "јесте,"
+                  },
+                  {
+                    "en": "but",
+                    "sr": "ма"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "not destined",
+                    "sr": "несуђени."
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l008",
                 "text": "Они иду двору бијеломе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "they",
+                    "sr": "Они"
+                  },
+                  {
+                    "en": "go",
+                    "sr": "иду"
+                  },
+                  {
+                    "en": "to mansion",
+                    "sr": "двору"
+                  },
+                  {
+                    "en": "white",
+                    "sr": "бијеломе,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l009",
                 "text": "Б'јелу двору Ружице дјевојке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "white",
+                    "sr": "Б'јелу"
+                  },
+                  {
+                    "en": "mansion",
+                    "sr": "двору"
+                  },
+                  {
+                    "en": "of Ružica",
+                    "sr": "Ружице"
+                  },
+                  {
+                    "en": "maiden",
+                    "sr": "дјевојке,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l010",
                 "text": "Кад су били близу двора б'јела,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "were",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "been",
+                    "sr": "били"
+                  },
+                  {
+                    "en": "near",
+                    "sr": "близу"
+                  },
+                  {
+                    "en": "mansion",
+                    "sr": "двора"
+                  },
+                  {
+                    "en": "white",
+                    "sr": "б'јела,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l011",
                 "text": "Угледа их Ружица дјевојка,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "caught sight",
+                    "sr": "Угледа"
+                  },
+                  {
+                    "en": "them",
+                    "sr": "их"
+                  },
+                  {
+                    "en": "Ružica",
+                    "sr": "Ружица"
+                  },
+                  {
+                    "en": "maiden",
+                    "sr": "дјевојка,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l012",
                 "text": "Хитро скочи кано горска вила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "quickly",
+                    "sr": "Хитро"
+                  },
+                  {
+                    "en": "leapt",
+                    "sr": "скочи"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кано"
+                  },
+                  {
+                    "en": "mountain",
+                    "sr": "горска"
+                  },
+                  {
+                    "en": "fairy",
+                    "sr": "вила,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l013",
                 "text": "Од себе је ђерђев отурила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "herself",
+                    "sr": "себе"
+                  },
+                  {
+                    "en": "did",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "embroidery frame",
+                    "sr": "ђерђев"
+                  },
+                  {
+                    "en": "throw away",
+                    "sr": "отурила,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l014",
                 "text": "Двије му је ноге саломила.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "two",
+                    "sr": "Двије"
+                  },
+                  {
+                    "en": "its",
+                    "sr": "му"
+                  },
+                  {
+                    "en": "did",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "legs",
+                    "sr": "ноге"
+                  },
+                  {
+                    "en": "broke",
+                    "sr": "саломила."
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l015",
                 "text": "Њој говори остарјела мајка:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to her",
+                    "sr": "Њој"
+                  },
+                  {
+                    "en": "speaks",
+                    "sr": "говори"
+                  },
+                  {
+                    "en": "aged",
+                    "sr": "остарјела"
+                  },
+                  {
+                    "en": "mother",
+                    "sr": "мајка:"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l016",
                 "text": "»Нуто, шћери, дивнијех сватова!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "look",
+                    "sr": "»Нуто,"
+                  },
+                  {
+                    "en": "daughter",
+                    "sr": "шћери,"
+                  },
+                  {
+                    "en": "splendid",
+                    "sr": "дивнијех"
+                  },
+                  {
+                    "en": "wedding guests",
+                    "sr": "сватова!"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l017",
                 "text": "Благо двору у који ће доћи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blessed",
+                    "sr": "Благо"
+                  },
+                  {
+                    "en": "mansion",
+                    "sr": "двору"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "који"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "enter",
+                    "sr": "доћи,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l018",
                 "text": "Благо мајци која ће их поћи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blessed",
+                    "sr": "Благо"
+                  },
+                  {
+                    "en": "mother",
+                    "sr": "мајци"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "која"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "them",
+                    "sr": "их"
+                  },
+                  {
+                    "en": "go",
+                    "sr": "поћи,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l019",
                 "text": "Видиш, шћери, оног коња врана,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "you see",
+                    "sr": "Видиш,"
+                  },
+                  {
+                    "en": "daughter",
+                    "sr": "шћери,"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "оног"
+                  },
+                  {
+                    "en": "horse",
+                    "sr": "коња"
+                  },
+                  {
+                    "en": "raven-black",
+                    "sr": "врана,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l020",
                 "text": "И на њему прел'јепа јунака?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "him",
+                    "sr": "њему"
+                  },
+                  {
+                    "en": "most handsome",
+                    "sr": "прел'јепа"
+                  },
+                  {
+                    "en": "hero",
+                    "sr": "јунака?"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l021",
                 "text": "Оно ти је ђувегија млади!«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Оно"
+                  },
+                  {
+                    "en": "to you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "bridegroom",
+                    "sr": "ђувегија"
+                  },
+                  {
+                    "en": "young",
+                    "sr": "млади!«"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l022",
                 "text": "Кад то зачу Ружица дјевојка,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "то"
+                  },
+                  {
+                    "en": "heard",
+                    "sr": "зачу"
+                  },
+                  {
+                    "en": "Ružica",
+                    "sr": "Ружица"
+                  },
+                  {
+                    "en": "maiden",
+                    "sr": "дјевојка,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l023",
                 "text": "Она плану кано ватра жива,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "she",
+                    "sr": "Она"
+                  },
+                  {
+                    "en": "flared",
+                    "sr": "плану"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "кано"
+                  },
+                  {
+                    "en": "fire",
+                    "sr": "ватра"
+                  },
+                  {
+                    "en": "living",
+                    "sr": "жива,"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l024",
                 "text": "Па говори својој старој мајци:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "then",
+                    "sr": "Па"
+                  },
+                  {
+                    "en": "says",
+                    "sr": "говори"
+                  },
+                  {
+                    "en": "to her",
+                    "sr": "својој"
+                  },
+                  {
+                    "en": "old",
+                    "sr": "старој"
+                  },
+                  {
+                    "en": "mother",
+                    "sr": "мајци:"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l025",
                 "text": "»Мајко стара, на мало ти хвала!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "mother",
+                    "sr": "»Мајко"
+                  },
+                  {
+                    "en": "old",
+                    "sr": "стара,"
+                  },
+                  {
+                    "en": "for",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "little",
+                    "sr": "мало"
+                  },
+                  {
+                    "en": "to you",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "thanks",
+                    "sr": "хвала!"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l026",
                 "text": "Јер си мене за недрага дала.«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "Јер"
+                  },
+                  {
+                    "en": "you have",
+                    "sr": "си"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "мене"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "за"
+                  },
+                  {
+                    "en": "unloved man",
+                    "sr": "недрага"
+                  },
+                  {
+                    "en": "given",
+                    "sr": "дала.«"
+                  }
+                ]
               },
               {
                 "id": "PV-16806-92de5bf0b5c128b0-l027",
                 "text": "То изусти, лаку душу пусти.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "То"
+                  },
+                  {
+                    "en": "uttered",
+                    "sr": "изусти,"
+                  },
+                  {
+                    "en": "light",
+                    "sr": "лаку"
+                  },
+                  {
+                    "en": "soul",
+                    "sr": "душу"
+                  },
+                  {
+                    "en": "released",
+                    "sr": "пусти."
+                  }
+                ]
               }
             ]
           }
@@ -2462,7 +3068,234 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-16806-92de5bf0b5c128b0",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B2%D0%B0%D1%82%D0%BE%D0%B2%D0%B8_(%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B)&oldid=128151",
+        "edition_id": "PC-374847bbe5df",
+        "text_path": "texts/PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764.txt",
+        "text_sha256": "a2cc61c764c83f77896e285e7e409ff5418e6d8c1d1f3fa662d9aef05c1da425",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Wedding Procession",
+        "card": {
+          "recordId": "poesia:PW-ws-16806",
+          "sourceVersionId": "PV-16806-92de5bf0b5c128b0",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B2%D0%B0%D1%82%D0%BE%D0%B2%D0%B8_(%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B)&oldid=128151",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764",
+          "sha256": "a2cc61c764c83f77896e285e7e409ff5418e6d8c1d1f3fa662d9aef05c1da425",
+          "rightsEvidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је из: Српске Новине 1849, бр. 29 ; Пјесме 1854; Јован Илић: Целокупна дела, страна 68-69, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001",
+            "lines": [
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l001",
+                "text": "What shines through the green mountain wood,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l001"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l002",
+                "text": "Is it the moon, or the bright little sun?",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l002"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l003",
+                "text": "It is not the moon, nor the bright little sun,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l003"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l004",
+                "text": "But they are the splendid wedding guests,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l004"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l005",
+                "text": "They are lovely, but not destined to be.",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l005"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l006",
+                "text": "Before them is a young bridegroom,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l006"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l007",
+                "text": "Lovely he is, but not destined to be.",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l007"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l008",
+                "text": "They go to the white mansion,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l008"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l009",
+                "text": "The white mansion of Ružica the maiden,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l009"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l010",
+                "text": "When they were near the white mansion,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l010"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l011",
+                "text": "Ružica the maiden caught sight of them,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l011"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l012",
+                "text": "She leapt quickly like a mountain fairy,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l012"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l013",
+                "text": "She threw away her embroidery frame,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l013"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l014",
+                "text": "She broke two of its legs.",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l014"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l015",
+                "text": "Her aged mother speaks to her:",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l015"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l016",
+                "text": "\"Look, daughter, at the splendid guests!",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l016"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l017",
+                "text": "Blessed is the mansion they will enter,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l017"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l018",
+                "text": "Blessed is the mother who will go with them,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l018"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l019",
+                "text": "Do you see, daughter, that raven-black horse,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l019"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l020",
+                "text": "And upon him a most handsome hero?",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l020"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l021",
+                "text": "That is your young bridegroom!\"",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l021"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l022",
+                "text": "When Ružica the maiden heard this,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l022"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l023",
+                "text": "She flared up like a living fire,",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l023"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l024",
+                "text": "And said to her aged mother:",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l024"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l025",
+                "text": "\"Old mother, little thanks to you!",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l025"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l026",
+                "text": "For you have given me to an unloved man.\"",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l026"
+                ]
+              },
+              {
+                "id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764-s001-l027",
+                "text": "She uttered this and released her gentle soul.",
+                "source_line_ids": [
+                  "PV-16806-92de5bf0b5c128b0-l027"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

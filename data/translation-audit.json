@@ -1,8 +1,8 @@
 {
-  "accepted": 729,
-  "distinct_translated": 719,
+  "accepted": 737,
+  "distinct_translated": 727,
   "authors": 26,
-  "lines": 13310,
+  "lines": 13632,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -7073,6 +7073,94 @@
       "author_id": "PA-83b00f3f247f",
       "kind": "meaning",
       "rights_evidence": "Milorad Mitrović died 1907; cited historical edition 1910; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 62-63"
+    },
+    {
+      "poem_id": "PW-ws-24218",
+      "source_version_id": "PV-24218-6bb522587ad60ed0",
+      "translation_id": "PV-24218-6bb522587ad60ed0-en-meaning-3df98d1e53",
+      "text_sha256": "3df98d1e53adf793e04ec852a4def349df0ca451406785fa8d9906a948ed86d9",
+      "source_text_sha256": "6bb522587ad60ed04af356ecd25e575e48e690174ecb143c92438b9faa1db5d1",
+      "lines": 65,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%A8%D0%B0%D1%85_%D0%B8_%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA&oldid=56992; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 18-20"
+    },
+    {
+      "poem_id": "PW-ws-24178",
+      "source_version_id": "PV-24178-77b0907193a37fec",
+      "translation_id": "PV-24178-77b0907193a37fec-en-meaning-0fad620691",
+      "text_sha256": "0fad620691b9f068af376d6002103ac0faa75cc8c23224f8e3f19d4debd57d89",
+      "source_text_sha256": "77b0907193a37fec5d6356c10c010666ef6fd4fc21cfd4ca6049d06dbc833f4d",
+      "lines": 72,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%94%D0%BE%D0%BD_%D0%A0%D0%B0%D0%BC%D0%B8%D1%80%D0%BE&oldid=142962; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 32-34"
+    },
+    {
+      "poem_id": "PW-ws-26570",
+      "source_version_id": "PV-26570-78c52f4939058d8f",
+      "translation_id": "PV-26570-78c52f4939058d8f-en-meaning-477de89e38",
+      "text_sha256": "477de89e38034aad7af0d2201bd603c4e3d4226a3d4bd059220b74bb92bb9764",
+      "source_text_sha256": "78c52f4939058d8f95c3a85d41f4c204c9ef33a245dce5df7fb29cf8173b199f",
+      "lines": 23,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Подунавка 1848, бр. 9 ; Пјесме 1854; II рукопнс.; Јован Илић: Целокупна дела, страна 43 - 44 , Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-26571",
+      "source_version_id": "PV-26571-9fc52309fa3cecfb",
+      "translation_id": "PV-26571-9fc52309fa3cecfb-en-meaning-b87d11c512",
+      "text_sha256": "b87d11c512172a72799df260c5b801a4fe5d5132576a3e28475afbf05734f7a0",
+      "source_text_sha256": "9fc52309fa3cecfb9c3198dc554af372063a7670a76a072fb372c772c80503d1",
+      "lines": 23,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Подунавка 1848, бр. 42 ;Пјесме 1854; II рукопис.; Јован Илић: Целокупна дела, страна 44 - 45 , Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-23810",
+      "source_version_id": "PV-23810-07a71e02f904b385",
+      "translation_id": "PV-23810-07a71e02f904b385-en-meaning-82925c6ab6",
+      "text_sha256": "82925c6ab60c4173432af8aa87642652209ee6431ba10d8801ae0865cdcf5765",
+      "source_text_sha256": "07a71e02f904b385328771dff74a54ae6591f4020871a5fc321f47f93e70374c",
+      "lines": 24,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма издата у: Подунавка 1846, бр. 48.; Јован Илић: Целокупна дела, страна 23-24 , Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-16806",
+      "source_version_id": "PV-16806-92de5bf0b5c128b0",
+      "translation_id": "PV-16806-92de5bf0b5c128b0-en-meaning-a2cc61c764",
+      "text_sha256": "a2cc61c764c83f77896e285e7e409ff5418e6d8c1d1f3fa662d9aef05c1da425",
+      "source_text_sha256": "92de5bf0b5c128b04cdae64351948ae71bd270e902d5e20440203c38392b07f0",
+      "lines": 27,
+      "author_id": "PA-ed965797e927",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Ilić died 1901; cited nineteenth-century authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је из: Српске Новине 1849, бр. 29 ; Пјесме 1854; Јован Илић: Целокупна дела, страна 68-69, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-24190",
+      "source_version_id": "PV-24190-72ec2fb7c93c285e",
+      "translation_id": "PV-24190-72ec2fb7c93c285e-en-meaning-955998ecd2",
+      "text_sha256": "955998ecd2feb6cde53d79ad96e6b81d8d2c2773d389aa9dd15a4f2349da59c6",
+      "source_text_sha256": "72ec2fb7c93c285ec34a4900f2e6d42e6c5d18cd93f466aebcc08cea87be57e4",
+      "lines": 44,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Milorad Mitrović died 1907; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: 1896. Зора, бр. 3, стр. 87"
+    },
+    {
+      "poem_id": "PW-ws-60147",
+      "source_version_id": "PV-60147-be27ef7a5cb2fffe",
+      "translation_id": "PV-60147-be27ef7a5cb2fffe-en-meaning-1acfaea829",
+      "text_sha256": "1acfaea8295e03dcfd4b24e22d7a7e729aca09d77024ebd034f42e15dc2c3903",
+      "source_text_sha256": "be27ef7a5cb2fffe2fc2acf9f68035d0c439824c60e2303fe6e445a518fff831",
+      "lines": 44,
+      "author_id": "PA-83b00f3f247f",
+      "kind": "meaning",
+      "rights_evidence": "Milorad Mitrović died 1907; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Милорад Ј. Митровић: Песме, СКЗ, Београд, 1910, стр. 93-95."
     }
   ],
   "rejected": []

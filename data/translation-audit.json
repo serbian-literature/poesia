@@ -1,8 +1,8 @@
 {
-  "accepted": 951,
-  "distinct_translated": 937,
+  "accepted": 957,
+  "distinct_translated": 943,
   "authors": 26,
-  "lines": 21934,
+  "lines": 22322,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -9515,6 +9515,72 @@
       "author_id": "PA-039f5ddf0f28",
       "kind": "meaning",
       "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B0_%D1%82%D0%B5_%D1%99%D1%83%D0%B1%D0%B8%D0%BC_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146625; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-20011",
+      "source_version_id": "PV-20011-d0a950b78135adb0",
+      "translation_id": "PV-20011-d0a950b78135adb0-en-meaning-22788e6ef5",
+      "text_sha256": "22788e6ef5cca3194e991fe6575271c837b66eca986a5ef0b2a8a0f17c703c02",
+      "source_text_sha256": "d0a950b78135adb01764c8ff50e8587af3af6191fe9619a7b16ba76510e8466f",
+      "lines": 41,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died 1917. Exact item PD notice on pinned Wikisource https://sr.wikisource.org/w/index.php?title=Deus_Deorum&oldid=127958; author index date 1912, not verified first-print date. Item-rights receipt: identical source version and SHA-256; transcription attributed CC BY-SA 4.0. Original print not independently collated.; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-16739",
+      "source_version_id": "PV-16739-03d1885981d276c6",
+      "translation_id": "PV-16739-03d1885981d276c6-en-meaning-3a27280ce9",
+      "text_sha256": "3a27280ce9637c1b3151de786dea4cd042c291866b34c47c2c9eb79fb3fc46e0",
+      "source_text_sha256": "03d1885981d276c6c1980d68a79f2512c065093dd4eebbf328a8f3946fe704b1",
+      "lines": 44,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died 1917. Exact item PD notice on pinned Wikisource https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D0%B8%D1%84%D0%BE%D1%81&oldid=45105; author index date 1911, not verified first-print date. Item-rights receipt: identical source version and SHA-256; transcription attributed CC BY-SA 4.0. Original print not independently collated.; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-60592",
+      "source_version_id": "PV-60592-c2a57f98535222fc",
+      "translation_id": "PV-60592-c2a57f98535222fc-en-meaning-51fc025487",
+      "text_sha256": "51fc02548792b467312defb95528791f2354a264b93720de678aa61e0adae2c7",
+      "source_text_sha256": "c2a57f98535222fc5bb54a4e6cc11cec6f8a5e725db7cc9de0ba77897e331ab0",
+      "lines": 89,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871; exact item explicit PD; Danica, 30 June 1863, no.26, year IV, pp.401–402; existing pinned Wikisource transcription https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%83%D0%B7%D0%B5_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146621; identical source version and SHA-256 verified; contributors CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60578",
+      "source_version_id": "PV-60578-4341a971b3e868aa",
+      "translation_id": "PV-60578-4341a971b3e868aa-en-meaning-e8edb4c0b5",
+      "text_sha256": "e8edb4c0b54883910265e9f79d266ed253e8c33466fd15ce56527c78ad0f0fc7",
+      "source_text_sha256": "4341a971b3e868aa942829ab96677d06283b92d9057ad175c0a06a0da9753aac",
+      "lines": 106,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871; exact item explicit PD; Danica, 20 June 1865, no.17, year VI, pp.390–391; existing pinned Wikisource transcription https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%80%D0%B1%D1%81%D0%BA%D0%B0_%D0%B2%D0%B8%D0%BB%D0%B0_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146660; identical source version and SHA-256 verified; contributors CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-20007",
+      "source_version_id": "PV-20007-9cc9d31a8d74eb1b",
+      "translation_id": "PV-20007-9cc9d31a8d74eb1b-en-meaning-91d5d6488a",
+      "text_sha256": "91d5d6488a2a3e4f7097decb7010fa7aa855de8b938e420203cdf013ffdfa1ab",
+      "source_text_sha256": "9cc9d31a8d74eb1bd2b9cb5cd1748fdb5b208a127696cbc24cebf64f6e030764",
+      "lines": 52,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died 1917. Exact item PD notice on pinned Wikisource https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0&oldid=127954; author index date 1910, not verified first-print date. Item-rights receipt: identical source version and SHA-256; transcription attributed CC BY-SA 4.0. Original print not independently collated.; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-1771",
+      "source_version_id": "PV-1771-8d34705cb432d59e",
+      "translation_id": "PV-1771-8d34705cb432d59e-en-meaning-a0e9c6fcc3",
+      "text_sha256": "a0e9c6fcc39446bd49f491758322a116b2ac4b1322824ccb4341c909b1c10ce9",
+      "source_text_sha256": "8d34705cb432d59e26bb3826306f7a72308755a56f477970bc1e3cc377d4b4ed",
+      "lines": 56,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died 1917. Exact item PD notice on pinned Wikisource https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B3%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D1%86%D0%B0&oldid=84613; author index date 1917, not verified first-print date. Item-rights receipt: identical source version and SHA-256; transcription attributed CC BY-SA 4.0. Original print not independently collated.; edition reference: Cited digital source; printed-publication date unverified."
     }
   ],
   "rejected": []

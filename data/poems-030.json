@@ -25712,32 +25712,184 @@
               {
                 "id": "PV-30080-8c70777909540439-l001",
                 "text": "И ја ћу једном, можда врло скоро,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "ћу",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "једном,",
+                    "en": "one day"
+                  },
+                  {
+                    "sr": "можда",
+                    "en": "perhaps"
+                  },
+                  {
+                    "sr": "врло",
+                    "en": "very"
+                  },
+                  {
+                    "sr": "скоро,",
+                    "en": "soon"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l002",
                 "text": "Махнути овај колебљиви свет,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Махнути",
+                    "en": "wave"
+                  },
+                  {
+                    "sr": "овај",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "колебљиви",
+                    "en": "fickle"
+                  },
+                  {
+                    "sr": "свет,",
+                    "en": "world"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l003",
                 "text": "И тебе, сето, непрелазна горо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тебе,",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "сето,",
+                    "en": "melancholy"
+                  },
+                  {
+                    "sr": "непрелазна",
+                    "en": "impassable"
+                  },
+                  {
+                    "sr": "горо,",
+                    "en": "forest"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l004",
                 "text": "Прећи ће тада моје душе лет",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Прећи",
+                    "en": "cross"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "тада",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "душе",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "лет",
+                    "en": "flight"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l005",
                 "text": "Сићи ћу доле међу неме сени,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сићи",
+                    "en": "descend"
+                  },
+                  {
+                    "sr": "ћу",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "доле",
+                    "en": "down"
+                  },
+                  {
+                    "sr": "међу",
+                    "en": "among"
+                  },
+                  {
+                    "sr": "неме",
+                    "en": "silent"
+                  },
+                  {
+                    "sr": "сени,",
+                    "en": "shades"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l006",
                 "text": "Па хоће л’ тада бити лакше мени?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "хоће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "л’",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "тада",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "бити",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "лакше",
+                    "en": "easier"
+                  },
+                  {
+                    "sr": "мени?",
+                    "en": "for me"
+                  }
+                ]
               }
             ]
           },
@@ -25747,32 +25899,184 @@
               {
                 "id": "PV-30080-8c70777909540439-l007",
                 "text": "Хоћу ли онда, у вечитом миру,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Хоћу",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "онда,",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "вечитом",
+                    "en": "eternal"
+                  },
+                  {
+                    "sr": "миру,",
+                    "en": "peace"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l008",
                 "text": "Спокојства наћи, коме стремим ја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Спокојства",
+                    "en": "repose"
+                  },
+                  {
+                    "sr": "наћи,",
+                    "en": "find"
+                  },
+                  {
+                    "sr": "коме",
+                    "en": "towards which"
+                  },
+                  {
+                    "sr": "стремим",
+                    "en": "aspire"
+                  },
+                  {
+                    "sr": "ја,",
+                    "en": "I"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l009",
                 "text": "Кад стане душа по плавом свемиру",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "стане",
+                    "en": "begins"
+                  },
+                  {
+                    "sr": "душа",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "across"
+                  },
+                  {
+                    "sr": "плавом",
+                    "en": "blue"
+                  },
+                  {
+                    "sr": "свемиру",
+                    "en": "universe"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l010",
                 "text": "Лебдети лака, хоћу ли? — Ко зна!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Лебдети",
+                    "en": "hover"
+                  },
+                  {
+                    "sr": "лака,",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "хоћу",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "ли?",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "Ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "зна!",
+                    "en": "knows"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l011",
                 "text": "Вечита поља крије густа тама",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Вечита",
+                    "en": "eternal"
+                  },
+                  {
+                    "sr": "поља",
+                    "en": "fields"
+                  },
+                  {
+                    "sr": "крије",
+                    "en": "hides"
+                  },
+                  {
+                    "sr": "густа",
+                    "en": "thick"
+                  },
+                  {
+                    "sr": "тама",
+                    "en": "darkness"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l012",
                 "text": "И све је тако непознато нама!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "тако",
+                    "en": "so"
+                  },
+                  {
+                    "sr": "непознато",
+                    "en": "unknown"
+                  },
+                  {
+                    "sr": "нама!",
+                    "en": "to us"
+                  }
+                ]
               }
             ]
           },
@@ -25782,32 +26086,196 @@
               {
                 "id": "PV-30080-8c70777909540439-l013",
                 "text": "Ах, једно само желео бих тада",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ах,",
+                    "en": "ah"
+                  },
+                  {
+                    "sr": "једно",
+                    "en": "one thing"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "желео",
+                    "en": "would wish"
+                  },
+                  {
+                    "sr": "бих",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "тада",
+                    "en": "then"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l014",
                 "text": "Кад мине жиће, када смрти мач",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "мине",
+                    "en": "passes"
+                  },
+                  {
+                    "sr": "жиће,",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "смрти",
+                    "en": "death's"
+                  },
+                  {
+                    "sr": "мач",
+                    "en": "sword"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l015",
                 "text": "Разбије пехар горчине и јада,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Разбије",
+                    "en": "breaks"
+                  },
+                  {
+                    "sr": "пехар",
+                    "en": "goblet"
+                  },
+                  {
+                    "sr": "горчине",
+                    "en": "bitterness"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "јада,",
+                    "en": "sorrow"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l016",
                 "text": "Над мојим гробом кад зајеца плач,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Над",
+                    "en": "above"
+                  },
+                  {
+                    "sr": "мојим",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "гробом",
+                    "en": "grave"
+                  },
+                  {
+                    "sr": "кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "зајеца",
+                    "en": "sobs"
+                  },
+                  {
+                    "sr": "плач,",
+                    "en": "weeping"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l017",
                 "text": "Пре него л’ зачнем под земљом да трунем,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пре",
+                    "en": "before"
+                  },
+                  {
+                    "sr": "него",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "л’",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "зачнем",
+                    "en": "begin"
+                  },
+                  {
+                    "sr": "под",
+                    "en": "under"
+                  },
+                  {
+                    "sr": "земљом",
+                    "en": "earth"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "трунем,",
+                    "en": "rot"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l018",
                 "text": "Да целом свету ја у очи пљунем.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "целом",
+                    "en": "whole"
+                  },
+                  {
+                    "sr": "свету",
+                    "en": "world"
+                  },
+                  {
+                    "sr": "ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "очи",
+                    "en": "eyes"
+                  },
+                  {
+                    "sr": "пљунем.",
+                    "en": "spit"
+                  }
+                ]
               }
             ]
           },
@@ -25817,32 +26285,184 @@
               {
                 "id": "PV-30080-8c70777909540439-l019",
                 "text": "Јест, целом свету, који ми је вазда",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јест,",
+                    "en": "yes"
+                  },
+                  {
+                    "sr": "целом",
+                    "en": "whole"
+                  },
+                  {
+                    "sr": "свету,",
+                    "en": "world"
+                  },
+                  {
+                    "sr": "који",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "вазда",
+                    "en": "always"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l020",
                 "text": "За моју љубав повраћао злим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "моју",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "љубав",
+                    "en": "love"
+                  },
+                  {
+                    "sr": "повраћао",
+                    "en": "returned"
+                  },
+                  {
+                    "sr": "злим,",
+                    "en": "with evil"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l021",
                 "text": "Ком срце давах а његова мазда",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ком",
+                    "en": "to whom"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "давах",
+                    "en": "gave"
+                  },
+                  {
+                    "sr": "а",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "његова",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "мазда",
+                    "en": "reward"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l022",
                 "text": "Подло и гадно титрала се њим.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Подло",
+                    "en": "meanly"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гадно",
+                    "en": "vilely"
+                  },
+                  {
+                    "sr": "титрала",
+                    "en": "toyed"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "њим.",
+                    "en": "with it"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l023",
                 "text": "Да најпре пљунем у лице.......",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "најпре",
+                    "en": "first"
+                  },
+                  {
+                    "sr": "пљунем",
+                    "en": "spit"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "лице.......",
+                    "en": "face"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l024",
                 "text": "И гадној злоби и „верном” другару.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гадној",
+                    "en": "vile"
+                  },
+                  {
+                    "sr": "злоби",
+                    "en": "malice"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "„верном”",
+                    "en": "faithful"
+                  },
+                  {
+                    "sr": "другару.",
+                    "en": "companion"
+                  }
+                ]
               }
             ]
           },
@@ -25852,32 +26472,172 @@
               {
                 "id": "PV-30080-8c70777909540439-l025",
                 "text": "И свкаом оном, око гроба мога,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "свкаом",
+                    "en": "to each"
+                  },
+                  {
+                    "sr": "оном,",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "око",
+                    "en": "around"
+                  },
+                  {
+                    "sr": "гроба",
+                    "en": "grave"
+                  },
+                  {
+                    "sr": "мога,",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l026",
                 "text": "За мојим бићем који жале сад,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "мојим",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "бићем",
+                    "en": "being"
+                  },
+                  {
+                    "sr": "који",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "жале",
+                    "en": "mourn"
+                  },
+                  {
+                    "sr": "сад,",
+                    "en": "now"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l027",
                 "text": "А чија ме је прогањала злоба,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "чија",
+                    "en": "whose"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "прогањала",
+                    "en": "persecuted"
+                  },
+                  {
+                    "sr": "злоба,",
+                    "en": "malice"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l028",
                 "text": "Газила срце, разбијала над;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Газила",
+                    "en": "trampled"
+                  },
+                  {
+                    "sr": "срце,",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "разбијала",
+                    "en": "shattered"
+                  },
+                  {
+                    "sr": "над;",
+                    "en": "hope"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l029",
                 "text": "Камењем који удараху мене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Камењем",
+                    "en": "with stones"
+                  },
+                  {
+                    "sr": "који",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "удараху",
+                    "en": "struck"
+                  },
+                  {
+                    "sr": "мене,",
+                    "en": "me"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l030",
                 "text": "А сад ми дижу споменика стене.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "дижу",
+                    "en": "raise"
+                  },
+                  {
+                    "sr": "споменика",
+                    "en": "monument's"
+                  },
+                  {
+                    "sr": "стене.",
+                    "en": "stones"
+                  }
+                ]
               }
             ]
           },
@@ -25887,32 +26647,192 @@
               {
                 "id": "PV-30080-8c70777909540439-l031",
                 "text": "Ту милост само да ми Смрт подари,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "милост",
+                    "en": "mercy"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "Смрт",
+                    "en": "Death"
+                  },
+                  {
+                    "sr": "подари,",
+                    "en": "grant"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l032",
                 "text": "Њихову подлост да жигошем ја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Њихову",
+                    "en": "their"
+                  },
+                  {
+                    "sr": "подлост",
+                    "en": "baseness"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "жигошем",
+                    "en": "brand"
+                  },
+                  {
+                    "sr": "ја,",
+                    "en": "I"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l033",
                 "text": "И нискост гнусну и живот коварни,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "нискост",
+                    "en": "baseness"
+                  },
+                  {
+                    "sr": "гнусну",
+                    "en": "vile"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "коварни,",
+                    "en": "treacherous"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l034",
                 "text": "На памук крвцу што сисати зна;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "памук",
+                    "en": "cotton"
+                  },
+                  {
+                    "sr": "крвцу",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "сисати",
+                    "en": "suck"
+                  },
+                  {
+                    "sr": "зна;",
+                    "en": "knows how"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l035",
                 "text": "А онда... онда и у Паклу место",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "онда...",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "онда",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "Паклу",
+                    "en": "Hell"
+                  },
+                  {
+                    "sr": "место",
+                    "en": "place"
+                  }
+                ]
               },
               {
                 "id": "PV-30080-8c70777909540439-l036",
                 "text": "Мени ће бити срећа и блаженство.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мени",
+                    "en": "for me"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "бити",
+                    "en": "be"
+                  },
+                  {
+                    "sr": "срећа",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "блаженство.",
+                    "en": "bliss"
+                  }
+                ]
               }
             ]
           }
@@ -25944,7 +26864,327 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "historical_publication": {
+          "citation": "Зора, 1896, I, стр. 237–238",
+          "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%98_%D1%98%D0%B0_%D1%9B%D1%83...&oldid=69879",
+          "scope": "Historical publication cited by exact source page. Exact current transcription not independently collated to this printing."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-30080-8c70777909540439-en-meaning-d71251d038",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-30080-8c70777909540439",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%98_%D1%98%D0%B0_%D1%9B%D1%83...&oldid=69879",
+        "edition_id": "PC-38d516ce7895",
+        "text_path": "texts/PV-30080-8c70777909540439-en-meaning-d71251d038.txt",
+        "text_sha256": "d71251d0388009552a7829208c932042331240b88aef49c7019f4dded7cc0bfb",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "I Too Shall…",
+        "card": {
+          "recordId": "poesia:PW-ws-30080",
+          "sourceVersionId": "PV-30080-8c70777909540439",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%98_%D1%98%D0%B0_%D1%9B%D1%83...&oldid=69879",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-30080-8c70777909540439-en-meaning-d71251d038",
+          "sha256": "d71251d0388009552a7829208c932042331240b88aef49c7019f4dded7cc0bfb",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%98_%D1%98%D0%B0_%D1%9B%D1%83...&oldid=69879; individual source page states historical periodical publication: Зора, 1896, I, стр. 237–238; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s001",
+            "lines": [
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s001-l001",
+                "text": "I too shall one day, perhaps very soon,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l001"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s001-l002",
+                "text": "Wave farewell to this fickle world,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l002"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s001-l003",
+                "text": "And the flight of my soul will then cross",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l003"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s001-l004",
+                "text": "You too, melancholy, impassable forest;",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l004"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s001-l005",
+                "text": "I shall descend among the silent shades,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l005"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s001-l006",
+                "text": "And will it then be easier for me?",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s002",
+            "lines": [
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s002-l001",
+                "text": "Will I then, in eternal peace,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l007"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s002-l002",
+                "text": "Find the repose to which I aspire,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l008"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s002-l003",
+                "text": "When my soul begins across the blue universe",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l009"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s002-l004",
+                "text": "To hover lightly, will I? — Who knows!",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l010"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s002-l005",
+                "text": "Thick darkness hides the eternal fields",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l011"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s002-l006",
+                "text": "And everything is so unknown to us!",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s003",
+            "lines": [
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s003-l001",
+                "text": "Ah, one thing alone I would wish then",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l013"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s003-l002",
+                "text": "When life passes, when death's sword",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l014"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s003-l003",
+                "text": "Breaks the goblet of bitterness and sorrow,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l015"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s003-l004",
+                "text": "When weeping resounds above my grave,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l016"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s003-l005",
+                "text": "Before I begin to rot under the earth,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l017"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s003-l006",
+                "text": "To spit into the face of the entire world.",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l018"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s004",
+            "lines": [
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s004-l001",
+                "text": "Yes, the whole world, which has always returned",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l019"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s004-l002",
+                "text": "Evil in exchange for my love,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l020"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s004-l003",
+                "text": "To whom I gave my heart and its reward",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l021"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s004-l004",
+                "text": "Meanly and vilely toyed with it.",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l022"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s004-l005",
+                "text": "To spit first into the face……",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l023"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s004-l006",
+                "text": "Of both vile malice and the “faithful” companion.",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s005",
+            "lines": [
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s005-l001",
+                "text": "And every one of those around my grave",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l025"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s005-l002",
+                "text": "Who now mourn my existence,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l026"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s005-l003",
+                "text": "Yet whose malice persecuted me,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l027"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s005-l004",
+                "text": "Trampled my heart, shattered hope;",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l028"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s005-l005",
+                "text": "Who struck me with stones,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l029"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s005-l006",
+                "text": "And now raise monumental stones for me.",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l030"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s006",
+            "lines": [
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s006-l001",
+                "text": "May Death grant me but this mercy,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l031"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s006-l002",
+                "text": "To brand their baseness",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l032"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s006-l003",
+                "text": "And vile degradation and treacherous life,",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l033"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s006-l004",
+                "text": "Which knows to suck blood through cotton;",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l034"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s006-l005",
+                "text": "And then… then even a place in Hell",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l035"
+                ]
+              },
+              {
+                "id": "PV-30080-8c70777909540439-en-meaning-d71251d038-s006-l006",
+                "text": "Will be happiness and bliss for me.",
+                "source_line_ids": [
+                  "PV-30080-8c70777909540439-l036"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

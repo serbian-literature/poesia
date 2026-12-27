@@ -1,8 +1,8 @@
 {
-  "accepted": 892,
-  "distinct_translated": 878,
+  "accepted": 910,
+  "distinct_translated": 896,
   "authors": 26,
-  "lines": 19885,
+  "lines": 20448,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -8866,6 +8866,204 @@
       "author_id": "PA-ceec23ab3752",
       "kind": "meaning",
       "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%B5_%D0%BC%D0%B8%D1%81%D0%BB%D0%B8&oldid=127921; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-50071",
+      "source_version_id": "PV-50071-832071f68c23f619",
+      "translation_id": "PV-50071-832071f68c23f619-en-meaning-e338596453",
+      "text_sha256": "e338596453272ce32200d7426a6fabcfe24fa5814dca978fb6f41b35d5881e4b",
+      "source_text_sha256": "832071f68c23f6198610a0af009c9ab22752d14455c2e5fc65b7acd75fef98e7",
+      "lines": 32,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B2%D0%BE%D1%98%D0%BE%D1%98_%D0%BD%D0%B0%D0%B4%D0%B8&oldid=109757; individual source page states historical periodical publication: Зора, 1899, IV, бр. 3, стр. 85; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-54572",
+      "source_version_id": "PV-54572-30f59e4ba4830f1e",
+      "translation_id": "PV-54572-30f59e4ba4830f1e-en-meaning-4e7d47d06e",
+      "text_sha256": "4e7d47d06effe50b9d1648d0e09d3293bb8f21141c3e82e1f2268a16a98258cf",
+      "source_text_sha256": "30f59e4ba4830f1ea2efc0834127715d6175ccac72ea27d2b68bf6245ce5c3a0",
+      "lines": 32,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B6%D0%B5%D0%B7%D0%B8&oldid=122285; individual source page states historical periodical publication: Босанска вила, 1894, IX, бр. 16, стр. 241; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60835",
+      "source_version_id": "PV-60835-17b54a1245090241",
+      "translation_id": "PV-60835-17b54a1245090241-en-meaning-63c31cd5f9",
+      "text_sha256": "63c31cd5f959a1541ab849fce709493fa9ae31ec0164a3825afcafc304f5a2c6",
+      "source_text_sha256": "17b54a1245090241bd65b9d2d10637aa7a821a7822c8fa863ad1263ed02437e9",
+      "lines": 35,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D0%BC%D0%BD%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8&oldid=143193; individual source page states historical periodical publication: Отаџбина, 1882, стр. 547; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-22546",
+      "source_version_id": "PV-22546-c53985da1705120e",
+      "translation_id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d",
+      "text_sha256": "c244e24d4d39965c5e96783371e9999a0cbc3d007068f68df38483760e5421eb",
+      "source_text_sha256": "c53985da1705120ee54775cf5255869a69966b0516064e987ad60da6025dcdfa",
+      "lines": 36,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%88%D0%B5%D1%82%D0%B0_%D0%BC%D0%BE%D0%BC%D0%B0...&oldid=55266; exact pinned source explicitly declares public-domain author text (author died 1926), no publication edition specified; verified identical source version and SHA-256.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-30080",
+      "source_version_id": "PV-30080-8c70777909540439",
+      "translation_id": "PV-30080-8c70777909540439-en-meaning-d71251d038",
+      "text_sha256": "d71251d0388009552a7829208c932042331240b88aef49c7019f4dded7cc0bfb",
+      "source_text_sha256": "8c70777909540439d9ccc9b120d982909b16a31abab51dbad79e63cca9f8f5a0",
+      "lines": 36,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%98_%D1%98%D0%B0_%D1%9B%D1%83...&oldid=69879; individual source page states historical periodical publication: Зора, 1896, I, стр. 237–238; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-54282",
+      "source_version_id": "PV-54282-780eb45e5978cd45",
+      "translation_id": "PV-54282-780eb45e5978cd45-en-meaning-64fdde3ec0",
+      "text_sha256": "64fdde3ec0fc096c99ff118302d789184ce84b3d508bf72c3293a30380f09dfb",
+      "source_text_sha256": "780eb45e5978cd456f51ec4c1eeee5305b86266e0c89e1b078ff7c40c1f7bc22",
+      "lines": 36,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%B4%D1%81%D1%98%D0%B5%D1%82_%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D1%88%D0%BB%D0%BE%D1%81%D1%82&oldid=121259; individual source page states historical periodical publication: Босанска вила, 1892, VII, бр. 6, стр. 82; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-59443",
+      "source_version_id": "PV-59443-5c7e9c02c20cecb9",
+      "translation_id": "PV-59443-5c7e9c02c20cecb9-en-meaning-712ebd575b",
+      "text_sha256": "712ebd575bae707fbd4bf4a60a7547da12fe09263fb0f27bff2285163a59e78d",
+      "source_text_sha256": "5c7e9c02c20cecb967a5830b0c26b8f12c134c572f39de452e4b97d9a0534e61",
+      "lines": 36,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B3%D0%BE-%D0%BB%D0%B5!...&oldid=135386; individual source page states historical periodical publication: Бранково коло, 1895, I, бр. 24, стр. 737–738; edition reference: 1895. Бранково коло за забаву, поуку и књижевност. Година I, број 24, стр. 737–738."
+    },
+    {
+      "poem_id": "PW-ws-59223",
+      "source_version_id": "PV-59223-a4de6172708209e9",
+      "translation_id": "PV-59223-a4de6172708209e9-en-meaning-0c346f7172",
+      "text_sha256": "0c346f71722364bdca579cb38fd4be12f8d3ed13cb361bbada7b0280b6bfe54f",
+      "source_text_sha256": "a4de6172708209e9570de9577422d1f3ca397454c806237c897ce6ee060ce862",
+      "lines": 38,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B8%D0%BC%D1%81%D0%BA%D0%B0_%D0%BD%D0%BE%D1%9B_(%D0%94%D1%80%D0%B0%D0%B3%D1%83%D1%82%D0%B8%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B)&oldid=134601; individual source page states historical periodical publication: Бранково коло, 1895, I, бр. 22, стр. 675; edition reference: 1895. Бранково коло за забаву, поуку и књижевност. Година I, број 22, стр. 675."
+    },
+    {
+      "poem_id": "PW-ws-59485",
+      "source_version_id": "PV-59485-697732824bd2b222",
+      "translation_id": "PV-59485-697732824bd2b222-en-meaning-8ef4b3468f",
+      "text_sha256": "8ef4b3468f715fd4168cf614f4f54236c8a73b826d71a49436e9f04174a9a87a",
+      "source_text_sha256": "697732824bd2b2226615fe0ed652adc1f913d263e2e2108cf03d7fbd255da534",
+      "lines": 38,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%B4_%D1%87%D1%83%D1%98%D0%B5%D0%BC&oldid=135552; individual source page states historical periodical publication: Бранково коло, 1896, II, бр. 15, стр. 449–450; edition reference: 1896. Бранково коло за забаву, поуку и књижевност. Година II, број 15, стр. 449–450."
+    },
+    {
+      "poem_id": "PW-ws-27962",
+      "source_version_id": "PV-27962-ea64e59be24f8880",
+      "translation_id": "PV-27962-ea64e59be24f8880-en-meaning-5626197e96",
+      "text_sha256": "5626197e9685504f990a64e08d3ed600a998249a39007c51daa77f9c074c4026",
+      "source_text_sha256": "ea64e59be24f8880d9fce84b539496908fd41e7f452feadc5f31d53ffd3ed45b",
+      "lines": 40,
+      "author_id": "PA-d8bcf08639c7",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%98%D0%B7_%D0%BC%D0%B5%D0%BB%D0%BE%D0%B4%D0%B8%D1%98%D0%B0&oldid=66154; individual source page states historical periodical publication: Стражилово, 1885, бр. 34, стр. 129 (како је наведено у извору); edition reference: Стражилово, број 34, година 1, 22. август 1885, Нови Сад, стр. 129."
+    },
+    {
+      "poem_id": "PW-ws-19979",
+      "source_version_id": "PV-19979-f3d25ea4fa66a084",
+      "translation_id": "PV-19979-f3d25ea4fa66a084-en-meaning-ef2c083594",
+      "text_sha256": "ef2c083594a22f05b4d946807bbaa523cdc772644979d4c69dc81b7b1b4d8139",
+      "source_text_sha256": "f3d25ea4fa66a084fdb44ee9767e7fd35102227836e93ec7232c417ac1ad0da8",
+      "lines": 24,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0_(%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD_%D0%91%D0%BE%D1%98%D0%B8%D1%9B)&oldid=127932; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-19980",
+      "source_version_id": "PV-19980-916e870dd21dd8e9",
+      "translation_id": "PV-19980-916e870dd21dd8e9-en-meaning-ed682cc22c",
+      "text_sha256": "ed682cc22c490eb4421e2c63139add86ca0ecce1c30fdfe646837667afffd0dc",
+      "source_text_sha256": "916e870dd21dd8e93dc8061919f82a4933e807e9bc2a7a6c4c8a21428f9913e2",
+      "lines": 24,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B5%D0%B7_%D0%B4%D0%BE%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%B5&oldid=127933; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-19981",
+      "source_version_id": "PV-19981-88b76622116f29ef",
+      "translation_id": "PV-19981-88b76622116f29ef-en-meaning-ab81eca18d",
+      "text_sha256": "ab81eca18d302d0a4355dae5fd5e93412d9a2a4878e1072c5b5aa58064fc52da",
+      "source_text_sha256": "88b76622116f29ef78a22f61d2ef4412dc3b0c82b5dd5fa25ae5c0087cdce76a",
+      "lines": 25,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B5%D1%80%D0%BE%D1%98%D0%B8&oldid=127934; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-19983",
+      "source_version_id": "PV-19983-ba0c29099e91b008",
+      "translation_id": "PV-19983-ba0c29099e91b008-en-meaning-38b51ff5a6",
+      "text_sha256": "38b51ff5a6f013a1f7c274fbf7adb8cc7177d7fe56228bde5097ff309c1cd4a0",
+      "source_text_sha256": "ba0c29099e91b0086e25ba61ceb24393395430edf1ea138f6e3efa6430a23447",
+      "lines": 28,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%A3%D1%81%D1%83%D0%B4_(%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD_%D0%91%D0%BE%D1%98%D0%B8%D1%9B)&oldid=127936; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-19984",
+      "source_version_id": "PV-19984-c67043d6e5ea1bd1",
+      "translation_id": "PV-19984-c67043d6e5ea1bd1-en-meaning-74016bee06",
+      "text_sha256": "74016bee06785670cd3948b0d0357bf6423efb66fd94c50fbbe6e5c55efa263d",
+      "source_text_sha256": "c67043d6e5ea1bd1fa685314b08cd2d0e1e3a50212f755659e33f4911c4bc58f",
+      "lines": 25,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B2%D0%B5%D1%82%D0%B8%D1%9A%D0%B5&oldid=127937; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-19993",
+      "source_version_id": "PV-19993-71f8e2b654259ec4",
+      "translation_id": "PV-19993-71f8e2b654259ec4-en-meaning-c6b9b109c1",
+      "text_sha256": "c6b9b109c198462bd5eed2ce64a6381ba8ad8bcd646b461c29502569b3c7429d",
+      "source_text_sha256": "71f8e2b654259ec4132e9f848b8f7a8b92f968e6fdfe2ddb4dc630e6c1e75b17",
+      "lines": 25,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B5%D0%B7_%D1%83%D0%B7%D0%B2%D0%B8%D0%BA%D0%B0&oldid=127946; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-19995",
+      "source_version_id": "PV-19995-5a49c12de79244d5",
+      "translation_id": "PV-19995-5a49c12de79244d5-en-meaning-dbcfb30c20",
+      "text_sha256": "dbcfb30c20e338127fc39bbfd5b3cd988eed9dfef36c9b667a779db72b2ef30d",
+      "source_text_sha256": "5a49c12de79244d544f7ad02511f57cac1529b8d0af7afa131eb3fd96481d222",
+      "lines": 25,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4_%D0%BE%D0%B1%D0%B5%D1%9B%D0%B0%D0%BD%D0%BE%D0%BC_%D0%B7%D0%B5%D0%BC%D1%99%D0%BE%D0%BC&oldid=127948; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-19971",
+      "source_version_id": "PV-19971-f1fda8ac9798e4b4",
+      "translation_id": "PV-19971-f1fda8ac9798e4b4-en-meaning-d43d13d846",
+      "text_sha256": "d43d13d8467bacbc3387da4a63038fdeb4b19b87176aae64e123f831a2421c06",
+      "source_text_sha256": "f1fda8ac9798e4b4e86c0b5602e99005e21b53e0de1a70ac53015e35e6f08255",
+      "lines": 28,
+      "author_id": "PA-ceec23ab3752",
+      "kind": "meaning",
+      "rights_evidence": "Milutin Bojić died in 1917; exact pinned source displays explicit work-level public-domain notice, transcribed in Poesia data/item-source-rights-provenance.json with identical source version and SHA-256. Pinned Wikisource source page has an explicit work-level PD assertion for Serbia/US and named author; CC BY-SA 4.0 site attribution. No proof that later editorial annotations or print edition are licensed. Underlying author death verified, no explicit conflicting copyright. Physical first-publication date unverified if not given. Source: https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B4%D0%BB%D0%B0%D0%B7%D0%B0%D0%BA&oldid=127924; edition reference: Cited digital source; printed-publication date unverified."
     }
   ],
   "rejected": []

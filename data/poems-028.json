@@ -4317,32 +4317,136 @@
               {
                 "id": "PV-22546-b09c22e5247e23ea-l002",
                 "text": "Пошета мома убава",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Пошета",
+                    "en": "went walking"
+                  },
+                  {
+                    "sr": "мома",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "убава",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l003",
                 "text": "Низ тија пуста чаршија",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Низ",
+                    "en": "down"
+                  },
+                  {
+                    "sr": "тија",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "пуста",
+                    "en": "empty"
+                  },
+                  {
+                    "sr": "чаршија",
+                    "en": "bazaar"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l004",
                 "text": "На неја џан-Фес шалваре",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "неја",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "џан-Фес",
+                    "en": "fine-Fes"
+                  },
+                  {
+                    "sr": "шалваре",
+                    "en": "baggy trousers"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l005",
                 "text": "На глава крмез шамија.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "глава",
+                    "en": "head"
+                  },
+                  {
+                    "sr": "крмез",
+                    "en": "crimson"
+                  },
+                  {
+                    "sr": "шамија.",
+                    "en": "kerchief"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l006",
                 "text": "Ој мори момо малена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "мори",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "момо",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "малена,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l007",
                 "text": "Уби ме туга голема!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уби",
+                    "en": "kills"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "голема!",
+                    "en": "great"
+                  }
+                ]
               }
             ]
           },
@@ -4352,32 +4456,148 @@
               {
                 "id": "PV-22546-b09c22e5247e23ea-l008",
                 "text": "За њом ми момче идеше",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "behind"
+                  },
+                  {
+                    "sr": "њом",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "момче",
+                    "en": "lad"
+                  },
+                  {
+                    "sr": "идеше",
+                    "en": "went"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l009",
                 "text": "Кроз тија тесни сокаци",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "тија",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "тесни",
+                    "en": "narrow"
+                  },
+                  {
+                    "sr": "сокаци",
+                    "en": "lanes"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l010",
                 "text": "На себе он се кунеше",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "себе",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "он",
+                    "en": "he"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "кунеше",
+                    "en": "swore"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l011",
                 "text": "Момици лице да љуби!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Момици",
+                    "en": "maiden's"
+                  },
+                  {
+                    "sr": "лице",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "љуби!",
+                    "en": "kiss"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l012",
                 "text": "Ој мори момо малена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "мори",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "момо",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "малена,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l013",
                 "text": "Уби ме туга голема!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уби",
+                    "en": "kills"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "голема!",
+                    "en": "great"
+                  }
+                ]
               }
             ]
           },
@@ -4387,32 +4607,156 @@
               {
                 "id": "PV-22546-b09c22e5247e23ea-l014",
                 "text": "Луто га мома артује:",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Луто",
+                    "en": "angrily"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "мома",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "артује:",
+                    "en": "abuses"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l015",
                 "text": "»Да ми те стрела не уби.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Да",
+                    "en": "may"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "стрела",
+                    "en": "arrow"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not [optative]"
+                  },
+                  {
+                    "sr": "уби.",
+                    "en": "kill"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l016",
                 "text": "Не сувај рука на мене",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "сувај",
+                    "en": "thrust"
+                  },
+                  {
+                    "sr": "рука",
+                    "en": "hand"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "toward"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l017",
                 "text": "Бело ми лице не љуби!«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бело",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "лице",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "љуби!«",
+                    "en": "kiss"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l018",
                 "text": "Ој мори момо малена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "мори",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "момо",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "малена,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l019",
                 "text": "Уби ме туга голема!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уби",
+                    "en": "kills"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "голема!",
+                    "en": "great"
+                  }
+                ]
               }
             ]
           },
@@ -4422,32 +4766,144 @@
               {
                 "id": "PV-22546-b09c22e5247e23ea-l020",
                 "text": "Ах, момо, јагне убаво",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Ах,",
+                    "en": "ah"
+                  },
+                  {
+                    "sr": "момо,",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "јагне",
+                    "en": "lamb"
+                  },
+                  {
+                    "sr": "убаво",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l021",
                 "text": "Што ли ме џанум артујеш,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "џанум",
+                    "en": "darling"
+                  },
+                  {
+                    "sr": "артујеш,",
+                    "en": "abuse"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l022",
                 "text": "На мене момче сироче",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "момче",
+                    "en": "lad"
+                  },
+                  {
+                    "sr": "сироче",
+                    "en": "orphan"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l023",
                 "text": "Што таква клетва казујеш?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "таква",
+                    "en": "such"
+                  },
+                  {
+                    "sr": "клетва",
+                    "en": "curse"
+                  },
+                  {
+                    "sr": "казујеш?",
+                    "en": "speak"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l024",
                 "text": "Ој мори момо малена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "мори",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "момо",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "малена,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l025",
                 "text": "Уби ме туга голема!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уби",
+                    "en": "kills"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "голема!",
+                    "en": "great"
+                  }
+                ]
               }
             ]
           },
@@ -4457,32 +4913,148 @@
               {
                 "id": "PV-22546-b09c22e5247e23ea-l026",
                 "text": "Не ли с'м тебе зборио",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "с'м",
+                    "en": "I am"
+                  },
+                  {
+                    "sr": "тебе",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "зборио",
+                    "en": "told"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l027",
                 "text": "Кога те видоф убаву;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кога",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "видоф",
+                    "en": "saw"
+                  },
+                  {
+                    "sr": "убаву;",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l028",
                 "text": "Не дигај скуте високо!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "дигај",
+                    "en": "lift"
+                  },
+                  {
+                    "sr": "скуте",
+                    "en": "skirts"
+                  },
+                  {
+                    "sr": "високо!",
+                    "en": "high"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l029",
                 "text": "Не оди кроз мрак девојко!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "оди",
+                    "en": "go"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "мрак",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "девојко!",
+                    "en": "maiden"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l030",
                 "text": "Ој мори момо малена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "мори",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "момо",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "малена,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l031",
                 "text": "Уби ме туга голем!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уби",
+                    "en": "kills"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "голем!",
+                    "en": "great"
+                  }
+                ]
               }
             ]
           },
@@ -4492,32 +5064,144 @@
               {
                 "id": "PV-22546-b09c22e5247e23ea-l032",
                 "text": "Не ли см тебе зборила:",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "см",
+                    "en": "I am"
+                  },
+                  {
+                    "sr": "тебе",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "зборила:",
+                    "en": "told"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l033",
                 "text": "Момиче мори, момиче,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Момиче",
+                    "en": "lad"
+                  },
+                  {
+                    "sr": "мори,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "момиче,",
+                    "en": "lad"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l034",
                 "text": "Не носи дреје црвене",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "носи",
+                    "en": "wear"
+                  },
+                  {
+                    "sr": "дреје",
+                    "en": "clothes"
+                  },
+                  {
+                    "sr": "црвене",
+                    "en": "red"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l035",
                 "text": "Не тргај срце у мене!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "тргај",
+                    "en": "tear"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "мене!",
+                    "en": "me"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l036",
                 "text": "Ој мори момо малена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "мори",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "момо",
+                    "en": "maiden"
+                  },
+                  {
+                    "sr": "малена,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-22546-b09c22e5247e23ea-l037",
                 "text": "Уби ме туга голема!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Уби",
+                    "en": "kills"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "голема!",
+                    "en": "great"
+                  }
+                ]
               }
             ]
           }
@@ -4568,7 +5252,322 @@
         ],
         "previous_version_id": "PV-22546-b09c22e5247e23ea",
         "previous_text_sha256": "b09c22e5247e23eaad0f6bc6e134fa97c9083bfe1051fc4d357112c6e6f804ca",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-22546-c53985da1705120e",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%88%D0%B5%D1%82%D0%B0_%D0%BC%D0%BE%D0%BC%D0%B0...&oldid=55266",
+        "edition_id": "PC-38d516ce7895",
+        "text_path": "texts/PV-22546-c53985da1705120e-en-meaning-c244e24d4d.txt",
+        "text_sha256": "c244e24d4d39965c5e96783371e9999a0cbc3d007068f68df38483760e5421eb",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "A Maiden Went Walking…",
+        "card": {
+          "recordId": "poesia:PW-ws-22546",
+          "sourceVersionId": "PV-22546-c53985da1705120e",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%88%D0%B5%D1%82%D0%B0_%D0%BC%D0%BE%D0%BC%D0%B0...&oldid=55266",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d",
+          "sha256": "c244e24d4d39965c5e96783371e9999a0cbc3d007068f68df38483760e5421eb",
+          "rightsEvidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%88%D0%B5%D1%82%D0%B0_%D0%BC%D0%BE%D0%BC%D0%B0...&oldid=55266; exact pinned source explicitly declares public-domain author text (author died 1926), no publication edition specified; verified identical source version and SHA-256.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s001",
+            "lines": [
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s001-l001",
+                "text": "A lovely maiden went walking",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l002"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s001-l002",
+                "text": "Down that empty bazaar,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l003"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s001-l003",
+                "text": "On her were fine baggy trousers,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l004"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s001-l004",
+                "text": "On her head a crimson kerchief.",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l005"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s001-l005",
+                "text": "Oh, little maiden,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l006"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s001-l006",
+                "text": "Great sorrow is killing me!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l007"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s002",
+            "lines": [
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s002-l001",
+                "text": "Behind her went a lad",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l008"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s002-l002",
+                "text": "Through those narrow lanes",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l009"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s002-l003",
+                "text": "He swore by himself",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l010"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s002-l004",
+                "text": "To kiss the maiden's face!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l011"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s002-l005",
+                "text": "Oh, little maiden,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l012"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s002-l006",
+                "text": "Great sorrow is killing me!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s003",
+            "lines": [
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s003-l001",
+                "text": "Angrily the maiden abuses him:",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l014"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s003-l002",
+                "text": "“Would that an arrow strike you down.",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l015"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s003-l003",
+                "text": "Do not thrust your hand at me,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l016"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s003-l004",
+                "text": "Do not kiss my white face!”",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l017"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s003-l005",
+                "text": "Oh, little maiden,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l018"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s003-l006",
+                "text": "Great sorrow is killing me!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l019"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s004",
+            "lines": [
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s004-l001",
+                "text": "Ah, maiden, lovely lamb,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l020"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s004-l002",
+                "text": "Why, my dear, do you abuse me,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l021"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s004-l003",
+                "text": "To me, an orphan boy,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l022"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s004-l004",
+                "text": "Why do you speak such a curse?",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l023"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s004-l005",
+                "text": "Oh, little maiden,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l024"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s004-l006",
+                "text": "Great sorrow is killing me!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l025"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s005",
+            "lines": [
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s005-l001",
+                "text": "Did I not tell you",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l026"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s005-l002",
+                "text": "When I saw you lovely;",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l027"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s005-l003",
+                "text": "Do not lift your skirts high!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l028"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s005-l004",
+                "text": "Do not go through the dark, maiden!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l029"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s005-l005",
+                "text": "Oh, little maiden,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l030"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s005-l006",
+                "text": "Great sorrow is killing me!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l031"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s006",
+            "lines": [
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s006-l001",
+                "text": "Did I not tell you:",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l032"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s006-l002",
+                "text": "Lad, oh lad,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l033"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s006-l003",
+                "text": "Do not wear red garments,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l034"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s006-l004",
+                "text": "Do not tear the heart out of me!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l035"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s006-l005",
+                "text": "Oh, little maiden,",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l036"
+                ]
+              },
+              {
+                "id": "PV-22546-c53985da1705120e-en-meaning-c244e24d4d-s006-l006",
+                "text": "Great sorrow is killing me!",
+                "source_line_ids": [
+                  "PV-22546-b09c22e5247e23ea-l037"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

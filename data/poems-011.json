@@ -10415,42 +10415,218 @@
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l001",
                 "text": "Плаво небо и природу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "blue",
+                    "sr": "Плаво"
+                  },
+                  {
+                    "en": "sky",
+                    "sr": "небо"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "nature",
+                    "sr": "природу"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l002",
                 "text": "Од векова створи Бог,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "ages",
+                    "sr": "векова"
+                  },
+                  {
+                    "en": "created",
+                    "sr": "створи"
+                  },
+                  {
+                    "en": "God",
+                    "sr": "Бог,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l003",
                 "text": "Од векова — смртна бића",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "ages",
+                    "sr": "векова"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "mortal",
+                    "sr": "смртна"
+                  },
+                  {
+                    "en": "beings",
+                    "sr": "бића"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l004",
                 "text": "У природи славе тог.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "nature",
+                    "sr": "природи"
+                  },
+                  {
+                    "en": "glorify",
+                    "sr": "славе"
+                  },
+                  {
+                    "en": "Him",
+                    "sr": "тог."
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l006",
                 "text": "Где су двори — извор правде —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Где"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "halls",
+                    "sr": "двори"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "source",
+                    "sr": "извор"
+                  },
+                  {
+                    "en": "of justice",
+                    "sr": "правде"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l007",
                 "text": "Ком та бића гласе пој,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "to whom",
+                    "sr": "Ком"
+                  },
+                  {
+                    "en": "those",
+                    "sr": "та"
+                  },
+                  {
+                    "en": "beings",
+                    "sr": "бића"
+                  },
+                  {
+                    "en": "sound",
+                    "sr": "гласе"
+                  },
+                  {
+                    "en": "song",
+                    "sr": "пој,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l008",
                 "text": "Ког духови с телом —  траже",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "whom",
+                    "sr": "Ког"
+                  },
+                  {
+                    "en": "spirits",
+                    "sr": "духови"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "body",
+                    "sr": "телом"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "seek",
+                    "sr": "траже"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l009",
                 "text": "У природи и дух мој.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "nature",
+                    "sr": "природи"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "spirit",
+                    "sr": "дух"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "мој."
+                  }
+                ]
               }
             ]
           },
@@ -10460,22 +10636,118 @@
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l010",
                 "text": "Ај! где светост — с вечном правдом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "ah",
+                    "sr": "Ај!"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "holiness",
+                    "sr": "светост"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "eternal",
+                    "sr": "вечном"
+                  },
+                  {
+                    "en": "justice",
+                    "sr": "правдом"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l011",
                 "text": "Обитава — духа тог?! —",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "dwells",
+                    "sr": "Обитава"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "of spirit",
+                    "sr": "духа"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "тог?!"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l012",
                 "text": "Има л' каква паметара",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "is there",
+                    "sr": "Има"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "any",
+                    "sr": "каква"
+                  },
+                  {
+                    "en": "wise man",
+                    "sr": "паметара"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l013",
                 "text": "Да нам каже где је Бог?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "to",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нам"
+                  },
+                  {
+                    "en": "tell",
+                    "sr": "каже"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "God",
+                    "sr": "Бог?"
+                  }
+                ]
               }
             ]
           },
@@ -10485,22 +10757,110 @@
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l014",
                 "text": "Је ли сунце око Бога,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "is",
+                    "sr": "Је"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "ли"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунце"
+                  },
+                  {
+                    "en": "eye",
+                    "sr": "око"
+                  },
+                  {
+                    "en": "of God",
+                    "sr": "Бога,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l015",
                 "text": "А безбројне звезде лик?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "countless",
+                    "sr": "безбројне"
+                  },
+                  {
+                    "en": "stars",
+                    "sr": "звезде"
+                  },
+                  {
+                    "en": "likeness",
+                    "sr": "лик?"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l016",
                 "text": "Брани л! правду — казни л' зала?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "defends",
+                    "sr": "Брани"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "л!"
+                  },
+                  {
+                    "en": "justice",
+                    "sr": "правду"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "punishes",
+                    "sr": "казни"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "evils",
+                    "sr": "зала?"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l017",
                 "text": "Страшног грома бесни крик?!",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "of fearful",
+                    "sr": "Страшног"
+                  },
+                  {
+                    "en": "thunder",
+                    "sr": "грома"
+                  },
+                  {
+                    "en": "raging",
+                    "sr": "бесни"
+                  },
+                  {
+                    "en": "roar",
+                    "sr": "крик?!"
+                  }
+                ]
               }
             ]
           },
@@ -10510,22 +10870,110 @@
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l018",
                 "text": "Густи, дрни облак тврда,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dense",
+                    "sr": "Густи,"
+                  },
+                  {
+                    "en": "black [reading дрни]",
+                    "sr": "дрни"
+                  },
+                  {
+                    "en": "cloud",
+                    "sr": "облак"
+                  },
+                  {
+                    "en": "fortress",
+                    "sr": "тврда,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l019",
                 "text": "Да л' је мргод духа тог?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "whether",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "indeed",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "frown",
+                    "sr": "мргод"
+                  },
+                  {
+                    "en": "of spirit",
+                    "sr": "духа"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "тог?"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l020",
                 "text": "Сјајном муњом да л' погледа,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with bright",
+                    "sr": "Сјајном"
+                  },
+                  {
+                    "en": "lightning",
+                    "sr": "муњом"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "indeed",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "gazes",
+                    "sr": "погледа,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l021",
                 "text": "На сва бића створа овог?",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "upon",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "сва"
+                  },
+                  {
+                    "en": "beings",
+                    "sr": "бића"
+                  },
+                  {
+                    "en": "of creation",
+                    "sr": "створа"
+                  },
+                  {
+                    "en": "this",
+                    "sr": "овог?"
+                  }
+                ]
               }
             ]
           },
@@ -10535,22 +10983,102 @@
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l022",
                 "text": "Идем смртан у пустињу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I go",
+                    "sr": "Идем"
+                  },
+                  {
+                    "en": "mortal",
+                    "sr": "смртан"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "desert",
+                    "sr": "пустињу,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l023",
                 "text": "У самоћу идем — ај —",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "into",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "solitude",
+                    "sr": "самоћу"
+                  },
+                  {
+                    "en": "I go",
+                    "sr": "идем"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "ah",
+                    "sr": "ај"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l024",
                 "text": "Грешним грлом каз'ћу: Боже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with sinful",
+                    "sr": "Грешним"
+                  },
+                  {
+                    "en": "throat",
+                    "sr": "грлом"
+                  },
+                  {
+                    "en": "I shall say",
+                    "sr": "каз'ћу:"
+                  },
+                  {
+                    "en": "God",
+                    "sr": "Боже,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l025",
                 "text": "Покажи ми лица сјај.",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "show",
+                    "sr": "Покажи"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ми"
+                  },
+                  {
+                    "en": "of countenance",
+                    "sr": "лица"
+                  },
+                  {
+                    "en": "radiance",
+                    "sr": "сјај."
+                  }
+                ]
               }
             ]
           },
@@ -10560,22 +11088,114 @@
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l026",
                 "text": "«Ћути смртни — слабим грлом —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "be silent",
+                    "sr": "«Ћути"
+                  },
+                  {
+                    "en": "mortal",
+                    "sr": "смртни"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "with weak",
+                    "sr": "слабим"
+                  },
+                  {
+                    "en": "throat",
+                    "sr": "грлом"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l027",
                 "text": "— А чуј збора Бога глас! —",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "hear",
+                    "sr": "чуј"
+                  },
+                  {
+                    "en": "of speech",
+                    "sr": "збора"
+                  },
+                  {
+                    "en": "of God's",
+                    "sr": "Бога"
+                  },
+                  {
+                    "en": "voice",
+                    "sr": "глас!"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l028",
                 "text": "«Мога лика опазићеш",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "my",
+                    "sr": "«Мога"
+                  },
+                  {
+                    "en": "likeness",
+                    "sr": "лика"
+                  },
+                  {
+                    "en": "you shall behold",
+                    "sr": "опазићеш"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l029",
                 "text": "Кад ти згорим смртни стас!»",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ти"
+                  },
+                  {
+                    "en": "I burn up",
+                    "sr": "згорим"
+                  },
+                  {
+                    "en": "mortal",
+                    "sr": "смртни"
+                  },
+                  {
+                    "en": "form",
+                    "sr": "стас!»"
+                  }
+                ]
               }
             ]
           },
@@ -10585,22 +11205,98 @@
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l030",
                 "text": "«Доклен дух и душу твоју",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "as long as",
+                    "sr": "«Доклен"
+                  },
+                  {
+                    "en": "spirit",
+                    "sr": "дух"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "soul",
+                    "sr": "душу"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твоју"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l031",
                 "text": "Скрива смртног тела строј,",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "conceals",
+                    "sr": "Скрива"
+                  },
+                  {
+                    "en": "of mortal",
+                    "sr": "смртног"
+                  },
+                  {
+                    "en": "body",
+                    "sr": "тела"
+                  },
+                  {
+                    "en": "structure",
+                    "sr": "строј,"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l032",
                 "text": "Упознај ме по природи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "know",
+                    "sr": "Упознај"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ме"
+                  },
+                  {
+                    "en": "through",
+                    "sr": "по"
+                  },
+                  {
+                    "en": "nature",
+                    "sr": "природи"
+                  }
+                ]
               },
               {
                 "id": "PV-18406-e9ca1d47b77862a6-l033",
                 "text": "Дижи хвални чувства пој.»",
-                "indent": 3
+                "indent": 3,
+                "gloss": [
+                  {
+                    "en": "raise",
+                    "sr": "Дижи"
+                  },
+                  {
+                    "en": "of praise",
+                    "sr": "хвални"
+                  },
+                  {
+                    "en": "of feelings",
+                    "sr": "чувства"
+                  },
+                  {
+                    "en": "song",
+                    "sr": "пој.»"
+                  }
+                ]
               }
             ]
           }
@@ -10656,7 +11352,299 @@
           }
         ],
         "previous_version_id": "PV-18406-e9ca1d47b77862a6",
-        "previous_text_sha256": "e9ca1d47b77862a62479f63c9f83ae45cafeccf6b22acfda061642ff60db6c8d"
+        "previous_text_sha256": "e9ca1d47b77862a62479f63c9f83ae45cafeccf6b22acfda061642ff60db6c8d",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-18406-b2a3dcdc180d4737",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%93%D0%B4%D0%B5_%D1%98%D0%B5_%D0%91%D0%BE%D0%B3%3F&oldid=128222",
+        "edition_id": "PC-3f64ebeee6dd",
+        "text_path": "texts/PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c.txt",
+        "text_sha256": "db9d4b4e9cc22d796901a27c3a160e1048e920cc8d505039db06d1bc683c2cd5",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Where Is God?",
+        "card": {
+          "recordId": "poesia:PW-ws-18406",
+          "sourceVersionId": "PV-18406-b2a3dcdc180d4737",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%93%D0%B4%D0%B5_%D1%98%D0%B5_%D0%91%D0%BE%D0%B3%3F&oldid=128222",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c",
+          "sha256": "db9d4b4e9cc22d796901a27c3a160e1048e920cc8d505039db06d1bc683c2cd5",
+          "rightsEvidence": "Milorad Popović Šapčanin died 1895; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је први пут објављена у часопису Словенка, 1860 бр. 2; Милорад П. Шапчанин: Целокупна дела, Књига прва, страна 3-4. Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001",
+            "lines": [
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l001",
+                "text": "The blue sky and nature",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l001"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l002",
+                "text": "God created from eternity,",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l002"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l003",
+                "text": "From eternity — mortal beings",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l003"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l004",
+                "text": "In nature glorify Him.",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l004"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l005",
+                "text": "Where are the halls — the source of justice —",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l006"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l006",
+                "text": "For whom those beings sound their song,",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l007"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l007",
+                "text": "Whom spirits embodied seek —",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l008"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s001-l008",
+                "text": "In nature, and my spirit too.",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s002",
+            "lines": [
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s002-l001",
+                "text": "Ah! where holiness — with eternal justice",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l010"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s002-l002",
+                "text": "Dwells — of that spirit?! —",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l011"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s002-l003",
+                "text": "Is there any wise man",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l012"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s002-l004",
+                "text": "To tell us where God is?",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s003",
+            "lines": [
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s003-l001",
+                "text": "Is the sun the eye of God,",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l014"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s003-l002",
+                "text": "And the countless stars His likeness?",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l015"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s003-l003",
+                "text": "Does it defend justice — punish evils?",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l016"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s003-l004",
+                "text": "The raging roar of fearful thunder?!",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s004",
+            "lines": [
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s004-l001",
+                "text": "The dense black cloud, a fortress,",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l018"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s004-l002",
+                "text": "Is it that spirit's frown?",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l019"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s004-l003",
+                "text": "Does He gaze with bright lightning",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l020"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s004-l004",
+                "text": "Upon all beings of this creation?",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s005",
+            "lines": [
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s005-l001",
+                "text": "Mortal, I go into the desert,",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l022"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s005-l002",
+                "text": "I go into solitude — ah —",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l023"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s005-l003",
+                "text": "With sinful throat I shall say: God,",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l024"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s005-l004",
+                "text": "Show me the radiance of Your countenance.",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l025"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s006",
+            "lines": [
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s006-l001",
+                "text": "\"Be silent, mortal — with weak throat —",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l026"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s006-l002",
+                "text": "— And hear the voice of God's speech! —",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l027"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s006-l003",
+                "text": "\"You shall behold my likeness",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l028"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s006-l004",
+                "text": "When I burn up your mortal form!\"",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l029"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s007",
+            "lines": [
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s007-l001",
+                "text": "\"As long as your spirit and soul",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l030"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s007-l002",
+                "text": "Are concealed by the structure of the mortal body,",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l031"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s007-l003",
+                "text": "Know me through nature",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l032"
+                ]
+              },
+              {
+                "id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c-s007-l004",
+                "text": "Raise a song of praise and feeling.\"",
+                "source_line_ids": [
+                  "PV-18406-e9ca1d47b77862a6-l033"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

@@ -1,8 +1,8 @@
 {
-  "accepted": 844,
-  "distinct_translated": 830,
+  "accepted": 852,
+  "distinct_translated": 838,
   "authors": 26,
-  "lines": 17829,
+  "lines": 18333,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -8338,6 +8338,94 @@
       "author_id": "PA-expand-1231adf8b66a",
       "kind": "meaning",
       "rights_evidence": "Ljubomir Nenadović died 1895; cited historical collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Целокупна дела Љубомира П. Ненадовића, Београд, 1892, Свеска прва, 2. издање. стр. 5."
+    },
+    {
+      "poem_id": "PW-ws-52887",
+      "source_version_id": "PV-52887-96e5dfecdc591be6",
+      "translation_id": "PV-52887-96e5dfecdc591be6-en-meaning-2cea97d5cc",
+      "text_sha256": "2cea97d5cc5093e12d068ed6f110bedd4bf15d13e8fe8092b769b3dd47588b53",
+      "source_text_sha256": "96e5dfecdc591be62d909bac3e4feff96fe19105bffda1879074255c49f09329",
+      "lines": 84,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Даница, 1866, стр. 649; Песме, Беч, 1869, стр. 61; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D1%99%D0%BD%D0%B0_%D1%80%D0%B5%D0%BA%D0%B0&oldid=115268; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52960",
+      "source_version_id": "PV-52960-a7d2a8101747b2df",
+      "translation_id": "PV-52960-a7d2a8101747b2df-en-meaning-eca1f9295a",
+      "text_sha256": "eca1f9295a9c1a96dc7fef4af58e360d73a9cb5792f5a2f85e4b54972850a586",
+      "source_text_sha256": "a7d2a8101747b2df116b305e92bca70e8392d2b684d1a49a0572d4665cd1cac7",
+      "lines": 85,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Матица, 1868, стр. 533; Песме, Беч, 1869, стр. 220; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D0%BD%D1%86%D0%B8&oldid=115376; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Песме (Јован Грчић Миленко, 1869) — digital transcription, printed edition date 1869; not print-collated"
+    },
+    {
+      "poem_id": "PW-ws-52861",
+      "source_version_id": "PV-52861-b8f3e671aa427d6b",
+      "translation_id": "PV-52861-b8f3e671aa427d6b-en-meaning-b52a8ae227",
+      "text_sha256": "b52a8ae227b71bb85d537640ee00a2ce3941fda32529739f583e225014a50ab1",
+      "source_text_sha256": "b8f3e671aa427d6b8b840d060ecd2f742649e6d13a2f66f036f1d6df32ddf399",
+      "lines": 88,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Матица, 1869, стр. 84–85; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D0%BB%D0%BE%D0%B3_(%D0%88.%D0%93._%D0%9C%D0%B8%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE)&oldid=115234; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-52881",
+      "source_version_id": "PV-52881-7b58d8031b7ca93e",
+      "translation_id": "PV-52881-7b58d8031b7ca93e-en-meaning-ca1ab614e9",
+      "text_sha256": "ca1ab614e918cd305f0d22366486a336d61235962d6a14635f2b7cd3f09d6704",
+      "source_text_sha256": "7b58d8031b7ca93e2adced2ba2787512d72f9459cfffc3055bc4cb30e9c2fc6f",
+      "lines": 92,
+      "author_id": "PA-9d93f0db8a9a",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Grčić Milenko died in 1875. Historical publication: Матица, 1868, стр. 557; Песме, Беч, 1869, стр. 47; author's historical publication catalogue https://sr.wikisource.org/sr/Аутор:Јован_Грчић_Миленко; 1869 edition verified at NBS https://digitalna.nb.rs/view/URN:NB:RS:SD_4D579C82596DD7DB0FFCF87BC1E0E886; exact current transcription https://sr.wikisource.org/w/index.php?title=%D0%A3%D0%B1%D0%B8%D1%98%D0%B5%D0%BD_%D0%B3%D0%BE%D0%BB%D1%83%D0%B1&oldid=115261; no claim of print collation; Wikisource contributors attributed, CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-18406",
+      "source_version_id": "PV-18406-b2a3dcdc180d4737",
+      "translation_id": "PV-18406-b2a3dcdc180d4737-en-meaning-db9d4b4e9c",
+      "text_sha256": "db9d4b4e9cc22d796901a27c3a160e1048e920cc8d505039db06d1bc683c2cd5",
+      "source_text_sha256": "b2a3dcdc180d473764ab613ca81fb040d182d474768d6db1cc1b76d9c8eae4ea",
+      "lines": 32,
+      "author_id": "PA-e2b1338972ed",
+      "kind": "meaning",
+      "rights_evidence": "Milorad Popović Šapčanin died 1895; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је први пут објављена у часопису Словенка, 1860 бр. 2; Милорад П. Шапчанин: Целокупна дела, Књига прва, страна 3-4. Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-19535",
+      "source_version_id": "PV-19535-b5a551d7e264ab14",
+      "translation_id": "PV-19535-b5a551d7e264ab14-en-meaning-a48629aeae",
+      "text_sha256": "a48629aeaeaa82f45a831f11a4e65a3d94b4e78e16039cacd407e73da3f9e9d5",
+      "source_text_sha256": "b5a551d7e264ab1487ddda323a6256cf48805054283d74b49d48bc453a6155cc",
+      "lines": 35,
+      "author_id": "PA-e2b1338972ed",
+      "kind": "meaning",
+      "rights_evidence": "Milorad Popović Šapčanin died 1895; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Објављена у књизи Песме, 1863, страна 18; Милорад П. Шапчанин: Целокупна дела, Књига прва, страна 29-31. Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-22176",
+      "source_version_id": "PV-22176-3e61c3527ebfdc53",
+      "translation_id": "PV-22176-3e61c3527ebfdc53-en-meaning-8141283c87",
+      "text_sha256": "8141283c8774b3641ac8a1b67e7dfb71bea048fe9f65a950b7ecd8b005e48ab2",
+      "source_text_sha256": "3e61c3527ebfdc5382d4d276a8fb7630a1e322511975e31de14b082de4043367",
+      "lines": 44,
+      "author_id": "PA-e2b1338972ed",
+      "kind": "meaning",
+      "rights_evidence": "Milorad Popović Šapčanin died 1895; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Ова песма је први пут објављена у збирци Песме, 1863 стр. 31; Милорад П. Шапчанин: Целокупна дела, Књига прва, страна 40-42. Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-16777",
+      "source_version_id": "PV-16777-a817994a2f703c85",
+      "translation_id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3",
+      "text_sha256": "cc11709cd32534ab9986a3040c8bc6564c5b74064f1cfbc2b3bdf50e08cb151f",
+      "source_text_sha256": "a817994a2f703c85c248a8c78af829845ca4624f5cf80738f32c8ceeaf54cfed",
+      "lines": 44,
+      "author_id": "PA-e2b1338972ed",
+      "kind": "meaning",
+      "rights_evidence": "Milorad Popović Šapčanin died 1895; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Објављена у књизи Песме, 1863, страна 2; Милорад П. Шапчанин: Целокупна дела, Књига прва, страна 16 - 18. Библиотека српских писаца, Народна просвета."
     }
   ],
   "rejected": []

@@ -1419,22 +1419,106 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l001",
                 "text": "Какве  су се, само  гледај,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "what kind",
+                    "sr": "Какве"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се,"
+                  },
+                  {
+                    "en": "only",
+                    "sr": "само"
+                  },
+                  {
+                    "en": "look",
+                    "sr": "гледај,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l002",
                 "text": "Бујне жеље срцем дале,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "exuberant",
+                    "sr": "Бујне"
+                  },
+                  {
+                    "en": "desires",
+                    "sr": "жеље"
+                  },
+                  {
+                    "en": "through heart",
+                    "sr": "срцем"
+                  },
+                  {
+                    "en": "given",
+                    "sr": "дале,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l003",
                 "text": "Уз груди се кршне дижу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "along",
+                    "sr": "Уз"
+                  },
+                  {
+                    "en": "breast",
+                    "sr": "груди"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "sturdy",
+                    "sr": "кршне"
+                  },
+                  {
+                    "en": "rise",
+                    "sr": "дижу"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l004",
                 "text": "Да с'у срцу не запале...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "themselves in [fused с'у]",
+                    "sr": "с'у"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срцу"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "ignite",
+                    "sr": "запале..."
+                  }
+                ]
               }
             ]
           },
@@ -1444,22 +1528,110 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l005",
                 "text": "Од сунашца већма горим,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "than",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "little sun",
+                    "sr": "сунашца"
+                  },
+                  {
+                    "en": "more",
+                    "sr": "већма"
+                  },
+                  {
+                    "en": "burn",
+                    "sr": "горим,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l006",
                 "text": "Од њега се даље вијем,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "than",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "it",
+                    "sr": "њега"
+                  },
+                  {
+                    "en": "myself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "farther",
+                    "sr": "даље"
+                  },
+                  {
+                    "en": "soar",
+                    "sr": "вијем,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l007",
                 "text": "И на небо с' кадкад попнем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "sky",
+                    "sr": "небо"
+                  },
+                  {
+                    "en": "myself",
+                    "sr": "с'"
+                  },
+                  {
+                    "en": "sometimes",
+                    "sr": "кадкад"
+                  },
+                  {
+                    "en": "ascend",
+                    "sr": "попнем"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l008",
                 "text": "Гледам доле па се смијем.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I look",
+                    "sr": "Гледам"
+                  },
+                  {
+                    "en": "down",
+                    "sr": "доле"
+                  },
+                  {
+                    "en": "then",
+                    "sr": "па"
+                  },
+                  {
+                    "en": "myself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "laugh",
+                    "sr": "смијем."
+                  }
+                ]
               }
             ]
           },
@@ -1469,22 +1641,102 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l009",
                 "text": "И куд оком мојим винем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "wherever",
+                    "sr": "куд"
+                  },
+                  {
+                    "en": "with eye",
+                    "sr": "оком"
+                  },
+                  {
+                    "en": "mine",
+                    "sr": "мојим"
+                  },
+                  {
+                    "en": "cast",
+                    "sr": "винем"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l010",
                 "text": "Па погледак жељан сагнем,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "then",
+                    "sr": "Па"
+                  },
+                  {
+                    "en": "little gaze",
+                    "sr": "погледак"
+                  },
+                  {
+                    "en": "longing",
+                    "sr": "жељан"
+                  },
+                  {
+                    "en": "lower",
+                    "sr": "сагнем,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l011",
                 "text": "Не бојим се баш никога,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "not",
+                    "sr": "Не"
+                  },
+                  {
+                    "en": "fear",
+                    "sr": "бојим"
+                  },
+                  {
+                    "en": "myself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "at all",
+                    "sr": "баш"
+                  },
+                  {
+                    "en": "nobody",
+                    "sr": "никога,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l012",
                 "text": "Одмах тамо ићи нагнем.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "at once",
+                    "sr": "Одмах"
+                  },
+                  {
+                    "en": "there",
+                    "sr": "тамо"
+                  },
+                  {
+                    "en": "go",
+                    "sr": "ићи"
+                  },
+                  {
+                    "en": "hasten",
+                    "sr": "нагнем."
+                  }
+                ]
               }
             ]
           },
@@ -1494,22 +1746,106 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l013",
                 "text": "Јер је ово доба свето",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "Јер"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "this",
+                    "sr": "ово"
+                  },
+                  {
+                    "en": "age",
+                    "sr": "доба"
+                  },
+                  {
+                    "en": "sacred",
+                    "sr": "свето"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l014",
                 "text": "Кад те свашта радо двори —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "everything",
+                    "sr": "свашта"
+                  },
+                  {
+                    "en": "gladly",
+                    "sr": "радо"
+                  },
+                  {
+                    "en": "serves",
+                    "sr": "двори"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l015",
                 "text": "Свега тога бити неће,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "all",
+                    "sr": "Свега"
+                  },
+                  {
+                    "en": "of that",
+                    "sr": "тога"
+                  },
+                  {
+                    "en": "be",
+                    "sr": "бити"
+                  },
+                  {
+                    "en": "will not",
+                    "sr": "неће,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l016",
                 "text": "Кад се чело насумори.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "forehead",
+                    "sr": "чело"
+                  },
+                  {
+                    "en": "grows gloomy",
+                    "sr": "насумори."
+                  }
+                ]
               }
             ]
           },
@@ -1519,22 +1855,106 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l017",
                 "text": "Аох слатко моје доба,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "ah",
+                    "sr": "Аох"
+                  },
+                  {
+                    "en": "sweet",
+                    "sr": "слатко"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "моје"
+                  },
+                  {
+                    "en": "age",
+                    "sr": "доба,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l018",
                 "text": "Од вихара што си брже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "than",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "whirlwinds",
+                    "sr": "вихара"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "си"
+                  },
+                  {
+                    "en": "swifter",
+                    "sr": "брже,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l019",
                 "text": "Та какве те мисли носе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "indeed",
+                    "sr": "Та"
+                  },
+                  {
+                    "en": "what",
+                    "sr": "какве"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "thoughts",
+                    "sr": "мисли"
+                  },
+                  {
+                    "en": "carry",
+                    "sr": "носе,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l020",
                 "text": "Та какве те наде држе!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "indeed",
+                    "sr": "Та"
+                  },
+                  {
+                    "en": "what",
+                    "sr": "какве"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "hopes",
+                    "sr": "наде"
+                  },
+                  {
+                    "en": "sustain",
+                    "sr": "држе!"
+                  }
+                ]
               }
             ]
           },
@@ -1544,22 +1964,106 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l021",
                 "text": "У теби је свето оно,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "sacred",
+                    "sr": "свето"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "оно,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l022",
                 "text": "Што с' пред људским видом таре,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "which",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "с'"
+                  },
+                  {
+                    "en": "before",
+                    "sr": "пред"
+                  },
+                  {
+                    "en": "human",
+                    "sr": "људским"
+                  },
+                  {
+                    "en": "sight",
+                    "sr": "видом"
+                  },
+                  {
+                    "en": "fades",
+                    "sr": "таре,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l023",
                 "text": "Зреле жеље кад опадну,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "mature",
+                    "sr": "Зреле"
+                  },
+                  {
+                    "en": "desires",
+                    "sr": "жеље"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "fall away",
+                    "sr": "опадну,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l024",
                 "text": "Бујне наде кад остаре.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "exuberant",
+                    "sr": "Бујне"
+                  },
+                  {
+                    "en": "hopes",
+                    "sr": "наде"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "grow old",
+                    "sr": "остаре."
+                  }
+                ]
               }
             ]
           },
@@ -1569,22 +2073,122 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l025",
                 "text": "Је л' пламена — у теби је,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "is",
+                    "sr": "Је"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "flame",
+                    "sr": "пламена"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l026",
                 "text": "Је л' живота — у теби је,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "is",
+                    "sr": "Је"
+                  },
+                  {
+                    "en": "whether",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живота"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "теби"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l027",
                 "text": "Сваки поглед нове чини",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "every",
+                    "sr": "Сваки"
+                  },
+                  {
+                    "en": "gaze",
+                    "sr": "поглед"
+                  },
+                  {
+                    "en": "new",
+                    "sr": "нове"
+                  },
+                  {
+                    "en": "charms",
+                    "sr": "чини"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l028",
                 "text": "Теби лије, па се смије.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to you",
+                    "sr": "Теби"
+                  },
+                  {
+                    "en": "pours",
+                    "sr": "лије,"
+                  },
+                  {
+                    "en": "then",
+                    "sr": "па"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "smiles",
+                    "sr": "смије."
+                  }
+                ]
               }
             ]
           },
@@ -1594,22 +2198,90 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l029",
                 "text": "Аох слатки мој животе!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "ah",
+                    "sr": "Аох"
+                  },
+                  {
+                    "en": "sweet",
+                    "sr": "слатки"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "мој"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "животе!"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l030",
                 "text": "Сад те држе дани нови",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "now",
+                    "sr": "Сад"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "те"
+                  },
+                  {
+                    "en": "uphold",
+                    "sr": "држе"
+                  },
+                  {
+                    "en": "days",
+                    "sr": "дани"
+                  },
+                  {
+                    "en": "new",
+                    "sr": "нови"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l031",
                 "text": "На узлету високоме",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "flight",
+                    "sr": "узлету"
+                  },
+                  {
+                    "en": "lofty",
+                    "sr": "високоме"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l032",
                 "text": "Кршни крили соколови.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "sturdy",
+                    "sr": "Кршни"
+                  },
+                  {
+                    "en": "wings",
+                    "sr": "крили"
+                  },
+                  {
+                    "en": "of falcons",
+                    "sr": "соколови."
+                  }
+                ]
               }
             ]
           },
@@ -1619,22 +2291,102 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l033",
                 "text": "Летиш, летиш, напредак је",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "you fly",
+                    "sr": "Летиш,"
+                  },
+                  {
+                    "en": "you fly",
+                    "sr": "летиш,"
+                  },
+                  {
+                    "en": "progress",
+                    "sr": "напредак"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l034",
                 "text": "У твом срцу вечна жеља,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "in",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "твом"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срцу"
+                  },
+                  {
+                    "en": "eternal",
+                    "sr": "вечна"
+                  },
+                  {
+                    "en": "yearning",
+                    "sr": "жеља,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l035",
                 "text": "И тој једној говеш свуда",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "to that",
+                    "sr": "тој"
+                  },
+                  {
+                    "en": "one",
+                    "sr": "једној"
+                  },
+                  {
+                    "en": "minister",
+                    "sr": "говеш"
+                  },
+                  {
+                    "en": "everywhere",
+                    "sr": "свуда"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l036",
                 "text": "Сред жалости и весеља.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "amid",
+                    "sr": "Сред"
+                  },
+                  {
+                    "en": "sorrow",
+                    "sr": "жалости"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "joy",
+                    "sr": "весеља."
+                  }
+                ]
               }
             ]
           },
@@ -1644,22 +2396,102 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l037",
                 "text": "Не бојиш се боља тешких,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "not",
+                    "sr": "Не"
+                  },
+                  {
+                    "en": "fear",
+                    "sr": "бојиш"
+                  },
+                  {
+                    "en": "yourself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "pains",
+                    "sr": "боља"
+                  },
+                  {
+                    "en": "heavy",
+                    "sr": "тешких,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l038",
                 "text": "Кобни данак што их пружа —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "fatal",
+                    "sr": "Кобни"
+                  },
+                  {
+                    "en": "little day",
+                    "sr": "данак"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "them",
+                    "sr": "их"
+                  },
+                  {
+                    "en": "presents",
+                    "sr": "пружа"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l039",
                 "text": "Један махат мишце твоје",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "one",
+                    "sr": "Један"
+                  },
+                  {
+                    "en": "sweep",
+                    "sr": "махат"
+                  },
+                  {
+                    "en": "of arm",
+                    "sr": "мишце"
+                  },
+                  {
+                    "en": "yours",
+                    "sr": "твоје"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l040",
                 "text": "Врашку силу разоружа.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "devil's",
+                    "sr": "Врашку"
+                  },
+                  {
+                    "en": "might",
+                    "sr": "силу"
+                  },
+                  {
+                    "en": "disarms",
+                    "sr": "разоружа."
+                  }
+                ]
               }
             ]
           },
@@ -1669,22 +2501,114 @@
               {
                 "id": "PV-16777-a817994a2f703c85-l041",
                 "text": "Хоћеш среће? — њене очи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "do you want",
+                    "sr": "Хоћеш"
+                  },
+                  {
+                    "en": "happiness",
+                    "sr": "среће?"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  },
+                  {
+                    "en": "her",
+                    "sr": "њене"
+                  },
+                  {
+                    "en": "eyes",
+                    "sr": "очи"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l042",
                 "text": "И ту жељу на мах гасе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "also",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "ту"
+                  },
+                  {
+                    "en": "desire",
+                    "sr": "жељу"
+                  },
+                  {
+                    "en": "instantly",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "at once",
+                    "sr": "мах"
+                  },
+                  {
+                    "en": "quench",
+                    "sr": "гасе,"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l043",
                 "text": "Па док такав живот звони",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "Па"
+                  },
+                  {
+                    "en": "while",
+                    "sr": "док"
+                  },
+                  {
+                    "en": "such",
+                    "sr": "такав"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живот"
+                  },
+                  {
+                    "en": "rings",
+                    "sr": "звони"
+                  }
+                ]
               },
               {
                 "id": "PV-16777-a817994a2f703c85-l044",
                 "text": "Жалост душе не прима се.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "sorrow",
+                    "sr": "Жалост"
+                  },
+                  {
+                    "en": "of soul",
+                    "sr": "душе"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "takes",
+                    "sr": "прима"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се."
+                  }
+                ]
               }
             ]
           }
@@ -1716,7 +2640,403 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-16777-a817994a2f703c85",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B2%D0%BE%D0%BC_%D0%B4%D0%BE%D0%B1%D1%83&oldid=64985",
+        "edition_id": "PC-3f64ebeee6dd",
+        "text_path": "texts/PV-16777-a817994a2f703c85-en-meaning-cc11709cd3.txt",
+        "text_sha256": "cc11709cd32534ab9986a3040c8bc6564c5b74064f1cfbc2b3bdf50e08cb151f",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To Youth",
+        "card": {
+          "recordId": "poesia:PW-ws-16777",
+          "sourceVersionId": "PV-16777-a817994a2f703c85",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B2%D0%BE%D0%BC_%D0%B4%D0%BE%D0%B1%D1%83&oldid=64985",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3",
+          "sha256": "cc11709cd32534ab9986a3040c8bc6564c5b74064f1cfbc2b3bdf50e08cb151f",
+          "rightsEvidence": "Milorad Popović Šapčanin died 1895; cited historical authorial publication; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Објављена у књизи Песме, 1863, страна 2; Милорад П. Шапчанин: Целокупна дела, Књига прва, страна 16 - 18. Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s001",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s001-l001",
+                "text": "Look only how",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l001"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s001-l002",
+                "text": "Exuberant desires have poured through the heart,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l002"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s001-l003",
+                "text": "They rise along the sturdy breast",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l003"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s001-l004",
+                "text": "Lest they catch fire within the heart...",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s002",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s002-l001",
+                "text": "I burn more brightly than the little sun,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l005"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s002-l002",
+                "text": "I soar farther than it,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l006"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s002-l003",
+                "text": "And sometimes ascend into the sky",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l007"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s002-l004",
+                "text": "I look down and laugh.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s003",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s003-l001",
+                "text": "And wherever I cast my eye",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l009"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s003-l002",
+                "text": "And lower my longing gaze,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l010"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s003-l003",
+                "text": "I fear no one at all,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l011"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s003-l004",
+                "text": "At once I hasten to go there.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s004",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s004-l001",
+                "text": "For this is the sacred age",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l013"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s004-l002",
+                "text": "When everything gladly serves you —",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l014"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s004-l003",
+                "text": "All of that will be no more",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l015"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s004-l004",
+                "text": "When your brow grows gloomy.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s005",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s005-l001",
+                "text": "Ah, my sweet youth,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l017"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s005-l002",
+                "text": "You who are swifter than whirlwinds,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l018"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s005-l003",
+                "text": "What thoughts carry you aloft,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l019"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s005-l004",
+                "text": "What hopes sustain you!",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s006",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s006-l001",
+                "text": "Within you is that sacred thing",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l021"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s006-l002",
+                "text": "Which fades before human sight,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l022"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s006-l003",
+                "text": "When mature desires fall away,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l023"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s006-l004",
+                "text": "When exuberant hopes grow old.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s007",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s007-l001",
+                "text": "Is there flame? — It is in you,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l025"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s007-l002",
+                "text": "Is there life? — It is in you,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l026"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s007-l003",
+                "text": "Each gaze pours new charms",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l027"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s007-l004",
+                "text": "Upon you, then smiles.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l028"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s008",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s008-l001",
+                "text": "Ah, my sweet life!",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l029"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s008-l002",
+                "text": "Now new days uphold you",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l030"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s008-l003",
+                "text": "In lofty flight",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l031"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s008-l004",
+                "text": "On the sturdy wings of falcons.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l032"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s009",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s009-l001",
+                "text": "You fly and fly, and progress is",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l033"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s009-l002",
+                "text": "An eternal yearning in your heart,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l034"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s009-l003",
+                "text": "And to that one alone you minister everywhere",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l035"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s009-l004",
+                "text": "Amid sorrows and joy.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l036"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s010",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s010-l001",
+                "text": "You do not fear heavy pains",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l037"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s010-l002",
+                "text": "That the fatal little day presents —",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l038"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s010-l003",
+                "text": "A single sweep of your arm",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l039"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s010-l004",
+                "text": "Disarms the devil's might.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l040"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s011",
+            "lines": [
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s011-l001",
+                "text": "Do you desire happiness? — Her eyes",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l041"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s011-l002",
+                "text": "Instantly quench even that desire,",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l042"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s011-l003",
+                "text": "And while such a life rings out",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l043"
+                ]
+              },
+              {
+                "id": "PV-16777-a817994a2f703c85-en-meaning-cc11709cd3-s011-l004",
+                "text": "Sorrow cannot take hold of the soul.",
+                "source_line_ids": [
+                  "PV-16777-a817994a2f703c85-l044"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

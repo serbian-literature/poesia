@@ -618,127 +618,529 @@
               {
                 "id": "PV-exp-91404548283c-l001",
                 "text": "Прозерпина Церере",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Proserpina",
+                    "sr": "Прозерпина"
+                  },
+                  {
+                    "en": "Ceres's",
+                    "sr": "Церере"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l002",
                 "text": "Уранила у поље:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "went early",
+                    "sr": "Уранила"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "fields",
+                    "sr": "поље:"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l003",
                 "text": "Разгонила снегове",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dispersed",
+                    "sr": "Разгонила"
+                  },
+                  {
+                    "en": "snows",
+                    "sr": "снегове"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l004",
                 "text": "Подизала цветове.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "raised",
+                    "sr": "Подизала"
+                  },
+                  {
+                    "en": "flowers",
+                    "sr": "цветове."
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l005",
                 "text": "Једно јутро иста та,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "one",
+                    "sr": "Једно"
+                  },
+                  {
+                    "en": "morning",
+                    "sr": "јутро"
+                  },
+                  {
+                    "en": "same",
+                    "sr": "иста"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "та,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l006",
                 "text": "Врло рано урани,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "very",
+                    "sr": "Врло"
+                  },
+                  {
+                    "en": "early",
+                    "sr": "рано"
+                  },
+                  {
+                    "en": "rose",
+                    "sr": "урани,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l007",
                 "text": "Чистит’ поче потоке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "clear",
+                    "sr": "Чистит’"
+                  },
+                  {
+                    "en": "began",
+                    "sr": "поче"
+                  },
+                  {
+                    "en": "brooks",
+                    "sr": "потоке,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l008",
                 "text": "Изводити изворе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bringing forth",
+                    "sr": "Изводити"
+                  },
+                  {
+                    "en": "springs",
+                    "sr": "изворе"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l009",
                 "text": "И стварати земљи рај;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "making",
+                    "sr": "стварати"
+                  },
+                  {
+                    "en": "for earth",
+                    "sr": "земљи"
+                  },
+                  {
+                    "en": "paradise",
+                    "sr": "рај;"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l010",
                 "text": "Ал’ из тамног царства свог,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Ал’"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "из"
+                  },
+                  {
+                    "en": "dark",
+                    "sr": "тамног"
+                  },
+                  {
+                    "en": "kingdom",
+                    "sr": "царства"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "свог,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l011",
                 "text": "Плутон земљи завидећ’,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Pluto",
+                    "sr": "Плутон"
+                  },
+                  {
+                    "en": "earth",
+                    "sr": "земљи"
+                  },
+                  {
+                    "en": "envying",
+                    "sr": "завидећ’,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l012",
                 "text": "Накостреши с’, изађе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bristled",
+                    "sr": "Накостреши"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "с’,"
+                  },
+                  {
+                    "en": "came out",
+                    "sr": "изађе,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l013",
                 "text": "Прозерпину украде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Proserpina",
+                    "sr": "Прозерпину"
+                  },
+                  {
+                    "en": "stole",
+                    "sr": "украде,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l014",
                 "text": "С’ њом красоту земну сву,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "С’"
+                  },
+                  {
+                    "en": "her",
+                    "sr": "њом"
+                  },
+                  {
+                    "en": "beauty",
+                    "sr": "красоту"
+                  },
+                  {
+                    "en": "earthly",
+                    "sr": "земну"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "сву,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l015",
                 "text": "И у тартар однесе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "Tartarus",
+                    "sr": "тартар"
+                  },
+                  {
+                    "en": "carried away",
+                    "sr": "однесе,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l016",
                 "text": "Где је туга и с’ њом мрак.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Где"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "sorrow",
+                    "sr": "туга"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с’"
+                  },
+                  {
+                    "en": "it",
+                    "sr": "њом"
+                  },
+                  {
+                    "en": "darkness",
+                    "sr": "мрак."
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l017",
                 "text": "После дугог чекања,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "after",
+                    "sr": "После"
+                  },
+                  {
+                    "en": "long",
+                    "sr": "дугог"
+                  },
+                  {
+                    "en": "waiting",
+                    "sr": "чекања,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l018",
                 "text": "Церера је буктињу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "Ceres",
+                    "sr": "Церера"
+                  },
+                  {
+                    "en": "had",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "torch",
+                    "sr": "буктињу"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l019",
                 "text": "Запалила, па пошла",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "lit",
+                    "sr": "Запалила,"
+                  },
+                  {
+                    "en": "then",
+                    "sr": "па"
+                  },
+                  {
+                    "en": "set out",
+                    "sr": "пошла"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l020",
                 "text": "Своју ћерку да тражи.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "her",
+                    "sr": "Своју"
+                  },
+                  {
+                    "en": "daughter",
+                    "sr": "ћерку"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "seek",
+                    "sr": "тражи."
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l021",
                 "text": "Преко брда и поља,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "across",
+                    "sr": "Преко"
+                  },
+                  {
+                    "en": "hills",
+                    "sr": "брда"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "fields",
+                    "sr": "поља,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l022",
                 "text": "Кроз ливаде и горе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "through",
+                    "sr": "Кроз"
+                  },
+                  {
+                    "en": "meadows",
+                    "sr": "ливаде"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "mountain woods",
+                    "sr": "горе,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l023",
                 "text": "Куд је годе ходила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Куд"
+                  },
+                  {
+                    "en": "ever",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "had",
+                    "sr": "годе"
+                  },
+                  {
+                    "en": "walked",
+                    "sr": "ходила,"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l024",
                 "text": "Свуд је сузе ронила —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "everywhere",
+                    "sr": "Свуд"
+                  },
+                  {
+                    "en": "had",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "tears",
+                    "sr": "сузе"
+                  },
+                  {
+                    "en": "shed",
+                    "sr": "ронила"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-exp-91404548283c-l025",
                 "text": "Од њих роса постаде.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "them",
+                    "sr": "њих"
+                  },
+                  {
+                    "en": "dew",
+                    "sr": "роса"
+                  },
+                  {
+                    "en": "arose",
+                    "sr": "постаде."
+                  }
+                ]
               }
             ]
           }
@@ -768,7 +1170,220 @@
         "source_revision": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%BE%D1%81%D0%B0_%28%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D%D0%B5%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=140296",
         "text_sha256": "9ec0fa7743baf1d9b72bb49438b2e0edbcb3baa0f5b57c354b8c880453ab4c40",
         "edition_year_type": "cited edition, not asserted first publication",
-        "source_page": "5"
+        "source_page": "5",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical authorial source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-exp-91404548283c-en-meaning-91ab1948b7",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-exp-91404548283c",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%BE%D1%81%D0%B0_%28%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D%D0%B5%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=140296",
+        "edition_id": "PC-expand-1231adf8b66a",
+        "text_path": "texts/PV-exp-91404548283c-en-meaning-91ab1948b7.txt",
+        "text_sha256": "91ab1948b72163dd3880b819bcd8496efa5874d4ff2dc62e09c073f17d6b7544",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Dew",
+        "card": {
+          "recordId": "poesia:PW-exp-9297943bedba",
+          "sourceVersionId": "PV-exp-91404548283c",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%BE%D1%81%D0%B0_%28%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D%D0%B5%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=140296",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-exp-91404548283c-en-meaning-91ab1948b7",
+          "sha256": "91ab1948b72163dd3880b819bcd8496efa5874d4ff2dc62e09c073f17d6b7544",
+          "rightsEvidence": "Ljubomir Nenadović died 1895; cited historical collection; exact existing Wikisource transcription; contributors CC BY-SA 4.0.; edition reference: Целокупна дела Љубомира П. Ненадовића, Београд, 1892, Свеска прва, 2. издање. стр. 5."
+        },
+        "stanzas": [
+          {
+            "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001",
+            "lines": [
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l001",
+                "text": "Ceres's Proserpina",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l001"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l002",
+                "text": "Went out early into the fields:",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l002"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l003",
+                "text": "Dispersed the snows",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l003"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l004",
+                "text": "Raised up the flowers.",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l004"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l005",
+                "text": "One morning that same girl",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l005"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l006",
+                "text": "Rose very early,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l006"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l007",
+                "text": "Began clearing the brooks,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l007"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l008",
+                "text": "Bringing forth the springs",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l008"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l009",
+                "text": "And making paradise for the earth;",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l009"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l010",
+                "text": "But from his dark kingdom,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l010"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l011",
+                "text": "Pluto, envying the earth,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l011"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l012",
+                "text": "Bristled, came forth,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l012"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l013",
+                "text": "Stole Proserpina,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l013"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l014",
+                "text": "With her all the earth's beauty,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l014"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l015",
+                "text": "And carried her into Tartarus,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l015"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l016",
+                "text": "Where there is sorrow and with it darkness.",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l016"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l017",
+                "text": "After waiting long,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l017"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l018",
+                "text": "Ceres lit a torch",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l018"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l019",
+                "text": "And set out",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l019"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l020",
+                "text": "To search for her daughter.",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l020"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l021",
+                "text": "Over hills and fields,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l021"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l022",
+                "text": "Through meadows and mountain woods,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l022"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l023",
+                "text": "Wherever she wandered,",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l023"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l024",
+                "text": "Everywhere she shed tears —",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l024"
+                ]
+              },
+              {
+                "id": "PV-exp-91404548283c-en-meaning-91ab1948b7-s001-l025",
+                "text": "From them dew came into being.",
+                "source_line_ids": [
+                  "PV-exp-91404548283c-l025"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

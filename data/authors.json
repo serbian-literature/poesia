@@ -15,7 +15,10 @@
     "death": 1943,
     "portrait": "/theoria/art/authors/jovan-ducic.jpg",
     "portrait_credit": "Nepoznati autor, Bosanska vila, br. 20, 31. oktobar 1900.",
-    "portrait_source": "https://commons.wikimedia.org/wiki/File:Bosanska_vila_-_Jovan_Ducic_%28cropped%29.jpg"
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Bosanska_vila_-_Jovan_Ducic_%28cropped%29.jpg",
+    "bio_sr": "Песник, писац и дипломата из Требиња. Са Алексом Шантићем и Светозаром Ћоровићем покренуо је часопис Зора 1896. године; 1931. постао је редовни члан Српске краљевске академије.",
+    "bio_en": "Poet, writer and diplomat from Trebinje. In 1896 he founded the journal Zora with Aleksa Šantić and Svetozar Ćorović; in 1931 he became a full member of the Serbian Royal Academy.",
+    "bio_source": "https://www.sanu.ac.rs/clan/ducic-jovan/"
   },
   {
     "id": "PA-4268251caf04",
@@ -45,7 +48,9 @@
     "bio_source": "https://sr.wikisource.org/w/index.php?title=%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B&oldid=145322",
     "portrait": "art/portraits/vojislav-ilic.webp",
     "portrait_credit": "Wikimedia · Војислав_Илић1.jpg",
-    "portrait_source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B1.jpg"
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B1.jpg",
+    "bio_sr": "Песник из Београда, син Јована Илића. Сарађивао је у бројним књижевним листовима, а у песничком језику развијао је разноврсне облике лирског и сатиричног израза.",
+    "bio_en": "A poet from Belgrade and the son of Jovan Ilić. He contributed to numerous literary journals and developed a varied repertoire of lyrical and satirical verse."
   },
   {
     "id": "PA-de16ede38278",
@@ -165,7 +170,9 @@
     "bio_source": "https://sr.wikisource.org/w/index.php?title=%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B&oldid=147401",
     "portrait": "art/portraits/aleksa-santic.webp",
     "portrait_credit": "Wikimedia Commons · Šantić Aleksa.jpg",
-    "portrait_source": "https://commons.wikimedia.org/wiki/File:%C5%A0anti%C4%87_Aleksa.jpg"
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:%C5%A0anti%C4%87_Aleksa.jpg",
+    "bio_sr": "Мостарски песник чији је лирски рад обухватао љубавне, родољубиве и социјалне теме. Писао је и лирске драме, међу којима су Хасанагиница и Анђелија.",
+    "bio_en": "A poet from Mostar whose lyric work explored love, patriotism and social themes. He also wrote lyrical dramas, including Hasanaginica and Anđelija."
   },
   {
     "id": "PA-6b23bf5f1b73",
@@ -185,7 +192,9 @@
     "bio_source": "https://sr.wikisource.org/w/index.php?title=%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B&oldid=147020",
     "portrait": "art/portraits/MiloradMitrovic.webp",
     "portrait_credit": "Wikimedia · MiloradMitrovic.jpg",
-    "portrait_source": "https://sr.wikipedia.org/wiki/File:MiloradMitrovic.jpg"
+    "portrait_source": "https://sr.wikipedia.org/wiki/File:MiloradMitrovic.jpg",
+    "bio_sr": "Песник и правник из Београда. Радио је у судској служби и објавио две збирке, Књигу љубави и Пригодне песме.",
+    "bio_en": "A poet and lawyer from Belgrade. He worked in the judiciary and published two collections, The Book of Love and Occasional Poems."
   },
   {
     "id": "PA-5369f7a1f71e",
@@ -202,7 +211,9 @@
     "bio_source": "https://sr.wikisource.org/w/index.php?title=%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D1%80%D0%B0%D0%B3%D1%83%D1%82%D0%B8%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B&oldid=146879",
     "portrait": "art/portraits/dragutin-ilic.webp",
     "portrait_credit": "Wikimedia Commons · Dragutin Ilic, the end of 19th century (1858-1926).jpg",
-    "portrait_source": "https://commons.wikimedia.org/wiki/File:Dragutin_Ilic%2C_the_end_of_19th_century_%281858-1926%29.jpg"
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Dragutin_Ilic%2C_the_end_of_19th_century_%281858-1926%29.jpg",
+    "bio_sr": "Песник, драмски и прозни писац из Београда, син Јована Илића и брат Војислава. Бавио се и књижевном критиком, публицистиком, уређивањем листова и превођењем.",
+    "bio_en": "Poet, dramatist and prose writer from Belgrade, the son of Jovan Ilić and brother of Vojislav. He also worked as a literary critic, journalist, editor and translator."
   },
   {
     "id": "PA-fef3e8a493f1",
@@ -237,13 +248,16 @@
   {
     "id": "PA-acta-f2e78cc77278",
     "name": "Авдо Карабеговић Хасанбегов",
-    "birth": null,
+    "birth": 1878,
     "death": 1900,
     "bio_source": "https://archive.org/details/srpskiknjizevnig01beoguoft/page/n197/mode/1up",
     "portrait_url": null,
     "portrait": "art/portraits/Avdo_karabegovic.webp",
     "portrait_credit": "Wikimedia · Avdo_karabegovic.jpg",
-    "portrait_source": "https://commons.wikimedia.org/wiki/File:Avdo_karabegovic.jpg"
+    "portrait_source": "https://commons.wikimedia.org/wiki/File:Avdo_karabegovic.jpg",
+    "bio_sr": "Песник из Модриче који се школовао у Сарајеву и објављивао у Босанској вили. Његово стваралаштво обухвата родољубиве и личне лирске мотиве; умро је на прелазу 1900. и 1901. године.",
+    "bio_en": "A poet from Modriča who studied in Sarajevo and published in Bosanska vila. His poetry explored patriotic and personal lyrical themes; he died around the turn of 1900–1901.",
+    "death_label": "1900/1901 (izvori se razlikuju)"
   },
   {
     "id": "PA-acta-c3e26f43a6de",
@@ -308,31 +322,46 @@
     "id": "PA-roster-2002f11a70af",
     "name": "Стеван Владислав Каћански",
     "birth": 1829,
-    "death": 1890
+    "death": 1890,
+    "bio_sr": "Песник и гимназијски професор у Крагујевцу и Београду. Почасни члан Српског ученог друштва од 1864.",
+    "bio_en": "Poet and secondary-school teacher in Kragujevac and Belgrade; honorary member of the Serbian Learned Society from 1864.",
+    "bio_source": "https://www.sanu.ac.rs/clan/kacanski-stevan-vladislav/"
   },
   {
     "id": "PA-roster-92e00b6b0ef0",
     "name": "Јован Сундечић",
     "birth": 1825,
-    "death": 1900
+    "death": 1900,
+    "bio_sr": "Песник и културни делатник чији се рад развијао у српској, хрватској и црногорској књижевности. Заговарао јужнословенско културно зближавање.",
+    "bio_en": "Poet and cultural figure active in Serbian, Croatian and Montenegrin literature; advocated closer South Slav cultural ties.",
+    "bio_source": "https://morepress.unizd.hr/journals/index.php/csi/hr/article/view/721"
   },
   {
     "id": "PA-roster-d29d10e5d04a",
     "name": "Матија Бан",
     "birth": 1818,
-    "death": 1903
+    "death": 1903,
+    "bio_sr": "Песник, драмски писац, публициста и политички делатник рођен код Дубровника. Од 1844. радио је у Београду, где је касније водио пресбиро.",
+    "bio_en": "Poet, dramatist, publicist and political figure born near Dubrovnik. From 1844 he worked in Belgrade, later directing the press bureau.",
+    "bio_source": "https://hbl.lzmk.hr/Clanak/ban-matija"
   },
   {
     "id": "PA-roster-8dfe5d5a6062",
     "name": "Огњеслав Утјешеновић Острожински",
     "birth": 1817,
-    "death": 1890
+    "death": 1890,
+    "bio_sr": "Песник, политичар и писац из Острожина код Глине. Залагао се за преуређење Хабзбуршке монархије на начелима равноправности народа и проучавао јужнословенске породичне задруге.",
+    "bio_en": "Poet, politician and writer from Ostrožin near Glina. He advocated reform of the Habsburg monarchy along principles of national equality and studied South Slav household communities.",
+    "bio_source": "https://enciklopedija.hr/clanak/utjesenovic-ostrozinski-ognjeslav"
   },
   {
     "id": "PA-roster-481be9cf257e",
     "name": "Владимир Васић",
     "birth": 1842,
-    "death": 1864
+    "death": 1864,
+    "bio_sr": "Песник и официр из Шапца, војни питомац у Берлину и Ерфурту. Писао родољубиву и љубавну лирику, објављивану нарочито у Даници.",
+    "bio_en": "Poet and officer from Šabac, trained in Berlin and Erfurt. He wrote patriotic and love poetry, published especially in Danica.",
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-v/page/vasic-vladimir"
   },
   {
     "id": "PA-roster-122464c29289",
@@ -343,7 +372,10 @@
     "portrait_credit": "Знаменити Срби 19. века III (1904), Библиотека града Београда",
     "portrait_source": "https://commons.wikimedia.org/wiki/File:Milan_Kujund%C5%BEic_Aberdar.pdf",
     "portrait_license": "CC BY-SA 4.0",
-    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "portrait_license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "bio_sr": "Професор Велике школе, песник, филозоф, министар просвете и посланик у Риму. Редовни члан Српске краљевске академије од 1887.",
+    "bio_en": "Professor of the Great School, poet, philosopher, minister of education and envoy to Rome. Elected to the Serbian Royal Academy in 1887.",
+    "bio_source": "https://www.sanu.ac.rs/clan/kujundzic-milan/"
   },
   {
     "id": "PA-roster-a1bb06129935",
@@ -355,14 +387,18 @@
     "portrait_credit": "Непознати аутор; Удружење Адлигат, Wikimedia Commons, CC BY-SA 4.0 (VRT). · Resized to WebP.",
     "portrait_source": "https://commons.wikimedia.org/wiki/File:Vojislav_Ilić_Mlađi.jpg",
     "portrait_license": "CC BY-SA 4.0",
-    "portrait_changes": "Resized proportionally and encoded as WebP; no cropping or content alteration."
+    "portrait_changes": "Resized proportionally and encoded as WebP; no cropping or content alteration.",
+    "bio_sr": "Песник, правник и преводилац, рођен у Ореовици. Објављивао је родољубиву, љубавну, завичајну и дечју поезију; његови стихови налазе се и на српском војничком гробљу на Зејтинлику.",
+    "bio_en": "Poet, lawyer and translator born in Oreovica. He published patriotic, love, regional and children’s poetry; his verses also appear at the Serbian military cemetery at Zeitenlik."
   },
   {
     "id": "PA-roster-c91edeb2abe4",
     "name": "Коста Абрашевић",
     "birth": 1879,
     "death": 1898,
-    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-a/page/abrasevic-kosta"
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-a/page/abrasevic-kosta",
+    "bio_sr": "Рођен у Охриду, одрастао је у Шапцу и објављивао песме у Социјалдемократу и Врачу. Један је од раних песника српске социјалне лирике; његове Песме изашле су постхумно 1903. године.",
+    "bio_en": "Born in Ohrid, he grew up in Šabac and published poems in Socijaldemokrat and Vrač. One of the early poets of Serbian socially engaged verse, his Poems appeared posthumously in 1903."
   },
   {
     "id": "PA-roster-0e59e3b073af",
@@ -374,7 +410,9 @@
     "portrait_credit": "Орао: Велики илустровани календар, 1899; Универзитетска библиотека Светозар Марковић, Београд; CC0 1.0. · Resized to WebP.",
     "portrait_source": "https://commons.wikimedia.org/wiki/File:Mileta_Jaksic.jpg",
     "portrait_license": "CC0 1.0",
-    "portrait_changes": "Resized proportionally and encoded as WebP; no cropping or content alteration."
+    "portrait_changes": "Resized proportionally and encoded as WebP; no cropping or content alteration.",
+    "bio_sr": "Песник и свештеник, синовац Ђуре Јакшића. У књижевности је познат по лирским песмама и прози инспирисаној природом и сеоским животом.",
+    "bio_en": "A poet and priest, and the nephew of Đura Jakšić. His lyric poetry and prose drew inspiration from nature and rural life."
   },
   {
     "id": "PA-roster-8a88a2ba2abc",
@@ -617,7 +655,10 @@
     "id": "PA-roster-6a4fe85d1fc1",
     "name": "Јован Драгашевић",
     "birth": 1836,
-    "death": 1915
+    "death": 1915,
+    "bio_sr": "Официр, војни географ, професор и књижевник. Покренуо је лист Дарданија, писао песме и био почасни члан Српске краљевске академије.",
+    "bio_en": "Military officer, geographer, professor and writer. Founded the periodical Dardanija, wrote poetry, and became an honorary member of the Serbian Royal Academy.",
+    "bio_source": "https://www.vojniarhiv.mod.gov.rs/cir/83/jovan-dragasevic-1836-1915"
   },
   {
     "id": "PA-roster-cb8a13f5e1d3",
@@ -638,21 +679,27 @@
     "name": "Милан Ракић",
     "birth": 1876,
     "death": 1938,
-    "bio_source": "https://www.sanu.ac.rs/clan/rakic-milan/"
+    "bio_source": "https://www.sanu.ac.rs/clan/rakic-milan/",
+    "bio_sr": "Београдски песник и дипломата, у служби је био у Приштини, Скадру, Копенхагену, Софији и Риму. Збирке песама објавио је 1903, 1912. и 1924. године.",
+    "bio_en": "A poet and diplomat from Belgrade, who served in Pristina, Shkodër, Copenhagen, Sofia and Rome. His collections of poems appeared in 1903, 1912 and 1924."
   },
   {
     "id": "PA-roster-63c157a944c7",
     "name": "Осман Ђикић",
     "birth": 1879,
     "death": 1912,
-    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-dj/page/djikic-osman"
+    "bio_source": "https://srpskaenciklopedija.rs/books/slovo-dj/page/djikic-osman",
+    "bio_sr": "Песник, драмски писац и културни радник из Мостара. Објављивао је поезију у књижевној периодици; међу његовим драмским делима су Златија и Мухаџир.",
+    "bio_en": "A poet, dramatist and cultural figure from Mostar. He published poetry in literary periodicals; his dramatic works include Zlatija and Muhadžir."
   },
   {
     "id": "PA-roster-2b534e482986",
     "name": "Даница Марковић",
     "birth": 1879,
     "death": 1932,
-    "bio_source": "https://www.muzejpoezije.rs/sr/author/danica-markovic/"
+    "bio_source": "https://www.muzejpoezije.rs/sr/author/danica-markovic/",
+    "bio_sr": "Песникиња и учитељица из Чачка, једна од значајних ауторки српске модерне лирике. Прву збирку Тренуци објавила је 1904. године, а њене песме су уврштене у Поповићеву Антологију новије српске лирике.",
+    "bio_en": "A poet and schoolteacher from Čačak, one of the important writers of Serbian modernist lyric poetry. Her debut collection Moments appeared in 1904, and her poetry was included in Bogdan Popović’s Anthology of Modern Serbian Lyric Poetry."
   },
   {
     "id": "PA-roster-c59223711916",
@@ -664,13 +711,19 @@
     "id": "PA-roster-02b02c9fd1c9",
     "name": "Мита Поповић",
     "birth": 1841,
-    "death": 1888
+    "death": 1888,
+    "bio_sr": "Песник, преводилац и правник рођен у Баји. Песме је објављивао у Даници и Летопису Матице српске, а писао је и драмска дела.",
+    "bio_en": "Poet, translator and lawyer born in Baja. His poetry appeared in Danica and Letopis Matice srpske, and he also wrote dramatic works.",
+    "bio_source": "https://www.srpskilegat.rs/umro-je-pesnik-mita-popovic/?pismo=cir"
   },
   {
     "id": "PA-roster-48fad1d24625",
     "name": "Никола I Петровић Његош",
     "birth": 1841,
-    "death": 1921
+    "death": 1921,
+    "bio_sr": "Књаз, потом краљ Црне Горе, и писац песама, спевова и драмских дела. Његова лирика објављивана је у црногорским, српским, босанским и хрватским часописима.",
+    "bio_en": "Prince and later King of Montenegro, and author of lyric poetry, long poems and dramas. His lyrics appeared in Montenegrin, Serbian, Bosnian and Croatian journals.",
+    "bio_source": "https://leks.canu.ac.me/web/lcd.php?OID=5475"
   },
   {
     "id": "PA-roster-2e5b55fa5698",
@@ -776,6 +829,18 @@
     "id": "PA-roster-1a3e15316b14",
     "name": "Владимир М. Јовановић",
     "birth": 1859,
-    "death": 1898
+    "death": 1898,
+    "bio_sr": "Песник и преводилац реалистичког раздобља, рођен у Шапцу. Писао о друштвеном и породичном животу, а објављивао је и версификоване преводе са више језика.",
+    "bio_en": "Realist poet and translator born in Šabac. He wrote about social and domestic life and also published verse translations from several languages.",
+    "bio_source": "https://pretraziva.rs/prikaz/narodna-enciklopedija-srpsko-hrvatsko-slovenacka-i-m/176"
+  },
+  {
+    "id": "PA-roster-e92b093a173c",
+    "name": "Ђорђе Марковић Кодер",
+    "birth": 1806,
+    "death": 1891,
+    "bio_sr": "Песник осебујног језичког израза, аутор дугих спевова. За живота је објавио Роморанку (1862), док су други спевови остали у рукопису и објављени знатно касније.",
+    "bio_en": "Poet noted for his distinctive language and long poems. During his lifetime he published Romoranka (1862); other long poems remained in manuscript and appeared much later.",
+    "bio_source": "https://www.maticasrpska.org.rs/letopis/letopis_478_5.pdf#page=72"
   }
 ]

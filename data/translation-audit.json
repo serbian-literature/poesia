@@ -1,8 +1,8 @@
 {
-  "accepted": 971,
-  "distinct_translated": 957,
-  "authors": 32,
-  "lines": 22585,
+  "accepted": 985,
+  "distinct_translated": 971,
+  "authors": 37,
+  "lines": 22929,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -9735,6 +9735,160 @@
       "author_id": "PA-roster-481be9cf257e",
       "kind": "meaning",
       "rights_evidence": "Аутор умро 1864, штампани извор 1865; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 115487; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.; identical source version and SHA-256 verified; cited historical print.; edition reference: Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 21–22."
+    },
+    {
+      "poem_id": "PW-roster-39db5c718335",
+      "source_version_id": "PV-roster-9a1f23dbe273cd71",
+      "translation_id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900",
+      "text_sha256": "bea426690045d879506e0faa83faa5f82d25e1f69b3a34a60cb1090bee50dcea",
+      "source_text_sha256": "9a1f23dbe273cd71a06362317bed5cef0d64ad3cf0d3ce787b19c0bd3a89147d",
+      "lines": 10,
+      "author_id": "PA-roster-46c1de13fd17",
+      "kind": "meaning",
+      "rights_evidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Јован Суботић, умро 1886, пре 140 година.; Exact historical printed edition and page cited on transcription; date of composition September 1856.; identical source version and SHA-256 verified; cited historical print.; edition reference: Јован Суботић, Дѣла Јована Субботића, књ. I, Пѣсне лирске, Карловци 1858, стр. 2."
+    },
+    {
+      "poem_id": "PW-roster-c000e2ea0af5",
+      "source_version_id": "PV-roster-43ea4fa4db7b12b8",
+      "translation_id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596",
+      "text_sha256": "f41f97a596143f663274728b13a6e5241eb1794e8256ca5be10a3ec411c1239d",
+      "source_text_sha256": "43ea4fa4db7b12b803fb1815b266068f0af8dcdcbb678e8442e24e43ff71e8e0",
+      "lines": 8,
+      "author_id": "PA-roster-b8da0c85c05c",
+      "kind": "meaning",
+      "rights_evidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Шишко Менчетић, умро 1527, пре 499 година.; Exact historical edition p.3 cited by Wikisource; public domain scan https://upload.wikimedia.org/wikisource/sr/c/c9/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%A8%D0%B8%D1%88%D0%BA%D0%B0_%D0%9C%D0%B5%D0%BD%D1%87%D0%B5%D1%82%D0%B8%D1%9B%D0%B0_%D0%B8_%D0%8F%D0%BE%D1%80%D0%B0_%D0%94%D1%80%D0%B6%D0%B8%D1%9B%D0%B0.pdf#page=22; identical source version and SHA-256 verified; cited historical print.; edition reference: Pjesme Šiška Menčetića Vlahovića i Gjore Držića, JAZU Zagreb 1870, p.3"
+    },
+    {
+      "poem_id": "PW-roster-443ea8706cf6",
+      "source_version_id": "PV-roster-ffb4553d48dfd2ec",
+      "translation_id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa",
+      "text_sha256": "b499bde8aa9d9e2d76a45e581ab9c5192ef7c273d1f259975cf13d5613153f1a",
+      "source_text_sha256": "ffb4553d48dfd2ec291f4027b62f74037d91cefb82c1e5eabf7d92db84a993eb",
+      "lines": 14,
+      "author_id": "PA-roster-a1bb06129935",
+      "kind": "meaning",
+      "rights_evidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated; identical source version and SHA-256 verified; cited historical print.; edition reference: Крвави цветови, 3. изд., Јагодина, 1914, стр. 15."
+    },
+    {
+      "poem_id": "PW-roster-853a939d80bb",
+      "source_version_id": "PV-roster-fe0fcabc3f02fc98",
+      "translation_id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f",
+      "text_sha256": "805141661f2dd2481c51126a6e84e90d36da2b137ded5f689411323c1edf65bd",
+      "source_text_sha256": "fe0fcabc3f02fc9891ed6e9d5b6b620f784e2b0b0769169b092cf74cd555e7fc",
+      "lines": 14,
+      "author_id": "PA-roster-a1bb06129935",
+      "kind": "meaning",
+      "rights_evidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated; identical source version and SHA-256 verified; cited historical print.; edition reference: Крвави цветови, 3. изд., Јагодина, 1914, стр. 12."
+    },
+    {
+      "poem_id": "PW-roster-02669e8482f5",
+      "source_version_id": "PV-roster-dd59c78c144a7c18",
+      "translation_id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5",
+      "text_sha256": "9975b031f5df9a2135e5f3113c533973cdcb315ed3fce04846eb577c3f2fe699",
+      "source_text_sha256": "dd59c78c144a7c1897d29ccc970fba4f8edc5efda118ee1929d3def27a849836",
+      "lines": 14,
+      "author_id": "PA-roster-103679c16ca7",
+      "kind": "meaning",
+      "rights_evidence": "NBS item explicit PDM. Author died 1944, original text published no later than this 1912 edition. Manual independent transcription from the actual printed pages; no digital facsimile republished, NBS attribution retained; post-1930 editorial material not used.; identical source version and SHA-256 verified; cited historical print.; edition reference: Богдан Поповић (прир.), Антологија новије српске лирике, Београд: С. Б. Цвијановић, 1912, стр. 173, бр. CXL"
+    },
+    {
+      "poem_id": "PW-roster-ae6ae26c1e70",
+      "source_version_id": "PV-roster-cb5c1056674a604c",
+      "translation_id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064",
+      "text_sha256": "863b008064b5e1b80788aa8f7db77bed840c14024cb9fd9dc6ac303d0b79ea33",
+      "source_text_sha256": "cb5c1056674a604c87cdce604d06c56b856eed6fb125c6eb2320696f24f41555",
+      "lines": 18,
+      "author_id": "PA-roster-2b534e482986",
+      "kind": "meaning",
+      "rights_evidence": "NBS source explicitly PDM; 1904 printed original author text, d1932, verified printed pages visually; original transcription not scan republication.; identical source version and SHA-256 verified; cited historical print.; edition reference: Тренуци : 1904, Д. Марковић, Београд, 1904, стр. 3."
+    },
+    {
+      "poem_id": "PW-ws-60736",
+      "source_version_id": "PV-60736-56010b84dbfbed3d",
+      "translation_id": "PV-60736-56010b84dbfbed3d-en-meaning-7dd5471a37",
+      "text_sha256": "7dd5471a373a034a019dea7119b94b64018d6eaaf82fdad21179b5dbb7b24d86",
+      "source_text_sha256": "56010b84dbfbed3dc46b62d63ea0ae2c85b7bc6593c4b1eec8250a65781e6e39",
+      "lines": 123,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B0%D0%BD_%D0%A5%D1%83%D1%81_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146646; Draga Dejanović died 1871, Matica 1869 no32 pp737–739, exact original source item explicit PD; identical source version and SHA-256 verified. Original print not independently collated.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-11494",
+      "source_version_id": "PV-11494-615c79594667c95d",
+      "translation_id": "PV-11494-615c79594667c95d-en-meaning-b540d27ba1",
+      "text_sha256": "b540d27ba1c259a48bc1469a5eb4a876044c0b2436110a73d5111aa201247ef5",
+      "source_text_sha256": "615c79594667c95deda9e72c33095d6da633253af5c18de3e86506bc76d449fb",
+      "lines": 12,
+      "author_id": "PA-de16ede38278",
+      "kind": "meaning",
+      "rights_evidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%81%D0%B5%D1%9B%D0%B0%D0%BC...&oldid=145491; Đura Jakšić died 1878. Danica 1862 no13 p205. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-11470",
+      "source_version_id": "PV-11470-646afe777f9c416d",
+      "translation_id": "PV-11470-646afe777f9c416d-en-meaning-355e0122e7",
+      "text_sha256": "355e0122e794a0fbf9485468a00d45085b0c0cd6b0ed3d2689db3309487286ea",
+      "source_text_sha256": "646afe777f9c416d966a2c6b571584c81527c990a8f3225c3686d384190b3d16",
+      "lines": 12,
+      "author_id": "PA-de16ede38278",
+      "kind": "meaning",
+      "rights_evidence": "Historical author text; public domain in Serbia and US where publication before 1931 established. Wikisource transcription attributed under CC BY-SA 4.0; original printed witness independently not collated. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5_%D1%81%D0%BC%D1%80%D1%82%D0%B8&oldid=20168; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-11492",
+      "source_version_id": "PV-11492-1aa6ecc7ea83ec4d",
+      "translation_id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f",
+      "text_sha256": "9fcdf8c20f60678d777139c9a1172cca8d8f88ebf3c4aec98f9330c0bacfb4b2",
+      "source_text_sha256": "1aa6ecc7ea83ec4d50b2b28352f1c82e7db14f32bc293ba6ade13c539b1f98b8",
+      "lines": 12,
+      "author_id": "PA-de16ede38278",
+      "kind": "meaning",
+      "rights_evidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%BF%D0%BE%D0%BD%D0%BE%D1%9B...&oldid=20188; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 107—108."
+    },
+    {
+      "poem_id": "PW-ws-11493",
+      "source_version_id": "PV-11493-f19b63cde29b1e58",
+      "translation_id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001",
+      "text_sha256": "f81092000139e51bee773af99e4fbf96172fe36881e13b30d9cc3ba444c85499",
+      "source_text_sha256": "f19b63cde29b1e58b32010827f9cfdce65eed1a3ced182d4c9c07cbccc3f37c2",
+      "lines": 12,
+      "author_id": "PA-de16ede38278",
+      "kind": "meaning",
+      "rights_evidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%82%D0%BE%D0%BA_%D0%B6%D1%83%D0%B1%D0%BE%D1%80%D0%B8...&oldid=20189; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 108."
+    },
+    {
+      "poem_id": "PW-ws-1672",
+      "source_version_id": "PV-1672-285ebaacab81fb6f",
+      "translation_id": "PV-1672-285ebaacab81fb6f-en-meaning-b1f36fcfdf",
+      "text_sha256": "b1f36fcfdf43ea4b68aa8eca5d623dc23c9f1633172eb7cb881148d8266158c2",
+      "source_text_sha256": "285ebaacab81fb6fc82d6aeb75e44cd32f7009fd8de67b5c9a3a76df3157f07f",
+      "lines": 28,
+      "author_id": "PA-de16ede38278",
+      "kind": "meaning",
+      "rights_evidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B0%D0%B4%D0%B0%D1%98%D1%82%D0%B5,_%D0%B1%D1%80%D0%B0%D1%9B%D0%BE!&oldid=145494; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 144—145."
+    },
+    {
+      "poem_id": "PW-ws-1673",
+      "source_version_id": "PV-1673-6d51160f4223d5cc",
+      "translation_id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680",
+      "text_sha256": "9f4cda1680fb562bb1d703944ef97d82d6392ca35b59b883bbce89237c553666",
+      "source_text_sha256": "6d51160f4223d5cc1bf00faaa3adddb4c1823ac86d03c2aadf120802032d5640",
+      "lines": 32,
+      "author_id": "PA-de16ede38278",
+      "kind": "meaning",
+      "rights_evidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%82%D0%B0%D1%9F%D0%B1%D0%B8%D0%BD%D0%B0&oldid=145486; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 211—212.\n\n↑ у неким изворима ([1], Читанке за средње школе) могуће је пронаћи и облик тавних"
+    },
+    {
+      "poem_id": "PW-ws-11498",
+      "source_version_id": "PV-11498-f7835860d975dd73",
+      "translation_id": "PV-11498-f7835860d975dd73-en-meaning-77377bf01a",
+      "text_sha256": "77377bf01a42d62c79acb326f381646011ba9f019e3a41992adfff269fa8ef7b",
+      "source_text_sha256": "f7835860d975dd73196854751811a633e9cefb2ed0f9943f544011f91367d3f2",
+      "lines": 35,
+      "author_id": "PA-de16ede38278",
+      "kind": "meaning",
+      "rights_evidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9B%D0%B8%D0%BF%D0%B0%D1%80%D1%83&oldid=145484; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 186—187."
     }
   ],
   "rejected": []

@@ -1489,52 +1489,184 @@
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l001",
                 "text": "Устај, устај Жарко",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "wake up",
+                    "sr": "Устај,"
+                  },
+                  {
+                    "en": "wake up",
+                    "sr": "устај"
+                  },
+                  {
+                    "en": "Žarko",
+                    "sr": "Жарко"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l002",
                 "text": "Moje сунце јарко,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "my",
+                    "sr": "Moje"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунце"
+                  },
+                  {
+                    "en": "shining",
+                    "sr": "јарко,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l003",
                 "text": "Мајка тебе буди",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "mother",
+                    "sr": "Мајка"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "тебе"
+                  },
+                  {
+                    "en": "wakes",
+                    "sr": "буди"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l004",
                 "text": "Међу очи љуби.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "between",
+                    "sr": "Међу"
+                  },
+                  {
+                    "en": "eyes",
+                    "sr": "очи"
+                  },
+                  {
+                    "en": "kisses",
+                    "sr": "љуби."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l005",
                 "text": "Отвори очице",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "open",
+                    "sr": "Отвори"
+                  },
+                  {
+                    "en": "little eyes",
+                    "sr": "очице"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l006",
                 "text": "Јасне као звѣздице,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bright",
+                    "sr": "Јасне"
+                  },
+                  {
+                    "en": "as",
+                    "sr": "као"
+                  },
+                  {
+                    "en": "little stars",
+                    "sr": "звѣздице,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l007",
                 "text": "Пружи ми душице",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "reach out",
+                    "sr": "Пружи"
+                  },
+                  {
+                    "en": "to me",
+                    "sr": "ми"
+                  },
+                  {
+                    "en": "little soul",
+                    "sr": "душице"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l008",
                 "text": "Злаћане ручице,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "golden",
+                    "sr": "Злаћане"
+                  },
+                  {
+                    "en": "little hands",
+                    "sr": "ручице,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l009",
                 "text": "Реци чедо, мати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "say",
+                    "sr": "Реци"
+                  },
+                  {
+                    "en": "child",
+                    "sr": "чедо,"
+                  },
+                  {
+                    "en": "mother",
+                    "sr": "мати,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-9a1f23dbe273cd71-l010",
                 "text": "Носи мене тати!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "carry",
+                    "sr": "Носи"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "мене"
+                  },
+                  {
+                    "en": "to Father",
+                    "sr": "тати!"
+                  }
+                ]
               }
             ]
           }
@@ -1550,7 +1682,115 @@
           "edition": "Јован Суботић, Дѣла Јована Субботића, књ. I, Пѣсне лирске, Карловци 1858, стр. 2.",
           "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Јован Суботић, умро 1886, пре 140 година.; Exact historical printed edition and page cited on transcription; date of composition September 1856."
         },
-        "work_date": 1856
+        "work_date": 1856,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-9a1f23dbe273cd71",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/sr/%D0%9C%D0%B0%D1%82%D0%B8_%D0%B1%D1%83%D0%B4%D0%B8_%D0%96%D0%B0%D1%80%D0%BA%D0%B0",
+        "edition_id": "PC-roster-657d7b1259bf",
+        "text_path": "texts/PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900.txt",
+        "text_sha256": "bea426690045d879506e0faa83faa5f82d25e1f69b3a34a60cb1090bee50dcea",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "A Mother Wakes Žarko",
+        "card": {
+          "recordId": "poesia:PW-roster-39db5c718335",
+          "sourceVersionId": "PV-roster-9a1f23dbe273cd71",
+          "sourceURL": "https://sr.wikisource.org/sr/%D0%9C%D0%B0%D1%82%D0%B8_%D0%B1%D1%83%D0%B4%D0%B8_%D0%96%D0%B0%D1%80%D0%BA%D0%B0",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900",
+          "sha256": "bea426690045d879506e0faa83faa5f82d25e1f69b3a34a60cb1090bee50dcea",
+          "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Јован Суботић, умро 1886, пре 140 година.; Exact historical printed edition and page cited on transcription; date of composition September 1856.; identical source version and SHA-256 verified; cited historical print.; edition reference: Јован Суботић, Дѣла Јована Субботића, књ. I, Пѣсне лирске, Карловци 1858, стр. 2."
+        },
+        "stanzas": [
+          {
+            "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001",
+            "lines": [
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l001",
+                "text": "Wake up, wake up, Žarko,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l002",
+                "text": "My shining sun,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l003",
+                "text": "Mother wakes you,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l004",
+                "text": "Kisses you between your eyes.",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l004"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l005",
+                "text": "Open your little eyes,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l006",
+                "text": "Bright as little stars,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l007",
+                "text": "Reach out to me, my dear little soul,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l008",
+                "text": "Your golden little hands,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l008"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l009",
+                "text": "Say, child: Mother,",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-9a1f23dbe273cd71-en-meaning-bea4266900-s001-l010",
+                "text": "Carry me to Father!",
+                "source_line_ids": [
+                  "PV-roster-9a1f23dbe273cd71-l010"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -2560,42 +2800,290 @@
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l001",
                 "text": "Koji čtiš sej pjesni, molim te veselo,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "who",
+                    "sr": "Koji"
+                  },
+                  {
+                    "en": "read",
+                    "sr": "čtiš"
+                  },
+                  {
+                    "en": "these",
+                    "sr": "sej"
+                  },
+                  {
+                    "en": "poems",
+                    "sr": "pjesni,"
+                  },
+                  {
+                    "en": "I pray",
+                    "sr": "molim"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "te"
+                  },
+                  {
+                    "en": "cheerfully",
+                    "sr": "veselo,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l002",
                 "text": "tako ti ljuvezni, veseli tve čelo.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "so",
+                    "sr": "tako"
+                  },
+                  {
+                    "en": "to you",
+                    "sr": "ti"
+                  },
+                  {
+                    "en": "love",
+                    "sr": "ljuvezni,"
+                  },
+                  {
+                    "en": "cheer up",
+                    "sr": "veseli"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "tve"
+                  },
+                  {
+                    "en": "forehead",
+                    "sr": "čelo."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l003",
                 "text": "Ako što zađoh ja, ne prija' tužicu,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "if",
+                    "sr": "Ako"
+                  },
+                  {
+                    "en": "something",
+                    "sr": "što"
+                  },
+                  {
+                    "en": "went astray",
+                    "sr": "zađoh"
+                  },
+                  {
+                    "en": "I",
+                    "sr": "ja,"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "ne"
+                  },
+                  {
+                    "en": "take",
+                    "sr": "prija'"
+                  },
+                  {
+                    "en": "little sorrow",
+                    "sr": "tužicu,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l004",
                 "text": "odvrzi draču tja, a vazmi ružicu.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "cast away",
+                    "sr": "odvrzi"
+                  },
+                  {
+                    "en": "thorn",
+                    "sr": "draču"
+                  },
+                  {
+                    "en": "away",
+                    "sr": "tja,"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "a"
+                  },
+                  {
+                    "en": "take",
+                    "sr": "vazmi"
+                  },
+                  {
+                    "en": "little rose",
+                    "sr": "ružicu."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l005",
                 "text": "Toj li jur sad bolje ti moreš, ti tvori;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Toj"
+                  },
+                  {
+                    "en": "if",
+                    "sr": "li"
+                  },
+                  {
+                    "en": "already",
+                    "sr": "jur"
+                  },
+                  {
+                    "en": "now",
+                    "sr": "sad"
+                  },
+                  {
+                    "en": "better",
+                    "sr": "bolje"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "ti"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "moreš,"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "ti"
+                  },
+                  {
+                    "en": "do",
+                    "sr": "tvori;"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l006",
                 "text": "oto ti jur polje: što umiš, govori.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "there",
+                    "sr": "oto"
+                  },
+                  {
+                    "en": "for you",
+                    "sr": "ti"
+                  },
+                  {
+                    "en": "already",
+                    "sr": "jur"
+                  },
+                  {
+                    "en": "field",
+                    "sr": "polje:"
+                  },
+                  {
+                    "en": "what",
+                    "sr": "što"
+                  },
+                  {
+                    "en": "you know",
+                    "sr": "umiš,"
+                  },
+                  {
+                    "en": "speak",
+                    "sr": "govori."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l007",
                 "text": "A meni jur kosti prigrizat, čuj, nemoj,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "A"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "meni"
+                  },
+                  {
+                    "en": "already",
+                    "sr": "jur"
+                  },
+                  {
+                    "en": "bones",
+                    "sr": "kosti"
+                  },
+                  {
+                    "en": "gnaw",
+                    "sr": "prigrizat,"
+                  },
+                  {
+                    "en": "listen",
+                    "sr": "čuj,"
+                  },
+                  {
+                    "en": "do not",
+                    "sr": "nemoj,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-43ea4fa4db7b12b8-l008",
                 "text": "da još tej gorkosti ne ćutim uz trud moj.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "da"
+                  },
+                  {
+                    "en": "still",
+                    "sr": "još"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "tej"
+                  },
+                  {
+                    "en": "bitterness",
+                    "sr": "gorkosti"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "ne"
+                  },
+                  {
+                    "en": "I feel",
+                    "sr": "ćutim"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "uz"
+                  },
+                  {
+                    "en": "labor",
+                    "sr": "trud"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "moj."
+                  }
+                ]
               }
             ]
           }
@@ -2610,7 +3098,101 @@
           "level": "I",
           "edition": "Pjesme Šiška Menčetića Vlahovića i Gjore Držića, JAZU Zagreb 1870, p.3",
           "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Шишко Менчетић, умро 1527, пре 499 година.; Exact historical edition p.3 cited by Wikisource; public domain scan https://upload.wikimedia.org/wikisource/sr/c/c9/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%A8%D0%B8%D1%88%D0%BA%D0%B0_%D0%9C%D0%B5%D0%BD%D1%87%D0%B5%D1%82%D0%B8%D1%9B%D0%B0_%D0%B8_%D0%8F%D0%BE%D1%80%D0%B0_%D0%94%D1%80%D0%B6%D0%B8%D1%9B%D0%B0.pdf#page=22"
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
         }
+      },
+      {
+        "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-43ea4fa4db7b12b8",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/sr/Koji_%C4%8Dti%C5%A1_sej_pjesni",
+        "edition_id": "PC-roster-d5728dfb0b14",
+        "text_path": "texts/PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596.txt",
+        "text_sha256": "f41f97a596143f663274728b13a6e5241eb1794e8256ca5be10a3ec411c1239d",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "You Who Read These Poems",
+        "card": {
+          "recordId": "poesia:PW-roster-c000e2ea0af5",
+          "sourceVersionId": "PV-roster-43ea4fa4db7b12b8",
+          "sourceURL": "https://sr.wikisource.org/sr/Koji_%C4%8Dti%C5%A1_sej_pjesni",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596",
+          "sha256": "f41f97a596143f663274728b13a6e5241eb1794e8256ca5be10a3ec411c1239d",
+          "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Шишко Менчетић, умро 1527, пре 499 година.; Exact historical edition p.3 cited by Wikisource; public domain scan https://upload.wikimedia.org/wikisource/sr/c/c9/%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D0%A8%D0%B8%D1%88%D0%BA%D0%B0_%D0%9C%D0%B5%D0%BD%D1%87%D0%B5%D1%82%D0%B8%D1%9B%D0%B0_%D0%B8_%D0%8F%D0%BE%D1%80%D0%B0_%D0%94%D1%80%D0%B6%D0%B8%D1%9B%D0%B0.pdf#page=22; identical source version and SHA-256 verified; cited historical print.; edition reference: Pjesme Šiška Menčetića Vlahovića i Gjore Držića, JAZU Zagreb 1870, p.3"
+        },
+        "stanzas": [
+          {
+            "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001",
+            "lines": [
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l001",
+                "text": "You who read these poems, I pray you cheerfully",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l002",
+                "text": "For love's sake, brighten your countenance.",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l003",
+                "text": "If I have gone wrong in something, do not take the little sorrow,",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l004",
+                "text": "Cast the thorn away and take the little rose.",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l004"
+                ]
+              },
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l005",
+                "text": "Or if you yourself can now do better, do it;",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l006",
+                "text": "There is the field for you: speak what you know.",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l007",
+                "text": "And do not, I beg you, already gnaw my bones,",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-43ea4fa4db7b12b8-en-meaning-f41f97a596-s001-l008",
+                "text": "So that I feel no more bitterness alongside my labor.",
+                "source_line_ids": [
+                  "PV-roster-43ea4fa4db7b12b8-l008"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -7933,22 +8515,138 @@
               {
                 "id": "PV-roster-dd59c78c144a7c18-l001",
                 "text": "Пред крај лета, кад је грожђе на врхунцу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "toward",
+                    "sr": "Пред"
+                  },
+                  {
+                    "en": "end",
+                    "sr": "крај"
+                  },
+                  {
+                    "en": "of summer",
+                    "sr": "лета,"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "grape",
+                    "sr": "грожђе"
+                  },
+                  {
+                    "en": "at",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "peak",
+                    "sr": "врхунцу,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l002",
                 "text": "И мирисом гуши осушена трава,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "with scent",
+                    "sr": "мирисом"
+                  },
+                  {
+                    "en": "suffocates",
+                    "sr": "гуши"
+                  },
+                  {
+                    "en": "dried",
+                    "sr": "осушена"
+                  },
+                  {
+                    "en": "grass",
+                    "sr": "трава,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l003",
                 "text": "И сунцокрет мртав од љубави к сунцу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "sunflower",
+                    "sr": "сунцокрет"
+                  },
+                  {
+                    "en": "dead",
+                    "sr": "мртав"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "love",
+                    "sr": "љубави"
+                  },
+                  {
+                    "en": "toward",
+                    "sr": "к"
+                  },
+                  {
+                    "en": "sun",
+                    "sr": "сунцу"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l004",
                 "text": "(Спржено му срце смртно жута глава), —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "scorched",
+                    "sr": "(Спржено"
+                  },
+                  {
+                    "en": "its",
+                    "sr": "му"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срце"
+                  },
+                  {
+                    "en": "deathly",
+                    "sr": "смртно"
+                  },
+                  {
+                    "en": "yellow",
+                    "sr": "жута"
+                  },
+                  {
+                    "en": "head",
+                    "sr": "глава),"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               }
             ]
           },
@@ -7958,22 +8656,118 @@
               {
                 "id": "PV-roster-dd59c78c144a7c18-l005",
                 "text": "У вечери млаке пуне месечине,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "on",
+                    "sr": "У"
+                  },
+                  {
+                    "en": "evenings",
+                    "sr": "вечери"
+                  },
+                  {
+                    "en": "mild",
+                    "sr": "млаке"
+                  },
+                  {
+                    "en": "full",
+                    "sr": "пуне"
+                  },
+                  {
+                    "en": "of moonlight",
+                    "sr": "месечине,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l006",
                 "text": "Кад забруји песма силних зрикаваца,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "resounds",
+                    "sr": "забруји"
+                  },
+                  {
+                    "en": "song",
+                    "sr": "песма"
+                  },
+                  {
+                    "en": "of mighty",
+                    "sr": "силних"
+                  },
+                  {
+                    "en": "crickets",
+                    "sr": "зрикаваца,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l007",
                 "text": "Невиђених, скритих под велом маглине, —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "unseen",
+                    "sr": "Невиђених,"
+                  },
+                  {
+                    "en": "hidden",
+                    "sr": "скритих"
+                  },
+                  {
+                    "en": "under",
+                    "sr": "под"
+                  },
+                  {
+                    "en": "veil",
+                    "sr": "велом"
+                  },
+                  {
+                    "en": "of mist",
+                    "sr": "маглине,"
+                  },
+                  {
+                    "en": "—",
+                    "sr": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l008",
                 "text": "Ја волим ту песму безбројних срдаца.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "I",
+                    "sr": "Ја"
+                  },
+                  {
+                    "en": "love",
+                    "sr": "волим"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "ту"
+                  },
+                  {
+                    "en": "song",
+                    "sr": "песму"
+                  },
+                  {
+                    "en": "of countless",
+                    "sr": "безбројних"
+                  },
+                  {
+                    "en": "hearts",
+                    "sr": "срдаца."
+                  }
+                ]
               }
             ]
           },
@@ -7983,17 +8777,99 @@
               {
                 "id": "PV-roster-dd59c78c144a7c18-l009",
                 "text": "Њен смис’о ми бива јасан чисто оку;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "its",
+                    "sr": "Њен"
+                  },
+                  {
+                    "en": "meaning",
+                    "sr": "смис’о"
+                  },
+                  {
+                    "en": "to me",
+                    "sr": "ми"
+                  },
+                  {
+                    "en": "becomes",
+                    "sr": "бива"
+                  },
+                  {
+                    "en": "clear",
+                    "sr": "јасан"
+                  },
+                  {
+                    "en": "quite",
+                    "sr": "чисто"
+                  },
+                  {
+                    "en": "to eye",
+                    "sr": "оку;"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l010",
                 "text": "И док, стојећ’ усред зрелог винограда,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "while",
+                    "sr": "док,"
+                  },
+                  {
+                    "en": "standing",
+                    "sr": "стојећ’"
+                  },
+                  {
+                    "en": "in midst",
+                    "sr": "усред"
+                  },
+                  {
+                    "en": "of ripe",
+                    "sr": "зрелог"
+                  },
+                  {
+                    "en": "vineyard",
+                    "sr": "винограда,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l011",
                 "text": "Из напуклог грожђа струји мирис вина,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Из"
+                  },
+                  {
+                    "en": "cracked",
+                    "sr": "напуклог"
+                  },
+                  {
+                    "en": "grapes",
+                    "sr": "грожђа"
+                  },
+                  {
+                    "en": "streams",
+                    "sr": "струји"
+                  },
+                  {
+                    "en": "fragrance",
+                    "sr": "мирис"
+                  },
+                  {
+                    "en": "of wine",
+                    "sr": "вина,"
+                  }
+                ]
               }
             ]
           },
@@ -8003,17 +8879,99 @@
               {
                 "id": "PV-roster-dd59c78c144a7c18-l012",
                 "text": "Разумем ту песму нежељну висина,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "understand",
+                    "sr": "Разумем"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "ту"
+                  },
+                  {
+                    "en": "song",
+                    "sr": "песму"
+                  },
+                  {
+                    "en": "not desiring",
+                    "sr": "нежељну"
+                  },
+                  {
+                    "en": "heights",
+                    "sr": "висина,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l013",
                 "text": "Суву као земља та по којој пада,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "dry",
+                    "sr": "Суву"
+                  },
+                  {
+                    "en": "as",
+                    "sr": "као"
+                  },
+                  {
+                    "en": "earth",
+                    "sr": "земља"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "та"
+                  },
+                  {
+                    "en": "upon",
+                    "sr": "по"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "којој"
+                  },
+                  {
+                    "en": "falls",
+                    "sr": "пада,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-dd59c78c144a7c18-l014",
                 "text": "И к’о живот здраву, ниску, и широку.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "к’о"
+                  },
+                  {
+                    "en": "life",
+                    "sr": "живот"
+                  },
+                  {
+                    "en": "healthy",
+                    "sr": "здраву,"
+                  },
+                  {
+                    "en": "low",
+                    "sr": "ниску,"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "wide",
+                    "sr": "широку."
+                  }
+                ]
               }
             ]
           }
@@ -8029,7 +8987,158 @@
           "edition": "Богдан Поповић (прир.), Антологија новије српске лирике, Београд: С. Б. Цвијановић, 1912, стр. 173, бр. CXL",
           "rightsEvidence": "NBS item explicit PDM. Author died 1944, original text published no later than this 1912 edition. Manual independent transcription from the actual printed pages; no digital facsimile republished, NBS attribution retained; post-1930 editorial material not used."
         },
-        "source_scan_page": 216
+        "source_scan_page": 216,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-dd59c78c144a7c18",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+        "edition_id": "PC-roster-ba4848928d45",
+        "text_path": "texts/PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5.txt",
+        "text_sha256": "9975b031f5df9a2135e5f3113c533973cdcb315ed3fce04846eb577c3f2fe699",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Toward the End of Summer",
+        "card": {
+          "recordId": "poesia:PW-roster-02669e8482f5",
+          "sourceVersionId": "PV-roster-dd59c78c144a7c18",
+          "sourceURL": "https://digitalna.nb.rs/view/URN:NB:RS:SD_2185ADD8EB3EB3293FD1D5BDE7E998F9",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5",
+          "sha256": "9975b031f5df9a2135e5f3113c533973cdcb315ed3fce04846eb577c3f2fe699",
+          "rightsEvidence": "NBS item explicit PDM. Author died 1944, original text published no later than this 1912 edition. Manual independent transcription from the actual printed pages; no digital facsimile republished, NBS attribution retained; post-1930 editorial material not used.; identical source version and SHA-256 verified; cited historical print.; edition reference: Богдан Поповић (прир.), Антологија новије српске лирике, Београд: С. Б. Цвијановић, 1912, стр. 173, бр. CXL"
+        },
+        "stanzas": [
+          {
+            "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s001",
+            "lines": [
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s001-l001",
+                "text": "Toward the end of summer, when grapes are at their peak,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s001-l002",
+                "text": "And the dried grass suffocates with its scent,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s001-l003",
+                "text": "And the sunflower is dead from love of the sun",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s001-l004",
+                "text": "(Its heart scorched, its head deathly yellow), —",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s002",
+            "lines": [
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s002-l001",
+                "text": "On mild evenings full of moonlight,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s002-l002",
+                "text": "When the song of mighty crickets resounds,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s002-l003",
+                "text": "Unseen, hidden under a veil of mist, —",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s002-l004",
+                "text": "I love that song of countless hearts.",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s003",
+            "lines": [
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s003-l001",
+                "text": "Its meaning becomes clear to my very eyes;",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s003-l002",
+                "text": "And while, standing in the middle of the ripe vineyard,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l010"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s003-l003",
+                "text": "The fragrance of wine streams from cracked grapes,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s004",
+            "lines": [
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s004-l001",
+                "text": "I understand that song that does not crave heights,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l012"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s004-l002",
+                "text": "Dry as the soil upon which it falls,",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l013"
+                ]
+              },
+              {
+                "id": "PV-roster-dd59c78c144a7c18-en-meaning-9975b031f5-s004-l003",
+                "text": "And like life, healthy, low, and wide.",
+                "source_line_ids": [
+                  "PV-roster-dd59c78c144a7c18-l014"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

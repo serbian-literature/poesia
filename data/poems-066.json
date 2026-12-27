@@ -862,32 +862,192 @@
               {
                 "id": "PV-roster-cb5c1056674a604c-l001",
                 "text": "И брда, и поља, све околом спава,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "both",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "hills",
+                    "sr": "брда,"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "fields",
+                    "sr": "поља,"
+                  },
+                  {
+                    "en": "everything",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "around",
+                    "sr": "околом"
+                  },
+                  {
+                    "en": "sleeps",
+                    "sr": "спава,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l002",
                 "text": "Тек жубор потока тишину пресеца",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "only",
+                    "sr": "Тек"
+                  },
+                  {
+                    "en": "murmur",
+                    "sr": "жубор"
+                  },
+                  {
+                    "en": "of brook",
+                    "sr": "потока"
+                  },
+                  {
+                    "en": "silence",
+                    "sr": "тишину"
+                  },
+                  {
+                    "en": "cuts",
+                    "sr": "пресеца"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l003",
                 "text": "И капање росе што у ноћи јеца.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "dripping",
+                    "sr": "капање"
+                  },
+                  {
+                    "en": "of dew",
+                    "sr": "росе"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "night",
+                    "sr": "ноћи"
+                  },
+                  {
+                    "en": "sobs",
+                    "sr": "јеца."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l004",
                 "text": "А кроз облачиће месец просијава.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "through",
+                    "sr": "кроз"
+                  },
+                  {
+                    "en": "little clouds",
+                    "sr": "облачиће"
+                  },
+                  {
+                    "en": "moon",
+                    "sr": "месец"
+                  },
+                  {
+                    "en": "gleams",
+                    "sr": "просијава."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l005",
                 "text": "То с висине луна баца светлост бледу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "То"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "height",
+                    "sr": "висине"
+                  },
+                  {
+                    "en": "moon",
+                    "sr": "луна"
+                  },
+                  {
+                    "en": "casts",
+                    "sr": "баца"
+                  },
+                  {
+                    "en": "light",
+                    "sr": "светлост"
+                  },
+                  {
+                    "en": "pale",
+                    "sr": "бледу"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l006",
                 "text": "На висока дрва у дугачком реду.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "upon",
+                    "sr": "На"
+                  },
+                  {
+                    "en": "tall",
+                    "sr": "висока"
+                  },
+                  {
+                    "en": "trees",
+                    "sr": "дрва"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "long",
+                    "sr": "дугачком"
+                  },
+                  {
+                    "en": "row",
+                    "sr": "реду."
+                  }
+                ]
               }
             ]
           },
@@ -897,32 +1057,180 @@
               {
                 "id": "PV-roster-cb5c1056674a604c-l007",
                 "text": "Измаглица сјајна уздигла се горе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "haze",
+                    "sr": "Измаглица"
+                  },
+                  {
+                    "en": "shining",
+                    "sr": "сјајна"
+                  },
+                  {
+                    "en": "risen",
+                    "sr": "уздигла"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "upward",
+                    "sr": "горе,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l008",
                 "text": "Крадући се у вис кроз мирну долину,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "stealing",
+                    "sr": "Крадући"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "height",
+                    "sr": "вис"
+                  },
+                  {
+                    "en": "through",
+                    "sr": "кроз"
+                  },
+                  {
+                    "en": "quiet",
+                    "sr": "мирну"
+                  },
+                  {
+                    "en": "valley",
+                    "sr": "долину,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l009",
                 "text": "Па тананим велом обвила планину",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "then",
+                    "sr": "Па"
+                  },
+                  {
+                    "en": "with delicate",
+                    "sr": "тананим"
+                  },
+                  {
+                    "en": "veil",
+                    "sr": "велом"
+                  },
+                  {
+                    "en": "wrapped",
+                    "sr": "обвила"
+                  },
+                  {
+                    "en": "mountain",
+                    "sr": "планину"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l010",
                 "text": "И на њеном врху порушене дворе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "its",
+                    "sr": "њеном"
+                  },
+                  {
+                    "en": "summit",
+                    "sr": "врху"
+                  },
+                  {
+                    "en": "ruined",
+                    "sr": "порушене"
+                  },
+                  {
+                    "en": "palaces",
+                    "sr": "дворе."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l011",
                 "text": "А друм се беласа пут наших корака",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "road",
+                    "sr": "друм"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "whitens",
+                    "sr": "беласа"
+                  },
+                  {
+                    "en": "along",
+                    "sr": "пут"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наших"
+                  },
+                  {
+                    "en": "steps",
+                    "sr": "корака"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l012",
                 "text": "Као горостасна, избледела трака.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "like",
+                    "sr": "Као"
+                  },
+                  {
+                    "en": "enormous",
+                    "sr": "горостасна,"
+                  },
+                  {
+                    "en": "faded",
+                    "sr": "избледела"
+                  },
+                  {
+                    "en": "ribbon",
+                    "sr": "трака."
+                  }
+                ]
               }
             ]
           },
@@ -932,32 +1240,184 @@
               {
                 "id": "PV-roster-cb5c1056674a604c-l013",
                 "text": "Из првих цветића љубичице скромне",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Из"
+                  },
+                  {
+                    "en": "first",
+                    "sr": "првих"
+                  },
+                  {
+                    "en": "little flowers",
+                    "sr": "цветића"
+                  },
+                  {
+                    "en": "of violet",
+                    "sr": "љубичице"
+                  },
+                  {
+                    "en": "modest",
+                    "sr": "скромне"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l014",
                 "text": "Уздиже се химна ведроме пролећу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "rises",
+                    "sr": "Уздиже"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "hymn",
+                    "sr": "химна"
+                  },
+                  {
+                    "en": "to serene",
+                    "sr": "ведроме"
+                  },
+                  {
+                    "en": "spring",
+                    "sr": "пролећу,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l015",
                 "text": "И са овим други акорди се сплећу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "these",
+                    "sr": "овим"
+                  },
+                  {
+                    "en": "other",
+                    "sr": "други"
+                  },
+                  {
+                    "en": "chords",
+                    "sr": "акорди"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "entwine",
+                    "sr": "сплећу"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l016",
                 "text": "Из предела даљних природе огромне.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Из"
+                  },
+                  {
+                    "en": "regions",
+                    "sr": "предела"
+                  },
+                  {
+                    "en": "distant",
+                    "sr": "даљних"
+                  },
+                  {
+                    "en": "of nature",
+                    "sr": "природе"
+                  },
+                  {
+                    "en": "vast",
+                    "sr": "огромне."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l017",
                 "text": "И ту, сред лепота што се кругом роје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "here",
+                    "sr": "ту,"
+                  },
+                  {
+                    "en": "amid",
+                    "sr": "сред"
+                  },
+                  {
+                    "en": "beauties",
+                    "sr": "лепота"
+                  },
+                  {
+                    "en": "which",
+                    "sr": "што"
+                  },
+                  {
+                    "en": "themselves",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "around",
+                    "sr": "кругом"
+                  },
+                  {
+                    "en": "swarm",
+                    "sr": "роје,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-cb5c1056674a604c-l018",
                 "text": "Ударе срдаца слушамо нас двоје.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "beats",
+                    "sr": "Ударе"
+                  },
+                  {
+                    "en": "of hearts",
+                    "sr": "срдаца"
+                  },
+                  {
+                    "en": "we listen",
+                    "sr": "слушамо"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "two",
+                    "sr": "двоје."
+                  }
+                ]
               }
             ]
           }
@@ -972,7 +1432,181 @@
           "level": "I",
           "edition": "Тренуци : 1904, Д. Марковић, Београд, 1904, стр. 3.",
           "rightsEvidence": "NBS source explicitly PDM; 1904 printed original author text, d1932, verified printed pages visually; original transcription not scan republication."
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
         }
+      },
+      {
+        "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-cb5c1056674a604c",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://digitalna.nb.rs/view/URN:NB:RS:SD_15FD62490E6DD95E57401A2B4B379A87",
+        "edition_id": "PC-roster-964d11c27653",
+        "text_path": "texts/PV-roster-cb5c1056674a604c-en-meaning-863b008064.txt",
+        "text_sha256": "863b008064b5e1b80788aa8f7db77bed840c14024cb9fd9dc6ac303d0b79ea33",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Nocturnal Idyll",
+        "card": {
+          "recordId": "poesia:PW-roster-ae6ae26c1e70",
+          "sourceVersionId": "PV-roster-cb5c1056674a604c",
+          "sourceURL": "https://digitalna.nb.rs/view/URN:NB:RS:SD_15FD62490E6DD95E57401A2B4B379A87",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-cb5c1056674a604c-en-meaning-863b008064",
+          "sha256": "863b008064b5e1b80788aa8f7db77bed840c14024cb9fd9dc6ac303d0b79ea33",
+          "rightsEvidence": "NBS source explicitly PDM; 1904 printed original author text, d1932, verified printed pages visually; original transcription not scan republication.; identical source version and SHA-256 verified; cited historical print.; edition reference: Тренуци : 1904, Д. Марковић, Београд, 1904, стр. 3."
+        },
+        "stanzas": [
+          {
+            "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s001",
+            "lines": [
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s001-l001",
+                "text": "Both hills and fields, everything all around sleeps,",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s001-l002",
+                "text": "Only the brook's murmur cuts the silence",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s001-l003",
+                "text": "And the dripping of dew that sobs in the night.",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s001-l004",
+                "text": "And through little clouds the moon gleams.",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l004"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s001-l005",
+                "text": "It is the moon casting a pale light from above",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s001-l006",
+                "text": "Upon tall trees in a long row.",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s002",
+            "lines": [
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s002-l001",
+                "text": "A shining haze has risen upward,",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s002-l002",
+                "text": "Stealing aloft through the quiet valley,",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l008"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s002-l003",
+                "text": "Then wrapping the mountain with a delicate veil",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s002-l004",
+                "text": "And the ruined palaces on its summit.",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l010"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s002-l005",
+                "text": "And the road whitens along the path of our steps",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l011"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s002-l006",
+                "text": "Like an enormous, faded ribbon.",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s003",
+            "lines": [
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s003-l001",
+                "text": "From the first little flowers of the modest violet",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l013"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s003-l002",
+                "text": "A hymn rises to the serene spring,",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l014"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s003-l003",
+                "text": "And with it other chords entwine",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l015"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s003-l004",
+                "text": "From distant regions of vast nature.",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l016"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s003-l005",
+                "text": "And here amid beauties swarming all around,",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l017"
+                ]
+              },
+              {
+                "id": "PV-roster-cb5c1056674a604c-en-meaning-863b008064-s003-l006",
+                "text": "We two listen to the beating of our hearts.",
+                "source_line_ids": [
+                  "PV-roster-cb5c1056674a604c-l018"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

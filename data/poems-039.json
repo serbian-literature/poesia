@@ -7976,22 +7976,122 @@
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l001",
                 "text": "Кроз поноћ нему и густо грање",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "нему",
+                    "en": "silent"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "густо",
+                    "en": "thick"
+                  },
+                  {
+                    "sr": "грање",
+                    "en": "branches"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l002",
                 "text": "Види се звезда тихо трептање,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Види",
+                    "en": "is visible"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "звезда",
+                    "en": "of stars"
+                  },
+                  {
+                    "sr": "тихо",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "трептање,",
+                    "en": "twinkling"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l003",
                 "text": "Чује се срца силно куцање; —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чује",
+                    "en": "is heard"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "срца",
+                    "en": "of heart"
+                  },
+                  {
+                    "sr": "силно",
+                    "en": "mighty"
+                  },
+                  {
+                    "sr": "куцање;",
+                    "en": "beating"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l004",
                 "text": "О, лакше само кроз густо грање!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "лакше",
+                    "en": "more gently"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "густо",
+                    "en": "thick"
+                  },
+                  {
+                    "sr": "грање!",
+                    "en": "branches"
+                  }
+                ]
               }
             ]
           },
@@ -8001,22 +8101,118 @@
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l005",
                 "text": "Ту близу поток даљину пара,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "близу",
+                    "en": "nearby"
+                  },
+                  {
+                    "sr": "поток",
+                    "en": "brook"
+                  },
+                  {
+                    "sr": "даљину",
+                    "en": "distance"
+                  },
+                  {
+                    "sr": "пара,",
+                    "en": "cleaves"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l006",
                 "text": "Ту се на цвећу цвеће одмара,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "цвећу",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "одмара,",
+                    "en": "rests"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l007",
                 "text": "Ту мене чека ашиковање; —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "чека",
+                    "en": "awaits"
+                  },
+                  {
+                    "sr": "ашиковање;",
+                    "en": "courtship"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l008",
                 "text": "О, лакше само кроз густо грање!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "лакше",
+                    "en": "more gently"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "густо",
+                    "en": "thick"
+                  },
+                  {
+                    "sr": "грање!",
+                    "en": "branches"
+                  }
+                ]
               }
             ]
           },
@@ -8026,22 +8222,118 @@
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l009",
                 "text": "Пашћу, умрећу, душа ми горе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пашћу,",
+                    "en": "I shall fall"
+                  },
+                  {
+                    "sr": "умрећу,",
+                    "en": "I shall die"
+                  },
+                  {
+                    "sr": "душа",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "горе,",
+                    "en": "burns"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l010",
                 "text": "Растопиће ме до беле зоре,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Растопиће",
+                    "en": "will melt"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "до",
+                    "en": "by"
+                  },
+                  {
+                    "sr": "беле",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "зоре,",
+                    "en": "dawn"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l011",
                 "text": "Ко груду снега врело сунчање; —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ко",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "груду",
+                    "en": "clump"
+                  },
+                  {
+                    "sr": "снега",
+                    "en": "of snow"
+                  },
+                  {
+                    "sr": "врело",
+                    "en": "scorching"
+                  },
+                  {
+                    "sr": "сунчање;",
+                    "en": "sunshine"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-11492-1aa6ecc7ea83ec4d-l012",
                 "text": "О, лакше само кроз густо грање!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "лакше",
+                    "en": "more gently"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "густо",
+                    "en": "thick"
+                  },
+                  {
+                    "sr": "грање!",
+                    "en": "branches"
+                  }
+                ]
               }
             ]
           }
@@ -8076,7 +8368,139 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1862) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1862) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1862) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-11492-1aa6ecc7ea83ec4d",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%BF%D0%BE%D0%BD%D0%BE%D1%9B...&oldid=20188",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f.txt",
+        "text_sha256": "9fcdf8c20f60678d777139c9a1172cca8d8f88ebf3c4aec98f9330c0bacfb4b2",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Through Midnight…",
+        "card": {
+          "recordId": "poesia:PW-ws-11492",
+          "sourceVersionId": "PV-11492-1aa6ecc7ea83ec4d",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%BF%D0%BE%D0%BD%D0%BE%D1%9B...&oldid=20188",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f",
+          "sha256": "9fcdf8c20f60678d777139c9a1172cca8d8f88ebf3c4aec98f9330c0bacfb4b2",
+          "rightsEvidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%BF%D0%BE%D0%BD%D0%BE%D1%9B...&oldid=20188; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 107—108."
+        },
+        "stanzas": [
+          {
+            "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s001",
+            "lines": [
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s001-l001",
+                "text": "Through silent midnight and thick branches",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l001"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s001-l002",
+                "text": "The quiet twinkling of stars is visible,",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l002"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s001-l003",
+                "text": "The mighty beating of a heart is heard; —",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l003"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s001-l004",
+                "text": "Oh, more gently through the thick branches!",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s002",
+            "lines": [
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s002-l001",
+                "text": "Nearby a brook cleaves the distance,",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l005"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s002-l002",
+                "text": "There flowers rest upon flowers,",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l006"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s002-l003",
+                "text": "There love's courtship awaits me; —",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l007"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s002-l004",
+                "text": "Oh, more gently through the thick branches!",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s003",
+            "lines": [
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s003-l001",
+                "text": "I shall fall, I shall die, my soul is burning,",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l009"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s003-l002",
+                "text": "By pale dawn it will melt me,",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l010"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s003-l003",
+                "text": "Like scorching sunshine a clump of snow; —",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l011"
+                ]
+              },
+              {
+                "id": "PV-11492-1aa6ecc7ea83ec4d-en-meaning-9fcdf8c20f-s003-l004",
+                "text": "Oh, more gently through the thick branches!",
+                "source_line_ids": [
+                  "PV-11492-1aa6ecc7ea83ec4d-l012"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -9550,22 +9974,110 @@
               {
                 "id": "PV-11493-f19b63cde29b1e58-l001",
                 "text": "Поток жубори, шума пумори,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Поток",
+                    "en": "brook"
+                  },
+                  {
+                    "sr": "жубори,",
+                    "en": "murmurs"
+                  },
+                  {
+                    "sr": "шума",
+                    "en": "forest"
+                  },
+                  {
+                    "sr": "пумори,",
+                    "en": "rustles [source typo]"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l002",
                 "text": "А срце дршће к'о вити кас,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "дршће",
+                    "en": "trembles"
+                  },
+                  {
+                    "sr": "к'о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "вити",
+                    "en": "swift"
+                  },
+                  {
+                    "sr": "кас,",
+                    "en": "trot"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l003",
                 "text": "Хеј, овим лугом шетајући се,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Хеј,",
+                    "en": "hey"
+                  },
+                  {
+                    "sr": "овим",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "лугом",
+                    "en": "grove"
+                  },
+                  {
+                    "sr": "шетајући",
+                    "en": "walking"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "myself"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l004",
                 "text": "Арајство сваки беше ми час!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Арајство",
+                    "en": "paradise [unclear source initial]"
+                  },
+                  {
+                    "sr": "сваки",
+                    "en": "each"
+                  },
+                  {
+                    "sr": "беше",
+                    "en": "was"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "час!",
+                    "en": "hour"
+                  }
+                ]
               }
             ]
           },
@@ -9575,22 +10087,110 @@
               {
                 "id": "PV-11493-f19b63cde29b1e58-l005",
                 "text": "Заборавио сам терет и тугу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Заборавио",
+                    "en": "forgotten"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "I have"
+                  },
+                  {
+                    "sr": "терет",
+                    "en": "burden"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тугу,",
+                    "en": "sorrow"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l006",
                 "text": "Мрзост, кајање живота свог;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мрзост,",
+                    "en": "disgust"
+                  },
+                  {
+                    "sr": "кајање",
+                    "en": "regret"
+                  },
+                  {
+                    "sr": "живота",
+                    "en": "of life"
+                  },
+                  {
+                    "sr": "свог;",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l007",
                 "text": "Овде ми сваки листак шапташе:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Овде",
+                    "en": "here"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "сваки",
+                    "en": "every"
+                  },
+                  {
+                    "sr": "листак",
+                    "en": "little leaf"
+                  },
+                  {
+                    "sr": "шапташе:",
+                    "en": "whispered"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l008",
                 "text": "»Надај се, надај! Добар је Бог!«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Надај",
+                    "en": "hope"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself [imperative]"
+                  },
+                  {
+                    "sr": "надај!",
+                    "en": "hope"
+                  },
+                  {
+                    "sr": "Добар",
+                    "en": "good"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "Бог!«",
+                    "en": "God"
+                  }
+                ]
               }
             ]
           },
@@ -9600,22 +10200,114 @@
               {
                 "id": "PV-11493-f19b63cde29b1e58-l009",
                 "text": "А славуј пева, шева припева",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "славуј",
+                    "en": "nightingale"
+                  },
+                  {
+                    "sr": "пева,",
+                    "en": "sings"
+                  },
+                  {
+                    "sr": "шева",
+                    "en": "lark"
+                  },
+                  {
+                    "sr": "припева",
+                    "en": "sings along"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l010",
                 "text": "Рајског певања најлепши пој...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Рајског",
+                    "en": "heavenly"
+                  },
+                  {
+                    "sr": "певања",
+                    "en": "of singing"
+                  },
+                  {
+                    "sr": "најлепши",
+                    "en": "loveliest"
+                  },
+                  {
+                    "sr": "пој...",
+                    "en": "song"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l011",
                 "text": "»Јеси ли срећан?«... питао сам се.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Јеси",
+                    "en": "are you"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "question marker"
+                  },
+                  {
+                    "sr": "срећан?«...",
+                    "en": "happy"
+                  },
+                  {
+                    "sr": "питао",
+                    "en": "asked"
+                  },
+                  {
+                    "sr": "сам",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "се.",
+                    "en": "myself"
+                  }
+                ]
               },
               {
                 "id": "PV-11493-f19b63cde29b1e58-l012",
                 "text": "Срећан сам, срећан!... О, Боже мој!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Срећан",
+                    "en": "happy"
+                  },
+                  {
+                    "sr": "сам,",
+                    "en": "I am"
+                  },
+                  {
+                    "sr": "срећан!...",
+                    "en": "happy"
+                  },
+                  {
+                    "sr": "О,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "Боже",
+                    "en": "God"
+                  },
+                  {
+                    "sr": "мој!",
+                    "en": "my"
+                  }
+                ]
               }
             ]
           }
@@ -9650,7 +10342,139 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1862) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1862) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1862) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-11493-f19b63cde29b1e58",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%82%D0%BE%D0%BA_%D0%B6%D1%83%D0%B1%D0%BE%D1%80%D0%B8...&oldid=20189",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-11493-f19b63cde29b1e58-en-meaning-f810920001.txt",
+        "text_sha256": "f81092000139e51bee773af99e4fbf96172fe36881e13b30d9cc3ba444c85499",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Brook Murmurs…",
+        "card": {
+          "recordId": "poesia:PW-ws-11493",
+          "sourceVersionId": "PV-11493-f19b63cde29b1e58",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%82%D0%BE%D0%BA_%D0%B6%D1%83%D0%B1%D0%BE%D1%80%D0%B8...&oldid=20189",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001",
+          "sha256": "f81092000139e51bee773af99e4fbf96172fe36881e13b30d9cc3ba444c85499",
+          "rightsEvidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%82%D0%BE%D0%BA_%D0%B6%D1%83%D0%B1%D0%BE%D1%80%D0%B8...&oldid=20189; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 108."
+        },
+        "stanzas": [
+          {
+            "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s001",
+            "lines": [
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s001-l001",
+                "text": "A brook murmurs, the forest rustles,",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l001"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s001-l002",
+                "text": "And my heart trembles like a swift trot,",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l002"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s001-l003",
+                "text": "Hey, walking through this grove,",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l003"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s001-l004",
+                "text": "Each hour was paradise to me!",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s002",
+            "lines": [
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s002-l001",
+                "text": "I have forgotten the burden and sorrow,",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l005"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s002-l002",
+                "text": "The disgust and regret of my life;",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l006"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s002-l003",
+                "text": "Here every little leaf whispered to me:",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l007"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s002-l004",
+                "text": "“Hope, hope! God is good!”",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s003",
+            "lines": [
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s003-l001",
+                "text": "And the nightingale sings, the lark sings along",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l009"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s003-l002",
+                "text": "The loveliest song of heavenly singing…",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l010"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s003-l003",
+                "text": "“Are you happy?”… I asked myself.",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l011"
+                ]
+              },
+              {
+                "id": "PV-11493-f19b63cde29b1e58-en-meaning-f810920001-s003-l004",
+                "text": "I am happy, happy!… O my God!",
+                "source_line_ids": [
+                  "PV-11493-f19b63cde29b1e58-l012"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

@@ -5371,22 +5371,114 @@
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l001",
                 "text": "Крвави, суморни, маршем сатрвени,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bloodied",
+                    "sr": "Крвави,"
+                  },
+                  {
+                    "en": "grim",
+                    "sr": "суморни,"
+                  },
+                  {
+                    "en": "by march",
+                    "sr": "маршем"
+                  },
+                  {
+                    "en": "crushed",
+                    "sr": "сатрвени,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l002",
                 "text": "Урвином и кршем ступали су они,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "through crags",
+                    "sr": "Урвином"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "broken rock",
+                    "sr": "кршем"
+                  },
+                  {
+                    "en": "trudged",
+                    "sr": "ступали"
+                  },
+                  {
+                    "en": "have",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "they",
+                    "sr": "они,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l003",
                 "text": "Кад одјекну: „Море\". Тад све у колони",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "rang out",
+                    "sr": "одјекну:"
+                  },
+                  {
+                    "en": "sea",
+                    "sr": "„Море\"."
+                  },
+                  {
+                    "en": "then",
+                    "sr": "Тад"
+                  },
+                  {
+                    "en": "all",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "column",
+                    "sr": "колони"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l004",
                 "text": "Шину електрични удар магновени.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "struck",
+                    "sr": "Шину"
+                  },
+                  {
+                    "en": "electric",
+                    "sr": "електрични"
+                  },
+                  {
+                    "en": "shock",
+                    "sr": "удар"
+                  },
+                  {
+                    "en": "sudden",
+                    "sr": "магновени."
+                  }
+                ]
               }
             ]
           },
@@ -5396,22 +5488,114 @@
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l005",
                 "text": "И борци, лепотом мора опијени,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "fighters",
+                    "sr": "борци,"
+                  },
+                  {
+                    "en": "with beauty",
+                    "sr": "лепотом"
+                  },
+                  {
+                    "en": "of sea",
+                    "sr": "мора"
+                  },
+                  {
+                    "en": "intoxicated",
+                    "sr": "опијени,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l006",
                 "text": "Закликташе силно к'о срећни Тритони...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "shouted",
+                    "sr": "Закликташе"
+                  },
+                  {
+                    "en": "mightily",
+                    "sr": "силно"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "к'о"
+                  },
+                  {
+                    "en": "happy",
+                    "sr": "срећни"
+                  },
+                  {
+                    "en": "Tritons",
+                    "sr": "Тритони..."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l007",
                 "text": "И парипи њини, у зноју и пени,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "steeds",
+                    "sr": "парипи"
+                  },
+                  {
+                    "en": "their",
+                    "sr": "њини,"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "sweat",
+                    "sr": "зноју"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "foam",
+                    "sr": "пени,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l008",
                 "text": "Завришташе бесно. Тешки ескадрони",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "neighed",
+                    "sr": "Завришташе"
+                  },
+                  {
+                    "en": "wildly",
+                    "sr": "бесно."
+                  },
+                  {
+                    "en": "heavy",
+                    "sr": "Тешки"
+                  },
+                  {
+                    "en": "squadrons",
+                    "sr": "ескадрони"
+                  }
+                ]
               }
             ]
           },
@@ -5421,17 +5605,103 @@
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l009",
                 "text": "Уз тутањ и звекет, к'о усов са горе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "Уз"
+                  },
+                  {
+                    "en": "rumble",
+                    "sr": "тутањ"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "clang",
+                    "sr": "звекет,"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "к'о"
+                  },
+                  {
+                    "en": "avalanche",
+                    "sr": "усов"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "mountain",
+                    "sr": "горе,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l010",
                 "text": "Јурнуше низ хриди у радосно море,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "rushed",
+                    "sr": "Јурнуше"
+                  },
+                  {
+                    "en": "down",
+                    "sr": "низ"
+                  },
+                  {
+                    "en": "cliffs",
+                    "sr": "хриди"
+                  },
+                  {
+                    "en": "into",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "joyful",
+                    "sr": "радосно"
+                  },
+                  {
+                    "en": "sea",
+                    "sr": "море,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l011",
                 "text": "К'о јунак у сусрет љубљене девојке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "like",
+                    "sr": "К'о"
+                  },
+                  {
+                    "en": "hero",
+                    "sr": "јунак"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "meet",
+                    "sr": "сусрет"
+                  },
+                  {
+                    "en": "beloved",
+                    "sr": "љубљене"
+                  },
+                  {
+                    "en": "maiden",
+                    "sr": "девојке,"
+                  }
+                ]
               }
             ]
           },
@@ -5441,17 +5711,91 @@
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l012",
                 "text": "И трократно „Ура\" и плотун над водом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "threefold",
+                    "sr": "трократно"
+                  },
+                  {
+                    "en": "hurrah",
+                    "sr": "„Ура\""
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "volley",
+                    "sr": "плотун"
+                  },
+                  {
+                    "en": "over",
+                    "sr": "над"
+                  },
+                  {
+                    "en": "water",
+                    "sr": "водом"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l013",
                 "text": "Објавише земљом и небеским сводом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "proclaimed",
+                    "sr": "Објавише"
+                  },
+                  {
+                    "en": "through earth",
+                    "sr": "земљом"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "heavenly",
+                    "sr": "небеским"
+                  },
+                  {
+                    "en": "vault",
+                    "sr": "сводом"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-ffb4553d48dfd2ec-l014",
                 "text": "Венчање Јадрана и српске тробојке...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "marriage",
+                    "sr": "Венчање"
+                  },
+                  {
+                    "en": "of Adriatic",
+                    "sr": "Јадрана"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "Serbian",
+                    "sr": "српске"
+                  },
+                  {
+                    "en": "tricolor",
+                    "sr": "тробојке..."
+                  }
+                ]
               }
             ]
           }
@@ -5467,7 +5811,158 @@
           "level": "I",
           "edition": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 15.",
           "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
         }
+      },
+      {
+        "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-ffb4553d48dfd2ec",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=58518",
+        "edition_id": "PC-roster-b99def5a1a6c",
+        "text_path": "texts/PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa.txt",
+        "text_sha256": "b499bde8aa9d9e2d76a45e581ab9c5192ef7c273d1f259975cf13d5613153f1a",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Marriage of Serbia and the Adriatic",
+        "card": {
+          "recordId": "poesia:PW-roster-443ea8706cf6",
+          "sourceVersionId": "PV-roster-ffb4553d48dfd2ec",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?oldid=58518",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa",
+          "sha256": "b499bde8aa9d9e2d76a45e581ab9c5192ef7c273d1f259975cf13d5613153f1a",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated; identical source version and SHA-256 verified; cited historical print.; edition reference: Крвави цветови, 3. изд., Јагодина, 1914, стр. 15."
+        },
+        "stanzas": [
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s001",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s001-l001",
+                "text": "Bloodied, grim, crushed by marching,",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s001-l002",
+                "text": "Through crags and broken rock they trudged,",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s001-l003",
+                "text": "When the cry rang out: \"The sea!\" Then all in the column",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s001-l004",
+                "text": "Were struck by a sudden electric shock.",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s002",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s002-l001",
+                "text": "And the fighters, intoxicated by the sea's beauty,",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s002-l002",
+                "text": "Shouted mightily like happy Tritons...",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s002-l003",
+                "text": "And their steeds, covered in sweat and foam,",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s002-l004",
+                "text": "Neighed wildly. The heavy squadrons",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s003",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s003-l001",
+                "text": "With a rumble and clang, like an avalanche from a mountain,",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s003-l002",
+                "text": "Rushed down the cliffs into the joyful sea,",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l010"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s003-l003",
+                "text": "Like a hero to meet the maiden he loves,",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s004",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s004-l001",
+                "text": "And a threefold \"Hurrah\" and a volley over the water",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l012"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s004-l002",
+                "text": "Proclaimed to earth and the heavenly vault",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l013"
+                ]
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-en-meaning-b499bde8aa-s004-l003",
+                "text": "The marriage of the Adriatic and the Serbian tricolor...",
+                "source_line_ids": [
+                  "PV-roster-ffb4553d48dfd2ec-l014"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -5509,22 +6004,134 @@
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l001",
                 "text": "Лежао је рањен, без снаге и маха...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "lay",
+                    "sr": "Лежао"
+                  },
+                  {
+                    "en": "he had",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "wounded",
+                    "sr": "рањен,"
+                  },
+                  {
+                    "en": "without",
+                    "sr": "без"
+                  },
+                  {
+                    "en": "strength",
+                    "sr": "снаге"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "swing",
+                    "sr": "маха..."
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l002",
                 "text": "Пук му преполовљен. Тад крвавом руком",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "regiment",
+                    "sr": "Пук"
+                  },
+                  {
+                    "en": "his",
+                    "sr": "му"
+                  },
+                  {
+                    "en": "halved",
+                    "sr": "преполовљен."
+                  },
+                  {
+                    "en": "then",
+                    "sr": "Тад"
+                  },
+                  {
+                    "en": "with bloodied",
+                    "sr": "крвавом"
+                  },
+                  {
+                    "en": "hand",
+                    "sr": "руком"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l003",
                 "text": "Он докопа трубу, принесе је с муком,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "he",
+                    "sr": "Он"
+                  },
+                  {
+                    "en": "seized",
+                    "sr": "докопа"
+                  },
+                  {
+                    "en": "trumpet",
+                    "sr": "трубу,"
+                  },
+                  {
+                    "en": "raised",
+                    "sr": "принесе"
+                  },
+                  {
+                    "en": "it",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "difficulty",
+                    "sr": "муком,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l004",
                 "text": "И затруби „Јуриш!\" из последњег даха.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "sounded",
+                    "sr": "затруби"
+                  },
+                  {
+                    "en": "charge",
+                    "sr": "„Јуриш!\""
+                  },
+                  {
+                    "en": "from",
+                    "sr": "из"
+                  },
+                  {
+                    "en": "last",
+                    "sr": "последњег"
+                  },
+                  {
+                    "en": "breath",
+                    "sr": "даха."
+                  }
+                ]
               }
             ]
           },
@@ -5534,22 +6141,130 @@
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l005",
                 "text": "И ратници стари, без мане и страха,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "warriors",
+                    "sr": "ратници"
+                  },
+                  {
+                    "en": "old",
+                    "sr": "стари,"
+                  },
+                  {
+                    "en": "without",
+                    "sr": "без"
+                  },
+                  {
+                    "en": "fault",
+                    "sr": "мане"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "fear",
+                    "sr": "страха,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l006",
                 "text": "Ношени тим силним, чудотворним звуком,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "carried",
+                    "sr": "Ношени"
+                  },
+                  {
+                    "en": "by that",
+                    "sr": "тим"
+                  },
+                  {
+                    "en": "mighty",
+                    "sr": "силним,"
+                  },
+                  {
+                    "en": "wondrous",
+                    "sr": "чудотворним"
+                  },
+                  {
+                    "en": "sound",
+                    "sr": "звуком,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l007",
                 "text": "Крвави и страшни, с заставом пред пуком,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "bloodied",
+                    "sr": "Крвави"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "terrible",
+                    "sr": "страшни,"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "flag",
+                    "sr": "заставом"
+                  },
+                  {
+                    "en": "before",
+                    "sr": "пред"
+                  },
+                  {
+                    "en": "regiment",
+                    "sr": "пуком,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l008",
                 "text": "Пођоше на „јуриш\" у облаку праха!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "went",
+                    "sr": "Пођоше"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "charge",
+                    "sr": "„јуриш\""
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "cloud",
+                    "sr": "облаку"
+                  },
+                  {
+                    "en": "of dust",
+                    "sr": "праха!"
+                  }
+                ]
               }
             ]
           },
@@ -5559,17 +6274,99 @@
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l009",
                 "text": "И он виде масе где поново ничу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "saw",
+                    "sr": "виде"
+                  },
+                  {
+                    "en": "masses",
+                    "sr": "масе"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "again",
+                    "sr": "поново"
+                  },
+                  {
+                    "en": "spring up",
+                    "sr": "ничу,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l010",
                 "text": "И како, к'о вихор, крај њега промичу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "how",
+                    "sr": "како,"
+                  },
+                  {
+                    "en": "like",
+                    "sr": "к'о"
+                  },
+                  {
+                    "en": "whirlwind",
+                    "sr": "вихор,"
+                  },
+                  {
+                    "en": "beside",
+                    "sr": "крај"
+                  },
+                  {
+                    "en": "him",
+                    "sr": "њега"
+                  },
+                  {
+                    "en": "sweep past",
+                    "sr": "промичу"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l011",
                 "text": "Оштри бајонети и шињели груби,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "sharp",
+                    "sr": "Оштри"
+                  },
+                  {
+                    "en": "bayonets",
+                    "sr": "бајонети"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "greatcoats",
+                    "sr": "шињели"
+                  },
+                  {
+                    "en": "coarse",
+                    "sr": "груби,"
+                  }
+                ]
               }
             ]
           },
@@ -5579,17 +6376,111 @@
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l012",
                 "text": "И срушен, под каром, где се крв још точи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "fallen",
+                    "sr": "срушен,"
+                  },
+                  {
+                    "en": "under",
+                    "sr": "под"
+                  },
+                  {
+                    "en": "cart",
+                    "sr": "каром,"
+                  },
+                  {
+                    "en": "where",
+                    "sr": "где"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "blood",
+                    "sr": "крв"
+                  },
+                  {
+                    "en": "still",
+                    "sr": "још"
+                  },
+                  {
+                    "en": "flows",
+                    "sr": "точи,"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l013",
                 "text": "Са осмејком благим он заклопи очи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "Са"
+                  },
+                  {
+                    "en": "smile",
+                    "sr": "осмејком"
+                  },
+                  {
+                    "en": "gentle",
+                    "sr": "благим"
+                  },
+                  {
+                    "en": "he",
+                    "sr": "он"
+                  },
+                  {
+                    "en": "closed",
+                    "sr": "заклопи"
+                  },
+                  {
+                    "en": "eyes",
+                    "sr": "очи"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-fe0fcabc3f02fc98-l014",
                 "text": "И заспа занавек, с уснама на труби...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "fell asleep",
+                    "sr": "заспа"
+                  },
+                  {
+                    "en": "forever",
+                    "sr": "занавек,"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "с"
+                  },
+                  {
+                    "en": "lips",
+                    "sr": "уснама"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "trumpet",
+                    "sr": "труби..."
+                  }
+                ]
               }
             ]
           }
@@ -5605,7 +6496,158 @@
           "level": "I",
           "edition": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 12.",
           "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        },
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
         }
+      },
+      {
+        "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-fe0fcabc3f02fc98",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=58516",
+        "edition_id": "PC-roster-fa64b12aa09d",
+        "text_path": "texts/PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f.txt",
+        "text_sha256": "805141661f2dd2481c51126a6e84e90d36da2b137ded5f689411323c1edf65bd",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Trumpeter",
+        "card": {
+          "recordId": "poesia:PW-roster-853a939d80bb",
+          "sourceVersionId": "PV-roster-fe0fcabc3f02fc98",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?oldid=58516",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f",
+          "sha256": "805141661f2dd2481c51126a6e84e90d36da2b137ded5f689411323c1edf65bd",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated; identical source version and SHA-256 verified; cited historical print.; edition reference: Крвави цветови, 3. изд., Јагодина, 1914, стр. 12."
+        },
+        "stanzas": [
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s001",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s001-l001",
+                "text": "He lay wounded, without strength or swing of limb...",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s001-l002",
+                "text": "His regiment halved. Then with a bloodied hand",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s001-l003",
+                "text": "He seized his trumpet, raised it with difficulty,",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s001-l004",
+                "text": "And sounded \"Charge!\" with his dying breath.",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s002",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s002-l001",
+                "text": "And the old warriors, without fault or fear,",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s002-l002",
+                "text": "Carried along by that mighty, wondrous sound,",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s002-l003",
+                "text": "Bloodied and terrible, with a flag before the regiment,",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s002-l004",
+                "text": "Went to the charge in a cloud of dust.",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s003",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s003-l001",
+                "text": "And he saw the masses spring up again,",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s003-l002",
+                "text": "And how, like a whirlwind, beside him swept past",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l010"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s003-l003",
+                "text": "Sharp bayonets and coarse greatcoats,",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s004",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s004-l001",
+                "text": "And fallen, under the cart, where blood still flowed,",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l012"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s004-l002",
+                "text": "With a gentle smile he closed his eyes",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l013"
+                ]
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-en-meaning-805141661f-s004-l003",
+                "text": "And fell asleep forever, his lips on the trumpet.",
+                "source_line_ids": [
+                  "PV-roster-fe0fcabc3f02fc98-l014"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

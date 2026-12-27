@@ -2921,32 +2921,148 @@
               {
                 "id": "PV-1673-6d51160f4223d5cc-l001",
                 "text": "И овај камен земље Србије,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "овај",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "камен",
+                    "en": "stone"
+                  },
+                  {
+                    "sr": "земље",
+                    "en": "of land"
+                  },
+                  {
+                    "sr": "Србије,",
+                    "en": "Serbia"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l002",
                 "text": "Што, претећʼ сунцу, дере кроз облак,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што,",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "претећʼ",
+                    "en": "threatening"
+                  },
+                  {
+                    "sr": "сунцу,",
+                    "en": "the sun"
+                  },
+                  {
+                    "sr": "дере",
+                    "en": "tears"
+                  },
+                  {
+                    "sr": "кроз",
+                    "en": "through"
+                  },
+                  {
+                    "sr": "облак,",
+                    "en": "cloud"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l003",
                 "text": "Суморног чела мрачним борама,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Суморног",
+                    "en": "sombre"
+                  },
+                  {
+                    "sr": "чела",
+                    "en": "forehead"
+                  },
+                  {
+                    "sr": "мрачним",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "борама,",
+                    "en": "wrinkles"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l004",
                 "text": "О вековечности прича далекој,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "вековечности",
+                    "en": "eternity"
+                  },
+                  {
+                    "sr": "прича",
+                    "en": "tells"
+                  },
+                  {
+                    "sr": "далекој,",
+                    "en": "far-off"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l005",
                 "text": "Показујући немом мимиком",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Показујући",
+                    "en": "showing"
+                  },
+                  {
+                    "sr": "немом",
+                    "en": "silent"
+                  },
+                  {
+                    "sr": "мимиком",
+                    "en": "expression"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l006",
                 "text": "Образа свога бразде дубоке.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Образа",
+                    "en": "of face"
+                  },
+                  {
+                    "sr": "свога",
+                    "en": "its own"
+                  },
+                  {
+                    "sr": "бразде",
+                    "en": "furrows"
+                  },
+                  {
+                    "sr": "дубоке.",
+                    "en": "deep"
+                  }
+                ]
               }
             ]
           },
@@ -2956,62 +3072,318 @@
               {
                 "id": "PV-1673-6d51160f4223d5cc-l007",
                 "text": "Векова тамних то су трагови,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Векова",
+                    "en": "of centuries"
+                  },
+                  {
+                    "sr": "тамних",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "these"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "трагови,",
+                    "en": "traces"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l008",
                 "text": "Те црне боре, мрачне пећине;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "црне",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "боре,",
+                    "en": "wrinkles"
+                  },
+                  {
+                    "sr": "мрачне",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "пећине;",
+                    "en": "caves"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l009",
                 "text": "А камен овај, кʼо пирамида",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "камен",
+                    "en": "stone"
+                  },
+                  {
+                    "sr": "овај,",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "кʼо",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "пирамида",
+                    "en": "pyramid"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l010",
                 "text": "Што се из праха диже у небо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "праха",
+                    "en": "dust"
+                  },
+                  {
+                    "sr": "диже",
+                    "en": "rises"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "небо,",
+                    "en": "heaven"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l011",
                 "text": "Костију кршних то је гомила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Костију",
+                    "en": "of bones"
+                  },
+                  {
+                    "sr": "кршних",
+                    "en": "sturdy"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "гомила",
+                    "en": "heap"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l012",
                 "text": "Што су у борби против душмана",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "борби",
+                    "en": "battle"
+                  },
+                  {
+                    "sr": "против",
+                    "en": "against"
+                  },
+                  {
+                    "sr": "душмана",
+                    "en": "enemy"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l013",
                 "text": "Дедови твоји вољно сла́гали,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дедови",
+                    "en": "forefathers"
+                  },
+                  {
+                    "sr": "твоји",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "вољно",
+                    "en": "willingly"
+                  },
+                  {
+                    "sr": "сла́гали,",
+                    "en": "laid together"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l014",
                 "text": "Лепећи крвљу срца рођеног",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Лепећи",
+                    "en": "binding"
+                  },
+                  {
+                    "sr": "крвљу",
+                    "en": "with blood"
+                  },
+                  {
+                    "sr": "срца",
+                    "en": "of heart"
+                  },
+                  {
+                    "sr": "рођеног",
+                    "en": "their own"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l015",
                 "text": "Мишица својих кости сломљене,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мишица",
+                    "en": "of arms"
+                  },
+                  {
+                    "sr": "својих",
+                    "en": "their own"
+                  },
+                  {
+                    "sr": "кости",
+                    "en": "bones"
+                  },
+                  {
+                    "sr": "сломљене,",
+                    "en": "broken"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l016",
                 "text": "Да унуцима спреме бусију,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "унуцима",
+                    "en": "for their grandchildren"
+                  },
+                  {
+                    "sr": "спреме",
+                    "en": "prepare"
+                  },
+                  {
+                    "sr": "бусију,",
+                    "en": "ambush"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l017",
                 "text": "Оклен ће некад смело, презирућʼ,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Оклен",
+                    "en": "whence"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "некад",
+                    "en": "one day"
+                  },
+                  {
+                    "sr": "смело,",
+                    "en": "boldly"
+                  },
+                  {
+                    "sr": "презирућʼ,",
+                    "en": "despising"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l018",
                 "text": "Душмана чекатʼ чете грабљиве.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Душмана",
+                    "en": "enemy's"
+                  },
+                  {
+                    "sr": "чекатʼ",
+                    "en": "await"
+                  },
+                  {
+                    "sr": "чете",
+                    "en": "troops"
+                  },
+                  {
+                    "sr": "грабљиве.",
+                    "en": "predatory"
+                  }
+                ]
               }
             ]
           },
@@ -3021,72 +3393,360 @@
               {
                 "id": "PV-1673-6d51160f4223d5cc-l019",
                 "text": "И само дотле, до тог камена,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "дотле,",
+                    "en": "thus far"
+                  },
+                  {
+                    "sr": "до",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "тог",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "камена,",
+                    "en": "stone"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l020",
                 "text": "До тог бедема,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "До",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "тог",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "бедема,",
+                    "en": "rampart"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l021",
                 "text": "Ногом ћеш ступитʼ, можда, поганом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ногом",
+                    "en": "with foot"
+                  },
+                  {
+                    "sr": "ћеш",
+                    "en": "will you"
+                  },
+                  {
+                    "sr": "ступитʼ,",
+                    "en": "step"
+                  },
+                  {
+                    "sr": "можда,",
+                    "en": "perhaps"
+                  },
+                  {
+                    "sr": "поганом.",
+                    "en": "unholy"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l022",
                 "text": "Дрзнеш ли даље?… Чућеш громове",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дрзнеш",
+                    "en": "dare"
+                  },
+                  {
+                    "sr": "ли",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "даље?…",
+                    "en": "farther"
+                  },
+                  {
+                    "sr": "Чућеш",
+                    "en": "you will hear"
+                  },
+                  {
+                    "sr": "громове",
+                    "en": "thunderbolts"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l023",
                 "text": "Како тишину земље слободне",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Како",
+                    "en": "how"
+                  },
+                  {
+                    "sr": "тишину",
+                    "en": "silence"
+                  },
+                  {
+                    "sr": "земље",
+                    "en": "of land"
+                  },
+                  {
+                    "sr": "слободне",
+                    "en": "free"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l024",
                 "text": "Са грмљавином страшном кидају;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "грмљавином",
+                    "en": "thundering"
+                  },
+                  {
+                    "sr": "страшном",
+                    "en": "dreadful"
+                  },
+                  {
+                    "sr": "кидају;",
+                    "en": "tear"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l025",
                 "text": "Разумећеш их срцем страшљивим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Разумећеш",
+                    "en": "you will understand"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "срцем",
+                    "en": "with heart"
+                  },
+                  {
+                    "sr": "страшљивим",
+                    "en": "fearful"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l026",
                 "text": "Шта ти са смелим гласом говоре,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Шта",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "смелим",
+                    "en": "brave"
+                  },
+                  {
+                    "sr": "гласом",
+                    "en": "voice"
+                  },
+                  {
+                    "sr": "говоре,",
+                    "en": "say"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l027",
                 "text": "Па ћеш о стења тврдом камену",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ћеш",
+                    "en": "will you"
+                  },
+                  {
+                    "sr": "о",
+                    "en": "against"
+                  },
+                  {
+                    "sr": "стења",
+                    "en": "of rocks"
+                  },
+                  {
+                    "sr": "тврдом",
+                    "en": "hard"
+                  },
+                  {
+                    "sr": "камену",
+                    "en": "stone"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l028",
                 "text": "Бријане главе теме ћелаво",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бријане",
+                    "en": "shaven"
+                  },
+                  {
+                    "sr": "главе",
+                    "en": "head's"
+                  },
+                  {
+                    "sr": "теме",
+                    "en": "crown"
+                  },
+                  {
+                    "sr": "ћелаво",
+                    "en": "bald"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l029",
                 "text": "У заносноме страху лупати…",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "заносноме",
+                    "en": "frenzied"
+                  },
+                  {
+                    "sr": "страху",
+                    "en": "fear"
+                  },
+                  {
+                    "sr": "лупати…",
+                    "en": "beat"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l030",
                 "text": "Алʼ један израз, једну мисао,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Алʼ",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "један",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "израз,",
+                    "en": "expression"
+                  },
+                  {
+                    "sr": "једну",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "мисао,",
+                    "en": "thought"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l031",
                 "text": "Чућеш у борбе страшној ломљави:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чућеш",
+                    "en": "you will hear"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "борбе",
+                    "en": "of battle"
+                  },
+                  {
+                    "sr": "страшној",
+                    "en": "terrible"
+                  },
+                  {
+                    "sr": "ломљави:",
+                    "en": "crashing"
+                  }
+                ]
               },
               {
                 "id": "PV-1673-6d51160f4223d5cc-l032",
                 "text": "»Отаџбина је ово Србина!«",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "»Отаџбина",
+                    "en": "homeland"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "ово",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "Србина!«",
+                    "en": "of the Serb"
+                  }
+                ]
               }
             ]
           }
@@ -3121,7 +3781,279 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1875) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1875) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1875) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-1673-6d51160f4223d5cc",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%82%D0%B0%D1%9F%D0%B1%D0%B8%D0%BD%D0%B0&oldid=145486",
+        "edition_id": "PC-9cf7fd88559b",
+        "text_path": "texts/PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680.txt",
+        "text_sha256": "9f4cda1680fb562bb1d703944ef97d82d6392ca35b59b883bbce89237c553666",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "The Homeland",
+        "card": {
+          "recordId": "poesia:PW-ws-1673",
+          "sourceVersionId": "PV-1673-6d51160f4223d5cc",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%82%D0%B0%D1%9F%D0%B1%D0%B8%D0%BD%D0%B0&oldid=145486",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680",
+          "sha256": "9f4cda1680fb562bb1d703944ef97d82d6392ca35b59b883bbce89237c553666",
+          "rightsEvidence": "Historical authorial verses from the cited Wikisource revision. The item explicitly declares the work public domain; digital transcription attributed under CC BY-SA 4.0. No modern editorial annotations reproduced. https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%82%D0%B0%D1%9F%D0%B1%D0%B8%D0%BD%D0%B0&oldid=145486; Đura Jakšić died 1878. Historical 1900 SKZ first collection TOC https://knjigenaklik.rs/pages/knjiga-pesme-knjiga-prva-srpska-knjizevna-zadruga-knjiga-59-izdanje-iz-1900-g-13092 ; scholarly edition bibliography https://doi.fil.bg.ac.rs/pdf/journals/kij/2019/kij-2019-66-2-11.pdf#page=3. Existing exact transcription, identical source version and SHA-256 verified; not independently print-collated.; edition reference: Cited digital source; printed-publication date unverified. ↑ Живановић Ј. 1931. Хронолошке белешке. У: Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 307.\n\n↑ Живановић Ј. 1931. Ђура Јакшић. ЦЕЛОКУПНА ДЕЛА, КЊИГА ПРВА. Народна просвета: Београд. стр. 211—212.\n\n↑ у неким изворима ([1], Читанке за средње школе) могуће је пронаћи и облик тавних"
+        },
+        "stanzas": [
+          {
+            "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s001",
+            "lines": [
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s001-l001",
+                "text": "And this stone of Serbia's land,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l001"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s001-l002",
+                "text": "Which, threatening the sun, tears through the cloud,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l002"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s001-l003",
+                "text": "With the dark wrinkles of its sombre forehead,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l003"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s001-l004",
+                "text": "Tells of far-off eternity,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l004"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s001-l005",
+                "text": "Showing, in silent expression,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l005"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s001-l006",
+                "text": "The deep furrows of its own face.",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002",
+            "lines": [
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l001",
+                "text": "These are the traces of dark centuries,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l007"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l002",
+                "text": "Those black wrinkles, dark caves;",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l008"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l003",
+                "text": "And this stone, like a pyramid",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l009"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l004",
+                "text": "That rises from the dust to heaven,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l010"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l005",
+                "text": "Is a heap of sturdy bones",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l011"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l006",
+                "text": "Which in battle against the enemy",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l012"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l007",
+                "text": "Your forefathers willingly laid together,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l013"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l008",
+                "text": "Binding with the blood of their own hearts",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l014"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l009",
+                "text": "The broken bones of their own arms,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l015"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l010",
+                "text": "To prepare an ambush for their grandchildren,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l016"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l011",
+                "text": "Whence one day, boldly, contemptuously,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l017"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s002-l012",
+                "text": "They will await the enemy's predatory troops.",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l018"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003",
+            "lines": [
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l001",
+                "text": "And only so far, as far as that stone,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l019"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l002",
+                "text": "As far as that rampart,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l020"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l003",
+                "text": "Perhaps you will set your unholy foot.",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l021"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l004",
+                "text": "Dare you go farther?… You will hear thunderbolts",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l022"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l005",
+                "text": "Tearing the silence of a free land",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l023"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l006",
+                "text": "With dreadful reverberation;",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l024"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l007",
+                "text": "Your fearful heart will understand",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l025"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l008",
+                "text": "What they tell you with brave voices,",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l026"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l009",
+                "text": "And against the hard stone of the crags",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l027"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l010",
+                "text": "The bald crown of your shaven head",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l028"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l011",
+                "text": "You will beat in frantic fear…",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l029"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l012",
+                "text": "But one expression, one thought",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l030"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l013",
+                "text": "You will hear in battle's terrible crashing:",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l031"
+                ]
+              },
+              {
+                "id": "PV-1673-6d51160f4223d5cc-en-meaning-9f4cda1680-s003-l014",
+                "text": "“This is the homeland of the Serb!”",
+                "source_line_ids": [
+                  "PV-1673-6d51160f4223d5cc-l032"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

@@ -6033,142 +6033,674 @@
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l002",
                 "text": "Што с' не женим сви ме псују,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "why",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "myself",
+                    "sr": "с'"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "marry",
+                    "sr": "женим"
+                  },
+                  {
+                    "en": "everyone",
+                    "sr": "сви"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "ме"
+                  },
+                  {
+                    "en": "curses",
+                    "sr": "псују,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l003",
                 "text": "Ал' како ћу невољан?",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Ал'"
+                  },
+                  {
+                    "en": "how",
+                    "sr": "како"
+                  },
+                  {
+                    "en": "shall I",
+                    "sr": "ћу"
+                  },
+                  {
+                    "en": "unwilling",
+                    "sr": "невољан?"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l004",
                 "text": "Да девојку себи узмем,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "maiden",
+                    "sr": "девојку"
+                  },
+                  {
+                    "en": "for myself",
+                    "sr": "себи"
+                  },
+                  {
+                    "en": "take",
+                    "sr": "узмем,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l005",
                 "text": "Гди ћу наћи по вољи?",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Гди"
+                  },
+                  {
+                    "en": "shall I",
+                    "sr": "ћу"
+                  },
+                  {
+                    "en": "find",
+                    "sr": "наћи"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "по"
+                  },
+                  {
+                    "en": "liking",
+                    "sr": "вољи?"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l006",
                 "text": "Удовица 'оће владу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "widow",
+                    "sr": "Удовица"
+                  },
+                  {
+                    "en": "wants",
+                    "sr": "'оће"
+                  },
+                  {
+                    "en": "authority",
+                    "sr": "владу,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l007",
                 "text": "С њом се сложит' не могу,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "С"
+                  },
+                  {
+                    "en": "her",
+                    "sr": "њом"
+                  },
+                  {
+                    "en": "myself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "get along",
+                    "sr": "сложит'"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "могу,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l008",
                 "text": "А да стару узмем? красно!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "old",
+                    "sr": "стару"
+                  },
+                  {
+                    "en": "take",
+                    "sr": "узмем?"
+                  },
+                  {
+                    "en": "lovely",
+                    "sr": "красно!"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l009",
                 "text": "Празне кости да глођем.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "empty",
+                    "sr": "Празне"
+                  },
+                  {
+                    "en": "bones",
+                    "sr": "кости"
+                  },
+                  {
+                    "en": "to",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "gnaw",
+                    "sr": "глођем."
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l010",
                 "text": "Да родкиња жена буде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "to",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "fertile",
+                    "sr": "родкиња"
+                  },
+                  {
+                    "en": "wife",
+                    "sr": "жена"
+                  },
+                  {
+                    "en": "be",
+                    "sr": "буде,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l011",
                 "text": "Ко би глоту 'ранио?",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "who",
+                    "sr": "Ко"
+                  },
+                  {
+                    "en": "would",
+                    "sr": "би"
+                  },
+                  {
+                    "en": "crowd",
+                    "sr": "глоту"
+                  },
+                  {
+                    "en": "feed",
+                    "sr": "'ранио?"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l012",
                 "text": "С неродкињом не би племе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "with",
+                    "sr": "С"
+                  },
+                  {
+                    "en": "barren",
+                    "sr": "неродкињом"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "would",
+                    "sr": "би"
+                  },
+                  {
+                    "en": "lineage",
+                    "sr": "племе"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l013",
                 "text": "Моје распространио.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "my",
+                    "sr": "Моје"
+                  },
+                  {
+                    "en": "spread",
+                    "sr": "распространио."
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l014",
                 "text": "'Иљадарка зановета,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "rich woman",
+                    "sr": "'Иљадарка"
+                  },
+                  {
+                    "en": "makes demands",
+                    "sr": "зановета,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l015",
                 "text": "'Оће чешаљ по моди,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "wants",
+                    "sr": "'Оће"
+                  },
+                  {
+                    "en": "comb",
+                    "sr": "чешаљ"
+                  },
+                  {
+                    "en": "according to",
+                    "sr": "по"
+                  },
+                  {
+                    "en": "fashion",
+                    "sr": "моди,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l016",
                 "text": "А сирота мож' и са шњом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "poor woman",
+                    "sr": "сирота"
+                  },
+                  {
+                    "en": "might",
+                    "sr": "мож'"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "with",
+                    "sr": "са"
+                  },
+                  {
+                    "en": "her",
+                    "sr": "шњом"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l017",
                 "text": "Заједно скапат' од глади.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "together",
+                    "sr": "Заједно"
+                  },
+                  {
+                    "en": "perish",
+                    "sr": "скапат'"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "hunger",
+                    "sr": "глади."
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l018",
                 "text": "Неверницу морам тући",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "faithless wife",
+                    "sr": "Неверницу"
+                  },
+                  {
+                    "en": "must",
+                    "sr": "морам"
+                  },
+                  {
+                    "en": "beat",
+                    "sr": "тући"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l019",
                 "text": "Без никакве милости;",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "without",
+                    "sr": "Без"
+                  },
+                  {
+                    "en": "any",
+                    "sr": "никакве"
+                  },
+                  {
+                    "en": "mercy",
+                    "sr": "милости;"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l020",
                 "text": "А да м' опет страсно љуби,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "А"
+                  },
+                  {
+                    "en": "if",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "me",
+                    "sr": "м'"
+                  },
+                  {
+                    "en": "again",
+                    "sr": "опет"
+                  },
+                  {
+                    "en": "passionately",
+                    "sr": "страсно"
+                  },
+                  {
+                    "en": "loves",
+                    "sr": "љуби,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l021",
                 "text": "То је море несито!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "То"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "sea",
+                    "sr": "море"
+                  },
+                  {
+                    "en": "insatiable",
+                    "sr": "несито!"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l022",
                 "text": "Лепушка и друге мами;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "pretty one",
+                    "sr": "Лепушка"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "others",
+                    "sr": "друге"
+                  },
+                  {
+                    "en": "attracts",
+                    "sr": "мами;"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l023",
                 "text": "Ружну морам мрзити;",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "ugly one",
+                    "sr": "Ружну"
+                  },
+                  {
+                    "en": "must",
+                    "sr": "морам"
+                  },
+                  {
+                    "en": "hate",
+                    "sr": "мрзити;"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l024",
                 "text": "Трошљива ми све размеће;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "spendthrift",
+                    "sr": "Трошљива"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "ми"
+                  },
+                  {
+                    "en": "everything",
+                    "sr": "све"
+                  },
+                  {
+                    "en": "scatters",
+                    "sr": "размеће;"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l025",
                 "text": "Тврда, не да ни јести.",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "miser",
+                    "sr": "Тврда,"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "gives",
+                    "sr": "да"
+                  },
+                  {
+                    "en": "even",
+                    "sr": "ни"
+                  },
+                  {
+                    "en": "to eat",
+                    "sr": "јести."
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l026",
                 "text": "Што ћу дакле улар мећат'",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "why",
+                    "sr": "Што"
+                  },
+                  {
+                    "en": "shall I",
+                    "sr": "ћу"
+                  },
+                  {
+                    "en": "therefore",
+                    "sr": "дакле"
+                  },
+                  {
+                    "en": "halter",
+                    "sr": "улар"
+                  },
+                  {
+                    "en": "put",
+                    "sr": "мећат'"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l027",
                 "text": "Без невоље на главу,",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "without",
+                    "sr": "Без"
+                  },
+                  {
+                    "en": "necessity",
+                    "sr": "невоље"
+                  },
+                  {
+                    "en": "on",
+                    "sr": "на"
+                  },
+                  {
+                    "en": "head",
+                    "sr": "главу,"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l028",
                 "text": "Волим 'вако миран остат',",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "prefer",
+                    "sr": "Волим"
+                  },
+                  {
+                    "en": "like this",
+                    "sr": "'вако"
+                  },
+                  {
+                    "en": "peaceful",
+                    "sr": "миран"
+                  },
+                  {
+                    "en": "remain",
+                    "sr": "остат',"
+                  }
+                ]
               },
               {
                 "id": "PV-20248-af0d0ac2870d44a7-l029",
                 "text": "Нек се жени ко 'оће!",
-                "indent": 2
+                "indent": 2,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нек"
+                  },
+                  {
+                    "en": "himself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "marry",
+                    "sr": "жени"
+                  },
+                  {
+                    "en": "who",
+                    "sr": "ко"
+                  },
+                  {
+                    "en": "wishes",
+                    "sr": "'оће!"
+                  }
+                ]
               }
             ]
           }
@@ -6219,7 +6751,241 @@
         ],
         "previous_version_id": "PV-20248-af0d0ac2870d44a7",
         "previous_text_sha256": "af0d0ac2870d44a7639b28b7b494166c2bcf236d0b5266737a751b7f2c2b5cae",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-20248-670c038606be17be",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B0_%D0%B6%D0%B5%D0%BD%D0%B8%D0%B4%D0%B1%D0%B0&oldid=136768",
+        "edition_id": "PC-7d0fb0eecace",
+        "text_path": "texts/PV-20248-670c038606be17be-en-meaning-1adea4daaf.txt",
+        "text_sha256": "1adea4daafbd8eacdb8f8a4630959889970ad72ad05cf00e3bcc27461919cb70",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "My Marriage",
+        "card": {
+          "recordId": "poesia:PW-ws-20248",
+          "sourceVersionId": "PV-20248-670c038606be17be",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B0_%D0%B6%D0%B5%D0%BD%D0%B8%D0%B4%D0%B1%D0%B0&oldid=136768",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-20248-670c038606be17be-en-meaning-1adea4daaf",
+          "sha256": "1adea4daafbd8eacdb8f8a4630959889970ad72ad05cf00e3bcc27461919cb70",
+          "rightsEvidence": "Jovan Sterija Popović died 1856. Authorial poem in expressly cited historical publication; source-specific citation Ова песма је објављена: Уранија 1838 стр. 242 - Серб. Народ. Новине 1838; Јован Стерија Поповић: Целокупна дела, књига 4, страна 16-17, Библиотека српских писаца, Народна просвета.. Existing pinned Wikisource transcription CC BY-SA 4.0, exact source hash verified. Later editorial notes excluded; print not independently collated.; edition reference: Ова песма је објављена: Уранија 1838 стр. 242 - Серб. Народ. Новине 1838; Јован Стерија Поповић: Целокупна дела, књига 4, страна 16-17, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001",
+            "lines": [
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l001",
+                "text": "Everybody curses me because I do not marry,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l002"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l002",
+                "text": "But how can I, unwilling?",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l003"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l003",
+                "text": "If I take a maiden for myself,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l004"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l004",
+                "text": "Where shall I find one to my liking?",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l005"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l005",
+                "text": "A widow wants to rule,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l006"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l006",
+                "text": "I cannot get along with her,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l007"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l007",
+                "text": "But should I take an old woman? Lovely!",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l008"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l008",
+                "text": "To gnaw on empty bones.",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l009"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l009",
+                "text": "Should my wife be fertile,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l010"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l010",
+                "text": "Who would feed the crowd?",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l011"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l011",
+                "text": "With a barren wife my lineage",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l012"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l012",
+                "text": "I would not propagate.",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l013"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l013",
+                "text": "A rich woman keeps making demands,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l014"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l014",
+                "text": "Wants a fashionable comb,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l015"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l015",
+                "text": "And with a poor woman I too might",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l016"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l016",
+                "text": "Starve together.",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l017"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l017",
+                "text": "A faithless wife I must beat",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l018"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l018",
+                "text": "Without any mercy;",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l019"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l019",
+                "text": "And if she loves me passionately instead,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l020"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l020",
+                "text": "It is an insatiable sea!",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l021"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l021",
+                "text": "A pretty one attracts others as well;",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l022"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l022",
+                "text": "An ugly one I must hate;",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l023"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l023",
+                "text": "A spendthrift scatters all I have;",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l024"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l024",
+                "text": "A miser will not even give me food.",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l025"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l025",
+                "text": "Why then should I put a halter",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l026"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l026",
+                "text": "On my head when I need not?",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l027"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l027",
+                "text": "I prefer to remain so peaceful,",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l028"
+                ]
+              },
+              {
+                "id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf-s001-l028",
+                "text": "Let whoever wishes marry!",
+                "source_line_ids": [
+                  "PV-20248-af0d0ac2870d44a7-l029"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [
@@ -11700,22 +12466,94 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l002",
                 "text": "Одлазите, песне моје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "go forth",
+                    "sr": "Одлазите,"
+                  },
+                  {
+                    "en": "poems",
+                    "sr": "песне"
+                  },
+                  {
+                    "en": "my",
+                    "sr": "моје,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l003",
                 "text": "Мога чувства мила чеда,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of my",
+                    "sr": "Мога"
+                  },
+                  {
+                    "en": "feeling",
+                    "sr": "чувства"
+                  },
+                  {
+                    "en": "dear",
+                    "sr": "мила"
+                  },
+                  {
+                    "en": "children",
+                    "sr": "чеда,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l004",
                 "text": "Кол'ко ћете л' трпет' вреда",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "how much",
+                    "sr": "Кол'ко"
+                  },
+                  {
+                    "en": "will you",
+                    "sr": "ћете"
+                  },
+                  {
+                    "en": "indeed",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "endure",
+                    "sr": "трпет'"
+                  },
+                  {
+                    "en": "injury",
+                    "sr": "вреда"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l005",
                 "text": "Од несташних зоља многих!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "from",
+                    "sr": "Од"
+                  },
+                  {
+                    "en": "mischievous",
+                    "sr": "несташних"
+                  },
+                  {
+                    "en": "wasps",
+                    "sr": "зоља"
+                  },
+                  {
+                    "en": "many",
+                    "sr": "многих!"
+                  }
+                ]
               }
             ]
           },
@@ -11725,22 +12563,98 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l006",
                 "text": "Кад љубовно љубов блага",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "lovingly",
+                    "sr": "љубовно"
+                  },
+                  {
+                    "en": "love",
+                    "sr": "љубов"
+                  },
+                  {
+                    "en": "gentle",
+                    "sr": "блага"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l007",
                 "text": "Свом породу прашта мане.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "its own",
+                    "sr": "Свом"
+                  },
+                  {
+                    "en": "offspring",
+                    "sr": "породу"
+                  },
+                  {
+                    "en": "forgives",
+                    "sr": "прашта"
+                  },
+                  {
+                    "en": "faults",
+                    "sr": "мане."
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l008",
                 "text": "Строге јесу очи стране,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "strict",
+                    "sr": "Строге"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "јесу"
+                  },
+                  {
+                    "en": "eyes",
+                    "sr": "очи"
+                  },
+                  {
+                    "en": "of strangers",
+                    "sr": "стране,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l009",
                 "text": "И спев худи мраком казне.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "poem",
+                    "sr": "спев"
+                  },
+                  {
+                    "en": "poor",
+                    "sr": "худи"
+                  },
+                  {
+                    "en": "with darkness",
+                    "sr": "мраком"
+                  },
+                  {
+                    "en": "punish",
+                    "sr": "казне."
+                  }
+                ]
               }
             ]
           },
@@ -11750,22 +12664,90 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l010",
                 "text": "Но нек само Српство траје,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "but",
+                    "sr": "Но"
+                  },
+                  {
+                    "en": "let",
+                    "sr": "нек"
+                  },
+                  {
+                    "en": "only",
+                    "sr": "само"
+                  },
+                  {
+                    "en": "Serbdom",
+                    "sr": "Српство"
+                  },
+                  {
+                    "en": "endure",
+                    "sr": "траје,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l011",
                 "text": "Макар били ваши дани",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "even if",
+                    "sr": "Макар"
+                  },
+                  {
+                    "en": "were",
+                    "sr": "били"
+                  },
+                  {
+                    "en": "your",
+                    "sr": "ваши"
+                  },
+                  {
+                    "en": "days",
+                    "sr": "дани"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l012",
                 "text": "Заборавом претрпани,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "by oblivion",
+                    "sr": "Заборавом"
+                  },
+                  {
+                    "en": "overwhelmed",
+                    "sr": "претрпани,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l013",
                 "text": "Ил' песништва смешна брука.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "or",
+                    "sr": "Ил'"
+                  },
+                  {
+                    "en": "of poetry",
+                    "sr": "песништва"
+                  },
+                  {
+                    "en": "ridiculous",
+                    "sr": "смешна"
+                  },
+                  {
+                    "en": "disgrace",
+                    "sr": "брука."
+                  }
+                ]
               }
             ]
           },
@@ -11775,22 +12757,102 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l014",
                 "text": "Нек судбине стрела свака",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нек"
+                  },
+                  {
+                    "en": "of fate",
+                    "sr": "судбине"
+                  },
+                  {
+                    "en": "arrow",
+                    "sr": "стрела"
+                  },
+                  {
+                    "en": "every",
+                    "sr": "свака"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l015",
                 "text": "О вас боље врх отупи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "upon",
+                    "sr": "О"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "better",
+                    "sr": "боље"
+                  },
+                  {
+                    "en": "point",
+                    "sr": "врх"
+                  },
+                  {
+                    "en": "blunts",
+                    "sr": "отупи,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l016",
                 "text": "Да кад Српству злим приступи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "that",
+                    "sr": "Да"
+                  },
+                  {
+                    "en": "when",
+                    "sr": "кад"
+                  },
+                  {
+                    "en": "to Serbdom",
+                    "sr": "Српству"
+                  },
+                  {
+                    "en": "with evil",
+                    "sr": "злим"
+                  },
+                  {
+                    "en": "approaches",
+                    "sr": "приступи"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l017",
                 "text": "Не узможе ране дати.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "not",
+                    "sr": "Не"
+                  },
+                  {
+                    "en": "can",
+                    "sr": "узможе"
+                  },
+                  {
+                    "en": "wounds",
+                    "sr": "ране"
+                  },
+                  {
+                    "en": "give",
+                    "sr": "дати."
+                  }
+                ]
               }
             ]
           },
@@ -11800,22 +12862,98 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l018",
                 "text": "Наглост, раздор и неслога,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "impetuosity",
+                    "sr": "Наглост,"
+                  },
+                  {
+                    "en": "discord",
+                    "sr": "раздор"
+                  },
+                  {
+                    "en": "and",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "disunity",
+                    "sr": "неслога,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l019",
                 "text": "Праотачне наше клетве",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "ancestral",
+                    "sr": "Праотачне"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наше"
+                  },
+                  {
+                    "en": "curses",
+                    "sr": "клетве"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l020",
                 "text": "Нека у вас траже жертве,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нека"
+                  },
+                  {
+                    "en": "in",
+                    "sr": "у"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "seek",
+                    "sr": "траже"
+                  },
+                  {
+                    "en": "victims",
+                    "sr": "жертве,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l021",
                 "text": "Кад се њима род зарази.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "by them",
+                    "sr": "њима"
+                  },
+                  {
+                    "en": "people",
+                    "sr": "род"
+                  },
+                  {
+                    "en": "infects",
+                    "sr": "зарази."
+                  }
+                ]
               }
             ]
           },
@@ -11825,22 +12963,106 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l022",
                 "text": "Нека Српство буде славно,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нека"
+                  },
+                  {
+                    "en": "Serbdom",
+                    "sr": "Српство"
+                  },
+                  {
+                    "en": "be",
+                    "sr": "буде"
+                  },
+                  {
+                    "en": "glorious",
+                    "sr": "славно,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l023",
                 "text": "Ма се хвала од вас крила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "even if",
+                    "sr": "Ма"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "praise",
+                    "sr": "хвала"
+                  },
+                  {
+                    "en": "from",
+                    "sr": "од"
+                  },
+                  {
+                    "en": "you",
+                    "sr": "вас"
+                  },
+                  {
+                    "en": "hid",
+                    "sr": "крила,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l024",
                 "text": "Та наша је гордост била",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "for",
+                    "sr": "Та"
+                  },
+                  {
+                    "en": "our",
+                    "sr": "наша"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "pride",
+                    "sr": "гордост"
+                  },
+                  {
+                    "en": "been",
+                    "sr": "била"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l025",
                 "text": "Само рода глас узнети.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "only",
+                    "sr": "Само"
+                  },
+                  {
+                    "en": "of people",
+                    "sr": "рода"
+                  },
+                  {
+                    "en": "name",
+                    "sr": "глас"
+                  },
+                  {
+                    "en": "exalt",
+                    "sr": "узнети."
+                  }
+                ]
               }
             ]
           },
@@ -11850,22 +13072,110 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l026",
                 "text": "Нек весело Српство буде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нек"
+                  },
+                  {
+                    "en": "joyful",
+                    "sr": "весело"
+                  },
+                  {
+                    "en": "Serbdom",
+                    "sr": "Српство"
+                  },
+                  {
+                    "en": "be",
+                    "sr": "буде,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l027",
                 "text": "И тако су болне груди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "thus",
+                    "sr": "тако"
+                  },
+                  {
+                    "en": "are",
+                    "sr": "су"
+                  },
+                  {
+                    "en": "painful",
+                    "sr": "болне"
+                  },
+                  {
+                    "en": "breast",
+                    "sr": "груди,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l028",
                 "text": "Где се чувство к песми буди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "where",
+                    "sr": "Где"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "feeling",
+                    "sr": "чувство"
+                  },
+                  {
+                    "en": "toward",
+                    "sr": "к"
+                  },
+                  {
+                    "en": "song",
+                    "sr": "песми"
+                  },
+                  {
+                    "en": "awakens",
+                    "sr": "буди,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l029",
                 "text": "И туга је певцу друга.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "and",
+                    "sr": "И"
+                  },
+                  {
+                    "en": "sorrow",
+                    "sr": "туга"
+                  },
+                  {
+                    "en": "is",
+                    "sr": "је"
+                  },
+                  {
+                    "en": "to singer",
+                    "sr": "певцу"
+                  },
+                  {
+                    "en": "companion",
+                    "sr": "друга."
+                  }
+                ]
               }
             ]
           },
@@ -11875,22 +13185,98 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l030",
                 "text": "Ако л' нежно какво срце",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "if",
+                    "sr": "Ако"
+                  },
+                  {
+                    "en": "indeed",
+                    "sr": "л'"
+                  },
+                  {
+                    "en": "tender",
+                    "sr": "нежно"
+                  },
+                  {
+                    "en": "some",
+                    "sr": "какво"
+                  },
+                  {
+                    "en": "heart",
+                    "sr": "срце"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l031",
                 "text": "Ваш, песмице, звук усхити,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "your",
+                    "sr": "Ваш,"
+                  },
+                  {
+                    "en": "little poems",
+                    "sr": "песмице,"
+                  },
+                  {
+                    "en": "sound",
+                    "sr": "звук"
+                  },
+                  {
+                    "en": "delights",
+                    "sr": "усхити,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l032",
                 "text": "Нека само лепим кити",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нека"
+                  },
+                  {
+                    "en": "only",
+                    "sr": "само"
+                  },
+                  {
+                    "en": "with beauty",
+                    "sr": "лепим"
+                  },
+                  {
+                    "en": "adorns",
+                    "sr": "кити"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l033",
                 "text": "Своје прси, своје нрави.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "its own",
+                    "sr": "Своје"
+                  },
+                  {
+                    "en": "breast",
+                    "sr": "прси,"
+                  },
+                  {
+                    "en": "its own",
+                    "sr": "своје"
+                  },
+                  {
+                    "en": "character",
+                    "sr": "нрави."
+                  }
+                ]
               }
             ]
           },
@@ -11900,22 +13286,106 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l034",
                 "text": "Нек се прође венце слати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "let",
+                    "sr": "Нек"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "cease",
+                    "sr": "прође"
+                  },
+                  {
+                    "en": "wreaths",
+                    "sr": "венце"
+                  },
+                  {
+                    "en": "send",
+                    "sr": "слати,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l035",
                 "text": "Певца жеља та не дражи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "singer",
+                    "sr": "Певца"
+                  },
+                  {
+                    "en": "desire",
+                    "sr": "жеља"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "та"
+                  },
+                  {
+                    "en": "not",
+                    "sr": "не"
+                  },
+                  {
+                    "en": "tempts",
+                    "sr": "дражи,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l036",
                 "text": "Колико ли слава важи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "how much",
+                    "sr": "Колико"
+                  },
+                  {
+                    "en": "indeed",
+                    "sr": "ли"
+                  },
+                  {
+                    "en": "glory",
+                    "sr": "слава"
+                  },
+                  {
+                    "en": "is worth",
+                    "sr": "важи,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l037",
                 "text": "Кад се брза смрт пријави!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "when",
+                    "sr": "Кад"
+                  },
+                  {
+                    "en": "itself",
+                    "sr": "се"
+                  },
+                  {
+                    "en": "swift",
+                    "sr": "брза"
+                  },
+                  {
+                    "en": "death",
+                    "sr": "смрт"
+                  },
+                  {
+                    "en": "appears",
+                    "sr": "пријави!"
+                  }
+                ]
               }
             ]
           },
@@ -11925,22 +13395,98 @@
               {
                 "id": "PV-20249-3b809351e99924cd-l038",
                 "text": "Подизати рода цену,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "raising",
+                    "sr": "Подизати"
+                  },
+                  {
+                    "en": "of people",
+                    "sr": "рода"
+                  },
+                  {
+                    "en": "standing",
+                    "sr": "цену,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l039",
                 "text": "Један спомен нек нас прати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "one",
+                    "sr": "Један"
+                  },
+                  {
+                    "en": "memorial",
+                    "sr": "спомен"
+                  },
+                  {
+                    "en": "let",
+                    "sr": "нек"
+                  },
+                  {
+                    "en": "us",
+                    "sr": "нас"
+                  },
+                  {
+                    "en": "accompanies",
+                    "sr": "прати,"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l040",
                 "text": "Пак и тај ће током спрати",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "yet",
+                    "sr": "Пак"
+                  },
+                  {
+                    "en": "also",
+                    "sr": "и"
+                  },
+                  {
+                    "en": "that",
+                    "sr": "тај"
+                  },
+                  {
+                    "en": "will",
+                    "sr": "ће"
+                  },
+                  {
+                    "en": "with current",
+                    "sr": "током"
+                  },
+                  {
+                    "en": "wash away",
+                    "sr": "спрати"
+                  }
+                ]
               },
               {
                 "id": "PV-20249-3b809351e99924cd-l041",
                 "text": "Повремена нагла река.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "en": "of time",
+                    "sr": "Повремена"
+                  },
+                  {
+                    "en": "swift",
+                    "sr": "нагла"
+                  },
+                  {
+                    "en": "river",
+                    "sr": "река."
+                  }
+                ]
               }
             ]
           }
@@ -11991,7 +13537,370 @@
         ],
         "previous_version_id": "PV-20249-3b809351e99924cd",
         "previous_text_sha256": "3b809351e99924cd0cb4dbbe3201e85cd79f92259886e6a22e88e656c2419b5f",
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact source; not independently human-reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-20249-05092993bb28670e",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B8%D0%BC_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0%D0%BC%D0%B0&oldid=45773",
+        "edition_id": "PC-7d0fb0eecace",
+        "text_path": "texts/PV-20249-05092993bb28670e-en-meaning-4a16eb6499.txt",
+        "text_sha256": "4a16eb6499ca3c0b4799e858e7de098ed295aa1e56a256d8e4122a9c66db3658",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To My Poems",
+        "card": {
+          "recordId": "poesia:PW-ws-20249",
+          "sourceVersionId": "PV-20249-05092993bb28670e",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B8%D0%BC_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0%D0%BC%D0%B0&oldid=45773",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499",
+          "sha256": "4a16eb6499ca3c0b4799e858e7de098ed295aa1e56a256d8e4122a9c66db3658",
+          "rightsEvidence": "Jovan Sterija Popović died 1856. Authorial poem in expressly cited historical publication; source-specific citation Ова песма је објављена: Даворје, Нови Сад, 1854 стр. II. — Даворје I. Народна Библиотека Браће Јовановића св. I стр.�7. Панчево, 1881. — Даворје, Српска Књижевна Задруга књ. 3 стр. 3. Београд, 1892.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 74-75, Библиотека српских писаца, Народна просвета.. Existing pinned Wikisource transcription CC BY-SA 4.0, exact source hash verified. Later editorial notes excluded; print not independently collated.; edition reference: Ова песма је објављена: Даворје, Нови Сад, 1854 стр. II. — Даворје I. Народна Библиотека Браће Јовановића св. I стр.�7. Панчево, 1881. — Даворје, Српска Књижевна Задруга књ. 3 стр. 3. Београд, 1892.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 74-75, Библиотека српских писаца, Народна просвета."
+        },
+        "stanzas": [
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s001",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s001-l001",
+                "text": "Go forth, my poems,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l002"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s001-l002",
+                "text": "Dear children of my feeling,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l003"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s001-l003",
+                "text": "How much injury you will endure",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l004"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s001-l004",
+                "text": "From so many mischievous wasps!",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s002",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s002-l001",
+                "text": "While gentle love lovingly",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l006"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s002-l002",
+                "text": "Forgives its own offspring their faults.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l007"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s002-l003",
+                "text": "The eyes of strangers are strict,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l008"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s002-l004",
+                "text": "And they punish a poor poem with darkness.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s003",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s003-l001",
+                "text": "But let Serbdom only endure,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l010"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s003-l002",
+                "text": "Even if your days should be",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l011"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s003-l003",
+                "text": "Overwhelmed by oblivion,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l012"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s003-l004",
+                "text": "Or a ridiculous disgrace to poetry.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l013"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s004",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s004-l001",
+                "text": "Let every arrow of fate",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l014"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s004-l002",
+                "text": "Blunt its point the better upon you,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l015"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s004-l003",
+                "text": "That when it approaches Serbdom with evil intent",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l016"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s004-l004",
+                "text": "It cannot inflict wounds.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l017"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s005",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s005-l001",
+                "text": "Impetuosity, discord and disunity,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l018"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s005-l002",
+                "text": "Our ancestral curses,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l019"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s005-l003",
+                "text": "Let them seek their victims in you,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l020"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s005-l004",
+                "text": "When the people is infected by them.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s006",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s006-l001",
+                "text": "Let Serbdom be glorious,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l022"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s006-l002",
+                "text": "Even if praise were withheld from you,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l023"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s006-l003",
+                "text": "For our pride was",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l024"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s006-l004",
+                "text": "Only to exalt the people's name.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l025"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s007",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s007-l001",
+                "text": "Let Serbdom be joyful,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l026"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s007-l002",
+                "text": "For the breast is already in pain,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l027"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s007-l003",
+                "text": "Where feeling awakens into song,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l028"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s007-l004",
+                "text": "And sorrow is the singer's companion.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l029"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s008",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s008-l001",
+                "text": "Should some tender heart",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l030"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s008-l002",
+                "text": "Be delighted by your sound, little poems,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l031"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s008-l003",
+                "text": "Let it adorn with beauty alone",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l032"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s008-l004",
+                "text": "Its own breast, its own character.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l033"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s009",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s009-l001",
+                "text": "Let sending wreaths be forgotten,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l034"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s009-l002",
+                "text": "That desire does not tempt the singer,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l035"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s009-l003",
+                "text": "How much after all is glory worth",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l036"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s009-l004",
+                "text": "When swift death appears?",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l037"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s010",
+            "lines": [
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s010-l001",
+                "text": "To raise the people's standing,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l038"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s010-l002",
+                "text": "Let this one memorial accompany us,",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l039"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s010-l003",
+                "text": "Yet that too will be washed away by the current",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l040"
+                ]
+              },
+              {
+                "id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499-s010-l004",
+                "text": "Of time's swift river.",
+                "source_line_ids": [
+                  "PV-20249-3b809351e99924cd-l041"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

@@ -1,0 +1,2962 @@
+[
+  {
+    "id": "PW-roster-bfa34ad96101",
+    "title": "Ој облаци мутна ока",
+    "untitled": false,
+    "author_id": "PA-roster-2002f11a70af",
+    "incipit": "Ој облаци мутна ока,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-294639fef1c886b5",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%98_%D0%BE%D0%B1%D0%BB%D0%B0%D1%86%D0%B8_%D0%BC%D1%83%D1%82%D0%BD%D0%B0_%D0%BE%D0%BA%D0%B0&oldid=134517",
+        "source_title": "Ој облаци мутна ока",
+        "edition_id": "PC-roster-6995853370c1",
+        "year": 1872,
+        "rights": "Аутор умро 1890, штампани извор 1872; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 134517; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-294639fef1c886b5.txt",
+        "text_sha256": "294639fef1c886b5b7d5d07d54db7a11fa1f139121ebf9f8201c8e9ff801d7ed",
+        "stanzas": [
+          {
+            "id": "PV-roster-294639fef1c886b5-s001",
+            "lines": [
+              {
+                "id": "PV-roster-294639fef1c886b5-l001",
+                "text": "Ој облаци мутна ока,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l002",
+                "text": "Што на исток путујете,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l003",
+                "text": "Што и мене не узмете —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l004",
+                "text": "Ја сам дете са истока!?",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l005",
+                "text": "Ви бежите куда које,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l006",
+                "text": "ПО пучини плаветнила,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l007",
+                "text": "Тако беже жеље моје",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l008",
+                "text": "Од недрага до немила.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l009",
+                "text": "Мутна ваша недра крију",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l010",
+                "text": "Воду да нам поља роде,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l011",
+                "text": "Ал’ што моје очи лију",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l012",
+                "text": "Од те воде јади роде,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l013",
+                "text": "Ваша роса мами цвеће",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l014",
+                "text": "Моја само пелен креће",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l015",
+                "text": "Док ваш бијес буром траје",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l016",
+                "text": "Мој — никада не престаје",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l017",
+                "text": "Ајте облаци, ајте ој!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l018",
+                "text": "Журно чила лака скока,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l019",
+                "text": "Ајте, ајте пут истока",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l020",
+                "text": "На истоку дом је мој! —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l021",
+                "text": "Понесте му воде плодне",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l022",
+                "text": "Оросите њиве родне,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l023",
+                "text": "Упрљано — крвљу — тавно",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l024",
+                "text": "Умијте му лице славно;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l025",
+                "text": "Но не носте грома свога,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l026",
+                "text": "Пуцали су громи тамо —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l027",
+                "text": "Већ лахора ви тихога",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l028",
+                "text": "Понесите њему само,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l029",
+                "text": "И још — та још поздрав ој!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-294639fef1c886b5-l030",
+                "text": "Здраво да си роде мој!",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Поповић, С. 1872. Божићни дар. Нови Сад: Српска народна задружна штампарија. стр. 18–19.",
+        "historical_publication": {
+          "citation": "Поповић, С. 1872. Божићни дар. Нови Сад: Српска народна задружна штампарија. стр. 18–19.",
+          "year": 1872,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Поповић, С. 1872. Божићни дар. Нови Сад: Српска народна задружна штампарија. стр. 18–19.",
+          "rightsEvidence": "Аутор умро 1890, штампани извор 1872; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 134517; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-6995853370c1",
+        "version_id": "PV-roster-294639fef1c886b5",
+        "position": 1,
+        "source_label": "Ој облаци мутна ока"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-0e533d372db8",
+    "title": "Хај",
+    "untitled": false,
+    "author_id": "PA-roster-2002f11a70af",
+    "incipit": "Де је србска Војводина?",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-a7ddf886d9bdc89f",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B0%D1%98&oldid=149722",
+        "source_title": "Хај",
+        "edition_id": "PC-roster-53609c9c1c2e",
+        "year": 1861,
+        "rights": "Аутор умро 1890, штампани извор 1861; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 149722; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-a7ddf886d9bdc89f.txt",
+        "text_sha256": "a7ddf886d9bdc89f59e8256ec6393b6ca8e74903d29c984eb9b417176ef8b9ab",
+        "stanzas": [
+          {
+            "id": "PV-roster-a7ddf886d9bdc89f-s001",
+            "lines": [
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l001",
+                "text": "Де је србска Војводина?",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l002",
+                "text": "У Маџарској, ил’ Угарској,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l003",
+                "text": "Или у сну, ил’ на јави —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l004",
+                "text": "У Банату, ил’ у Бачкој,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l005",
+                "text": "Ил’ у Срема старој слави? —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l006",
+                "text": "Није сада тамо, није —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l007",
+                "text": "Већ у души Србадије.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-a7ddf886d9bdc89f-s002",
+            "lines": [
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l008",
+                "text": "Је ли жива Војводина?",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l009",
+                "text": "Жива нам је сарањена —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l010",
+                "text": "Ал’ умрети донде неће,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l011",
+                "text": "Док сва крвца неистече",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l012",
+                "text": "Из јуначка срца њена —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l013",
+                "text": "А то живо срце ди је? —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l014",
+                "text": "У срцама Србадије!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-a7ddf886d9bdc89f-s003",
+            "lines": [
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l015",
+                "text": "Кад ће сијнут’ Војводина?",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l016",
+                "text": "Када правде сунце сијне,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l017",
+                "text": "И устану деца њена",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l018",
+                "text": "Чистом слогом умивена,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l019",
+                "text": "Па загрме од милине:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l020",
+                "text": "Стан’, Будине! стани, мајчин сине!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a7ddf886d9bdc89f-l021",
+                "text": "Ево главе! не дам Војводине!",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Даница, 20. март 1861. Број 8. Година II, стр. 113.",
+        "historical_publication": {
+          "citation": "Даница, 20. март 1861. Број 8. Година II, стр. 113.",
+          "year": 1861,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Даница, 20. март 1861. Број 8. Година II, стр. 113.",
+          "rightsEvidence": "Аутор умро 1890, штампани извор 1861; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 149722; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        },
+        "collection_first_publication_year": 1861
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-53609c9c1c2e",
+        "version_id": "PV-roster-a7ddf886d9bdc89f",
+        "position": 1,
+        "source_label": "Хај"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-0afd2bccb02a",
+    "title": "Сукоб очију",
+    "untitled": false,
+    "author_id": "PA-roster-92e00b6b0ef0",
+    "incipit": "Кад се око сретне с оком,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-346eae081b059ac8",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%83%D0%BA%D0%BE%D0%B1_%D0%BE%D1%87%D0%B8%D1%98%D1%83&oldid=53545",
+        "source_title": "Сукоб очију",
+        "edition_id": "PC-roster-2973a0b0d3e1",
+        "year": 1889,
+        "rights": "Аутор умро 1900, штампани извор 1889; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 53545; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-346eae081b059ac8.txt",
+        "text_sha256": "346eae081b059ac835e73856204b0fb0044d8cee033d5e6326632b51b12af2fc",
+        "stanzas": [
+          {
+            "id": "PV-roster-346eae081b059ac8-s001",
+            "lines": [
+              {
+                "id": "PV-roster-346eae081b059ac8-l001",
+                "text": "Кад се око сретне с оком,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l002",
+                "text": "Кад прос'јече зјена зјену:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l003",
+                "text": "Провру прса чувства током,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l004",
+                "text": "Дигну сласти своју пјену,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l005",
+                "text": "Ум ујагме мисли бајне,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l006",
+                "text": "Слете душу наде рајне.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l007",
+                "text": "Ток малакше крви вреле,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l008",
+                "text": "Сав у леду живот грезне,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l009",
+                "text": "Груд разгрува удар стр'јеле,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l010",
+                "text": "Свака слика виду чезне:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l011",
+                "text": "Ал' два срца љубав сјати,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-346eae081b059ac8-l012",
+                "text": "Па им живот сав позлати. —",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 16.",
+        "historical_publication": {
+          "citation": "Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 16.",
+          "year": 1889,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 16.",
+          "rightsEvidence": "Аутор умро 1900, штампани извор 1889; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 53545; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-2973a0b0d3e1",
+        "version_id": "PV-roster-346eae081b059ac8",
+        "position": 1,
+        "source_label": "Сукоб очију"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-c8c50a45c412",
+    "title": "Јање и чобаница",
+    "untitled": false,
+    "author_id": "PA-roster-92e00b6b0ef0",
+    "incipit": "Чобаница стадо пасла,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-0a8e2d6954127c08",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B0%D1%9A%D0%B5_%D0%B8_%D1%87%D0%BE%D0%B1%D0%B0%D0%BD%D0%B8%D1%86%D0%B0&oldid=64888",
+        "source_title": "Јање и чобаница",
+        "edition_id": "PC-roster-3a65f413fb05",
+        "year": 1889,
+        "rights": "Аутор умро 1900, штампани извор 1889; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 64888; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-0a8e2d6954127c08.txt",
+        "text_sha256": "0a8e2d6954127c08d2d7bf7c36ecdcca0e75ab6b980f2e53c12373df148351fc",
+        "stanzas": [
+          {
+            "id": "PV-roster-0a8e2d6954127c08-s001",
+            "lines": [
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l001",
+                "text": "Чобаница стадо пасла,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l002",
+                "text": "Стадо пасла па заспала",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l003",
+                "text": "На рудини у планини;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l004",
+                "text": "Будило је јање ранче:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l005",
+                "text": "„Устај, устај, чобанице!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l006",
+                "text": "Везак вези, рухо купи;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l007",
+                "text": "Тебе многи просци просе,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l008",
+                "text": "Ал' су љуте варалице:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l009",
+                "text": "Зато, цуро, добро моје!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l010",
+                "text": "Подај своју вјерну руку,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l011",
+                "text": "Само своме љубавнику! —\"",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l012",
+                "text": ",.,,А гдје ми је, јање моје!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l013",
+                "text": "— Пренувши се, она кличе, —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0a8e2d6954127c08-l014",
+                "text": "Да му дадем и срдашце? —\"\"",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 9.",
+        "historical_publication": {
+          "citation": "Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 9.",
+          "year": 1889,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Јован Сундечић: Изабране пјесме, Матица хрватска, Загреб, 1889, страна 9.",
+          "rightsEvidence": "Аутор умро 1900, штампани извор 1889; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 64888; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-3a65f413fb05",
+        "version_id": "PV-roster-0a8e2d6954127c08",
+        "position": 1,
+        "source_label": "Јање и чобаница"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-7506668ca422",
+    "title": "Савјет",
+    "untitled": false,
+    "author_id": "PA-roster-d29d10e5d04a",
+    "incipit": "Видјела си често,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-30ff38506dffdd70",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B0%D0%B2%D1%98%D0%B5%D1%82_%28%D0%9C%D0%B0%D1%82%D0%B8%D1%98%D0%B0_%D0%91%D0%B0%D0%BD%29&oldid=127855",
+        "source_title": "Савјет",
+        "edition_id": "PC-roster-e30c5dc1ff72",
+        "year": 1892,
+        "rights": "Аутор умро 1903, штампани извор 1892; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 127855; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-30ff38506dffdd70.txt",
+        "text_sha256": "30ff38506dffdd706029d1299811af6e5ca570532740f4999e0cb907460dacec",
+        "stanzas": [
+          {
+            "id": "PV-roster-30ff38506dffdd70-s001",
+            "lines": [
+              {
+                "id": "PV-roster-30ff38506dffdd70-l001",
+                "text": "Видјела си често,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l002",
+                "text": "Жељо моја жива,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l003",
+                "text": "Златан, лак облачак",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l004",
+                "text": "Када небом плива.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l005",
+                "text": "Он дражесно сија,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l006",
+                "text": "Ал' одмах се распе",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l007",
+                "text": "Чим га вјетар хладиим",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l008",
+                "text": "Својим дахом заспе.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l009",
+                "text": "Облачку је, душо,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l010",
+                "text": "Наша младост слична",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l011",
+                "text": "Кад љубављу плане,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l012",
+                "text": "И гизда се дична.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l013",
+                "text": "Ој, и ти с' у крилу",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l014",
+                "text": "Љубави уњијај,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l015",
+                "text": "Те младости чашу",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l016",
+                "text": "Чаробну испијај",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l017",
+                "text": "Прије него хладни",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l018",
+                "text": "Вјетар годиница",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l019",
+                "text": "На те пирнув, сво ти",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-30ff38506dffdd70-l020",
+                "text": "Збрише дражи с лица.",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 7.",
+        "historical_publication": {
+          "citation": "Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 7.",
+          "year": 1892,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 7.",
+          "rightsEvidence": "Аутор умро 1903, штампани извор 1892; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 127855; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-e30c5dc1ff72",
+        "version_id": "PV-roster-30ff38506dffdd70",
+        "position": 1,
+        "source_label": "Савјет"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-07f6c1452a18",
+    "title": "Појав на прозору",
+    "untitled": false,
+    "author_id": "PA-roster-d29d10e5d04a",
+    "incipit": "На окрајку облака",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-0e2c2c687103db5c",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%98%D0%B0%D0%B2_%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80%D1%83&oldid=127863",
+        "source_title": "Појав на прозору",
+        "edition_id": "PC-roster-6e59b4c4b6d0",
+        "year": 1892,
+        "rights": "Аутор умро 1903, штампани извор 1892; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 127863; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-0e2c2c687103db5c.txt",
+        "text_sha256": "0e2c2c687103db5c4afece069e4ac72300dfb072d47381ab9105fae8d1382366",
+        "stanzas": [
+          {
+            "id": "PV-roster-0e2c2c687103db5c-s001",
+            "lines": [
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l001",
+                "text": "На окрајку облака",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l002",
+                "text": "Затрептјела звјездица,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l003",
+                "text": "Из ње пала на земљу",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l004",
+                "text": "Пламенита искрица.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-0e2c2c687103db5c-s002",
+            "lines": [
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l005",
+                "text": "Небеса се проломе,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l006",
+                "text": "Те се из њих излије",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l007",
+                "text": "Рајски ромон ваздухом,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l008",
+                "text": "И до земље довије.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-0e2c2c687103db5c-s003",
+            "lines": [
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l009",
+                "text": "То не бјеше звјездица,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l010",
+                "text": "Но дјевојка поносна;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l011",
+                "text": "На мене се с прозора",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l012",
+                "text": "Осм'јехнула милосна;",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-0e2c2c687103db5c-s004",
+            "lines": [
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l013",
+                "text": "Рајски ромон не бјеше.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l014",
+                "text": "Но дјевојчин дивни глас;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l015",
+                "text": "Слушајућ' га моје се",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-0e2c2c687103db5c-l016",
+                "text": "Стопи срце све у слас'.",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 5.",
+        "historical_publication": {
+          "citation": "Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 5.",
+          "year": 1892,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Матија Бан: Различне пјесме, књ. 8, Београд, Српска краљевска академија, 1892, стр. 5.",
+          "rightsEvidence": "Аутор умро 1903, штампани извор 1892; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 127863; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-6e59b4c4b6d0",
+        "version_id": "PV-roster-0e2c2c687103db5c",
+        "position": 1,
+        "source_label": "Појав на прозору"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-68841de9ec35",
+    "title": "Привидни мир",
+    "untitled": false,
+    "author_id": "PA-roster-8dfe5d5a6062",
+    "incipit": "Када ћутим, кад ми вила снева,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-33b2e42fc7a90b2c",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B8%D0%B2%D0%B8%D0%B4%D0%BD%D0%B8_%D0%BC%D0%B8%D1%80&oldid=74756",
+        "source_title": "Привидни мир",
+        "edition_id": "PC-roster-778210c7a0eb",
+        "year": 1870,
+        "rights": "Аутор умро 1890, штампани извор 1870; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 74756; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-33b2e42fc7a90b2c.txt",
+        "text_sha256": "33b2e42fc7a90b2c16c4ab18a71e11183089782d362f9245b045a80b26858249",
+        "stanzas": [
+          {
+            "id": "PV-roster-33b2e42fc7a90b2c-s001",
+            "lines": [
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l001",
+                "text": "Када ћутим, кад ми вила снева,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l002",
+                "text": "Н’јесу моја занјемела уста,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l003",
+                "text": "Нити ми је капа веће пуста.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-33b2e42fc7a90b2c-s002",
+            "lines": [
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l004",
+                "text": "У корица сабља ми почива,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l005",
+                "text": "Не мислите да је захрђала,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l006",
+                "text": "И злотворе сјећи већ престала.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-33b2e42fc7a90b2c-s003",
+            "lines": [
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l007",
+                "text": "У облаку муња се сакрива,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l008",
+                "text": "Гром не грми прије, него л’ сине",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-33b2e42fc7a90b2c-l009",
+                "text": "И не ужди огањ муње сиње.",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Матица, лист за књижевност и забаву, година 5, 1870, стр. 25.",
+        "historical_publication": {
+          "citation": "Матица, лист за књижевност и забаву, година 5, 1870, стр. 25.",
+          "year": 1870,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Матица, лист за књижевност и забаву, година 5, 1870, стр. 25.",
+          "rightsEvidence": "Аутор умро 1890, штампани извор 1870; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 74756; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        },
+        "collection_first_publication_year": 1870
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-778210c7a0eb",
+        "version_id": "PV-roster-33b2e42fc7a90b2c",
+        "position": 1,
+        "source_label": "Привидни мир"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-945211f15b30",
+    "title": "Наше лађе",
+    "untitled": false,
+    "author_id": "PA-roster-8dfe5d5a6062",
+    "incipit": "Ако ј’ зима заледила рјеку",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-6b2aca012584dee4",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%88%D0%B5_%D0%BB%D0%B0%D1%92%D0%B5&oldid=74755",
+        "source_title": "Наше лађе",
+        "edition_id": "PC-roster-778210c7a0eb",
+        "year": 1870,
+        "rights": "Аутор умро 1890, штампани извор 1870; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 74755; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-6b2aca012584dee4.txt",
+        "text_sha256": "6b2aca012584dee46196219133095059607f5d8c4bf4309224f90a39598d2f88",
+        "stanzas": [
+          {
+            "id": "PV-roster-6b2aca012584dee4-s001",
+            "lines": [
+              {
+                "id": "PV-roster-6b2aca012584dee4-l001",
+                "text": "Ако ј’ зима заледила рјеку",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-6b2aca012584dee4-l002",
+                "text": "Н’јесу наше потонуле лађе,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-6b2aca012584dee4-l003",
+                "text": "Доћ’ ће сунце и пред наша врата.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-6b2aca012584dee4-s002",
+            "lines": [
+              {
+                "id": "PV-roster-6b2aca012584dee4-l004",
+                "text": "Лед ће жарко разтопити сунце,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-6b2aca012584dee4-l005",
+                "text": "Рјека наше лађе понијети,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-6b2aca012584dee4-l006",
+                "text": "А злотворске вода однијети.",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Матица, лист за књижевност и забаву, година 5, 1870, стр. 25.",
+        "historical_publication": {
+          "citation": "Матица, лист за књижевност и забаву, година 5, 1870, стр. 25.",
+          "year": 1870,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Матица, лист за књижевност и забаву, година 5, 1870, стр. 25.",
+          "rightsEvidence": "Аутор умро 1890, штампани извор 1870; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 74755; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        },
+        "collection_first_publication_year": 1870
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-778210c7a0eb",
+        "version_id": "PV-roster-6b2aca012584dee4",
+        "position": 2,
+        "source_label": "Наше лађе"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-3b232372523e",
+    "title": "Бледи месец...",
+    "untitled": false,
+    "author_id": "PA-roster-481be9cf257e",
+    "incipit": "Бледи месец сјаји ноћу",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-a5183124a7555fe9",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BB%D0%B5%D0%B4%D0%B8_%D0%BC%D0%B5%D1%81%D0%B5%D1%86...&oldid=115487",
+        "source_title": "Бледи месец...",
+        "edition_id": "PC-roster-f9417f46f9b4",
+        "year": 1865,
+        "rights": "Аутор умро 1864, штампани извор 1865; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 115487; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-a5183124a7555fe9.txt",
+        "text_sha256": "a5183124a7555fe9c6f2db613c725121213ca313f0afd0b2c81d490070529da2",
+        "stanzas": [
+          {
+            "id": "PV-roster-a5183124a7555fe9-s001",
+            "lines": [
+              {
+                "id": "PV-roster-a5183124a7555fe9-l001",
+                "text": "Бледи месец сјаји ноћу",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l002",
+                "text": "Да разагна црна мрака,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l003",
+                "text": "Ал још боље црну тмину",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l004",
+                "text": "Гони са твог лица зрака.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-a5183124a7555fe9-s002",
+            "lines": [
+              {
+                "id": "PV-roster-a5183124a7555fe9-l005",
+                "text": "Зора росу на цвет лије",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l006",
+                "text": "Да још боље замирише,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l007",
+                "text": "Ал’ од цвета мирисније",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l008",
+                "text": "Душа твоја, злато, дише.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-a5183124a7555fe9-s003",
+            "lines": [
+              {
+                "id": "PV-roster-a5183124a7555fe9-l009",
+                "text": "Зора сунце јутром купа",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l010",
+                "text": "Да још јачу светлост даје,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l011",
+                "text": "Ал из ока твога зрака",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l012",
+                "text": "И од сунца светлија је.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-a5183124a7555fe9-s004",
+            "lines": [
+              {
+                "id": "PV-roster-a5183124a7555fe9-l013",
+                "text": "У зоре су лепа уста",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l014",
+                "text": "Руменилом, кажу, цвате,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l015",
+                "text": "Ал од твојих несу лепша,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l016",
+                "text": "Јер пољубцем твоја шапте.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-a5183124a7555fe9-s005",
+            "lines": [
+              {
+                "id": "PV-roster-a5183124a7555fe9-l017",
+                "text": "Ој па кад си тако дивна —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l018",
+                "text": "Анђелчићу умиљати!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l019",
+                "text": "Причекај ме... јоште мало,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-a5183124a7555fe9-l020",
+                "text": "Љуба ћеш се моја звати.",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 21–22.",
+        "historical_publication": {
+          "citation": "Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 21–22.",
+          "year": 1865,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 21–22.",
+          "rightsEvidence": "Аутор умро 1864, штампани извор 1865; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 115487; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-f9417f46f9b4",
+        "version_id": "PV-roster-a5183124a7555fe9",
+        "position": 1,
+        "source_label": "Бледи месец..."
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-00ad7f4cdce8",
+    "title": "Узданем...",
+    "untitled": false,
+    "author_id": "PA-roster-481be9cf257e",
+    "incipit": "Ја срца немам, њега су",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-e93e43308c248205",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A3%D0%B7%D0%B4%D0%B0%D0%BD%D0%B5%D0%BC...&oldid=111823",
+        "source_title": "Узданем...",
+        "edition_id": "PC-roster-ffde6dd887d2",
+        "year": 1865,
+        "rights": "Аутор умро 1864, штампани извор 1865; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 111823; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-e93e43308c248205.txt",
+        "text_sha256": "e93e43308c248205666e201aa0ba87d5a81caacb6e1ae722d0a72c6e58f1da58",
+        "stanzas": [
+          {
+            "id": "PV-roster-e93e43308c248205-s001",
+            "lines": [
+              {
+                "id": "PV-roster-e93e43308c248205-l001",
+                "text": "Ја срца немам, њега су",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l002",
+                "text": "Стопиле те очи две.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l003",
+                "text": "Ја срца немам, њега су",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l004",
+                "text": "Згореле те очи две!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e93e43308c248205-s002",
+            "lines": [
+              {
+                "id": "PV-roster-e93e43308c248205-l005",
+                "text": "Уместо срца грудва је",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l006",
+                "text": "Пепела живот мој,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l007",
+                "text": "А вихар душо лагани,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l008",
+                "text": "Вихар је уздах твој.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e93e43308c248205-s003",
+            "lines": [
+              {
+                "id": "PV-roster-e93e43308c248205-l009",
+                "text": "Узданеш, а уздах лагани",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l010",
+                "text": "Ту грудву срца разнесе,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l011",
+                "text": "Уздах га тији лагани",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l012",
+                "text": "На груди твоје донесе.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e93e43308c248205-s004",
+            "lines": [
+              {
+                "id": "PV-roster-e93e43308c248205-l013",
+                "text": "Узданеш, та само узданеш,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l014",
+                "text": "Тај уздах срце развеје,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l015",
+                "text": "Па на те груди вилине",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e93e43308c248205-l016",
+                "text": "Тај уздах срце посеје!",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 31.",
+        "historical_publication": {
+          "citation": "Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 31.",
+          "year": 1865,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Песме Владимира Васића. Издане на свет након смрти његове. Земун: Штампарија И. К. Сопронова, 1865, стр. 31.",
+          "rightsEvidence": "Аутор умро 1864, штампани извор 1865; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 111823; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-ffde6dd887d2",
+        "version_id": "PV-roster-e93e43308c248205",
+        "position": 1,
+        "source_label": "Узданем..."
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-677daa2ffa36",
+    "title": "Хај!",
+    "untitled": false,
+    "author_id": "PA-roster-122464c29289",
+    "incipit": "Рекао нам бог богова:",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-e71b15ee8a5bb0f5",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B0%D1%98%21&oldid=142178",
+        "source_title": "Хај!",
+        "edition_id": "PC-roster-b6a71f544aae",
+        "year": 1868,
+        "rights": "Аутор умро 1893, штампани извор 1868; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 142178; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-e71b15ee8a5bb0f5.txt",
+        "text_sha256": "e71b15ee8a5bb0f58b3253e10b4ac86e069c433272561a7da036785cc72ba720",
+        "stanzas": [
+          {
+            "id": "PV-roster-e71b15ee8a5bb0f5-s001",
+            "lines": [
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l001",
+                "text": "Рекао нам бог богова:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l002",
+                "text": "У бој, децо, против мрака!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l003",
+                "text": "Не питајте, ко вас гледи,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l004",
+                "text": "Ја вас гледим из облака!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l005",
+                "text": "Ведро чело, рука чила,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l006",
+                "text": "Срце пуно, хај,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l007",
+                "text": "Ко слободу свету љуби",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l008",
+                "text": "Руку руци дај!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e71b15ee8a5bb0f5-s002",
+            "lines": [
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l009",
+                "text": "Слатка песма нас испраћа,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l010",
+                "text": "Слатка уста моле бога:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l011",
+                "text": "Да нам срцу даде сунца,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l012",
+                "text": "А десници грома свога!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l013",
+                "text": "Дружинице, браћо драга,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l014",
+                "text": "Хај, на ноге, хај,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l015",
+                "text": "Далеки су пути наши,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l016",
+                "text": "Устани, устај!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e71b15ee8a5bb0f5-s003",
+            "lines": [
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l017",
+                "text": "Ко ће братски: брат смо њему!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l018",
+                "text": "Ко душмански: душман смо му!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l019",
+                "text": "Нека стеже црни ланац,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l020",
+                "text": "Пустиће га нашем грому!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l021",
+                "text": "Барјактару барјак дижи,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l022",
+                "text": "Хајде право, хај,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l023",
+                "text": "Оклен чујеш понајдубљи",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e71b15ee8a5bb0f5-l024",
+                "text": "Ропски уздисај!",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Вила, 25. јануара 1868. Бр. 3, год. IV, стр. 49.",
+        "historical_publication": {
+          "citation": "Вила, 25. јануара 1868. Бр. 3, год. IV, стр. 49.",
+          "year": 1868,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Вила, 25. јануара 1868. Бр. 3, год. IV, стр. 49.",
+          "rightsEvidence": "Аутор умро 1893, штампани извор 1868; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 142178; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        },
+        "collection_first_publication_year": 1868
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-b6a71f544aae",
+        "version_id": "PV-roster-e71b15ee8a5bb0f5",
+        "position": 1,
+        "source_label": "Хај!"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-ae60b44743e5",
+    "title": "Деспотова ћерка",
+    "untitled": false,
+    "author_id": "PA-roster-122464c29289",
+    "incipit": "Једно племе — сто владара,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-13e70e91302f04ba",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B5%D1%81%D0%BF%D0%BE%D1%82%D0%BE%D0%B2%D0%B0_%D1%9B%D0%B5%D1%80%D0%BA%D0%B0&oldid=143010",
+        "source_title": "Деспотова ћерка",
+        "edition_id": "PC-roster-f82018b83575",
+        "year": 1871,
+        "rights": "Аутор умро 1893, штампани извор 1871; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 143010; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила.",
+        "text_path": "texts/PV-roster-13e70e91302f04ba.txt",
+        "text_sha256": "13e70e91302f04ba91281392b86e493a243c22c6d084eb0a2dc5a3044247d0ce",
+        "stanzas": [
+          {
+            "id": "PV-roster-13e70e91302f04ba-s001",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l001",
+                "text": "Једно племе — сто владара,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l002",
+                "text": "Једно стадо — сто чувара!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l003",
+                "text": "Док са кером кер се прео",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l004",
+                "text": "На јагањце курјак сео!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-13e70e91302f04ba-s002",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l005",
+                "text": "Ој, робови, стадо худо,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l006",
+                "text": "Ошишано, измужено!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l007",
+                "text": "Куда вам се чувар ден’о,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l008",
+                "text": "Ком продасте себе лудо!…",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-13e70e91302f04ba-s003",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l009",
+                "text": "Робови су бледи, наги,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l010",
+                "text": "Остала им душа сама —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l011",
+                "text": "Крај њих шеће царско чедо",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l012",
+                "text": "У златнима кочијама.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-13e70e91302f04ba-s004",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l013",
+                "text": "На својега заручника",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l014",
+                "text": "Слађано се осмејкује,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l015",
+                "text": "Скида гривне и ђердане,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l016",
+                "text": "Па беднима добацује.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-13e70e91302f04ba-s005",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l017",
+                "text": "А паћеник руку пружа,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l018",
+                "text": "Ал’ је главу земљи саг’о,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l019",
+                "text": "Па кроз клетву злобно шапље:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l020",
+                "text": "Благо њојзи… благо, благо!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-13e70e91302f04ba-s006",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l021",
+                "text": "Опет шеће царско чедо",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l022",
+                "text": "У златнима кочијама,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l023",
+                "text": "Ал’ јој нема заручника —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l024",
+                "text": "Бог зна где га крије тама!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-13e70e91302f04ba-s007",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l025",
+                "text": "Новом иде заручнику,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l026",
+                "text": "Душманскоме црном цару,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l027",
+                "text": "Да искупи пољупцима",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l028",
+                "text": "Златан престо оцу стару.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-13e70e91302f04ba-s008",
+            "lines": [
+              {
+                "id": "PV-roster-13e70e91302f04ba-l029",
+                "text": "Гледи бедне — њима оста",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l030",
+                "text": "Барем срце у грудима,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l031",
+                "text": "Па приклања бледу главу:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-13e70e91302f04ba-l032",
+                "text": "Благо њима.... благо њима....",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Млада Србадија, 30. јула 1871. Бр. 18, год. II, стр. 270.",
+        "historical_publication": {
+          "citation": "Млада Србадија, 30. јула 1871. Бр. 18, год. II, стр. 270.",
+          "year": 1871,
+          "scope": "Historical printed source as cited by the exact Wikisource item; first printing not asserted unless independently stated."
+        },
+        "card": {
+          "level": "I",
+          "edition": "Млада Србадија, 30. јула 1871. Бр. 18, год. II, стр. 270.",
+          "rightsEvidence": "Аутор умро 1893, штампани извор 1871; изричита ознака ЈВ-аутор на Викизворнику. Препис Викизворника CC BY-SA 4.0, трајна ревизија 143010; пренет само песнички текст, не уреднички апарат. Нема независне колације факсимила."
+        },
+        "collection_first_publication_year": 1871
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-f82018b83575",
+        "version_id": "PV-roster-13e70e91302f04ba",
+        "position": 1,
+        "source_label": "Деспотова ћерка"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-9b00cbd6d2fd",
+    "title": "Под ружицом",
+    "untitled": false,
+    "author_id": "PA-acta-f2e78cc77278",
+    "incipit": "Ох, како пријатно",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-e548aec2068dc267",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=69884",
+        "source_title": "Под ружицом",
+        "edition_id": "PC-roster-014dd386ac41",
+        "year": 1896,
+        "rights": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated",
+        "text_path": "texts/PV-roster-e548aec2068dc267.txt",
+        "text_sha256": "e548aec2068dc26798fb2823e432ea47d8556b00ea3fe67b218053e2c154b2c4",
+        "stanzas": [
+          {
+            "id": "PV-roster-e548aec2068dc267-s001",
+            "lines": [
+              {
+                "id": "PV-roster-e548aec2068dc267-l001",
+                "text": "Ох, како пријатно",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l002",
+                "text": "Лахки лахор пири,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l003",
+                "text": "А како ли слатко",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l004",
+                "text": "Румен-ружа мири!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e548aec2068dc267-s002",
+            "lines": [
+              {
+                "id": "PV-roster-e548aec2068dc267-l005",
+                "text": "Како ли је дивно",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l006",
+                "text": "У том перивоју,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l007",
+                "text": "Ђе славујак сјетни",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l008",
+                "text": "Пјева пјесму своју!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e548aec2068dc267-s003",
+            "lines": [
+              {
+                "id": "PV-roster-e548aec2068dc267-l009",
+                "text": "Тек што вјетар дуну",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l010",
+                "text": "И подиже грање,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l011",
+                "text": "Под ружом ми бл’јесну",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l012",
+                "text": "Моје миловање.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e548aec2068dc267-s004",
+            "lines": [
+              {
+                "id": "PV-roster-e548aec2068dc267-l013",
+                "text": "У слатком се санку",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l014",
+                "text": "Тио осмјехива —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l015",
+                "text": "Ко зна! Можда сада",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l016",
+                "text": "Баш о мени снива.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e548aec2068dc267-s005",
+            "lines": [
+              {
+                "id": "PV-roster-e548aec2068dc267-l017",
+                "text": "— Зар њу да не љубнем,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l018",
+                "text": "Срцу да одолим?",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l019",
+                "text": "Ма да је и анђ’о",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l020",
+                "text": "Брани мачем голим?",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e548aec2068dc267-s006",
+            "lines": [
+              {
+                "id": "PV-roster-e548aec2068dc267-l021",
+                "text": "Задрхта ми срце",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l022",
+                "text": "К’о листак на ружи,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l023",
+                "text": "Кад ми тако врео",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l024",
+                "text": "Први пољуб пружи...",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-e548aec2068dc267-s007",
+            "lines": [
+              {
+                "id": "PV-roster-e548aec2068dc267-l025",
+                "text": "Затим као вила",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l026",
+                "text": "Од мене се вину, —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l027",
+                "text": "Санче! Слатки санче",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-e548aec2068dc267-l028",
+                "text": "Ала брзо мину!",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Зора, год. I (1896), стр. 243.",
+        "historical_publication": {
+          "citation": "Зора, год. I (1896), стр. 243.",
+          "year": 1896,
+          "scope": "Historical source as cited on exact Wikisource item; first printing not asserted."
+        },
+        "source_structure_note": "Line breaks preserved from Wikisource; stanza grouping by source blank lines/form where identifiable; recheck source HTML if possible.",
+        "card": {
+          "level": "I",
+          "edition": "Зора, год. I (1896), стр. 243.",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-014dd386ac41",
+        "version_id": "PV-roster-e548aec2068dc267",
+        "position": 1,
+        "source_label": "Под ружицом"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-443ea8706cf6",
+    "title": "Венчање Србије и Адрије",
+    "untitled": false,
+    "author_id": "PA-roster-a1bb06129935",
+    "incipit": "Крвави, суморни, маршем сатрвени,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-ffb4553d48dfd2ec",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=58518",
+        "source_title": "Венчање Србије и Адрије",
+        "edition_id": "PC-roster-b99def5a1a6c",
+        "year": 1914,
+        "rights": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated",
+        "text_path": "texts/PV-roster-ffb4553d48dfd2ec.txt",
+        "text_sha256": "ffb4553d48dfd2ec291f4027b62f74037d91cefb82c1e5eabf7d92db84a993eb",
+        "stanzas": [
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-s001",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l001",
+                "text": "Крвави, суморни, маршем сатрвени,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l002",
+                "text": "Урвином и кршем ступали су они,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l003",
+                "text": "Кад одјекну: „Море\". Тад све у колони",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l004",
+                "text": "Шину електрични удар магновени.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-s002",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l005",
+                "text": "И борци, лепотом мора опијени,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l006",
+                "text": "Закликташе силно к'о срећни Тритони...",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l007",
+                "text": "И парипи њини, у зноју и пени,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l008",
+                "text": "Завришташе бесно. Тешки ескадрони",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-s003",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l009",
+                "text": "Уз тутањ и звекет, к'о усов са горе,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l010",
+                "text": "Јурнуше низ хриди у радосно море,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l011",
+                "text": "К'о јунак у сусрет љубљене девојке,",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-ffb4553d48dfd2ec-s004",
+            "lines": [
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l012",
+                "text": "И трократно „Ура\" и плотун над водом",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l013",
+                "text": "Објавише земљом и небеским сводом",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-ffb4553d48dfd2ec-l014",
+                "text": "Венчање Јадрана и српске тробојке...",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 15.",
+        "historical_publication": {
+          "citation": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 15.",
+          "year": 1914,
+          "scope": "Historical source as cited on exact Wikisource item; first printing not asserted."
+        },
+        "source_structure_note": "Line breaks preserved from Wikisource; stanza grouping by source blank lines/form where identifiable; recheck source HTML if possible.",
+        "card": {
+          "level": "I",
+          "edition": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 15.",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-b99def5a1a6c",
+        "version_id": "PV-roster-ffb4553d48dfd2ec",
+        "position": 1,
+        "source_label": "Венчање Србије и Адрије"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-853a939d80bb",
+    "title": "Трубач",
+    "untitled": false,
+    "author_id": "PA-roster-a1bb06129935",
+    "incipit": "Лежао је рањен, без снаге и маха...",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-fe0fcabc3f02fc98",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=58516",
+        "source_title": "Трубач",
+        "edition_id": "PC-roster-fa64b12aa09d",
+        "year": 1914,
+        "rights": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated",
+        "text_path": "texts/PV-roster-fe0fcabc3f02fc98.txt",
+        "text_sha256": "fe0fcabc3f02fc9891ed6e9d5b6b620f784e2b0b0769169b092cf74cd555e7fc",
+        "stanzas": [
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-s001",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l001",
+                "text": "Лежао је рањен, без снаге и маха...",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l002",
+                "text": "Пук му преполовљен. Тад крвавом руком",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l003",
+                "text": "Он докопа трубу, принесе је с муком,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l004",
+                "text": "И затруби „Јуриш!\" из последњег даха.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-s002",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l005",
+                "text": "И ратници стари, без мане и страха,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l006",
+                "text": "Ношени тим силним, чудотворним звуком,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l007",
+                "text": "Крвави и страшни, с заставом пред пуком,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l008",
+                "text": "Пођоше на „јуриш\" у облаку праха!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-s003",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l009",
+                "text": "И он виде масе где поново ничу,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l010",
+                "text": "И како, к'о вихор, крај њега промичу",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l011",
+                "text": "Оштри бајонети и шињели груби,",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-fe0fcabc3f02fc98-s004",
+            "lines": [
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l012",
+                "text": "И срушен, под каром, где се крв још точи,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l013",
+                "text": "Са осмејком благим он заклопи очи",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fe0fcabc3f02fc98-l014",
+                "text": "И заспа занавек, с уснама на труби...",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 12.",
+        "historical_publication": {
+          "citation": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 12.",
+          "year": 1914,
+          "scope": "Historical source as cited on exact Wikisource item; first printing not asserted."
+        },
+        "source_structure_note": "Line breaks preserved from Wikisource; stanza grouping by source blank lines/form where identifiable; recheck source HTML if possible.",
+        "card": {
+          "level": "I",
+          "edition": "Крвави цветови, 3. изд., Јагодина, 1914, стр. 12.",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-fa64b12aa09d",
+        "version_id": "PV-roster-fe0fcabc3f02fc98",
+        "position": 1,
+        "source_label": "Трубач"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-643c3d5c96b7",
+    "title": "Пут у завичај",
+    "untitled": false,
+    "author_id": "PA-roster-c91edeb2abe4",
+    "incipit": "Плови, плови, моја лаћо,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-b397c764706a621f",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=63429",
+        "source_title": "Пут у завичај",
+        "edition_id": "PC-roster-81b38a3c01cc",
+        "year": 1920,
+        "rights": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated",
+        "text_path": "texts/PV-roster-b397c764706a621f.txt",
+        "text_sha256": "b397c764706a621f7688e4e8c9128f6fa486bc558402aa6085dc7a146bffb4c3",
+        "stanzas": [
+          {
+            "id": "PV-roster-b397c764706a621f-s001",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-l001",
+                "text": "Плови, плови, моја лаћо,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l002",
+                "text": "    Напред, брже, хај!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l003",
+                "text": "Плови, плови, само право —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l004",
+                "text": "    У мој завичај!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-s002",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-l005",
+                "text": "О, не бој се страшне буре",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l006",
+                "text": "    Ни валова бес,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l007",
+                "text": "Ни хујања силног ветра,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l008",
+                "text": "    Ни громова трес!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-s003",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-l009",
+                "text": "Преко мора широкога",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l010",
+                "text": "    Трепти једрилом,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l011",
+                "text": "Сеци воду, право плови",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l012",
+                "text": "    Завичају мом.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-s004",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-l013",
+                "text": "Напред само, моја лађо,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l014",
+                "text": "    Сеци, ломи вал —",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l015",
+                "text": "Ено и сам своме хита",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l016",
+                "text": "    Завичају ждрал!",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-s005",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-l017",
+                "text": "Хајде, хајде, моја лађо,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l018",
+                "text": "    Нигде ми не стај,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l019",
+                "text": "Јер одавно нисам вид'о",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l020",
+                "text": "    Мили завичај.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-b397c764706a621f-s006",
+            "lines": [
+              {
+                "id": "PV-roster-b397c764706a621f-l021",
+                "text": "Плови, плови, моја лађо,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l022",
+                "text": "    Плови брже хај!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l023",
+                "text": "Однеси ме право у мој",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-b397c764706a621f-l024",
+                "text": "    Мили завичај!",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Песме, Социјалистичка издавачка књижара Туцовић, Београд, 1920, стр. 1; written 1892.",
+        "historical_publication": {
+          "citation": "Песме, Социјалистичка издавачка књижара Туцовић, Београд, 1920, стр. 1; written 1892.",
+          "year": 1920,
+          "scope": "Historical source as cited on exact Wikisource item; first printing not asserted."
+        },
+        "source_structure_note": "Line breaks preserved from Wikisource; stanza grouping by source blank lines/form where identifiable; recheck source HTML if possible.",
+        "card": {
+          "level": "I",
+          "edition": "Песме, Социјалистичка издавачка књижара Туцовић, Београд, 1920, стр. 1; written 1892.",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-81b38a3c01cc",
+        "version_id": "PV-roster-b397c764706a621f",
+        "position": 1,
+        "source_label": "Пут у завичај"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-070e03bfff39",
+    "title": "Она",
+    "untitled": false,
+    "author_id": "PA-roster-0e59e3b073af",
+    "incipit": "Гледала је у дубокој ноћи",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-8a9c88222f5f56a7",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=57058",
+        "source_title": "Она",
+        "edition_id": "PC-roster-71edb014dbff",
+        "year": 1922,
+        "rights": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated",
+        "text_path": "texts/PV-roster-8a9c88222f5f56a7.txt",
+        "text_sha256": "8a9c88222f5f56a783077d3858e704dba83c0e833a2c4207ba76240fa1df65f9",
+        "stanzas": [
+          {
+            "id": "PV-roster-8a9c88222f5f56a7-s001",
+            "lines": [
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l001",
+                "text": "Гледала је у дубокој ноћи",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l002",
+                "text": "   Црно небо пуно вечне тајне,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l003",
+                "text": "На очи јој две звезде слетеше",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l004",
+                "text": "   За то су јој очи тако сјајне.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-8a9c88222f5f56a7-s002",
+            "lines": [
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l005",
+                "text": "Љубила се са ружицом младом",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l006",
+                "text": "   Кад се јутром у леји развија",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l007",
+                "text": "Па јој листак па уснице оста,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l008",
+                "text": "   За то су јој уста руменија.",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-8a9c88222f5f56a7-s003",
+            "lines": [
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l009",
+                "text": "Гледала је када облак букне",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l010",
+                "text": "   Муња суне, храст доле обори,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l011",
+                "text": "Па када је на ме погледала",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-8a9c88222f5f56a7-l012",
+                "text": "   Моје срце у пепео створи.",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Песме, СКЗ, Београд, 1922, стр. 9.",
+        "historical_publication": {
+          "citation": "Песме, СКЗ, Београд, 1922, стр. 9.",
+          "year": 1922,
+          "scope": "Historical source as cited on exact Wikisource item; first printing not asserted."
+        },
+        "source_structure_note": "Line breaks preserved from Wikisource; stanza grouping by source blank lines/form where identifiable; recheck source HTML if possible.",
+        "card": {
+          "level": "I",
+          "edition": "Песме, СКЗ, Београд, 1922, стр. 9.",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-71edb014dbff",
+        "version_id": "PV-roster-8a9c88222f5f56a7",
+        "position": 1,
+        "source_label": "Она"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-8e1ff99633a4",
+    "title": "Растанак",
+    "untitled": false,
+    "author_id": "PA-roster-0e59e3b073af",
+    "incipit": "На растанку њена мила рука",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-fcdbb7fe8b3b9f69",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=57061",
+        "source_title": "Растанак",
+        "edition_id": "PC-roster-fee046b26d59",
+        "year": 1922,
+        "rights": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated",
+        "text_path": "texts/PV-roster-fcdbb7fe8b3b9f69.txt",
+        "text_sha256": "fcdbb7fe8b3b9f69f8726afe48491047cad0a5dde6c15a76cecb43cffee69bb0",
+        "stanzas": [
+          {
+            "id": "PV-roster-fcdbb7fe8b3b9f69-s001",
+            "lines": [
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l001",
+                "text": "На растанку њена мила рука",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l002",
+                "text": "   Са уздахом спомен ми је дала,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l003",
+                "text": "Позна цвећа два увела струка",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l004",
+                "text": "   Што је кришом у башти узбрала,",
+                "indent": 0
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-fcdbb7fe8b3b9f69-s002",
+            "lines": [
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l005",
+                "text": "Тако ветар, кад лето прецвета",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l006",
+                "text": "   Небом пођу јесењи облаци,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l007",
+                "text": "С жута грма, са гола дрвета",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-fcdbb7fe8b3b9f69-l008",
+                "text": "   Мртав листак на праг нам добаци.",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Песме, СКЗ, Београд, 1922, стр. 12.",
+        "historical_publication": {
+          "citation": "Песме, СКЗ, Београд, 1922, стр. 12.",
+          "year": 1922,
+          "scope": "Historical source as cited on exact Wikisource item; first printing not asserted."
+        },
+        "source_structure_note": "Line breaks preserved from Wikisource; stanza grouping by source blank lines/form where identifiable; recheck source HTML if possible.",
+        "card": {
+          "level": "I",
+          "edition": "Песме, СКЗ, Београд, 1922, стр. 12.",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-fee046b26d59",
+        "version_id": "PV-roster-fcdbb7fe8b3b9f69",
+        "position": 1,
+        "source_label": "Растанак"
+      }
+    ]
+  },
+  {
+    "id": "PW-roster-b83dd9f51d39",
+    "title": "На моме гробу",
+    "untitled": false,
+    "author_id": "PA-roster-c91edeb2abe4",
+    "incipit": "Кроз тамни вео судбе видећеш слику своју,",
+    "period": null,
+    "form_ids": [],
+    "theme_ids": [],
+    "metre_ids": [],
+    "versions": [
+      {
+        "id": "PV-roster-49f99a46fd5d7603",
+        "language": "sr",
+        "kind": "source",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?oldid=63441",
+        "source_title": "На моме гробу",
+        "edition_id": "PC-roster-9d02d3ea80ea",
+        "year": 1920,
+        "rights": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated",
+        "text_path": "texts/PV-roster-49f99a46fd5d7603.txt",
+        "text_sha256": "49f99a46fd5d7603f4fd0b03f5b3877f4953fbd4c8f8e076d611c0005399e210",
+        "stanzas": [
+          {
+            "id": "PV-roster-49f99a46fd5d7603-s001",
+            "lines": [
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l001",
+                "text": "Кроз тамни вео судбе видећеш слику своју,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l002",
+                "text": "У вечност тамну тоне, будућност где је скрива,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l003",
+                "text": "И душа слике ове с твојим се срцем слива:",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l004",
+                "text": "     У светло тамну боју,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l005",
+                "text": "     Те кружи слику твоју.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l006",
+                "text": "А насред слике црним словима речи стоје;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l007",
+                "text": "Гледнеш ли боље тамо — читаћеш име своје,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l008",
+                "text": "Рука их среза смртна, спомен спомена жива,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l009",
+                "text": "Да име твоје живи грешноме овом свету,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l010",
+                "text": "Туга и жалост да ти мирисне венце плету,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l011",
+                "text": "     Ал' боја тамнија бива",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l012",
+                "text": "     И слика све се скрива...",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l013",
+                "text": "И, најзад, време коло обрне брзо своје,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l014",
+                "text": "Гледнеш кроз вео судбе: збрисано име твоје! ...",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l015",
+                "text": "Душа ти тражи светлост; светлост у мраку тоне!",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l016",
+                "text": "Вео све гушћи бива, будућност све тамнија;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l017",
+                "text": "Душа у мраку стоји, тамо се амо нија,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l018",
+                "text": "     Дуси је свуда гоне,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l019",
+                "text": "     И најзад она клоне!...",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l020",
+                "text": "Прошлост је озго склопи... Обрће коло време;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l021",
+                "text": "Душа ти вечност снива, не носи света бреме,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l022",
+                "text": "И место твог имена — о, онде цвеће мири,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l023",
+                "text": "И краси лишћем место, где име твоје стаја,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l024",
+                "text": "А изнад цвећа птичијим песмама нема краја,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l025",
+                "text": "     А лахор тихо пири,",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l026",
+                "text": "     И мирис песму шири.",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l027",
+                "text": "Природа ту их стави — спомена твога спомен;",
+                "indent": 0
+              },
+              {
+                "id": "PV-roster-49f99a46fd5d7603-l028",
+                "text": "На место грешног света — она ти чини помен!",
+                "indent": 0
+              }
+            ]
+          }
+        ],
+        "source_edition_note": "Песме, Социјалистичка издавачка књижара Туцовић, Београд, 1920, стр. 6–7; написана 1894, Звезда 12, 1899, Шабац.",
+        "historical_publication": {
+          "citation": "Песме, Социјалистичка издавачка књижара Туцовић, Београд, 1920, стр. 6–7; написана 1894, Звезда 12, 1899, Шабац.",
+          "year": 1920,
+          "scope": "Historical source as cited on exact Wikisource item; first printing not asserted."
+        },
+        "source_structure_note": "Line breaks preserved from Wikisource; stanza grouping by source blank lines/form where identifiable; recheck source HTML if possible.",
+        "card": {
+          "level": "I",
+          "edition": "Песме, Социјалистичка издавачка књижара Туцовић, Београд, 1920, стр. 6–7; написана 1894, Звезда 12, 1899, Шабац.",
+          "rightsEvidence": "Item explicit PD Serbia/US and original historical edition pre-1931; Wikisource transcription CC BY-SA attribution; printed original not independently collated"
+        }
+      }
+    ],
+    "occurrences": [
+      {
+        "edition_id": "PC-roster-9d02d3ea80ea",
+        "version_id": "PV-roster-49f99a46fd5d7603",
+        "position": 1,
+        "source_label": "На моме гробу"
+      }
+    ]
+  }
+]

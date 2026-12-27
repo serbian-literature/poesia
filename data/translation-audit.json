@@ -1,8 +1,8 @@
 {
-  "accepted": 957,
-  "distinct_translated": 943,
-  "authors": 26,
-  "lines": 22322,
+  "accepted": 961,
+  "distinct_translated": 947,
+  "authors": 27,
+  "lines": 22452,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -9581,6 +9581,50 @@
       "author_id": "PA-ceec23ab3752",
       "kind": "meaning",
       "rights_evidence": "Milutin Bojić died 1917. Exact item PD notice on pinned Wikisource https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B3%D1%80%D0%BE%D0%B1%D0%BD%D0%B8%D1%86%D0%B0&oldid=84613; author index date 1917, not verified first-print date. Item-rights receipt: identical source version and SHA-256; transcription attributed CC BY-SA 4.0. Original print not independently collated.; edition reference: Cited digital source; printed-publication date unverified."
+    },
+    {
+      "poem_id": "PW-ws-20249",
+      "source_version_id": "PV-20249-05092993bb28670e",
+      "translation_id": "PV-20249-05092993bb28670e-en-meaning-4a16eb6499",
+      "text_sha256": "4a16eb6499ca3c0b4799e858e7de098ed295aa1e56a256d8e4122a9c66db3658",
+      "source_text_sha256": "05092993bb28670ebac28acc153343f24d97096d9363dd521c4cf527c471c5e8",
+      "lines": 40,
+      "author_id": "PA-fadc99a7b3f7",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Sterija Popović died 1856. Authorial poem in expressly cited historical publication; source-specific citation Ова песма је објављена: Даворје, Нови Сад, 1854 стр. II. — Даворје I. Народна Библиотека Браће Јовановића св. I стр.�7. Панчево, 1881. — Даворје, Српска Књижевна Задруга књ. 3 стр. 3. Београд, 1892.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 74-75, Библиотека српских писаца, Народна просвета.. Existing pinned Wikisource transcription CC BY-SA 4.0, exact source hash verified. Later editorial notes excluded; print not independently collated.; edition reference: Ова песма је објављена: Даворје, Нови Сад, 1854 стр. II. — Даворје I. Народна Библиотека Браће Јовановића св. I стр.�7. Панчево, 1881. — Даворје, Српска Књижевна Задруга књ. 3 стр. 3. Београд, 1892.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 74-75, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-23897",
+      "source_version_id": "PV-23897-be650ab4fba410aa",
+      "translation_id": "PV-23897-be650ab4fba410aa-en-meaning-4b4712a95a",
+      "text_sha256": "4b4712a95a98d4c01c0182bade5d4db5393430b216e39e1d11a19a6cd83b928e",
+      "source_text_sha256": "be650ab4fba410aa51d5eaf388f51e81f1bcbb9e4c641a62de8ae5534cb7ce0b",
+      "lines": 30,
+      "author_id": "PA-fadc99a7b3f7",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Sterija Popović died 1856. Authorial poem in expressly cited historical publication; source-specific citation Ова песма је објављена: Седмица 1852 бр. 21 - Даворје, Нови Сад, 1854 стр.37. - Даворје I, Народна библиотека браће Јовановића св. 1, Панчево, 1881 стр.49. - Даворје, СКЗ, књига 3, Београд, 1892 стр.29.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 38-39, Библиотека српских писаца, Народна просвета.. Existing pinned Wikisource transcription CC BY-SA 4.0, exact source hash verified. Later editorial notes excluded; print not independently collated.; edition reference: Ова песма је објављена: Седмица 1852 бр. 21 - Даворје, Нови Сад, 1854 стр.37. - Даворје I, Народна библиотека браће Јовановића св. 1, Панчево, 1881 стр.49. - Даворје, СКЗ, књига 3, Београд, 1892 стр.29.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 38-39, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-20248",
+      "source_version_id": "PV-20248-670c038606be17be",
+      "translation_id": "PV-20248-670c038606be17be-en-meaning-1adea4daaf",
+      "text_sha256": "1adea4daafbd8eacdb8f8a4630959889970ad72ad05cf00e3bcc27461919cb70",
+      "source_text_sha256": "670c038606be17bede61141e2e792d32891120588fbeebac681904854f21c02d",
+      "lines": 28,
+      "author_id": "PA-fadc99a7b3f7",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Sterija Popović died 1856. Authorial poem in expressly cited historical publication; source-specific citation Ова песма је објављена: Уранија 1838 стр. 242 - Серб. Народ. Новине 1838; Јован Стерија Поповић: Целокупна дела, књига 4, страна 16-17, Библиотека српских писаца, Народна просвета.. Existing pinned Wikisource transcription CC BY-SA 4.0, exact source hash verified. Later editorial notes excluded; print not independently collated.; edition reference: Ова песма је објављена: Уранија 1838 стр. 242 - Серб. Народ. Новине 1838; Јован Стерија Поповић: Целокупна дела, књига 4, страна 16-17, Библиотека српских писаца, Народна просвета."
+    },
+    {
+      "poem_id": "PW-ws-59670",
+      "source_version_id": "PV-59670-9e545074730c2280",
+      "translation_id": "PV-59670-9e545074730c2280-en-meaning-065182003a",
+      "text_sha256": "065182003ada3ad8ad55fbec6417ef6b988835d0edcd89aecb92c0597cca11f5",
+      "source_text_sha256": "9e545074730c22805fd5e089371353dd99b93b865f218afa26ff12ffc03bd604",
+      "lines": 32,
+      "author_id": "PA-fadc99a7b3f7",
+      "kind": "meaning",
+      "rights_evidence": "Jovan Sterija Popović died 1856. Authorial poem in expressly cited historical publication; source-specific citation Ова песма је објављена: Седмица 1855 бр. 8 - Даворје, СКЗ, књига 3, Београд, 1892 стр.115.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 110-111, Библиотека српских писаца, Народна просвета.. Existing pinned Wikisource transcription CC BY-SA 4.0, exact source hash verified. Later editorial notes excluded; print not independently collated.; edition reference: Ова песма је објављена: Седмица 1855 бр. 8 - Даворје, СКЗ, књига 3, Београд, 1892 стр.115.; Јован Стерија Поповић: Целокупна дела, књига 4, страна 110-111, Библиотека српских писаца, Народна просвета."
     }
   ],
   "rejected": []

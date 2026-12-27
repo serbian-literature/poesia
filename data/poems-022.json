@@ -8715,22 +8715,94 @@
               {
                 "id": "PV-60580-3657bfbca551057e-l001",
                 "text": "Жеља ми жеље вија",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Жеља",
+                    "en": "desire"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "жеље",
+                    "en": "desires"
+                  },
+                  {
+                    "sr": "вија",
+                    "en": "pursues"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l002",
                 "text": "Једну за другом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Једну",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "after"
+                  },
+                  {
+                    "sr": "другом,",
+                    "en": "another"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l003",
                 "text": "Ал’ опет све се купе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "опет",
+                    "en": "again"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "купе",
+                    "en": "gather"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l004",
                 "text": "Ох, душо, над тобом!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "душо,",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "над",
+                    "en": "above"
+                  },
+                  {
+                    "sr": "тобом!",
+                    "en": "you"
+                  }
+                ]
               }
             ]
           },
@@ -8740,22 +8812,94 @@
               {
                 "id": "PV-60580-3657bfbca551057e-l005",
                 "text": "Над твојом лепом главом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Над",
+                    "en": "above"
+                  },
+                  {
+                    "sr": "твојом",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "лепом",
+                    "en": "lovely"
+                  },
+                  {
+                    "sr": "главом",
+                    "en": "head"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l006",
                 "text": "Свршују њихов лет,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Свршују",
+                    "en": "end"
+                  },
+                  {
+                    "sr": "њихов",
+                    "en": "their"
+                  },
+                  {
+                    "sr": "лет,",
+                    "en": "flight"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l007",
                 "text": "Па ту се онда свију",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "онда",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "свију",
+                    "en": "twine"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l008",
                 "text": "У један китњаст сплет.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "један",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "китњаст",
+                    "en": "ornate"
+                  },
+                  {
+                    "sr": "сплет.",
+                    "en": "garland"
+                  }
+                ]
               }
             ]
           },
@@ -8765,22 +8909,94 @@
               {
                 "id": "PV-60580-3657bfbca551057e-l009",
                 "text": "Ал’ није сплет од ружа,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "сплет",
+                    "en": "garland"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "ружа,",
+                    "en": "roses"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l010",
                 "text": "Није од алема —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "алема",
+                    "en": "precious stones"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l011",
                 "text": "Жеље га бурне свише",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Жеље",
+                    "en": "desires"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "бурне",
+                    "en": "turbulent"
+                  },
+                  {
+                    "sr": "свише",
+                    "en": "wove"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l012",
                 "text": "Од самих песама.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "out of"
+                  },
+                  {
+                    "sr": "самих",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "песама.",
+                    "en": "songs"
+                  }
+                ]
               }
             ]
           },
@@ -8790,22 +9006,90 @@
               {
                 "id": "PV-60580-3657bfbca551057e-l013",
                 "text": "У души што се нашле,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "души",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "нашле,",
+                    "en": "found"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l014",
                 "text": "У срцу створиле,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "срцу",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "створиле,",
+                    "en": "formed"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l015",
                 "text": "Када су тебе, сунце,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "тебе,",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "сунце,",
+                    "en": "sun"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l016",
                 "text": "Од бога просиле.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "бога",
+                    "en": "God"
+                  },
+                  {
+                    "sr": "просиле.",
+                    "en": "begged"
+                  }
+                ]
               }
             ]
           },
@@ -8815,22 +9099,94 @@
               {
                 "id": "PV-60580-3657bfbca551057e-l017",
                 "text": "Када се плаво небо",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "плаво",
+                    "en": "blue"
+                  },
+                  {
+                    "sr": "небо",
+                    "en": "sky"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l018",
                 "text": "У бајном оку твом",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "бајном",
+                    "en": "wondrous"
+                  },
+                  {
+                    "sr": "оку",
+                    "en": "eye"
+                  },
+                  {
+                    "sr": "твом",
+                    "en": "your"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l019",
                 "text": "За један осмеј само",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "један",
+                    "en": "one"
+                  },
+                  {
+                    "sr": "осмеј",
+                    "en": "smile"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  }
+                ]
               },
               {
                 "id": "PV-60580-3657bfbca551057e-l020",
                 "text": "Сместило у срцу мом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сместило",
+                    "en": "settled"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "срцу",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "мом.",
+                    "en": "my"
+                  }
+                ]
               }
             ]
           }
@@ -8862,7 +9218,205 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60580-3657bfbca551057e",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4_%D1%82%D0%BE%D0%B1%D0%BE%D0%BC&oldid=146640",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60580-3657bfbca551057e-en-meaning-3fdafaea96.txt",
+        "text_sha256": "3fdafaea963e996f95f29393a39a4e8080352209e3be615f58f1b1762eec3b91",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Above You",
+        "card": {
+          "recordId": "poesia:PW-ws-60580",
+          "sourceVersionId": "PV-60580-3657bfbca551057e",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4_%D1%82%D0%BE%D0%B1%D0%BE%D0%BC&oldid=146640",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96",
+          "sha256": "3fdafaea963e996f95f29393a39a4e8080352209e3be615f58f1b1762eec3b91",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4_%D1%82%D0%BE%D0%B1%D0%BE%D0%BC&oldid=146640; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s001",
+            "lines": [
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s001-l001",
+                "text": "One desire of mine pursues another",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l001"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s001-l002",
+                "text": "One after another,",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l002"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s001-l003",
+                "text": "But all again gather",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l003"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s001-l004",
+                "text": "Oh, my soul, above you!",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s002",
+            "lines": [
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s002-l001",
+                "text": "Over your lovely head",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l005"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s002-l002",
+                "text": "They end their flight,",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l006"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s002-l003",
+                "text": "And there they twine together",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l007"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s002-l004",
+                "text": "Into a single ornate garland.",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s003",
+            "lines": [
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s003-l001",
+                "text": "But it is not a garland of roses,",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l009"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s003-l002",
+                "text": "Nor one of precious stones —",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l010"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s003-l003",
+                "text": "Turbulent desires wove it",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l011"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s003-l004",
+                "text": "Out of songs alone.",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s004",
+            "lines": [
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s004-l001",
+                "text": "That found themselves within the soul,",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l013"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s004-l002",
+                "text": "That formed within the heart,",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l014"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s004-l003",
+                "text": "When they begged God for you, my sun,",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l015"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s004-l004",
+                "text": "When they prayed to God.",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s005",
+            "lines": [
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s005-l001",
+                "text": "When the blue heaven",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l017"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s005-l002",
+                "text": "Within your wondrous eye",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l018"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s005-l003",
+                "text": "For one smile alone",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l019"
+                ]
+              },
+              {
+                "id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96-s005-l004",
+                "text": "Found room within my heart.",
+                "source_line_ids": [
+                  "PV-60580-3657bfbca551057e-l020"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

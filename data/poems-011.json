@@ -3541,22 +3541,94 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l001",
                 "text": "Полумесец већем бледи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Полумесец",
+                    "en": "crescent moon"
+                  },
+                  {
+                    "sr": "већем",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "бледи,",
+                    "en": "pales"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l002",
                 "text": "Па му дршће блеђан лик,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "дршће",
+                    "en": "trembles"
+                  },
+                  {
+                    "sr": "блеђан",
+                    "en": "pale"
+                  },
+                  {
+                    "sr": "лик,",
+                    "en": "face"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l003",
                 "text": "На Србина кивно гледи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "Србина",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "кивно",
+                    "en": "angrily"
+                  },
+                  {
+                    "sr": "гледи,",
+                    "en": "looks"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l004",
                 "text": "Што јуначки диже клик.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "јуначки",
+                    "en": "heroically"
+                  },
+                  {
+                    "sr": "диже",
+                    "en": "raises"
+                  },
+                  {
+                    "sr": "клик.",
+                    "en": "cry"
+                  }
+                ]
               }
             ]
           },
@@ -3566,22 +3638,106 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l005",
                 "text": "Њему срце живо пуца,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Њему",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "живо",
+                    "en": "living"
+                  },
+                  {
+                    "sr": "пуца,",
+                    "en": "bursts"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l006",
                 "text": "Што му Србин није роб,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "because"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "није",
+                    "en": "not is"
+                  },
+                  {
+                    "sr": "роб,",
+                    "en": "slave"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l007",
                 "text": "Дршће, што у Срба куца",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дршће,",
+                    "en": "trembles"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "because"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "among"
+                  },
+                  {
+                    "sr": "Срба",
+                    "en": "Serbs"
+                  },
+                  {
+                    "sr": "куца",
+                    "en": "beats"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l008",
                 "text": "Срце смело — њему гроб.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "смело",
+                    "en": "daring"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "њему",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "гроб.",
+                    "en": "grave"
+                  }
+                ]
               }
             ]
           },
@@ -3591,22 +3747,102 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l009",
                 "text": "У планини и у лугу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "планини",
+                    "en": "mountains"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "лугу",
+                    "en": "grove"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l010",
                 "text": "Оштри Србин љуте ноже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Оштри",
+                    "en": "sharpens"
+                  },
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "љуте",
+                    "en": "fierce"
+                  },
+                  {
+                    "sr": "ноже,",
+                    "en": "knives"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l011",
                 "text": "Заклиње се верну другу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Заклиње",
+                    "en": "swears"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "верну",
+                    "en": "to faithful"
+                  },
+                  {
+                    "sr": "другу,",
+                    "en": "companion"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l012",
                 "text": "Да још Турке сећи може.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "Турке",
+                    "en": "Turks"
+                  },
+                  {
+                    "sr": "сећи",
+                    "en": "cut"
+                  },
+                  {
+                    "sr": "може.",
+                    "en": "can"
+                  }
+                ]
               }
             ]
           },
@@ -3616,22 +3852,94 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l013",
                 "text": "У гори се хајдук спрема,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "гори",
+                    "en": "woods"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "хајдук",
+                    "en": "hajduk"
+                  },
+                  {
+                    "sr": "спрема,",
+                    "en": "prepares"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l014",
                 "text": "Да помогне своме роду:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "помогне",
+                    "en": "help"
+                  },
+                  {
+                    "sr": "своме",
+                    "en": "his own"
+                  },
+                  {
+                    "sr": "роду:",
+                    "en": "people"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l015",
                 "text": "Када Турчин санан дрема,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "Турчин",
+                    "en": "Turk"
+                  },
+                  {
+                    "sr": "санан",
+                    "en": "sleepy"
+                  },
+                  {
+                    "sr": "дрема,",
+                    "en": "drowses"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l016",
                 "text": "Негубимо, браћо, згоду!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Негубимо,",
+                    "en": "not lose"
+                  },
+                  {
+                    "sr": "браћо,",
+                    "en": "brothers"
+                  },
+                  {
+                    "sr": "згоду!",
+                    "en": "opportunity"
+                  }
+                ]
               }
             ]
           },
@@ -3641,22 +3949,102 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l017",
                 "text": "Тако хајдук браћи збори,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "хајдук",
+                    "en": "hajduk"
+                  },
+                  {
+                    "sr": "браћи",
+                    "en": "to brothers"
+                  },
+                  {
+                    "sr": "збори,",
+                    "en": "speaks"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l018",
                 "text": "А на месец пружа прст:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "toward"
+                  },
+                  {
+                    "sr": "месец",
+                    "en": "moon"
+                  },
+                  {
+                    "sr": "пружа",
+                    "en": "extends"
+                  },
+                  {
+                    "sr": "прст:",
+                    "en": "finger"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l019",
                 "text": "Доле шњиме! жеља гори,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Доле",
+                    "en": "down"
+                  },
+                  {
+                    "sr": "шњиме!",
+                    "en": "with him"
+                  },
+                  {
+                    "sr": "жеља",
+                    "en": "desire"
+                  },
+                  {
+                    "sr": "гори,",
+                    "en": "burns"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l020",
                 "text": "Да већ ступи часни крст.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "ступи",
+                    "en": "steps forth"
+                  },
+                  {
+                    "sr": "часни",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "крст.",
+                    "en": "cross"
+                  }
+                ]
               }
             ]
           },
@@ -3666,22 +4054,102 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l021",
                 "text": "Доста с’ владо, блед месече,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Доста",
+                    "en": "enough"
+                  },
+                  {
+                    "sr": "с’",
+                    "en": "you have"
+                  },
+                  {
+                    "sr": "владо,",
+                    "en": "ruled"
+                  },
+                  {
+                    "sr": "блед",
+                    "en": "pale"
+                  },
+                  {
+                    "sr": "месече,",
+                    "en": "moon"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l022",
                 "text": "И гњечио српски род!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гњечио",
+                    "en": "oppressed"
+                  },
+                  {
+                    "sr": "српски",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "род!",
+                    "en": "people"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l023",
                 "text": "Сад у раје мачи звече,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "among"
+                  },
+                  {
+                    "sr": "раје",
+                    "en": "subjects"
+                  },
+                  {
+                    "sr": "мачи",
+                    "en": "swords"
+                  },
+                  {
+                    "sr": "звече,",
+                    "en": "ring"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l024",
                 "text": "А освета скори ход.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "освета",
+                    "en": "vengeance"
+                  },
+                  {
+                    "sr": "скори",
+                    "en": "hastens"
+                  },
+                  {
+                    "sr": "ход.",
+                    "en": "step"
+                  }
+                ]
               }
             ]
           },
@@ -3691,22 +4159,110 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l025",
                 "text": "За Србина што намену,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "Србина",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "намену,",
+                    "en": "intended"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l026",
                 "text": "То се теби даде сад,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "То",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "теби",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "даде",
+                    "en": "given"
+                  },
+                  {
+                    "sr": "сад,",
+                    "en": "now"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l027",
                 "text": "За вратом ти ђорда севну —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "behind"
+                  },
+                  {
+                    "sr": "вратом",
+                    "en": "neck"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "ђорда",
+                    "en": "dagger"
+                  },
+                  {
+                    "sr": "севну",
+                    "en": "flashes"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l028",
                 "text": "Казуј, Туре, куд ћеш сад?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Казуј,",
+                    "en": "tell"
+                  },
+                  {
+                    "sr": "Туре,",
+                    "en": "Turk"
+                  },
+                  {
+                    "sr": "куд",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "ћеш",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "сад?",
+                    "en": "now"
+                  }
+                ]
               }
             ]
           },
@@ -3716,22 +4272,98 @@
               {
                 "id": "PV-60272-83575a8c7cb3a504-l029",
                 "text": "Тужној раји скидај јарам,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тужној",
+                    "en": "from sad"
+                  },
+                  {
+                    "sr": "раји",
+                    "en": "subjects"
+                  },
+                  {
+                    "sr": "скидај",
+                    "en": "remove"
+                  },
+                  {
+                    "sr": "јарам,",
+                    "en": "yoke"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l030",
                 "text": "Време дошло, мораш мрети —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Време",
+                    "en": "time"
+                  },
+                  {
+                    "sr": "дошло,",
+                    "en": "came"
+                  },
+                  {
+                    "sr": "мораш",
+                    "en": "must"
+                  },
+                  {
+                    "sr": "мрети",
+                    "en": "die"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l031",
                 "text": "ʼВако Србин враћа зајам,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "ʼВако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "враћа",
+                    "en": "repays"
+                  },
+                  {
+                    "sr": "зајам,",
+                    "en": "loan"
+                  }
+                ]
               },
               {
                 "id": "PV-60272-83575a8c7cb3a504-l032",
                 "text": "Када браћу своју свети!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "браћу",
+                    "en": "brothers"
+                  },
+                  {
+                    "sr": "своју",
+                    "en": "his own"
+                  },
+                  {
+                    "sr": "свети!",
+                    "en": "avenges"
+                  }
+                ]
               }
             ]
           }
@@ -3763,7 +4395,304 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60272-83575a8c7cb3a504",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BB%D1%83%D0%BC%D0%B5%D1%81%D0%B5%D1%86%D1%83&oldid=146609",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60272-83575a8c7cb3a504-en-meaning-aca8708160.txt",
+        "text_sha256": "aca87081604ea69553c057486cd9395d3e01d123eac2975c7d6e9edea53d5758",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "To the Crescent Moon",
+        "card": {
+          "recordId": "poesia:PW-ws-60272",
+          "sourceVersionId": "PV-60272-83575a8c7cb3a504",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BB%D1%83%D0%BC%D0%B5%D1%81%D0%B5%D1%86%D1%83&oldid=146609",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160",
+          "sha256": "aca87081604ea69553c057486cd9395d3e01d123eac2975c7d6e9edea53d5758",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 10 May 1862, no.13, year III, pp.210–211. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BB%D1%83%D0%BC%D0%B5%D1%81%D0%B5%D1%86%D1%83&oldid=146609; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s001",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s001-l001",
+                "text": "The crescent moon already pales,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l001"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s001-l002",
+                "text": "And its pale face trembles,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l002"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s001-l003",
+                "text": "Angrily it watches the Serb",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l003"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s001-l004",
+                "text": "Who raises a heroic cry.",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s002",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s002-l001",
+                "text": "Its living heart is bursting",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l005"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s002-l002",
+                "text": "Because the Serb is not its slave,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l006"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s002-l003",
+                "text": "It trembles that the Serbs have beating",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l007"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s002-l004",
+                "text": "A daring heart — its grave.",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s003",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s003-l001",
+                "text": "In the mountains and in the grove",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l009"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s003-l002",
+                "text": "The Serb sharpens his fierce knives,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l010"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s003-l003",
+                "text": "He swears to his faithful companion",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l011"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s003-l004",
+                "text": "That he can still cut down Turks.",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s004",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s004-l001",
+                "text": "In the woods a hajduk prepares",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l013"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s004-l002",
+                "text": "To help his people:",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l014"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s004-l003",
+                "text": "When the sleepy Turk drowses,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l015"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s004-l004",
+                "text": "Brothers, let us not lose the opportunity!",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s005",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s005-l001",
+                "text": "Thus the hajduk speaks to his brothers,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l017"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s005-l002",
+                "text": "And points his finger at the moon:",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l018"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s005-l003",
+                "text": "Down with him! Desire burns",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l019"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s005-l004",
+                "text": "That the sacred cross come forth at last.",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s006",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s006-l001",
+                "text": "You have ruled enough, pale moon,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l021"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s006-l002",
+                "text": "And oppressed the Serbian people!",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l022"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s006-l003",
+                "text": "Now the subjects' swords ring",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l023"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s006-l004",
+                "text": "And vengeance hastens its step.",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s007",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s007-l001",
+                "text": "What you intended for the Serb,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l025"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s007-l002",
+                "text": "That is given to you now,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l026"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s007-l003",
+                "text": "A dagger flashes at your neck —",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l027"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s007-l004",
+                "text": "Tell us, Turk, where will you go now?",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l028"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s008",
+            "lines": [
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s008-l001",
+                "text": "Remove the yoke from the sorrowful subjects,",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l029"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s008-l002",
+                "text": "The time has come, you must die —",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l030"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s008-l003",
+                "text": "Thus the Serb repays his debt",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l031"
+                ]
+              },
+              {
+                "id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160-s008-l004",
+                "text": "When he avenges his own brothers!",
+                "source_line_ids": [
+                  "PV-60272-83575a8c7cb3a504-l032"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

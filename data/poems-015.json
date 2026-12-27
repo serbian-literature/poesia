@@ -4974,27 +4974,129 @@
               {
                 "id": "PV-60744-8298a08fcdb6b177-l001",
                 "text": "Цветак мали, мирисави,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Цветак",
+                    "en": "little flower"
+                  },
+                  {
+                    "sr": "мали,",
+                    "en": "small"
+                  },
+                  {
+                    "sr": "мирисави,",
+                    "en": "fragrant"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l002",
                 "text": "Бадава ме себи мами,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бадава",
+                    "en": "in vain"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "себи",
+                    "en": "to itself"
+                  },
+                  {
+                    "sr": "мами,",
+                    "en": "tempts"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l003",
                 "text": "Бадава се на ме смеши —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бадава",
+                    "en": "in vain"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "at"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "смеши",
+                    "en": "smiles"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l004",
                 "text": "Душа моја и срце ми",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Душа",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l005",
                 "text": "За њʼга више и нехаје.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "њʼга",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "више",
+                    "en": "more"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "нехаје.",
+                    "en": "does not care"
+                  }
+                ]
               }
             ]
           },
@@ -5004,27 +5106,133 @@
               {
                 "id": "PV-60744-8298a08fcdb6b177-l006",
                 "text": "​Шта ће мени цветак мали",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Шта",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "мени",
+                    "en": "for me"
+                  },
+                  {
+                    "sr": "цветак",
+                    "en": "little flower"
+                  },
+                  {
+                    "sr": "мали",
+                    "en": "small"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l007",
                 "text": "Са мирисом, пуним сласти?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "мирисом,",
+                    "en": "fragrance"
+                  },
+                  {
+                    "sr": "пуним",
+                    "en": "full"
+                  },
+                  {
+                    "sr": "сласти?",
+                    "en": "sweetness"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l008",
                 "text": "Већ ако ће, да ме жали,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "rather"
+                  },
+                  {
+                    "sr": "ако",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "ће,",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "жали,",
+                    "en": "pity"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l009",
                 "text": "Да ми теши живот млади,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "теши",
+                    "en": "console"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "млади,",
+                    "en": "young"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l010",
                 "text": "Тужан, јадан, без радости.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тужан,",
+                    "en": "sad"
+                  },
+                  {
+                    "sr": "јадан,",
+                    "en": "miserable"
+                  },
+                  {
+                    "sr": "без",
+                    "en": "without"
+                  },
+                  {
+                    "sr": "радости.",
+                    "en": "joy"
+                  }
+                ]
               }
             ]
           },
@@ -5034,27 +5242,117 @@
               {
                 "id": "PV-60744-8298a08fcdb6b177-l011",
                 "text": "​Ја неберем цвеће више,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "неберем",
+                    "en": "not pluck"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "више,",
+                    "en": "more"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l012",
                 "text": "Већ га само сузом квасим;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "rather"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "сузом",
+                    "en": "with tear"
+                  },
+                  {
+                    "sr": "квасим;",
+                    "en": "wet"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l013",
                 "text": "Неберем га; срце моје",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Неберем",
+                    "en": "not pluck"
+                  },
+                  {
+                    "sr": "га;",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l014",
                 "text": "Већ нејеца, неуздише,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "more"
+                  },
+                  {
+                    "sr": "нејеца,",
+                    "en": "not sobs"
+                  },
+                  {
+                    "sr": "неуздише,",
+                    "en": "not sighs"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l015",
                 "text": "Него пати јаде своје.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Него",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "пати",
+                    "en": "suffers"
+                  },
+                  {
+                    "sr": "јаде",
+                    "en": "miseries"
+                  },
+                  {
+                    "sr": "своје.",
+                    "en": "its"
+                  }
+                ]
               }
             ]
           },
@@ -5064,32 +5362,156 @@
               {
                 "id": "PV-60744-8298a08fcdb6b177-l016",
                 "text": "​Кад би нашла у цвијету,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Кад",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "нашла",
+                    "en": "find"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "цвијету,",
+                    "en": "flower"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l017",
                 "text": "У тој сласти од мириса,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "тој",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "сласти",
+                    "en": "sweetness"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "мириса,",
+                    "en": "fragrance"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l018",
                 "text": "Увијено моје злато —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Увијено",
+                    "en": "wrapped"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "злато",
+                    "en": "treasure"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l019",
                 "text": "Та пола би света зато,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "пола",
+                    "en": "half"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "света",
+                    "en": "world"
+                  },
+                  {
+                    "sr": "зато,",
+                    "en": "for that"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l020",
                 "text": "Кад би, срећом, моја била,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "би,",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "срећом,",
+                    "en": "with fortune"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "mine"
+                  },
+                  {
+                    "sr": "била,",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l021",
                 "text": "Од све душе прегорила!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "душе",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "прегорила!",
+                    "en": "renounce"
+                  }
+                ]
               }
             ]
           },
@@ -5099,32 +5521,144 @@
               {
                 "id": "PV-60744-8298a08fcdb6b177-l022",
                 "text": "​Кад би цвеће мирисало,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Кад",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "мирисало,",
+                    "en": "give fragrance"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l023",
                 "text": "Кано срце мога злата,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кано",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "мога",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "злата,",
+                    "en": "treasure"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l024",
                 "text": "Ја би цвеће ваздан брала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "ваздан",
+                    "en": "all day"
+                  },
+                  {
+                    "sr": "брала,",
+                    "en": "gather"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l025",
                 "text": "Цвеће брала, мирисала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "брала,",
+                    "en": "gather"
+                  },
+                  {
+                    "sr": "мирисала,",
+                    "en": "smell"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l026",
                 "text": "Те душицу мила цвета",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "душицу",
+                    "en": "little soul"
+                  },
+                  {
+                    "sr": "мила",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "цвета",
+                    "en": "flower"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l027",
                 "text": "На мом срцу пресадила. —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "мом",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "срцу",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "пресадила.",
+                    "en": "transplant"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               }
             ]
           },
@@ -5134,27 +5668,121 @@
               {
                 "id": "PV-60744-8298a08fcdb6b177-l028",
                 "text": "​Седај, сунце, мркни, данче!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Седај,",
+                    "en": "set"
+                  },
+                  {
+                    "sr": "сунце,",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "мркни,",
+                    "en": "grow dark"
+                  },
+                  {
+                    "sr": "данче!",
+                    "en": "little day"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l029",
                 "text": "Журно хајде, црна ноћи!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Журно",
+                    "en": "quickly"
+                  },
+                  {
+                    "sr": "хајде,",
+                    "en": "come"
+                  },
+                  {
+                    "sr": "црна",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "ноћи!",
+                    "en": "night"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l030",
                 "text": "Та у недри тавни твоји",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "недри",
+                    "en": "bosom"
+                  },
+                  {
+                    "sr": "тавни",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "твоји",
+                    "en": "your"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l031",
                 "text": "Мојој души, срцу моме,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мојој",
+                    "en": "for my"
+                  },
+                  {
+                    "sr": "души,",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "срцу",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "моме,",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-60744-8298a08fcdb6b177-l032",
                 "text": "Још утехе нешто стоји.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Још",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "утехе",
+                    "en": "consolation"
+                  },
+                  {
+                    "sr": "нешто",
+                    "en": "some"
+                  },
+                  {
+                    "sr": "стоји.",
+                    "en": "stands"
+                  }
+                ]
               }
             ]
           }
@@ -5186,7 +5814,294 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60744-8298a08fcdb6b177",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A3%D1%82%D0%B5%D1%85%D0%B0_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146619",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88.txt",
+        "text_sha256": "4ce284db88a4bc6c66732e96eeca69123951d0245aa404d39c0f4ea780065786",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "Consolation",
+        "card": {
+          "recordId": "poesia:PW-ws-60744",
+          "sourceVersionId": "PV-60744-8298a08fcdb6b177",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A3%D1%82%D0%B5%D1%85%D0%B0_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146619",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88",
+          "sha256": "4ce284db88a4bc6c66732e96eeca69123951d0245aa404d39c0f4ea780065786",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%A3%D1%82%D0%B5%D1%85%D0%B0_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146619; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s001",
+            "lines": [
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s001-l001",
+                "text": "The little fragrant flower",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l001"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s001-l002",
+                "text": "In vain tempts me to itself,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l002"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s001-l003",
+                "text": "In vain it smiles upon me —",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l003"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s001-l004",
+                "text": "My soul and my heart",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l004"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s001-l005",
+                "text": "No longer care for it.",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l005"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s002",
+            "lines": [
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s002-l001",
+                "text": "What need have I of the little flower",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l006"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s002-l002",
+                "text": "With fragrance full of sweetness?",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l007"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s002-l003",
+                "text": "Unless it will pity me,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l008"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s002-l004",
+                "text": "To console my young life,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l009"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s002-l005",
+                "text": "Sad, miserable, without joy.",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l010"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s003",
+            "lines": [
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s003-l001",
+                "text": "I pluck flowers no longer,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l011"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s003-l002",
+                "text": "Rather only bathe them with tears;",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l012"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s003-l003",
+                "text": "I do not pluck them; my heart",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l013"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s003-l004",
+                "text": "No longer sobs or sighs,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l014"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s003-l005",
+                "text": "But suffers its own misery.",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l015"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s004",
+            "lines": [
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s004-l001",
+                "text": "If I found in the flowers,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l016"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s004-l002",
+                "text": "In that fragrant sweetness,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l017"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s004-l003",
+                "text": "My darling wrapped within it —",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l018"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s004-l004",
+                "text": "Why, half the world for that",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l019"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s004-l005",
+                "text": "If by good fortune it were mine,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l020"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s004-l006",
+                "text": "I would renounce with all my soul!",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l021"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s005",
+            "lines": [
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s005-l001",
+                "text": "If the flowers fragrantly smelled",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l022"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s005-l002",
+                "text": "Like the heart of my darling,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l023"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s005-l003",
+                "text": "I would gather flowers all day,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l024"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s005-l004",
+                "text": "Gather and smell the flowers,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l025"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s005-l005",
+                "text": "And the little soul of the dear flower",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l026"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s005-l006",
+                "text": "Transplant upon my heart. —",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l027"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s006",
+            "lines": [
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s006-l001",
+                "text": "Set, sun, grow dark, little day!",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l028"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s006-l002",
+                "text": "Come quickly, black night!",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l029"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s006-l003",
+                "text": "For in your dark bosom",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l030"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s006-l004",
+                "text": "For my soul, for my heart,",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l031"
+                ]
+              },
+              {
+                "id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88-s006-l005",
+                "text": "There is still some consolation.",
+                "source_line_ids": [
+                  "PV-60744-8298a08fcdb6b177-l032"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

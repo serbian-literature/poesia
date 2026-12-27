@@ -12229,57 +12229,263 @@
               {
                 "id": "PV-60733-1d972332bce2ea3d-l001",
                 "text": "Црни јаде!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Црни",
+                    "en": "black"
+                  },
+                  {
+                    "sr": "јаде!",
+                    "en": "misery"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l002",
                 "text": "Да л’ за тебе моје цвеће знаде?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "whether"
+                  },
+                  {
+                    "sr": "л’",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "тебе",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "знаде?",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l003",
                 "text": "Да л’ те знаде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "whether"
+                  },
+                  {
+                    "sr": "л’",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "знаде,",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l004",
                 "text": "Да л’ те разумева,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "whether"
+                  },
+                  {
+                    "sr": "л’",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "разумева,",
+                    "en": "understand"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l005",
                 "text": "Да л’ га когод сузама залева,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "whether"
+                  },
+                  {
+                    "sr": "л’",
+                    "en": "particle"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "когод",
+                    "en": "someone"
+                  },
+                  {
+                    "sr": "сузама",
+                    "en": "with tears"
+                  },
+                  {
+                    "sr": "залева,",
+                    "en": "waters"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l006",
                 "text": "Кад је тако оборило главу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "since"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "тако",
+                    "en": "thus"
+                  },
+                  {
+                    "sr": "оборило",
+                    "en": "bowed"
+                  },
+                  {
+                    "sr": "главу",
+                    "en": "head"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l007",
                 "text": "На зелену траву,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "зелену",
+                    "en": "green"
+                  },
+                  {
+                    "sr": "траву,",
+                    "en": "grass"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l008",
                 "text": "Па се дало,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "дало,",
+                    "en": "yielded"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l009",
                 "text": "К’о да је заспало,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "К’о",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "заспало,",
+                    "en": "fallen asleep"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l010",
                 "text": "​К’о да с’ више пробудити неће",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​К’о",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "с’",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "више",
+                    "en": "more"
+                  },
+                  {
+                    "sr": "пробудити",
+                    "en": "awaken"
+                  },
+                  {
+                    "sr": "неће",
+                    "en": "not will"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l011",
                 "text": "Моје алем-цвеће?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "алем-цвеће?",
+                    "en": "diamond flowers"
+                  }
+                ]
               }
             ]
           },
@@ -12289,47 +12495,209 @@
               {
                 "id": "PV-60733-1d972332bce2ea3d-l012",
                 "text": "​Па ако те по несрећи знаде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "ако",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "by"
+                  },
+                  {
+                    "sr": "несрећи",
+                    "en": "misfortune"
+                  },
+                  {
+                    "sr": "знаде,",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l013",
                 "text": "Мој големи јаде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мој",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "големи",
+                    "en": "great"
+                  },
+                  {
+                    "sr": "јаде,",
+                    "en": "misery"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l014",
                 "text": "Ти му кажи, нек ми једном дође,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "кажи,",
+                    "en": "tell"
+                  },
+                  {
+                    "sr": "нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "једном",
+                    "en": "once"
+                  },
+                  {
+                    "sr": "дође,",
+                    "en": "come"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l015",
                 "text": "Када мимо моји",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "мимо",
+                    "en": "past"
+                  },
+                  {
+                    "sr": "моји",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l016",
                 "text": "Бели двора прође;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бели",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "двора",
+                    "en": "dwelling"
+                  },
+                  {
+                    "sr": "прође;",
+                    "en": "pass"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l017",
                 "text": "Нек се срдње мане",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нек",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "срдње",
+                    "en": "anger"
+                  },
+                  {
+                    "sr": "мане",
+                    "en": "leave"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l018",
                 "text": "​Мој злаћани дане,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Мој",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "злаћани",
+                    "en": "golden"
+                  },
+                  {
+                    "sr": "дане,",
+                    "en": "day"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l019",
                 "text": "Нека очи од мене некреће",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нека",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "очи",
+                    "en": "eyes"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "некреће",
+                    "en": "not turn"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l020",
                 "text": "Моје алем-цвеће.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "алем-цвеће.",
+                    "en": "diamond flowers"
+                  }
+                ]
               }
             ]
           },
@@ -12339,67 +12707,297 @@
               {
                 "id": "PV-60733-1d972332bce2ea3d-l021",
                 "text": "​Свакоме је цвеће процветало,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Свакоме",
+                    "en": "everyone's"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "процветало,",
+                    "en": "blossomed"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l022",
                 "text": "Мени моје давно је заспало,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мени",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "давно",
+                    "en": "long ago"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "заспало,",
+                    "en": "fallen asleep"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l023",
                 "text": "Свак се кити, па мирисом дичи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Свак",
+                    "en": "everyone"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "himself"
+                  },
+                  {
+                    "sr": "кити,",
+                    "en": "adorns"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "мирисом",
+                    "en": "with fragrance"
+                  },
+                  {
+                    "sr": "дичи,",
+                    "en": "boasts"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l024",
                 "text": "Ал’ ја нећу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "нећу",
+                    "en": "not will"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l025",
                 "text": "За живота више!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "during"
+                  },
+                  {
+                    "sr": "живота",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "више!",
+                    "en": "more"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l026",
                 "text": "​Сваком своје мило цвеће хита,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "​Сваком",
+                    "en": "to everyone"
+                  },
+                  {
+                    "sr": "своје",
+                    "en": "their own"
+                  },
+                  {
+                    "sr": "мило",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "хита,",
+                    "en": "hurry"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l027",
                 "text": "За ме моје",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my own"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l028",
                 "text": "Неће ни да пита;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Неће",
+                    "en": "not will"
+                  },
+                  {
+                    "sr": "ни",
+                    "en": "even"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "пита;",
+                    "en": "ask"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l029",
                 "text": "Свакоме ће цвеће мирисати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Свакоме",
+                    "en": "everyone's"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "мирисати,",
+                    "en": "give fragrance"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l030",
                 "text": "Ја ћу само",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "ћу",
+                    "en": "shall"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l031",
                 "text": "Смети уздисати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Смети",
+                    "en": "be allowed"
+                  },
+                  {
+                    "sr": "уздисати,",
+                    "en": "sigh"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l032",
                 "text": "Кад погледим, да се с другом шеће",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "погледим,",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "другом",
+                    "en": "another"
+                  },
+                  {
+                    "sr": "шеће",
+                    "en": "walk"
+                  }
+                ]
               },
               {
                 "id": "PV-60733-1d972332bce2ea3d-l033",
                 "text": "Моје алем-цвеће.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "алем-цвеће.",
+                    "en": "diamond flowers"
+                  }
+                ]
               }
             ]
           }
@@ -12431,7 +13029,286 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60733-1d972332bce2ea3d",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B5_%D1%86%D0%B2%D0%B5%D1%9B%D0%B5&oldid=146638",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c.txt",
+        "text_sha256": "c7e142047cc6cc3926bba8271af1639757c2f01e31aea8c8940c86c92bb4c6fa",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "My Flowers",
+        "card": {
+          "recordId": "poesia:PW-ws-60733",
+          "sourceVersionId": "PV-60733-1d972332bce2ea3d",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B5_%D1%86%D0%B2%D0%B5%D1%9B%D0%B5&oldid=146638",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c",
+          "sha256": "c7e142047cc6cc3926bba8271af1639757c2f01e31aea8c8940c86c92bb4c6fa",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 26 July 1864. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B5_%D1%86%D0%B2%D0%B5%D1%9B%D0%B5&oldid=146638; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Даница, 26. јул 1864. Бр. 30. Година V, стр. 470."
+        },
+        "stanzas": [
+          {
+            "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001",
+            "lines": [
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l001",
+                "text": "Black misery!",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l001"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l002",
+                "text": "Do my flowers know of you?",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l002"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l003",
+                "text": "Do they know you,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l003"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l004",
+                "text": "Do they understand you,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l004"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l005",
+                "text": "Does anyone water them with tears,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l005"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l006",
+                "text": "Since they have bowed their head so low",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l006"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l007",
+                "text": "Upon the green grass,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l007"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l008",
+                "text": "And yielded themselves",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l008"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l009",
+                "text": "As though they fell asleep,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l009"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l010",
+                "text": "As though they would never wake again,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l010"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s001-l011",
+                "text": "My diamond flowers?",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l011"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002",
+            "lines": [
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l001",
+                "text": "Then if by misfortune they know of you,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l012"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l002",
+                "text": "My great misery,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l013"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l003",
+                "text": "Tell them to come to me once,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l014"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l004",
+                "text": "When they pass by my",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l015"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l005",
+                "text": "White dwelling;",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l016"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l006",
+                "text": "Let my golden day",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l017"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l007",
+                "text": "Forsake his anger,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l018"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l008",
+                "text": "Let not my diamond flowers",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l019"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s002-l009",
+                "text": "Turn their eyes away from me.",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003",
+            "lines": [
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l001",
+                "text": "Everyone's flowers have blossomed,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l021"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l002",
+                "text": "My own have long fallen asleep,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l022"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l003",
+                "text": "Everyone adorns himself and boasts of fragrance,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l023"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l004",
+                "text": "But I shall not",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l024"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l005",
+                "text": "Ever again in my life!",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l025"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l006",
+                "text": "To everyone their own lovely flowers hurry,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l026"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l007",
+                "text": "My own will not",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l027"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l008",
+                "text": "Even ask after me;",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l028"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l009",
+                "text": "Everyone's flowers will fragrance give,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l029"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l010",
+                "text": "I shall only",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l030"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l011",
+                "text": "Be allowed to sigh,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l031"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l012",
+                "text": "When I see them walking with another,",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l032"
+                ]
+              },
+              {
+                "id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c-s003-l013",
+                "text": "My diamond flowers.",
+                "source_line_ids": [
+                  "PV-60733-1d972332bce2ea3d-l033"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

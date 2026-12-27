@@ -14006,47 +14006,201 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l001",
                 "text": "Зора млада родила се",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зора",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "млада",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "родила",
+                    "en": "born"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "herself"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l002",
                 "text": "Иза оне чарне горе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Иза",
+                    "en": "behind"
+                  },
+                  {
+                    "sr": "оне",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "чарне",
+                    "en": "enchanted"
+                  },
+                  {
+                    "sr": "горе,",
+                    "en": "woods"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l003",
                 "text": "Својим оком — сунцем јарким",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Својим",
+                    "en": "with her own"
+                  },
+                  {
+                    "sr": "оком",
+                    "en": "eye"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "сунцем",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "јарким",
+                    "en": "brilliant"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l004",
                 "text": "Поздравила млоге дворе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Поздравила",
+                    "en": "greeted"
+                  },
+                  {
+                    "sr": "млоге",
+                    "en": "many"
+                  },
+                  {
+                    "sr": "дворе.",
+                    "en": "dwellings"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l005",
                 "text": "Беле дворе, србске станке,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Беле",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "дворе,",
+                    "en": "dwellings"
+                  },
+                  {
+                    "sr": "србске",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "станке,",
+                    "en": "little homes"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l006",
                 "text": "Цркву свету и олтаре",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Цркву",
+                    "en": "church"
+                  },
+                  {
+                    "sr": "свету",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "олтаре",
+                    "en": "altars"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l007",
                 "text": "Окитили србски синци",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Окитили",
+                    "en": "adorned"
+                  },
+                  {
+                    "sr": "србски",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "синци",
+                    "en": "sons"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l008",
                 "text": "Са најлепшом китом цвећа:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "најлепшом",
+                    "en": "loveliest"
+                  },
+                  {
+                    "sr": "китом",
+                    "en": "bunch"
+                  },
+                  {
+                    "sr": "цвећа:",
+                    "en": "flowers"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l009",
                 "text": "Старом славом Немањића.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Старом",
+                    "en": "old"
+                  },
+                  {
+                    "sr": "славом",
+                    "en": "glory"
+                  },
+                  {
+                    "sr": "Немањића.",
+                    "en": "Nemanjić dynasty"
+                  }
+                ]
               }
             ]
           },
@@ -14056,47 +14210,221 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l010",
                 "text": "Двор до двора поносито",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Двор",
+                    "en": "dwelling"
+                  },
+                  {
+                    "sr": "до",
+                    "en": "beside"
+                  },
+                  {
+                    "sr": "двора",
+                    "en": "dwelling"
+                  },
+                  {
+                    "sr": "поносито",
+                    "en": "proudly"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l011",
                 "text": "Чак до неба диже сʼ плава;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чак",
+                    "en": "right"
+                  },
+                  {
+                    "sr": "до",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "неба",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "диже",
+                    "en": "rises"
+                  },
+                  {
+                    "sr": "сʼ",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "плава;",
+                    "en": "blue"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l012",
                 "text": "Србског тића крило вито,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србског",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "тића",
+                    "en": "little bird's"
+                  },
+                  {
+                    "sr": "крило",
+                    "en": "wing"
+                  },
+                  {
+                    "sr": "вито,",
+                    "en": "slender"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l013",
                 "text": "Србско чедо туда спава.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србско",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "чедо",
+                    "en": "child"
+                  },
+                  {
+                    "sr": "туда",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "спава.",
+                    "en": "sleeps"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l014",
                 "text": "На криоцу мајка мила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "криоцу",
+                    "en": "little lap"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "мила",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l015",
                 "text": "Нија своје суво злато,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нија",
+                    "en": "rocks"
+                  },
+                  {
+                    "sr": "своје",
+                    "en": "her own"
+                  },
+                  {
+                    "sr": "суво",
+                    "en": "pure"
+                  },
+                  {
+                    "sr": "злато,",
+                    "en": "gold"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l016",
                 "text": "Опија га старом славом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Опија",
+                    "en": "intoxicates"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "him"
+                  },
+                  {
+                    "sr": "старом",
+                    "en": "with old"
+                  },
+                  {
+                    "sr": "славом,",
+                    "en": "glory"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l017",
                 "text": "Па му диже лака крила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "диже",
+                    "en": "raises"
+                  },
+                  {
+                    "sr": "лака",
+                    "en": "nimble"
+                  },
+                  {
+                    "sr": "крила,",
+                    "en": "wings"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l018",
                 "text": "Да полети небу плавом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "полети",
+                    "en": "fly"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "to sky"
+                  },
+                  {
+                    "sr": "плавом.",
+                    "en": "blue"
+                  }
+                ]
               }
             ]
           },
@@ -14106,42 +14434,202 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l019",
                 "text": "Крсташ барјак — србска слава",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Крсташ",
+                    "en": "cross-bearing"
+                  },
+                  {
+                    "sr": "барјак",
+                    "en": "banner"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "србска",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "слава",
+                    "en": "glory"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l020",
                 "text": "На двору се сада вије,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "двору",
+                    "en": "dwelling"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "сада",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "вије,",
+                    "en": "waves"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l021",
                 "text": "А у двору србског рода",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "двору",
+                    "en": "dwelling"
+                  },
+                  {
+                    "sr": "србског",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "рода",
+                    "en": "people"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l022",
                 "text": "Племенито срце бије.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Племенито",
+                    "en": "noble"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "бије.",
+                    "en": "beats"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l023",
                 "text": "За род бије, сунце грије",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "род",
+                    "en": "people"
+                  },
+                  {
+                    "sr": "бије,",
+                    "en": "beats"
+                  },
+                  {
+                    "sr": "сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "грије",
+                    "en": "warms"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l024",
                 "text": "Са јуначки свети груди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "јуначки",
+                    "en": "heroic"
+                  },
+                  {
+                    "sr": "свети",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "груди,",
+                    "en": "breast"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l025",
                 "text": "Те србињску децу храбру",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Те",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "србињску",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "децу",
+                    "en": "children"
+                  },
+                  {
+                    "sr": "храбру",
+                    "en": "brave"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l026",
                 "text": "Грли, љуби, из сна буди.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Грли,",
+                    "en": "embraces"
+                  },
+                  {
+                    "sr": "љуби,",
+                    "en": "kisses"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "сна",
+                    "en": "sleep"
+                  },
+                  {
+                    "sr": "буди.",
+                    "en": "awakens"
+                  }
+                ]
               }
             ]
           },
@@ -14151,27 +14639,109 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l027",
                 "text": "Поранио србски соко,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Поранио",
+                    "en": "rose early"
+                  },
+                  {
+                    "sr": "србски",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "соко,",
+                    "en": "falcon"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l028",
                 "text": "Погледао небу горе;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Погледао",
+                    "en": "looked"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "to sky"
+                  },
+                  {
+                    "sr": "горе;",
+                    "en": "up"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l029",
                 "text": "Ал’ је зора већ одавна",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ал’",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "зора",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "одавна",
+                    "en": "long ago"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l030",
                 "text": "Позлатила њему дворе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Позлатила",
+                    "en": "gilded"
+                  },
+                  {
+                    "sr": "њему",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "дворе.",
+                    "en": "dwelling"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l031",
                 "text": "Ћути зора… србски брале",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ћути",
+                    "en": "silent"
+                  },
+                  {
+                    "sr": "зора…",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "србски",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "брале",
+                    "en": "brother"
+                  }
+                ]
               }
             ]
           },
@@ -14181,22 +14751,102 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l032",
                 "text": "Левом руком срце стеже,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Левом",
+                    "en": "with left"
+                  },
+                  {
+                    "sr": "руком",
+                    "en": "hand"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "стеже,",
+                    "en": "clutches"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l033",
                 "text": "А са десном пушке мале…",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "десном",
+                    "en": "right"
+                  },
+                  {
+                    "sr": "пушке",
+                    "en": "rifles"
+                  },
+                  {
+                    "sr": "мале…",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l034",
                 "text": "Пуче пушка — зора свану,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пуче",
+                    "en": "fired"
+                  },
+                  {
+                    "sr": "пушка",
+                    "en": "rifle"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "зора",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "свану,",
+                    "en": "broke"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l035",
                 "text": "Јарко сунце небу плану.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јарко",
+                    "en": "radiant"
+                  },
+                  {
+                    "sr": "сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "in heaven"
+                  },
+                  {
+                    "sr": "плану.",
+                    "en": "blazed"
+                  }
+                ]
               }
             ]
           },
@@ -14206,42 +14856,186 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l036",
                 "text": "Ова земља — слава стара",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ова",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "земља",
+                    "en": "land"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "слава",
+                    "en": "glory"
+                  },
+                  {
+                    "sr": "стара",
+                    "en": "old"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l037",
                 "text": "Угледала бела дана,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Угледала",
+                    "en": "saw"
+                  },
+                  {
+                    "sr": "бела",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "дана,",
+                    "en": "day"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l038",
                 "text": "Јарка сунца — господара,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јарка",
+                    "en": "radiant"
+                  },
+                  {
+                    "sr": "сунца",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "господара,",
+                    "en": "lord"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l039",
                 "text": "Милу слику божјег дара.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Милу",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "слику",
+                    "en": "image"
+                  },
+                  {
+                    "sr": "божјег",
+                    "en": "God's"
+                  },
+                  {
+                    "sr": "дара.",
+                    "en": "gift"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l040",
                 "text": "Дан је овај дан слободе:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Дан",
+                    "en": "day"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "овај",
+                    "en": "this"
+                  },
+                  {
+                    "sr": "дан",
+                    "en": "day"
+                  },
+                  {
+                    "sr": "слободе:",
+                    "en": "freedom"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l041",
                 "text": "Заблисташе оштре ђорде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Заблисташе",
+                    "en": "flashed"
+                  },
+                  {
+                    "sr": "оштре",
+                    "en": "sharp"
+                  },
+                  {
+                    "sr": "ђорде,",
+                    "en": "daggers"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l042",
                 "text": "Самокопке пушке мале,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Самокопке",
+                    "en": "flintlocks"
+                  },
+                  {
+                    "sr": "пушке",
+                    "en": "rifles"
+                  },
+                  {
+                    "sr": "мале,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l043",
                 "text": "Од себе су ватру дале.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "себе",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "ватру",
+                    "en": "fire"
+                  },
+                  {
+                    "sr": "дале.",
+                    "en": "given"
+                  }
+                ]
               }
             ]
           },
@@ -14251,47 +15045,217 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l044",
                 "text": "Завекнуо синџир тешки,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Завекнуо",
+                    "en": "rang out"
+                  },
+                  {
+                    "sr": "синџир",
+                    "en": "chain"
+                  },
+                  {
+                    "sr": "тешки,",
+                    "en": "heavy"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l045",
                 "text": "Раскину га срце смело;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Раскину",
+                    "en": "broke"
+                  },
+                  {
+                    "sr": "га",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "смело;",
+                    "en": "daring"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l046",
                 "text": "Срце смело, дух витешки,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "смело,",
+                    "en": "daring"
+                  },
+                  {
+                    "sr": "дух",
+                    "en": "spirit"
+                  },
+                  {
+                    "sr": "витешки,",
+                    "en": "chivalrous"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l047",
                 "text": "Србину је славу дало.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Србину",
+                    "en": "to Serb"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "славу",
+                    "en": "glory"
+                  },
+                  {
+                    "sr": "дало.",
+                    "en": "given"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l048",
                 "text": "Све, што Србин ту имаде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Све,",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "Србин",
+                    "en": "Serb"
+                  },
+                  {
+                    "sr": "ту",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "имаде,",
+                    "en": "possessed"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l049",
                 "text": "Светом крвљу купивʼо је,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Светом",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "крвљу",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "купивʼо",
+                    "en": "bought"
+                  },
+                  {
+                    "sr": "је,",
+                    "en": "has"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l050",
                 "text": "Та све своје за род даде,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "indeed"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "своје",
+                    "en": "his own"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "род",
+                    "en": "people"
+                  },
+                  {
+                    "sr": "даде,",
+                    "en": "gave"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l051",
                 "text": "Све за име најсветије,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Све",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "име",
+                    "en": "name"
+                  },
+                  {
+                    "sr": "најсветије,",
+                    "en": "most sacred"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l052",
                 "text": "За јуначки образ свој.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "јуначки",
+                    "en": "heroic"
+                  },
+                  {
+                    "sr": "образ",
+                    "en": "honour"
+                  },
+                  {
+                    "sr": "свој.",
+                    "en": "his"
+                  }
+                ]
               }
             ]
           },
@@ -14301,57 +15265,263 @@
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l053",
                 "text": "Изгинуше србски тићи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Изгинуше",
+                    "en": "perished"
+                  },
+                  {
+                    "sr": "србски",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "тићи,",
+                    "en": "little birds"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l054",
                 "text": "Вредни синци домовине,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Вредни",
+                    "en": "worthy"
+                  },
+                  {
+                    "sr": "синци",
+                    "en": "sons"
+                  },
+                  {
+                    "sr": "домовине,",
+                    "en": "homeland"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l055",
                 "text": "Као врли Југовићи,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Као",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "врли",
+                    "en": "noble"
+                  },
+                  {
+                    "sr": "Југовићи,",
+                    "en": "Jugović brothers"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l056",
                 "text": "Сви за веру брат до брата,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "веру",
+                    "en": "faith"
+                  },
+                  {
+                    "sr": "брат",
+                    "en": "brother"
+                  },
+                  {
+                    "sr": "до",
+                    "en": "beside"
+                  },
+                  {
+                    "sr": "брата,",
+                    "en": "brother"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l057",
                 "text": "Бранећʼ свето србског раја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бранећʼ",
+                    "en": "defending"
+                  },
+                  {
+                    "sr": "свето",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "србског",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "раја,",
+                    "en": "paradise"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l058",
                 "text": "Бранећʼ цветак нашег краја,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бранећʼ",
+                    "en": "defending"
+                  },
+                  {
+                    "sr": "цветак",
+                    "en": "little flower"
+                  },
+                  {
+                    "sr": "нашег",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "краја,",
+                    "en": "land"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l059",
                 "text": "Бранећʼ мајку, сеју, мило —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Бранећʼ",
+                    "en": "defending"
+                  },
+                  {
+                    "sr": "мајку,",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "сеју,",
+                    "en": "sister"
+                  },
+                  {
+                    "sr": "мило",
+                    "en": "darling"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l060",
                 "text": "Сви су за то — сви помрли,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "have"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "то",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "помрли,",
+                    "en": "died"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l061",
                 "text": "За крст часни крв пролили,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "крст",
+                    "en": "cross"
+                  },
+                  {
+                    "sr": "часни",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "крв",
+                    "en": "blood"
+                  },
+                  {
+                    "sr": "пролили,",
+                    "en": "shed"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l062",
                 "text": "За јуначку брану своју.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "јуначку",
+                    "en": "heroic"
+                  },
+                  {
+                    "sr": "брану",
+                    "en": "defence"
+                  },
+                  {
+                    "sr": "своју.",
+                    "en": "their"
+                  }
+                ]
               },
               {
                 "id": "PV-60630-7925e39bcbc8dab2-l063",
                 "text": "У Београду.",
-                "indent": 5
+                "indent": 5,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "Београду.",
+                    "en": "Belgrade"
+                  }
+                ]
               }
             ]
           }
@@ -14383,7 +15553,521 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60630-7925e39bcbc8dab2",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=30._%D0%BD%D0%BE%D0%B2%D0%B5%D0%BC%D0%B1%D0%B0%D1%80&oldid=146615",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf.txt",
+        "text_sha256": "d7ba787bdf9001bdd26eca2b9ec02c06b9dacf837981bb1dafcbb0ae8d3cbbd8",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "30 November",
+        "card": {
+          "recordId": "poesia:PW-ws-60630",
+          "sourceVersionId": "PV-60630-7925e39bcbc8dab2",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=30._%D0%BD%D0%BE%D0%B2%D0%B5%D0%BC%D0%B1%D0%B0%D1%80&oldid=146615",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf",
+          "sha256": "d7ba787bdf9001bdd26eca2b9ec02c06b9dacf837981bb1dafcbb0ae8d3cbbd8",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 13 January 1863. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=30._%D0%BD%D0%BE%D0%B2%D0%B5%D0%BC%D0%B1%D0%B0%D1%80&oldid=146615; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+        },
+        "stanzas": [
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l001",
+                "text": "The young dawn was born",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l001"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l002",
+                "text": "Behind those enchanted woods,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l002"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l003",
+                "text": "With her eye — the brilliant sun",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l003"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l004",
+                "text": "She greeted many dwellings.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l004"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l005",
+                "text": "White dwellings, little Serbian homes,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l005"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l006",
+                "text": "The sacred church and the altars",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l006"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l007",
+                "text": "Were adorned by the Serbian sons",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l007"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l008",
+                "text": "With the loveliest bunch of flowers:",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l008"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s001-l009",
+                "text": "The old glory of the Nemanjić dynasty.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l009"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l001",
+                "text": "Dwelling by dwelling, proudly",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l010"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l002",
+                "text": "It rises to the blue heaven itself;",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l011"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l003",
+                "text": "The slender wing of the little Serbian bird,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l012"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l004",
+                "text": "A Serbian child sleeps there.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l013"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l005",
+                "text": "Upon her little lap the dear mother",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l014"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l006",
+                "text": "Rocks her pure gold,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l015"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l007",
+                "text": "Intoxicates him with former glory,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l016"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l008",
+                "text": "Then raises his nimble wings,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l017"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s002-l009",
+                "text": "That he may fly to blue heaven.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l018"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l001",
+                "text": "The cross-bearing banner — Serbian glory",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l019"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l002",
+                "text": "Waves now upon the dwelling,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l020"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l003",
+                "text": "And within the home of the Serbian people",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l021"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l004",
+                "text": "A noble heart beats.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l022"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l005",
+                "text": "It beats for its people, the sun warms",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l023"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l006",
+                "text": "From the sacred breasts of heroes,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l024"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l007",
+                "text": "So it embraces, kisses the brave Serbian children,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l025"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s003-l008",
+                "text": "And wakes them from their sleep.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l026"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s004",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s004-l001",
+                "text": "The Serbian falcon rose early,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l027"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s004-l002",
+                "text": "Looked up to heaven;",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l028"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s004-l003",
+                "text": "But dawn had long ago",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l029"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s004-l004",
+                "text": "Gilded his dwelling.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l030"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s004-l005",
+                "text": "Dawn is silent… the Serbian brother",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l031"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s005",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s005-l001",
+                "text": "With his left hand clutches his heart,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l032"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s005-l002",
+                "text": "And with his right, the little rifles…",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l033"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s005-l003",
+                "text": "The rifle fired — dawn broke,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l034"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s005-l004",
+                "text": "The radiant sun blazed in heaven.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l035"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l001",
+                "text": "This land — our old glory",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l036"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l002",
+                "text": "Saw the white day,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l037"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l003",
+                "text": "The radiant sun — its lord,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l038"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l004",
+                "text": "The dear image of God's gift.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l039"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l005",
+                "text": "This day is the day of freedom:",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l040"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l006",
+                "text": "Sharp daggers flashed,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l041"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l007",
+                "text": "Little flintlock rifles",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l042"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s006-l008",
+                "text": "Gave forth fire from themselves.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l043"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l001",
+                "text": "The heavy chain rang out,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l044"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l002",
+                "text": "A daring heart broke it apart;",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l045"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l003",
+                "text": "A daring heart, a chivalrous spirit,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l046"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l004",
+                "text": "Gave glory to the Serb.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l047"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l005",
+                "text": "Everything the Serb possessed there",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l048"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l006",
+                "text": "He bought with sacred blood,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l049"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l007",
+                "text": "For he gave all he had for his people,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l050"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l008",
+                "text": "All for the most sacred name,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l051"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s007-l009",
+                "text": "For his heroic honour.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l052"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008",
+            "lines": [
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l001",
+                "text": "The little Serbian birds perished,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l053"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l002",
+                "text": "Worthy sons of their homeland,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l054"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l003",
+                "text": "Like the noble Jugović brothers,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l055"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l004",
+                "text": "All for their faith, brother beside brother,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l056"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l005",
+                "text": "Defending the Serbian sacred paradise,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l057"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l006",
+                "text": "Defending the little flower of our land,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l058"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l007",
+                "text": "Defending mother, sister, darling —",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l059"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l008",
+                "text": "All for that cause — all died,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l060"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l009",
+                "text": "Shed blood for the sacred cross,",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l061"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l010",
+                "text": "For their own heroic defence.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l062"
+                ]
+              },
+              {
+                "id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf-s008-l011",
+                "text": "In Belgrade.",
+                "source_line_ids": [
+                  "PV-60630-7925e39bcbc8dab2-l063"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

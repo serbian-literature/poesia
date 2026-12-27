@@ -11387,22 +11387,82 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l001",
                 "text": "Ох, што несам",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "несам",
+                    "en": "am not"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l002",
                 "text": "Љубичица мала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Љубичица",
+                    "en": "violet"
+                  },
+                  {
+                    "sr": "мала,",
+                    "en": "little"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l003",
                 "text": "Ја биʼ сʼ баш на твојиʼ",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "биʼ",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "сʼ",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "баш",
+                    "en": "just"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "твојиʼ",
+                    "en": "your"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l004",
                 "text": "Груди расцветала!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Груди",
+                    "en": "breast"
+                  },
+                  {
+                    "sr": "расцветала!",
+                    "en": "blossom"
+                  }
+                ]
               }
             ]
           },
@@ -11412,22 +11472,78 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l005",
                 "text": "Па када би зора",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "када",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "зора",
+                    "en": "dawn"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l006",
                 "text": "Свету засијала,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Свету",
+                    "en": "upon world"
+                  },
+                  {
+                    "sr": "засијала,",
+                    "en": "shone"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l007",
                 "text": "Ја биʼ само теби,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "биʼ",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "само",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "теби,",
+                    "en": "to you"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l008",
                 "text": "Душо, мирисала.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Душо,",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "мирисала.",
+                    "en": "give fragrance"
+                  }
+                ]
               }
             ]
           },
@@ -11437,22 +11553,82 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l009",
                 "text": "Развила би’",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Развила",
+                    "en": "unfurl"
+                  },
+                  {
+                    "sr": "би’",
+                    "en": "would"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l010",
                 "text": "Моје вите гране,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "вите",
+                    "en": "slender"
+                  },
+                  {
+                    "sr": "гране,",
+                    "en": "branches"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l011",
                 "text": "Па би’ с’ лако свила,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "би’",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "с’",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "лако",
+                    "en": "lightly"
+                  },
+                  {
+                    "sr": "свила,",
+                    "en": "twine"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l012",
                 "text": "Мој мили драгане!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мој",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "мили",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "драгане!",
+                    "en": "sweetheart"
+                  }
+                ]
               }
             ]
           },
@@ -11462,22 +11638,82 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l013",
                 "text": "Не ко бршљан",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "ко",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "бршљан",
+                    "en": "ivy"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l014",
                 "text": "Око вије јеле,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Око",
+                    "en": "around"
+                  },
+                  {
+                    "sr": "вије",
+                    "en": "twines"
+                  },
+                  {
+                    "sr": "јеле,",
+                    "en": "fir"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l015",
                 "text": "Нит’ ко ружа",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нит’",
+                    "en": "nor"
+                  },
+                  {
+                    "sr": "ко",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "ружа",
+                    "en": "rose"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l016",
                 "text": "До те лице беле:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "До",
+                    "en": "beside"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "лице",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "беле:",
+                    "en": "white"
+                  }
+                ]
               }
             ]
           },
@@ -11487,22 +11723,74 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l017",
                 "text": "Већ ко она",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "rather"
+                  },
+                  {
+                    "sr": "ко",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "that"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l018",
                 "text": "Голубица сива,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Голубица",
+                    "en": "little dove"
+                  },
+                  {
+                    "sr": "сива,",
+                    "en": "grey"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l019",
                 "text": "Што голубу своме",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "голубу",
+                    "en": "dove"
+                  },
+                  {
+                    "sr": "своме",
+                    "en": "her own"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l020",
                 "text": "На грлу почива.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "На",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "грлу",
+                    "en": "throat"
+                  },
+                  {
+                    "sr": "почива.",
+                    "en": "rests"
+                  }
+                ]
               }
             ]
           },
@@ -11512,22 +11800,86 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l021",
                 "text": "Ил’ да могу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил’",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "if"
+                  },
+                  {
+                    "sr": "могу",
+                    "en": "can"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l022",
                 "text": "Да се створим ʼтица,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "myself"
+                  },
+                  {
+                    "sr": "створим",
+                    "en": "become"
+                  },
+                  {
+                    "sr": "ʼтица,",
+                    "en": "bird"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l023",
                 "text": "Па да прнем небу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "прнем",
+                    "en": "fly"
+                  },
+                  {
+                    "sr": "небу",
+                    "en": "to sky"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l024",
                 "text": "Више ти звездица!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Више",
+                    "en": "above"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "звездица!",
+                    "en": "little stars"
+                  }
+                ]
               }
             ]
           },
@@ -11537,22 +11889,74 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l025",
                 "text": "Ја би’ тамо",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "би’",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "тамо",
+                    "en": "there"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l026",
                 "text": "Саградила дворе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Саградила",
+                    "en": "build"
+                  },
+                  {
+                    "sr": "дворе,",
+                    "en": "palace"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l027",
                 "text": "Па би ваздан млада",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "ваздан",
+                    "en": "all day"
+                  },
+                  {
+                    "sr": "млада",
+                    "en": "young"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l028",
                 "text": "Становала горе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Становала",
+                    "en": "inhabit"
+                  },
+                  {
+                    "sr": "горе.",
+                    "en": "above"
+                  }
+                ]
               }
             ]
           },
@@ -11562,22 +11966,78 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l029",
                 "text": "Тек каткада,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тек",
+                    "en": "only"
+                  },
+                  {
+                    "sr": "каткада,",
+                    "en": "sometimes"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l030",
                 "text": "Кад би сви поспали,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кад",
+                    "en": "when"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "поспали,",
+                    "en": "fall asleep"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l031",
                 "text": "Ја би’ моја крила",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "би’",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "крила",
+                    "en": "wings"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l032",
                 "text": "Лако разавила.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Лако",
+                    "en": "lightly"
+                  },
+                  {
+                    "sr": "разавила.",
+                    "en": "unfurl"
+                  }
+                ]
               }
             ]
           },
@@ -11587,22 +12047,74 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l033",
                 "text": "Слетила би доле —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Слетила",
+                    "en": "fly down"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "доле",
+                    "en": "below"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l034",
                 "text": "Не мирисном цвету,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "мирисном",
+                    "en": "fragrant"
+                  },
+                  {
+                    "sr": "цвету,",
+                    "en": "flower"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l035",
                 "text": "Нити томе",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Нити",
+                    "en": "nor"
+                  },
+                  {
+                    "sr": "томе",
+                    "en": "to this"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l036",
                 "text": "Пространоме свету:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пространоме",
+                    "en": "spacious"
+                  },
+                  {
+                    "sr": "свету:",
+                    "en": "world"
+                  }
+                ]
               }
             ]
           },
@@ -11612,22 +12124,74 @@
               {
                 "id": "PV-60269-d3c504caff1153bb-l037",
                 "text": "Већем моме",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већем",
+                    "en": "rather"
+                  },
+                  {
+                    "sr": "моме",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l038",
                 "text": "Убавоме злату,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Убавоме",
+                    "en": "lovely"
+                  },
+                  {
+                    "sr": "злату,",
+                    "en": "treasure"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l039",
                 "text": "Да му бисер љубим",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "му",
+                    "en": "his"
+                  },
+                  {
+                    "sr": "бисер",
+                    "en": "pearls"
+                  },
+                  {
+                    "sr": "љубим",
+                    "en": "kiss"
+                  }
+                ]
               },
               {
                 "id": "PV-60269-d3c504caff1153bb-l040",
                 "text": "По беломе врату.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "along"
+                  },
+                  {
+                    "sr": "беломе",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "врату.",
+                    "en": "neck"
+                  }
+                ]
               }
             ]
           }
@@ -11659,7 +12223,370 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed.",
+          "coverage": "all verse lines in this source witness"
+        }
+      },
+      {
+        "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-60269-d3c504caff1153bb",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B5%D1%99%D0%B5_%D0%BC%D0%BE%D1%98%D0%B5&oldid=146634",
+        "edition_id": "PC-59d011fa60e4",
+        "text_path": "texts/PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83.txt",
+        "text_sha256": "b24f7c1b83ec9adabf1fcfe6b58d9ff8e18845384e118f919ed32506bf08ce36",
+        "rights": "Machine rendering of the cited historical author text; Wikisource contributors attributed, CC BY-SA 4.0.",
+        "title": "My Wishes",
+        "card": {
+          "recordId": "poesia:PW-ws-60269",
+          "sourceVersionId": "PV-60269-d3c504caff1153bb",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B5%D1%99%D0%B5_%D0%BC%D0%BE%D1%98%D0%B5&oldid=146634",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83",
+          "sha256": "b24f7c1b83ec9adabf1fcfe6b58d9ff8e18845384e118f919ed32506bf08ce36",
+          "rightsEvidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 26 January 1864. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B5%D1%99%D0%B5_%D0%BC%D0%BE%D1%98%D0%B5&oldid=146634; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Даница, 26. јануар 1864. Број 4. Година V, стр. 49."
+        },
+        "stanzas": [
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s001",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s001-l001",
+                "text": "Oh, why am I not",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l001"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s001-l002",
+                "text": "A little violet,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l002"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s001-l003",
+                "text": "I would come into bloom",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l003"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s001-l004",
+                "text": "Precisely on your breast!",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s002",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s002-l001",
+                "text": "And when the dawn",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l005"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s002-l002",
+                "text": "Shone upon the world,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l006"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s002-l003",
+                "text": "I would give my fragrance only to you,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l007"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s002-l004",
+                "text": "My soul.",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s003",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s003-l001",
+                "text": "I would unfurl",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l009"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s003-l002",
+                "text": "My slender branches,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l010"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s003-l003",
+                "text": "Then would lightly entwine myself",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l011"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s003-l004",
+                "text": "Around you, my dear sweetheart!",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s004",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s004-l001",
+                "text": "Not as the ivy",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l013"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s004-l002",
+                "text": "Twines around the fir,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l014"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s004-l003",
+                "text": "Nor as the rose",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l015"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s004-l004",
+                "text": "Beside your white face:",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s005",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s005-l001",
+                "text": "But like that",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l017"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s005-l002",
+                "text": "Grey little dove,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l018"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s005-l003",
+                "text": "Who on her own dove's",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l019"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s005-l004",
+                "text": "Throat rests.",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s006",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s006-l001",
+                "text": "Or if I could",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l021"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s006-l002",
+                "text": "Become a bird,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l022"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s006-l003",
+                "text": "And fly into heaven",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l023"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s006-l004",
+                "text": "Above the little stars!",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s007",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s007-l001",
+                "text": "I would there",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l025"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s007-l002",
+                "text": "Build a palace,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l026"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s007-l003",
+                "text": "And the whole day, still young,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l027"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s007-l004",
+                "text": "Inhabit it above.",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l028"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s008",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s008-l001",
+                "text": "Only sometimes,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l029"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s008-l002",
+                "text": "When everyone has fallen asleep,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l030"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s008-l003",
+                "text": "I would spread",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l031"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s008-l004",
+                "text": "My wings lightly.",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l032"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s009",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s009-l001",
+                "text": "I would fly down —",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l033"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s009-l002",
+                "text": "Not to the fragrant flower,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l034"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s009-l003",
+                "text": "Nor to this",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l035"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s009-l004",
+                "text": "Spacious world:",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l036"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s010",
+            "lines": [
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s010-l001",
+                "text": "But to my",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l037"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s010-l002",
+                "text": "Lovely darling,",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l038"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s010-l003",
+                "text": "To kiss his pearls",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l039"
+                ]
+              },
+              {
+                "id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83-s010-l004",
+                "text": "Along his white neck.",
+                "source_line_ids": [
+                  "PV-60269-d3c504caff1153bb-l040"
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "occurrences": [

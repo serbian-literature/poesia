@@ -1,8 +1,8 @@
 {
-  "accepted": 933,
-  "distinct_translated": 919,
+  "accepted": 951,
+  "distinct_translated": 937,
   "authors": 26,
-  "lines": 21207,
+  "lines": 21934,
   "records": [
     {
       "poem_id": "PW-ws-17316",
@@ -9317,6 +9317,204 @@
       "author_id": "PA-039f5ddf0f28",
       "kind": "meaning",
       "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks original public-domain; https://sr.wikisource.org/sr/%D0%9E%D1%85_%D0%B6%D0%B5%D1%99%D0%BE.... Historical publication Danica, 6 January 1863 as cited on page. Existing exact pinned transcription; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60580",
+      "source_version_id": "PV-60580-3657bfbca551057e",
+      "translation_id": "PV-60580-3657bfbca551057e-en-meaning-3fdafaea96",
+      "text_sha256": "3fdafaea963e996f95f29393a39a4e8080352209e3be615f58f1b1762eec3b91",
+      "source_text_sha256": "3657bfbca551057e658c656e0070efb0266ad61db7d079d879974008a8e25f21",
+      "lines": 20,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4_%D1%82%D0%BE%D0%B1%D0%BE%D0%BC&oldid=146640; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60261",
+      "source_version_id": "PV-60261-c9d461ed163d7943",
+      "translation_id": "PV-60261-c9d461ed163d7943-en-meaning-b3255de5b7",
+      "text_sha256": "b3255de5b7d2180132b9b65f78448332d4ca2fb200d780df12eb03aea9336cfd",
+      "source_text_sha256": "c9d461ed163d7943ff94a85601788e15df5fda3951c1a1e7aaac80f8e5dc6bb0",
+      "lines": 20,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D0%B2%D0%B0%D1%98_%D0%BC%D0%B8...&oldid=146643; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60260",
+      "source_version_id": "PV-60260-d8b30b543bbfe7c9",
+      "translation_id": "PV-60260-d8b30b543bbfe7c9-en-meaning-ab936e0e2c",
+      "text_sha256": "ab936e0e2c874fae4eef23e3fdcd6b091d90c51f783bad07a29c8405df82ab12",
+      "source_text_sha256": "d8b30b543bbfe7c91fcbea25e67da3c26885a40a2a3d9bb3f55d69246f4a5d4a",
+      "lines": 20,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%80%D0%BF%D0%BA%D0%B8%D1%9A%D0%B0_%D1%81%D0%B0%D0%BC&oldid=146654; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60262",
+      "source_version_id": "PV-60262-8d440785aafe138e",
+      "translation_id": "PV-60262-8d440785aafe138e-en-meaning-1f848d11f4",
+      "text_sha256": "1f848d11f49d8fea81012757d8ba7f363888317f22795b1c3d79683ddcc35e18",
+      "source_text_sha256": "8d440785aafe138e5c97c52f4f1e8b9041350a3f98588da5661300af25d0f407",
+      "lines": 24,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 24 February 1863. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9C%D1%80%D0%B7%D0%B8%D0%BC...&oldid=146617; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60743",
+      "source_version_id": "PV-60743-b8f343c88bf78ab9",
+      "translation_id": "PV-60743-b8f343c88bf78ab9-en-meaning-26bd709fbd",
+      "text_sha256": "26bd709fbd76862bd7f80763d4f92e8c0a7ae27274b1ded72d8e4cda2e815d67",
+      "source_text_sha256": "b8f343c88bf78ab934810860c2bf33b8e74adf3a1d9f2df29ce5436a0d8608b1",
+      "lines": 24,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B3%D0%BE!&oldid=146618; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60744",
+      "source_version_id": "PV-60744-8298a08fcdb6b177",
+      "translation_id": "PV-60744-8298a08fcdb6b177-en-meaning-4ce284db88",
+      "text_sha256": "4ce284db88a4bc6c66732e96eeca69123951d0245aa404d39c0f4ea780065786",
+      "source_text_sha256": "8298a08fcdb6b177a8a8a191ac09bf5a4c4deb226b60fd82e18a2d88de3aded8",
+      "lines": 32,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%A3%D1%82%D0%B5%D1%85%D0%B0_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146619; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60272",
+      "source_version_id": "PV-60272-83575a8c7cb3a504",
+      "translation_id": "PV-60272-83575a8c7cb3a504-en-meaning-aca8708160",
+      "text_sha256": "aca87081604ea69553c057486cd9395d3e01d123eac2975c7d6e9edea53d5758",
+      "source_text_sha256": "83575a8c7cb3a5047eb81f54af07e6fca8a15e962332e77a1e8dce1c1afcd447",
+      "lines": 32,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 10 May 1862, no.13, year III, pp.210–211. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BB%D1%83%D0%BC%D0%B5%D1%81%D0%B5%D1%86%D1%83&oldid=146609; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60733",
+      "source_version_id": "PV-60733-1d972332bce2ea3d",
+      "translation_id": "PV-60733-1d972332bce2ea3d-en-meaning-c7e142047c",
+      "text_sha256": "c7e142047cc6cc3926bba8271af1639757c2f01e31aea8c8940c86c92bb4c6fa",
+      "source_text_sha256": "1d972332bce2ea3d2b2994d58f2fa227d5598c46c0e43c070803b63047ca01ab",
+      "lines": 33,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 26 July 1864. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B5_%D1%86%D0%B2%D0%B5%D1%9B%D0%B5&oldid=146638; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Даница, 26. јул 1864. Бр. 30. Година V, стр. 470."
+    },
+    {
+      "poem_id": "PW-ws-60269",
+      "source_version_id": "PV-60269-d3c504caff1153bb",
+      "translation_id": "PV-60269-d3c504caff1153bb-en-meaning-b24f7c1b83",
+      "text_sha256": "b24f7c1b83ec9adabf1fcfe6b58d9ff8e18845384e118f919ed32506bf08ce36",
+      "source_text_sha256": "d3c504caff1153bbc757004ecd015c9a42d88010ebedec59697b4e94ebe54b7d",
+      "lines": 40,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 26 January 1864. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B5%D1%99%D0%B5_%D0%BC%D0%BE%D1%98%D0%B5&oldid=146634; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Даница, 26. јануар 1864. Број 4. Година V, стр. 49."
+    },
+    {
+      "poem_id": "PW-ws-60268",
+      "source_version_id": "PV-60268-8d789106fdd23bcb",
+      "translation_id": "PV-60268-8d789106fdd23bcb-en-meaning-7817c442e9",
+      "text_sha256": "7817c442e95414d39e8c2b2a1f219eb753d3657d94f362829971c8918a2ebf95",
+      "source_text_sha256": "8d789106fdd23bcb3f273da24070ab57a3a4b699f9f664b3040d4806c5e7cf79",
+      "lines": 44,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B0_%D1%99%D1%83%D0%B1%D0%B0%D0%B2_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146611; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60742",
+      "source_version_id": "PV-60742-c4fa71bc57b4c30c",
+      "translation_id": "PV-60742-c4fa71bc57b4c30c-en-meaning-e7091e9e77",
+      "text_sha256": "e7091e9e7796e085713e0c1a82e70a24bd546f88bceb9d7d972016876c0f3218",
+      "source_text_sha256": "c4fa71bc57b4c30cf928bde40317bfec614aaf415d2725b75cc12f503b769be5",
+      "lines": 48,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Matica, 20 September 1869. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D0%B2%D0%B0%D0%BB%D0%B0_%D1%81%D0%B0%D0%BC&oldid=146647; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60741",
+      "source_version_id": "PV-60741-d6a056ee663f660f",
+      "translation_id": "PV-60741-d6a056ee663f660f-en-meaning-de80dd1f4b",
+      "text_sha256": "de80dd1f4b8465925a52c6f380abab93abd91931968da4d8b1710a461f916511",
+      "source_text_sha256": "d6a056ee663f660f867d1dbbc4ca6cec2060980dbd604dc62bf32b2ade40a97d",
+      "lines": 48,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%81%D0%B0%D0%BC_%D1%81%D1%80%D0%B5%D1%82%D0%BD%D0%B0%3F&oldid=146644; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60735",
+      "source_version_id": "PV-60735-6898e46e950ab760",
+      "translation_id": "PV-60735-6898e46e950ab760-en-meaning-b7dbd7b013",
+      "text_sha256": "b7dbd7b0134d7ad575486980ba5fbe2fea40718e3dfa78a45e7fbb400488f341",
+      "source_text_sha256": "6898e46e950ab7604b21aa8ddaf3a11ec0f38bf8ec45801ea565b7a3ff97af24",
+      "lines": 48,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Matica, 31 August 1869. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%A8%D1%82%D0%BE_%D0%BC%D0%B5_%D0%B3%D0%BB%D0%B5%D0%B4%D0%B0%D1%88%3F&oldid=146645; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60795",
+      "source_version_id": "PV-60795-acb1651e69605c5e",
+      "translation_id": "PV-60795-acb1651e69605c5e-en-meaning-f3c6f73b6d",
+      "text_sha256": "f3c6f73b6db76d3ee5a60fec9d7ad791072c124c0261584f03fcbeb670ccaccb",
+      "source_text_sha256": "acb1651e69605c5eae7284e499f771fc7cfdf03e64f6b57be61f5036ff7fcb78",
+      "lines": 48,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D1%88%D1%82%D0%BE_%D0%BC%D0%B8...&oldid=146612; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60586",
+      "source_version_id": "PV-60586-aae01409404dae39",
+      "translation_id": "PV-60586-aae01409404dae39-en-meaning-c5827acefa",
+      "text_sha256": "c5827acefa5fee764cf2a78c3f9fc376d0a403123d2330f0111eb3fadffd7896",
+      "source_text_sha256": "aae01409404dae394902fdcd6482f3bfb59d9055b9301ae5a1a68ad8a2275656",
+      "lines": 59,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B5%D0%B6%CA%BC_%D0%BE%D0%B4_%D0%BC%D0%B5%D0%BD%D0%B5!&oldid=146626; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60734",
+      "source_version_id": "PV-60734-8a1f5a919d15e0c5",
+      "translation_id": "PV-60734-8a1f5a919d15e0c5-en-meaning-ec05d9663c",
+      "text_sha256": "ec05d9663c9acd092a2ec458fa34c0f8b7459c860cfe0301e551915903c4c600",
+      "source_text_sha256": "8a1f5a919d15e0c584f57cb06aa85ea0ffd4ba154287167989c95b01eeb3f7a9",
+      "lines": 60,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B0_%D0%B4%D1%83%D1%88%D0%B0&oldid=146624; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60630",
+      "source_version_id": "PV-60630-7925e39bcbc8dab2",
+      "translation_id": "PV-60630-7925e39bcbc8dab2-en-meaning-d7ba787bdf",
+      "text_sha256": "d7ba787bdf9001bdd26eca2b9ec02c06b9dacf837981bb1dafcbb0ae8d3cbbd8",
+      "source_text_sha256": "7925e39bcbc8dab2ed3fffc828b00c4ed4cd6bce063f517c8720c0ce7fe6d096",
+      "lines": 63,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Historical publication as cited on item: Danica, 13 January 1863. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=30._%D0%BD%D0%BE%D0%B2%D0%B5%D0%BC%D0%B1%D0%B0%D1%80&oldid=146615; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
+    },
+    {
+      "poem_id": "PW-ws-60587",
+      "source_version_id": "PV-60587-938cfa86b8aa846c",
+      "translation_id": "PV-60587-938cfa86b8aa846c-en-meaning-4a99fed5d6",
+      "text_sha256": "4a99fed5d6b2eb1f9ee8ff2f8f1cd3be03d0ba4529974df15639210465203c9f",
+      "source_text_sha256": "938cfa86b8aa846cd365c5510cd508f7cfa068930e36b6aa3e866712edf39c06",
+      "lines": 64,
+      "author_id": "PA-039f5ddf0f28",
+      "kind": "meaning",
+      "rights_evidence": "Draga Dimitrijević Dejanović died 1871. Individual Wikisource page explicitly marks this authorial work public-domain. Original print edition not independently established. Existing exact pinned transcription: https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B0_%D1%82%D0%B5_%D1%99%D1%83%D0%B1%D0%B8%D0%BC_(%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=146625; identical source version and SHA-256 verified. Wikisource contributors attributed CC BY-SA 4.0.; edition reference: Source Wikisource collection index; exact print witness not reported"
     }
   ],
   "rejected": []

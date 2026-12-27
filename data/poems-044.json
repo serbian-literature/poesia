@@ -9041,22 +9041,118 @@
               {
                 "id": "PV-8870-aa177a83448f9875-l001",
                 "text": "Сусретох је покрај бистрог врела,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сусретох",
+                    "en": "met"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "покрај",
+                    "en": "beside"
+                  },
+                  {
+                    "sr": "бистрог",
+                    "en": "clear"
+                  },
+                  {
+                    "sr": "врела,",
+                    "en": "spring"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l002",
                 "text": "У горици под високом јелом,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "горици",
+                    "en": "little wood"
+                  },
+                  {
+                    "sr": "под",
+                    "en": "beneath"
+                  },
+                  {
+                    "sr": "високом",
+                    "en": "tall"
+                  },
+                  {
+                    "sr": "јелом,",
+                    "en": "fir"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l003",
                 "text": "Коса јој се по њедру расплела",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Коса",
+                    "en": "hair"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "њедру",
+                    "en": "bosom"
+                  },
+                  {
+                    "sr": "расплела",
+                    "en": "unbound"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l004",
                 "text": "К’о зрак сунца по мраморју бјелом.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "К’о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "зрак",
+                    "en": "ray"
+                  },
+                  {
+                    "sr": "сунца",
+                    "en": "of sun"
+                  },
+                  {
+                    "sr": "по",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "мраморју",
+                    "en": "marble"
+                  },
+                  {
+                    "sr": "бјелом.",
+                    "en": "white"
+                  }
+                ]
               }
             ]
           },
@@ -9066,22 +9162,126 @@
               {
                 "id": "PV-8870-aa177a83448f9875-l005",
                 "text": "Но на лицу не трепери срећа,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Но",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "on"
+                  },
+                  {
+                    "sr": "лицу",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "трепери",
+                    "en": "flickers"
+                  },
+                  {
+                    "sr": "срећа,",
+                    "en": "happiness"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l006",
                 "text": "Сјетно око, оборено крило,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сјетно",
+                    "en": "wistful"
+                  },
+                  {
+                    "sr": "око,",
+                    "en": "eye"
+                  },
+                  {
+                    "sr": "оборено",
+                    "en": "lowered"
+                  },
+                  {
+                    "sr": "крило,",
+                    "en": "wing"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l007",
                 "text": "К’о да тужи, као да се сјећа:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "К’о",
+                    "en": "as if"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "тужи,",
+                    "en": "grieves"
+                  },
+                  {
+                    "sr": "као",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "herself"
+                  },
+                  {
+                    "sr": "сјећа:",
+                    "en": "remembers"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l008",
                 "text": "Што је било, што је давно било.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "was"
+                  },
+                  {
+                    "sr": "било,",
+                    "en": "been"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "what"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "was"
+                  },
+                  {
+                    "sr": "давно",
+                    "en": "long ago"
+                  },
+                  {
+                    "sr": "било.",
+                    "en": "been"
+                  }
+                ]
               }
             ]
           },
@@ -9091,22 +9291,114 @@
               {
                 "id": "PV-8870-aa177a83448f9875-l009",
                 "text": "Њене руке вијенце не плету,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Њене",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "руке",
+                    "en": "hands"
+                  },
+                  {
+                    "sr": "вијенце",
+                    "en": "wreaths"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "плету,",
+                    "en": "weave"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l010",
                 "text": "Скрстила их на невине груди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Скрстила",
+                    "en": "crossed"
+                  },
+                  {
+                    "sr": "их",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "upon"
+                  },
+                  {
+                    "sr": "невине",
+                    "en": "innocent"
+                  },
+                  {
+                    "sr": "груди,",
+                    "en": "breast"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l011",
                 "text": "К’о да шапће молитвицу свету",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "К’о",
+                    "en": "like"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "шапће",
+                    "en": "whispers"
+                  },
+                  {
+                    "sr": "молитвицу",
+                    "en": "little prayer"
+                  },
+                  {
+                    "sr": "свету",
+                    "en": "sacred"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l012",
                 "text": "Што је туга са уздахом буди...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "туга",
+                    "en": "sorrow"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "уздахом",
+                    "en": "sigh"
+                  },
+                  {
+                    "sr": "буди...",
+                    "en": "awakens"
+                  }
+                ]
               }
             ]
           },
@@ -9116,22 +9408,130 @@
               {
                 "id": "PV-8870-aa177a83448f9875-l013",
                 "text": "„Вило моја, вило рода мога,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "„Вило",
+                    "en": "fairy"
+                  },
+                  {
+                    "sr": "моја,",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "вило",
+                    "en": "fairy"
+                  },
+                  {
+                    "sr": "рода",
+                    "en": "of people"
+                  },
+                  {
+                    "sr": "мога,",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l014",
                 "text": "Што си стала и у болу свела?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "why"
+                  },
+                  {
+                    "sr": "си",
+                    "en": "you have"
+                  },
+                  {
+                    "sr": "стала",
+                    "en": "halted"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "болу",
+                    "en": "pain"
+                  },
+                  {
+                    "sr": "свела?",
+                    "en": "withered"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l015",
                 "text": "Зар већ нема цвијетка ни једнога",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "really"
+                  },
+                  {
+                    "sr": "већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "нема",
+                    "en": "there is none"
+                  },
+                  {
+                    "sr": "цвијетка",
+                    "en": "little flower"
+                  },
+                  {
+                    "sr": "ни",
+                    "en": "not even"
+                  },
+                  {
+                    "sr": "једнога",
+                    "en": "one"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l016",
                 "text": "За вијенце, што си до сад плела?”",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "вијенце,",
+                    "en": "wreaths"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "си",
+                    "en": "you have"
+                  },
+                  {
+                    "sr": "до",
+                    "en": "until"
+                  },
+                  {
+                    "sr": "сад",
+                    "en": "now"
+                  },
+                  {
+                    "sr": "плела?”",
+                    "en": "woven"
+                  }
+                ]
               }
             ]
           },
@@ -9141,22 +9541,118 @@
               {
                 "id": "PV-8870-aa177a83448f9875-l017",
                 "text": "Вила прену па подиже крило,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Вила",
+                    "en": "fairy"
+                  },
+                  {
+                    "sr": "прену",
+                    "en": "started"
+                  },
+                  {
+                    "sr": "па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "подиже",
+                    "en": "lifted"
+                  },
+                  {
+                    "sr": "крило,",
+                    "en": "wing"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l018",
                 "text": "Суза блисну на очи јој плаве:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Суза",
+                    "en": "tear"
+                  },
+                  {
+                    "sr": "блисну",
+                    "en": "gleamed"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "очи",
+                    "en": "eyes"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "плаве:",
+                    "en": "blue"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l019",
                 "text": "„Има цв’јећа, в’јенаца би било,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "„Има",
+                    "en": "there are"
+                  },
+                  {
+                    "sr": "цв’јећа,",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "в’јенаца",
+                    "en": "wreaths"
+                  },
+                  {
+                    "sr": "би",
+                    "en": "would"
+                  },
+                  {
+                    "sr": "било,",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-8870-aa177a83448f9875-l020",
                 "text": "Али ђе су за вијенце главе?”...",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Али",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "ђе",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "вијенце",
+                    "en": "wreaths"
+                  },
+                  {
+                    "sr": "главе?”...",
+                    "en": "heads"
+                  }
+                ]
               }
             ]
           }
@@ -9203,7 +9699,205 @@
         "source_line_ids_preserved": true,
         "source_date_kind": "author_index_date_not_print",
         "edition_label_sr": "Дигитални препис; датум у изворном списку (1896) није потврђен датум штампања.",
-        "edition_label_en": "Digital transcription; source index date (1896) is not a verified print-publication date."
+        "edition_label_en": "Digital transcription; source index date (1896) is not a verified print-publication date.",
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed."
+        }
+      },
+      {
+        "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-8870-aa177a83448f9875",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%83%D1%81%D1%80%D0%B5%D1%82%D0%BE%D1%85_%D1%98%D0%B5...&oldid=69889",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-8870-aa177a83448f9875-en-meaning-4344950a4b.txt",
+        "text_sha256": "4344950a4bdae73d5f133de12f3892b81c467f5e2be3c7fb35b3c0e95186feb0",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "I Met Her…",
+        "stanzas": [
+          {
+            "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s001",
+            "lines": [
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s001-l001",
+                "text": "I met her by the clear spring,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l001"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s001-l002",
+                "text": "In a little wood beneath a tall fir,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l002"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s001-l003",
+                "text": "Her hair unbound upon her bosom,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l003"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s001-l004",
+                "text": "Like a ray of sun on white marble.",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s002",
+            "lines": [
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s002-l001",
+                "text": "Yet happiness does not flicker across her face,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l005"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s002-l002",
+                "text": "Her eye wistful, her wing lowered,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l006"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s002-l003",
+                "text": "As if she grieves, as if she remembers:",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l007"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s002-l004",
+                "text": "What was, what was so very long ago.",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s003",
+            "lines": [
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s003-l001",
+                "text": "Her hands do not weave wreaths,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l009"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s003-l002",
+                "text": "She has crossed them upon her innocent breast,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l010"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s003-l003",
+                "text": "As if whispering a sacred little prayer",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l011"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s003-l004",
+                "text": "Which sorrow awakens with a sigh...",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s004",
+            "lines": [
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s004-l001",
+                "text": "“My fairy, fairy of my people,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l013"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s004-l002",
+                "text": "Why have you halted, withered in pain?",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l014"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s004-l003",
+                "text": "Is there really not a single flower left",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l015"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s004-l004",
+                "text": "For the wreaths you used to weave?”",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s005",
+            "lines": [
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s005-l001",
+                "text": "The fairy started, then lifted her wing,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l017"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s005-l002",
+                "text": "A tear gleamed in her blue eyes:",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l018"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s005-l003",
+                "text": "“There are flowers; there could be wreaths,",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l019"
+                ]
+              },
+              {
+                "id": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b-s005-l004",
+                "text": "But where are the heads to wear them?”...",
+                "source_line_ids": [
+                  "PV-8870-aa177a83448f9875-l020"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-8870",
+          "sourceVersionId": "PV-8870-aa177a83448f9875",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%83%D1%81%D1%80%D0%B5%D1%82%D0%BE%D1%85_%D1%98%D0%B5...&oldid=69889",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-8870-aa177a83448f9875-en-meaning-4344950a4b",
+          "sha256": "4344950a4bdae73d5f133de12f3892b81c467f5e2be3c7fb35b3c0e95186feb0",
+          "rightsEvidence": "Historical authorial verses of Aleksa Šantić (d. 1924), cited source witness from Serbian Wikisource with public-domain author work and attributed transcription under CC BY-SA 4.0; no new editorial materials copied."
+        }
       }
     ],
     "occurrences": [
@@ -9218,7 +9912,8 @@
     ],
     "source_dated_year": 1896,
     "source_date_kind": "author_index_date_not_print",
-    "stanza_ids": []
+    "stanza_ids": [],
+    "title_en": "I Met Her…"
   },
   {
     "id": "PW-ws-20798",

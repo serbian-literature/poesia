@@ -1155,22 +1155,90 @@
               {
                 "id": "PV-roster-45840978176f63e2-l001",
                 "text": "Радуј се, млада нево!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Радуј",
+                    "en": "rejoice"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "млада",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "нево!",
+                    "en": "bride"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l002",
                 "text": "Већ чарне твоје власи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "чарне",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "твоје",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "власи",
+                    "en": "tresses"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l003",
                 "text": "Од мирте венац краси,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "мирте",
+                    "en": "myrtle"
+                  },
+                  {
+                    "sr": "венац",
+                    "en": "wreath"
+                  },
+                  {
+                    "sr": "краси,",
+                    "en": "adorns"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l004",
                 "text": "Зелене мирте сплет.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зелене",
+                    "en": "green"
+                  },
+                  {
+                    "sr": "мирте",
+                    "en": "myrtle"
+                  },
+                  {
+                    "sr": "сплет.",
+                    "en": "woven garland"
+                  }
+                ]
               }
             ]
           },
@@ -1180,22 +1248,90 @@
               {
                 "id": "PV-roster-45840978176f63e2-l005",
                 "text": "Кићени свати вичу:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Кићени",
+                    "en": "splendid"
+                  },
+                  {
+                    "sr": "свати",
+                    "en": "wedding guests"
+                  },
+                  {
+                    "sr": "вичу:",
+                    "en": "cry"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l006",
                 "text": "Одби се вита грана",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Одби",
+                    "en": "broke off"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "вита",
+                    "en": "slender"
+                  },
+                  {
+                    "sr": "грана",
+                    "en": "branch"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l007",
                 "text": "Од плавог јоргована,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "плавог",
+                    "en": "blue"
+                  },
+                  {
+                    "sr": "јоргована,",
+                    "en": "lilac"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l008",
                 "text": "Одби се с граном цвет.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Одби",
+                    "en": "broke off"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "граном",
+                    "en": "branch"
+                  },
+                  {
+                    "sr": "цвет.",
+                    "en": "flower"
+                  }
+                ]
               }
             ]
           },
@@ -1205,22 +1341,106 @@
               {
                 "id": "PV-roster-45840978176f63e2-l009",
                 "text": "О, врат’ се, нево, врат’ се!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "врат’",
+                    "en": "come back"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "нево,",
+                    "en": "bride"
+                  },
+                  {
+                    "sr": "врат’",
+                    "en": "come back"
+                  },
+                  {
+                    "sr": "се!",
+                    "en": "yourself"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l010",
                 "text": "Зар нису сеје миле",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "surely"
+                  },
+                  {
+                    "sr": "нису",
+                    "en": "were not"
+                  },
+                  {
+                    "sr": "сеје",
+                    "en": "sisters"
+                  },
+                  {
+                    "sr": "миле",
+                    "en": "dear"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l011",
                 "text": "Доста ти нежне биле?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Доста",
+                    "en": "enough"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "нежне",
+                    "en": "gentle"
+                  },
+                  {
+                    "sr": "биле?",
+                    "en": "were"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l012",
                 "text": "Куда ћеш? Врат’ се, ој!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Куда",
+                    "en": "where to"
+                  },
+                  {
+                    "sr": "ћеш?",
+                    "en": "will you go"
+                  },
+                  {
+                    "sr": "Врат’",
+                    "en": "come back"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "ој!",
+                    "en": "oh"
+                  }
+                ]
               }
             ]
           },
@@ -1230,22 +1450,102 @@
               {
                 "id": "PV-roster-45840978176f63e2-l013",
                 "text": "Из света зар је момче",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "света",
+                    "en": "world"
+                  },
+                  {
+                    "sr": "зар",
+                    "en": "surely"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "момче",
+                    "en": "young man"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l014",
                 "text": "Од мајке слађе старе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "than"
+                  },
+                  {
+                    "sr": "мајке",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "слађе",
+                    "en": "sweeter"
+                  },
+                  {
+                    "sr": "старе,",
+                    "en": "old"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l015",
                 "text": "Што сузе с вриском таре",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "сузе",
+                    "en": "tears"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "вриском",
+                    "en": "crying"
+                  },
+                  {
+                    "sr": "таре",
+                    "en": "wipes"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l016",
                 "text": "И живот куне свој?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "живот",
+                    "en": "life"
+                  },
+                  {
+                    "sr": "куне",
+                    "en": "curses"
+                  },
+                  {
+                    "sr": "свој?",
+                    "en": "own"
+                  }
+                ]
               }
             ]
           },
@@ -1255,22 +1555,98 @@
               {
                 "id": "PV-roster-45840978176f63e2-l017",
                 "text": "Зар тамо, куд си пошла,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "surely"
+                  },
+                  {
+                    "sr": "тамо,",
+                    "en": "there"
+                  },
+                  {
+                    "sr": "куд",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "си",
+                    "en": "you have"
+                  },
+                  {
+                    "sr": "пошла,",
+                    "en": "gone"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l018",
                 "text": "Зар сунце лепше сија?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Зар",
+                    "en": "surely"
+                  },
+                  {
+                    "sr": "сунце",
+                    "en": "sun"
+                  },
+                  {
+                    "sr": "лепше",
+                    "en": "more beautifully"
+                  },
+                  {
+                    "sr": "сија?",
+                    "en": "shines"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l019",
                 "text": "Ил’ цвеће лепше клија?",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ил’",
+                    "en": "or"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "лепше",
+                    "en": "more beautifully"
+                  },
+                  {
+                    "sr": "клија?",
+                    "en": "sprout"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l020",
                 "text": "О врат се, снахице!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "врат",
+                    "en": "come back"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "снахице!",
+                    "en": "little bride"
+                  }
+                ]
               }
             ]
           },
@@ -1280,22 +1656,94 @@
               {
                 "id": "PV-roster-45840978176f63e2-l021",
                 "text": "Гле, друге дар ти носе:",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гле,",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "друге",
+                    "en": "female friends"
+                  },
+                  {
+                    "sr": "дар",
+                    "en": "gift"
+                  },
+                  {
+                    "sr": "ти",
+                    "en": "to you"
+                  },
+                  {
+                    "sr": "носе:",
+                    "en": "bring"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l022",
                 "text": "Од ружа гнездо красно,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "ружа",
+                    "en": "roses"
+                  },
+                  {
+                    "sr": "гнездо",
+                    "en": "nest"
+                  },
+                  {
+                    "sr": "красно,",
+                    "en": "lovely"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l023",
                 "text": "У гнезду гучу јасно",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "гнезду",
+                    "en": "nest"
+                  },
+                  {
+                    "sr": "гучу",
+                    "en": "coo"
+                  },
+                  {
+                    "sr": "јасно",
+                    "en": "clearly"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l024",
                 "text": "Две сиве грлице!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Две",
+                    "en": "two"
+                  },
+                  {
+                    "sr": "сиве",
+                    "en": "grey"
+                  },
+                  {
+                    "sr": "грлице!",
+                    "en": "turtledoves"
+                  }
+                ]
               }
             ]
           },
@@ -1305,22 +1753,90 @@
               {
                 "id": "PV-roster-45840978176f63e2-l025",
                 "text": "Не слуша лепа Фемка,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "слуша",
+                    "en": "listens"
+                  },
+                  {
+                    "sr": "лепа",
+                    "en": "beautiful"
+                  },
+                  {
+                    "sr": "Фемка,",
+                    "en": "Femka"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l026",
                 "text": "Већ белом руком маше,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Већ",
+                    "en": "but"
+                  },
+                  {
+                    "sr": "белом",
+                    "en": "white"
+                  },
+                  {
+                    "sr": "руком",
+                    "en": "hand"
+                  },
+                  {
+                    "sr": "маше,",
+                    "en": "waves"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l027",
                 "text": "За њоме вес’о јаше",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "За",
+                    "en": "behind"
+                  },
+                  {
+                    "sr": "њоме",
+                    "en": "her"
+                  },
+                  {
+                    "sr": "вес’о",
+                    "en": "merrily"
+                  },
+                  {
+                    "sr": "јаше",
+                    "en": "rides"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l028",
                 "text": "Тај женик невера.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тај",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "женик",
+                    "en": "bridegroom"
+                  },
+                  {
+                    "sr": "невера.",
+                    "en": "faithless one"
+                  }
+                ]
               }
             ]
           },
@@ -1330,22 +1846,98 @@
               {
                 "id": "PV-roster-45840978176f63e2-l029",
                 "text": "О, иди, дивна нево,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "О,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "иди,",
+                    "en": "go"
+                  },
+                  {
+                    "sr": "дивна",
+                    "en": "lovely"
+                  },
+                  {
+                    "sr": "нево,",
+                    "en": "bride"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l030",
                 "text": "Где срећа за те цвати,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Где",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "срећа",
+                    "en": "happiness"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "цвати,",
+                    "en": "blooms"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l031",
                 "text": "И песма нек’ те прати",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "песма",
+                    "en": "song"
+                  },
+                  {
+                    "sr": "нек’",
+                    "en": "let"
+                  },
+                  {
+                    "sr": "те",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "прати",
+                    "en": "accompany"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l032",
                 "text": "Твог ручног девера.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Твог",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "ручног",
+                    "en": "bridal attendant (ritual role)"
+                  },
+                  {
+                    "sr": "девера.",
+                    "en": "brother-in-law"
+                  }
+                ]
               }
             ]
           },
@@ -1355,22 +1947,90 @@
               {
                 "id": "PV-roster-45840978176f63e2-l033",
                 "text": "У нове идеш дворе,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "нове",
+                    "en": "new"
+                  },
+                  {
+                    "sr": "идеш",
+                    "en": "you go"
+                  },
+                  {
+                    "sr": "дворе,",
+                    "en": "home"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l034",
                 "text": "Где заова цвеће бере,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Где",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "заова",
+                    "en": "sister-in-law"
+                  },
+                  {
+                    "sr": "цвеће",
+                    "en": "flowers"
+                  },
+                  {
+                    "sr": "бере,",
+                    "en": "gathers"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l035",
                 "text": "И нова мајка стере",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "нова",
+                    "en": "new"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "стере",
+                    "en": "spreads"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l036",
                 "text": "Од сади-платна пут.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "of"
+                  },
+                  {
+                    "sr": "сади-платна",
+                    "en": "fine linen"
+                  },
+                  {
+                    "sr": "пут.",
+                    "en": "path"
+                  }
+                ]
               }
             ]
           },
@@ -1380,22 +2040,94 @@
               {
                 "id": "PV-roster-45840978176f63e2-l037",
                 "text": "Ој збогом, красна душо,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "збогом,",
+                    "en": "farewell"
+                  },
+                  {
+                    "sr": "красна",
+                    "en": "lovely"
+                  },
+                  {
+                    "sr": "душо,",
+                    "en": "soul"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l038",
                 "text": "Па срећна довек буди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "срећна",
+                    "en": "happy"
+                  },
+                  {
+                    "sr": "довек",
+                    "en": "forever"
+                  },
+                  {
+                    "sr": "буди,",
+                    "en": "be"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l039",
                 "text": "И одјек сродних груди",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "одјек",
+                    "en": "echo"
+                  },
+                  {
+                    "sr": "сродних",
+                    "en": "kindred"
+                  },
+                  {
+                    "sr": "груди",
+                    "en": "hearts"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-45840978176f63e2-l040",
                 "text": "Јошт прими: Срећан пут!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Јошт",
+                    "en": "still"
+                  },
+                  {
+                    "sr": "прими:",
+                    "en": "receive"
+                  },
+                  {
+                    "sr": "Срећан",
+                    "en": "happy"
+                  },
+                  {
+                    "sr": "пут!",
+                    "en": "journey"
+                  }
+                ]
               }
             ]
           }
@@ -1411,7 +2143,370 @@
           "edition": "Лесковац Младен, Антологија старије српске поезије, Матица српска, СКЗ, Нови Сад, 1964, стр 271-272",
           "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Васа Живковић, умро 1891, пре 135 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. Contemporary July 1907 periodical Ženski svet explicitly announces collected print with all his poems: https://pretraziva.rs/show/zenski-svet/1907-07-01/47 ; Serbian National Theatre Encyclopedia independently names both poems as historically popular and bibliography Песме Васе Живковића 1907 https://snp.org.rs/enciklopedija/?page_id=19&paged=155 . Exact 1907 pages not observed; no modern editorial notes used."
         },
-        "work_date": 1845
+        "work_date": 1845,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed."
+        }
+      },
+      {
+        "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-45840978176f63e2",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/sr/%D0%9C%D0%BB%D0%B0%D0%B4%D0%BE%D1%98_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+        "edition_id": "PC-roster-168cd439d51f",
+        "year": null,
+        "text_path": "texts/PV-roster-45840978176f63e2-en-meaning-9dac8db215.txt",
+        "text_sha256": "9dac8db2150d76fc4094bc3feca8d3c1b670ece7b494d1061128f0aa31f8ac3f",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "To the Young Bride",
+        "stanzas": [
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s001",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s001-l001",
+                "text": "Rejoice, young bride!",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s001-l002",
+                "text": "Already your dark tresses",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s001-l003",
+                "text": "are adorned by a myrtle wreath,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s001-l004",
+                "text": "a garland woven of green myrtle.",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s002",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s002-l001",
+                "text": "The splendid wedding guests cry:",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s002-l002",
+                "text": "A slender branch has broken off",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s002-l003",
+                "text": "from the blue lilac,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s002-l004",
+                "text": "and the flower broke off with the branch.",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s003",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s003-l001",
+                "text": "Oh, come back, bride, come back!",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s003-l002",
+                "text": "Were your dear sisters not",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l010"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s003-l003",
+                "text": "kind enough to you?",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l011"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s003-l004",
+                "text": "Where are you going? Come back, oh!",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s004",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s004-l001",
+                "text": "Is a young man from the wide world",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l013"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s004-l002",
+                "text": "sweeter than your old mother,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l014"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s004-l003",
+                "text": "who wipes her tears with cries",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l015"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s004-l004",
+                "text": "and curses her life?",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s005",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s005-l001",
+                "text": "Is it there, where you have gone,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l017"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s005-l002",
+                "text": "that the sun shines more beautifully?",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l018"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s005-l003",
+                "text": "Or do the flowers bloom more beautifully?",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l019"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s005-l004",
+                "text": "Oh, come back, little bride!",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s006",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s006-l001",
+                "text": "Look, your friends bring you a gift:",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l021"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s006-l002",
+                "text": "a lovely nest of roses,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l022"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s006-l003",
+                "text": "in the nest two",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l023"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s006-l004",
+                "text": "grey turtledoves coo aloud!",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s007",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s007-l001",
+                "text": "Beautiful Femka will not listen,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l025"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s007-l002",
+                "text": "but waves her white hand,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l026"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s007-l003",
+                "text": "and merrily rides behind her",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l027"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s007-l004",
+                "text": "that faithless bridegroom.",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l028"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s008",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s008-l001",
+                "text": "Oh, go, lovely bride,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l029"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s008-l002",
+                "text": "where happiness blooms for you,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l030"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s008-l003",
+                "text": "and may the song of your wedding attendant",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l031"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s008-l004",
+                "text": "accompany you along your way.",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l032"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s009",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s009-l001",
+                "text": "You are going to a new home,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l033"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s009-l002",
+                "text": "where your husband's sister gathers flowers,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l034"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s009-l003",
+                "text": "and your new mother spreads",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l035"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s009-l004",
+                "text": "a path of fine white linen.",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l036"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s010",
+            "lines": [
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s010-l001",
+                "text": "Oh farewell, lovely soul,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l037"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s010-l002",
+                "text": "and be happy for ever,",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l038"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s010-l003",
+                "text": "and receive this last echo of your loved ones' hearts:",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l039"
+                ]
+              },
+              {
+                "id": "PV-roster-45840978176f63e2-en-meaning-9dac8db215-s010-l004",
+                "text": "a safe journey!",
+                "source_line_ids": [
+                  "PV-roster-45840978176f63e2-l040"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-roster-c37bcd663384",
+          "sourceVersionId": "PV-roster-45840978176f63e2",
+          "sourceURL": "https://sr.wikisource.org/sr/%D0%9C%D0%BB%D0%B0%D0%B4%D0%BE%D1%98_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B8",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-45840978176f63e2-en-meaning-9dac8db215",
+          "sha256": "9dac8db2150d76fc4094bc3feca8d3c1b670ece7b494d1061128f0aa31f8ac3f",
+          "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Васа Живковић, умро 1891, пре 135 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. Contemporary July 1907 periodical Ženski svet explicitly announces collected print with all his poems: https://pretraziva.rs/show/zenski-svet/1907-07-01/47 ; Serbian National Theatre Encyclopedia independently names both poems as historically popular and bibliography Песме Васе Живковића 1907 https://snp.org.rs/enciklopedija/?page_id=19&paged=155 . Exact 1907 pages not observed; no modern editorial notes used. https://sr.wikisource.org/sr/%D0%9C%D0%BB%D0%B0%D0%B4%D0%BE%D1%98_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%B8"
+        }
       }
     ],
     "occurrences": [
@@ -1421,7 +2516,8 @@
         "position": 1,
         "source_label": "Младој невести"
       }
-    ]
+    ],
+    "title_en": "To the Young Bride"
   },
   {
     "id": "PW-roster-15e715c93063",
@@ -1453,22 +2549,98 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l001",
                 "text": "Ти плавиш, зоро златна,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "плавиш,",
+                    "en": "turn blue"
+                  },
+                  {
+                    "sr": "зоро",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "златна,",
+                    "en": "golden"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l002",
                 "text": "Твој сјајни блиста зрак,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Твој",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "сјајни",
+                    "en": "radiant"
+                  },
+                  {
+                    "sr": "блиста",
+                    "en": "shines"
+                  },
+                  {
+                    "sr": "зрак,",
+                    "en": "beam"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l003",
                 "text": "Сви срећни тебе славе, —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сви",
+                    "en": "all"
+                  },
+                  {
+                    "sr": "срећни",
+                    "en": "happy people"
+                  },
+                  {
+                    "sr": "тебе",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "славе,",
+                    "en": "praise"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l004",
                 "text": "Ја љубим гроба мрак.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "љубим",
+                    "en": "love"
+                  },
+                  {
+                    "sr": "гроба",
+                    "en": "grave's"
+                  },
+                  {
+                    "sr": "мрак.",
+                    "en": "darkness"
+                  }
+                ]
               }
             ]
           },
@@ -1478,22 +2650,98 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l005",
                 "text": "Ти плавиш. „Ето красне!” —",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ти",
+                    "en": "you"
+                  },
+                  {
+                    "sr": "плавиш.",
+                    "en": "turn blue"
+                  },
+                  {
+                    "sr": "„Ето",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "красне!”",
+                    "en": "lovely one"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l006",
                 "text": "Чује се света клик.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чује",
+                    "en": "is heard"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "света",
+                    "en": "world's"
+                  },
+                  {
+                    "sr": "клик.",
+                    "en": "exclamation"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l007",
                 "text": "Ја, певац, сузе лијућ,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ја,",
+                    "en": "I"
+                  },
+                  {
+                    "sr": "певац,",
+                    "en": "singer"
+                  },
+                  {
+                    "sr": "сузе",
+                    "en": "tears"
+                  },
+                  {
+                    "sr": "лијућ,",
+                    "en": "shedding"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l008",
                 "text": "Твој рујни кунем лик,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Твој",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "рујни",
+                    "en": "rosy"
+                  },
+                  {
+                    "sr": "кунем",
+                    "en": "curse"
+                  },
+                  {
+                    "sr": "лик,",
+                    "en": "face"
+                  }
+                ]
               }
             ]
           },
@@ -1503,22 +2751,98 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l009",
                 "text": "И бежим — куда? Не знам!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "бежим",
+                    "en": "flee"
+                  },
+                  {
+                    "sr": "—",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "куда?",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "Не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "знам!",
+                    "en": "know"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l010",
                 "text": "Усамљен тражим луг,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Усамљен",
+                    "en": "alone"
+                  },
+                  {
+                    "sr": "тражим",
+                    "en": "seek"
+                  },
+                  {
+                    "sr": "луг,",
+                    "en": "grove"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l011",
                 "text": "Покоја нигде немам,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Покоја",
+                    "en": "peace"
+                  },
+                  {
+                    "sr": "нигде",
+                    "en": "nowhere"
+                  },
+                  {
+                    "sr": "немам,",
+                    "en": "have not"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l012",
                 "text": "Плач ми је верни друг.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Плач",
+                    "en": "weeping"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "верни",
+                    "en": "faithful"
+                  },
+                  {
+                    "sr": "друг.",
+                    "en": "companion"
+                  }
+                ]
               }
             ]
           },
@@ -1528,22 +2852,90 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l013",
                 "text": "Од првога огранка",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "првога",
+                    "en": "first"
+                  },
+                  {
+                    "sr": "огранка",
+                    "en": "branch"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l014",
                 "text": "Тих боравићу сан",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тих",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "боравићу",
+                    "en": "I shall spend"
+                  },
+                  {
+                    "sr": "сан",
+                    "en": "dream"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l015",
                 "text": "Док тамна ноћ не сагна",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Док",
+                    "en": "until"
+                  },
+                  {
+                    "sr": "тамна",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "ноћ",
+                    "en": "night"
+                  },
+                  {
+                    "sr": "не",
+                    "en": "not"
+                  },
+                  {
+                    "sr": "сагна",
+                    "en": "drives"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l016",
                 "text": "У море кивни дан.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "море",
+                    "en": "sea"
+                  },
+                  {
+                    "sr": "кивни",
+                    "en": "hateful"
+                  },
+                  {
+                    "sr": "дан.",
+                    "en": "day"
+                  }
+                ]
               }
             ]
           },
@@ -1553,22 +2945,86 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l017",
                 "text": "Чим Влашићи затрепте,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Чим",
+                    "en": "as soon as"
+                  },
+                  {
+                    "sr": "Влашићи",
+                    "en": "Pleiades"
+                  },
+                  {
+                    "sr": "затрепте,",
+                    "en": "twinkle"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l018",
                 "text": "Поноћи груне час,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Поноћи",
+                    "en": "midnight's"
+                  },
+                  {
+                    "sr": "груне",
+                    "en": "strikes"
+                  },
+                  {
+                    "sr": "час,",
+                    "en": "hour"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l019",
                 "text": "Моја ће пренут душа",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Моја",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "ће",
+                    "en": "will"
+                  },
+                  {
+                    "sr": "пренут",
+                    "en": "start awake"
+                  },
+                  {
+                    "sr": "душа",
+                    "en": "soul"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l020",
                 "text": "И харфе јекнут глас.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "харфе",
+                    "en": "harp's"
+                  },
+                  {
+                    "sr": "јекнут",
+                    "en": "ring"
+                  },
+                  {
+                    "sr": "глас.",
+                    "en": "voice"
+                  }
+                ]
               }
             ]
           },
@@ -1578,22 +3034,82 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l021",
                 "text": "Појав’ се, блед месече,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Појав’",
+                    "en": "appear"
+                  },
+                  {
+                    "sr": "се,",
+                    "en": "yourself"
+                  },
+                  {
+                    "sr": "блед",
+                    "en": "pale"
+                  },
+                  {
+                    "sr": "месече,",
+                    "en": "moon"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l022",
                 "text": "Са пратњом звездица,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "пратњом",
+                    "en": "company"
+                  },
+                  {
+                    "sr": "звездица,",
+                    "en": "little stars"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l023",
                 "text": "У сузи ока мога",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "сузи",
+                    "en": "tear"
+                  },
+                  {
+                    "sr": "ока",
+                    "en": "eye"
+                  },
+                  {
+                    "sr": "мога",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l024",
                 "text": "Огледајте лица.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Огледајте",
+                    "en": "reflect"
+                  },
+                  {
+                    "sr": "лица.",
+                    "en": "faces"
+                  }
+                ]
               }
             ]
           },
@@ -1603,22 +3119,78 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l025",
                 "text": "Певати млађан нећу",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Певати",
+                    "en": "sing"
+                  },
+                  {
+                    "sr": "млађан",
+                    "en": "young"
+                  },
+                  {
+                    "sr": "нећу",
+                    "en": "will not"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l026",
                 "text": "Пријатну лозе сласт,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пријатну",
+                    "en": "pleasant"
+                  },
+                  {
+                    "sr": "лозе",
+                    "en": "vine's"
+                  },
+                  {
+                    "sr": "сласт,",
+                    "en": "sweetness"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l027",
                 "text": "Варљиво злато нека",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Варљиво",
+                    "en": "deceitful"
+                  },
+                  {
+                    "sr": "злато",
+                    "en": "gold"
+                  },
+                  {
+                    "sr": "нека",
+                    "en": "let"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l028",
                 "text": "Сујетнима на част,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сујетнима",
+                    "en": "to the vain"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "част,",
+                    "en": "honour"
+                  }
+                ]
               }
             ]
           },
@@ -1628,22 +3200,82 @@
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l029",
                 "text": "Пријатељ свагда веран",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Пријатељ",
+                    "en": "friend"
+                  },
+                  {
+                    "sr": "свагда",
+                    "en": "always"
+                  },
+                  {
+                    "sr": "веран",
+                    "en": "faithful"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l030",
                 "text": "Ребра Адамова,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ребра",
+                    "en": "rib"
+                  },
+                  {
+                    "sr": "Адамова,",
+                    "en": "Adam's"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l031",
                 "text": "Том’ певат и служити",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Том’",
+                    "en": "to that one"
+                  },
+                  {
+                    "sr": "певат",
+                    "en": "sing"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "служити",
+                    "en": "serve"
+                  }
+                ]
               },
               {
                 "id": "PV-roster-1bbf9c46b658d5e4-l032",
                 "text": "Биће ми радост сва.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Биће",
+                    "en": "will be"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "радост",
+                    "en": "joy"
+                  },
+                  {
+                    "sr": "сва.",
+                    "en": "all"
+                  }
+                ]
               }
             ]
           }
@@ -1659,7 +3291,304 @@
           "edition": "Лесковац Младен, Антологија старије српске поезије, Матица српска, СКЗ, Нови Сад, 1964, стр 268-269",
           "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Васа Живковић, умро 1891, пре 135 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. Contemporary July 1907 periodical Ženski svet explicitly announces collected print with all his poems: https://pretraziva.rs/show/zenski-svet/1907-07-01/47 ; Serbian National Theatre Encyclopedia independently names both poems as historically popular and bibliography Песме Васе Живковића 1907 https://snp.org.rs/enciklopedija/?page_id=19&paged=155 . Exact 1907 pages not observed; no modern editorial notes used."
         },
-        "work_date": 1839
+        "work_date": 1839,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed."
+        }
+      },
+      {
+        "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-roster-1bbf9c46b658d5e4",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/sr/%D0%89%D1%83%D0%B1%D0%BE%D0%BF%D0%B5%D0%B2%D0%B0%D1%86",
+        "edition_id": "PC-roster-e44997f68193",
+        "year": null,
+        "text_path": "texts/PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb.txt",
+        "text_sha256": "3b52655deb49f3a2644915c54dcfcc4bb06110b46c69c68909fe709fbe79e0bb",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "The Singer of Love",
+        "stanzas": [
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s001",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s001-l001",
+                "text": "You spread your azure, golden dawn;",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l001"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s001-l002",
+                "text": "your radiant beam shines,",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l002"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s001-l003",
+                "text": "all the happy praise you —",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l003"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s001-l004",
+                "text": "I love the darkness of the grave.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s002",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s002-l001",
+                "text": "You spread your azure. “Look, the lovely one!” —",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l005"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s002-l002",
+                "text": "the world's exclamation is heard.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l006"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s002-l003",
+                "text": "I, a singer shedding tears,",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l007"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s002-l004",
+                "text": "curse your rosy face,",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s003",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s003-l001",
+                "text": "and flee — where? I do not know!",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l009"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s003-l002",
+                "text": "Alone, I seek a grove;",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l010"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s003-l003",
+                "text": "nowhere do I find peace;",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l011"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s003-l004",
+                "text": "weeping is my faithful companion.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s004",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s004-l001",
+                "text": "Beneath the first branch",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l013"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s004-l002",
+                "text": "I shall pass a quiet dream",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l014"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s004-l003",
+                "text": "until dark night drives",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l015"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s004-l004",
+                "text": "the hateful day into the sea.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s005",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s005-l001",
+                "text": "As soon as the Pleiades twinkle,",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l017"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s005-l002",
+                "text": "the midnight hour strikes,",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l018"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s005-l003",
+                "text": "my soul will start awake",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l019"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s005-l004",
+                "text": "and the harp's voice will ring.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l020"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s006",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s006-l001",
+                "text": "Appear, pale moon,",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l021"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s006-l002",
+                "text": "with your company of little stars,",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l022"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s006-l003",
+                "text": "in the tears of my eye",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l023"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s006-l004",
+                "text": "reflect your faces.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l024"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s007",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s007-l001",
+                "text": "I shall not, though young, sing",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l025"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s007-l002",
+                "text": "the pleasant sweetness of the vine;",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l026"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s007-l003",
+                "text": "let deceitful gold",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l027"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s007-l004",
+                "text": "be the glory of the vain.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l028"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s008",
+            "lines": [
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s008-l001",
+                "text": "The ever-faithful friend",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l029"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s008-l002",
+                "text": "Adam's rib:",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l030"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s008-l003",
+                "text": "to sing to and serve that one",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l031"
+                ]
+              },
+              {
+                "id": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb-s008-l004",
+                "text": "will be my whole joy.",
+                "source_line_ids": [
+                  "PV-roster-1bbf9c46b658d5e4-l032"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-roster-15e715c93063",
+          "sourceVersionId": "PV-roster-1bbf9c46b658d5e4",
+          "sourceURL": "https://sr.wikisource.org/sr/%D0%89%D1%83%D0%B1%D0%BE%D0%BF%D0%B5%D0%B2%D0%B0%D1%86",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-roster-1bbf9c46b658d5e4-en-meaning-3b52655deb",
+          "sha256": "3b52655deb49f3a2644915c54dcfcc4bb06110b46c69c68909fe709fbe79e0bb",
+          "rightsEvidence": "Овај текст је у јавном власништву у Србији, Сједињеним државама и свим осталим земљама са периодом заштите ауторских права од живота аутора плус 70 година јер је његов аутор, Васа Живковић, умро 1891, пре 135 година.; transcription of historical author text only, edition bibliography supplied by Wikisource. No modern annotations included. Contemporary July 1907 periodical Ženski svet explicitly announces collected print with all his poems: https://pretraziva.rs/show/zenski-svet/1907-07-01/47 ; Serbian National Theatre Encyclopedia independently names both poems as historically popular and bibliography Песме Васе Живковића 1907 https://snp.org.rs/enciklopedija/?page_id=19&paged=155 . Exact 1907 pages not observed; no modern editorial notes used. https://sr.wikisource.org/sr/%D0%89%D1%83%D0%B1%D0%BE%D0%BF%D0%B5%D0%B2%D0%B0%D1%86"
+        }
       }
     ],
     "occurrences": [
@@ -1669,7 +3598,8 @@
         "position": 1,
         "source_label": "Љубопевац"
       }
-    ]
+    ],
+    "title_en": "The Singer of Love"
   },
   {
     "id": "PW-roster-cfbd0d5b61b3",

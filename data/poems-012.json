@@ -334,22 +334,90 @@
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l001",
                 "text": "Куд год оком гледнем",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Куд",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "год",
+                    "en": "ever"
+                  },
+                  {
+                    "sr": "оком",
+                    "en": "with eye"
+                  },
+                  {
+                    "sr": "гледнем",
+                    "en": "I look"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l002",
                 "text": "Тебе видим Боже!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тебе",
+                    "en": "You"
+                  },
+                  {
+                    "sr": "видим",
+                    "en": "I see"
+                  },
+                  {
+                    "sr": "Боже!",
+                    "en": "God"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l003",
                 "text": "Па у срцу сʼ моме",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "срцу",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "сʼ",
+                    "en": "within"
+                  },
+                  {
+                    "sr": "моме",
+                    "en": "my"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l004",
                 "text": "Теби хвале множе.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Теби",
+                    "en": "to You"
+                  },
+                  {
+                    "sr": "хвале",
+                    "en": "praises"
+                  },
+                  {
+                    "sr": "множе.",
+                    "en": "multiply"
+                  }
+                ]
               }
             ]
           },
@@ -359,22 +427,74 @@
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l005",
                 "text": "Земљу, море, звијезде",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Земљу,",
+                    "en": "earth"
+                  },
+                  {
+                    "sr": "море,",
+                    "en": "sea"
+                  },
+                  {
+                    "sr": "звијезде",
+                    "en": "stars"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l006",
                 "text": "Ти нама подари,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ти",
+                    "en": "You"
+                  },
+                  {
+                    "sr": "нама",
+                    "en": "to us"
+                  },
+                  {
+                    "sr": "подари,",
+                    "en": "gave"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l007",
                 "text": "И потребне свјету",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "потребне",
+                    "en": "needed"
+                  },
+                  {
+                    "sr": "свјету",
+                    "en": "by the world"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l008",
                 "text": "Свакојаке ствари.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Свакојаке",
+                    "en": "all manner of"
+                  },
+                  {
+                    "sr": "ствари.",
+                    "en": "things"
+                  }
+                ]
               }
             ]
           },
@@ -384,22 +504,90 @@
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l009",
                 "text": "Ти нам даде зору,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ти",
+                    "en": "You"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "to us"
+                  },
+                  {
+                    "sr": "даде",
+                    "en": "gave"
+                  },
+                  {
+                    "sr": "зору,",
+                    "en": "dawn"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l010",
                 "text": "Тици милног гласа,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Тици",
+                    "en": "to bird"
+                  },
+                  {
+                    "sr": "милног",
+                    "en": "sweet"
+                  },
+                  {
+                    "sr": "гласа,",
+                    "en": "voice"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l011",
                 "text": "Па и мене створи",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Па",
+                    "en": "then"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "also"
+                  },
+                  {
+                    "sr": "мене",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "створи",
+                    "en": "created"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l012",
                 "text": "Да тог гледим краса.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "тог",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "гледим",
+                    "en": "I behold"
+                  },
+                  {
+                    "sr": "краса.",
+                    "en": "beauty"
+                  }
+                ]
               }
             ]
           },
@@ -409,22 +597,74 @@
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l013",
                 "text": "Прими моју хвалу,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Прими",
+                    "en": "accept"
+                  },
+                  {
+                    "sr": "моју",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "хвалу,",
+                    "en": "praise"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l014",
                 "text": "Као мале тице,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Као",
+                    "en": "as"
+                  },
+                  {
+                    "sr": "мале",
+                    "en": "of little"
+                  },
+                  {
+                    "sr": "тице,",
+                    "en": "bird"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l015",
                 "text": "Прими хвалу Боже",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Прими",
+                    "en": "accept"
+                  },
+                  {
+                    "sr": "хвалу",
+                    "en": "praise"
+                  },
+                  {
+                    "sr": "Боже",
+                    "en": "God"
+                  }
+                ]
               },
               {
                 "id": "PV-2239-b4acbb0b4a6d877f-l016",
                 "text": "Твоје Српкињице!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Твоје",
+                    "en": "your"
+                  },
+                  {
+                    "sr": "Српкињице!",
+                    "en": "little Serbian girl"
+                  }
+                ]
               }
             ]
           }
@@ -456,7 +696,172 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed."
+        }
+      },
+      {
+        "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-2239-b4acbb0b4a6d877f",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0_%D0%BC%D0%B0%D0%BB%D0%B5_%D0%97%D0%BE%D1%80%D0%B8%D1%86%D0%B5&oldid=142602",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc.txt",
+        "text_sha256": "ab82ef8bcc8cfcd441b803cceb2f51f499034da671c835e5afee037ed5cf376e",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "Little Zorica's Prayer",
+        "stanzas": [
+          {
+            "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s001",
+            "lines": [
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s001-l001",
+                "text": "Wherever I cast my eyes,",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l001"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s001-l002",
+                "text": "I see You, O God!",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l002"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s001-l003",
+                "text": "And within my heart",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l003"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s001-l004",
+                "text": "Praises to You multiply.",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s002",
+            "lines": [
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s002-l001",
+                "text": "Earth, sea and stars",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l005"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s002-l002",
+                "text": "You gave us,",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l006"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s002-l003",
+                "text": "And what is needed by the world",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l007"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s002-l004",
+                "text": "All manner of things.",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s003",
+            "lines": [
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s003-l001",
+                "text": "You gave us the dawn,",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l009"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s003-l002",
+                "text": "And gave the bird a sweet voice,",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l010"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s003-l003",
+                "text": "And You created me as well",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l011"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s003-l004",
+                "text": "To behold such beauty.",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s004",
+            "lines": [
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s004-l001",
+                "text": "Accept my praise,",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l013"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s004-l002",
+                "text": "As from a little bird,",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l014"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s004-l003",
+                "text": "Accept the praise, O God,",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l015"
+                ]
+              },
+              {
+                "id": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc-s004-l004",
+                "text": "Of your little Serbian girl!",
+                "source_line_ids": [
+                  "PV-2239-b4acbb0b4a6d877f-l016"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-2239",
+          "sourceVersionId": "PV-2239-b4acbb0b4a6d877f",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0_%D0%BC%D0%B0%D0%BB%D0%B5_%D0%97%D0%BE%D1%80%D0%B8%D1%86%D0%B5&oldid=142602",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-2239-b4acbb0b4a6d877f-en-meaning-ab82ef8bcc",
+          "sha256": "ab82ef8bcc8cfcd441b803cceb2f51f499034da671c835e5afee037ed5cf376e",
+          "rightsEvidence": "Historical authorial verses of Aleksa Šantić (d. 1924), cited source witness from Serbian Wikisource with public-domain author work and attributed transcription under CC BY-SA 4.0; no new editorial materials copied."
+        }
       }
     ],
     "occurrences": [
@@ -471,7 +876,8 @@
     ],
     "stanza_ids": [
       "stanza-4"
-    ]
+    ],
+    "title_en": "Little Zorica's Prayer"
   },
   {
     "id": "PW-ws-23991",

@@ -13640,32 +13640,228 @@
               {
                 "id": "PV-9003-156cdb59d11c0d11-l001",
                 "text": "Мркла се поноћ губи и тавна сјенка њена;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Мркла",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "поноћ",
+                    "en": "midnight"
+                  },
+                  {
+                    "sr": "губи",
+                    "en": "vanishes"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "тавна",
+                    "en": "gloomy"
+                  },
+                  {
+                    "sr": "сјенка",
+                    "en": "shadow"
+                  },
+                  {
+                    "sr": "њена;",
+                    "en": "its"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l002",
                 "text": "Сури се орô буди сред мрких, голих стијена",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Сури",
+                    "en": "golden"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "орô",
+                    "en": "eagle"
+                  },
+                  {
+                    "sr": "буди",
+                    "en": "wakes"
+                  },
+                  {
+                    "sr": "сред",
+                    "en": "amid"
+                  },
+                  {
+                    "sr": "мрких,",
+                    "en": "dark"
+                  },
+                  {
+                    "sr": "голих",
+                    "en": "bare"
+                  },
+                  {
+                    "sr": "стијена",
+                    "en": "cliffs"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l003",
                 "text": "И жељно очекује зору и сунчев зрак.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "жељно",
+                    "en": "eagerly"
+                  },
+                  {
+                    "sr": "очекује",
+                    "en": "awaits"
+                  },
+                  {
+                    "sr": "зору",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "сунчев",
+                    "en": "sun's"
+                  },
+                  {
+                    "sr": "зрак.",
+                    "en": "ray"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l004",
                 "text": "Умукла мрска сова, све ређи глас јој бива;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Умукла",
+                    "en": "fell silent"
+                  },
+                  {
+                    "sr": "мрска",
+                    "en": "hateful"
+                  },
+                  {
+                    "sr": "сова,",
+                    "en": "owl"
+                  },
+                  {
+                    "sr": "све",
+                    "en": "ever"
+                  },
+                  {
+                    "sr": "ређи",
+                    "en": "rarer"
+                  },
+                  {
+                    "sr": "глас",
+                    "en": "voice"
+                  },
+                  {
+                    "sr": "јој",
+                    "en": "its"
+                  },
+                  {
+                    "sr": "бива;",
+                    "en": "becomes"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l005",
                 "text": "Далеко, далеко бјежи, од свјетлости се скрива,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Далеко,",
+                    "en": "far away"
+                  },
+                  {
+                    "sr": "далеко",
+                    "en": "far away"
+                  },
+                  {
+                    "sr": "бјежи,",
+                    "en": "flees"
+                  },
+                  {
+                    "sr": "од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "свјетлости",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "скрива,",
+                    "en": "hides"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l006",
                 "text": "Од лика свете зоре што копљем ломи мрак.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Од",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "лика",
+                    "en": "face"
+                  },
+                  {
+                    "sr": "свете",
+                    "en": "of sacred"
+                  },
+                  {
+                    "sr": "зоре",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "што",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "копљем",
+                    "en": "with spear"
+                  },
+                  {
+                    "sr": "ломи",
+                    "en": "breaks"
+                  },
+                  {
+                    "sr": "мрак.",
+                    "en": "darkness"
+                  }
+                ]
               }
             ]
           },
@@ -13675,32 +13871,228 @@
               {
                 "id": "PV-9003-156cdb59d11c0d11-l007",
                 "text": "Ведрије небо бива. И гле, исток већ руди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ведрије",
+                    "en": "brighter"
+                  },
+                  {
+                    "sr": "небо",
+                    "en": "sky"
+                  },
+                  {
+                    "sr": "бива.",
+                    "en": "becomes"
+                  },
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "гле,",
+                    "en": "look"
+                  },
+                  {
+                    "sr": "исток",
+                    "en": "east"
+                  },
+                  {
+                    "sr": "већ",
+                    "en": "already"
+                  },
+                  {
+                    "sr": "руди,",
+                    "en": "blushes"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l008",
                 "text": "У цвијетном мирном гају сјетни се славуј буди,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "У",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "цвијетном",
+                    "en": "flowering"
+                  },
+                  {
+                    "sr": "мирном",
+                    "en": "quiet"
+                  },
+                  {
+                    "sr": "гају",
+                    "en": "grove"
+                  },
+                  {
+                    "sr": "сјетни",
+                    "en": "wistful"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "itself"
+                  },
+                  {
+                    "sr": "славуј",
+                    "en": "nightingale"
+                  },
+                  {
+                    "sr": "буди,",
+                    "en": "wakes"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l009",
                 "text": "Истоку поздрав шаље, са пјесмом љуља крај",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Истоку",
+                    "en": "to east"
+                  },
+                  {
+                    "sr": "поздрав",
+                    "en": "greeting"
+                  },
+                  {
+                    "sr": "шаље,",
+                    "en": "sends"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "пјесмом",
+                    "en": "song"
+                  },
+                  {
+                    "sr": "љуља",
+                    "en": "rocks"
+                  },
+                  {
+                    "sr": "крај",
+                    "en": "countryside"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l010",
                 "text": "И зове зору драгу да роди данак бијели,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "И",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "зове",
+                    "en": "calls"
+                  },
+                  {
+                    "sr": "зору",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "драгу",
+                    "en": "dear"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "роди",
+                    "en": "bear"
+                  },
+                  {
+                    "sr": "данак",
+                    "en": "little day"
+                  },
+                  {
+                    "sr": "бијели,",
+                    "en": "white"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l011",
                 "text": "Да из сна буди, диже они дивни и врели,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Да",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "из",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "сна",
+                    "en": "sleep"
+                  },
+                  {
+                    "sr": "буди,",
+                    "en": "awakens"
+                  },
+                  {
+                    "sr": "диже",
+                    "en": "raises"
+                  },
+                  {
+                    "sr": "они",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "дивни",
+                    "en": "wondrous"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "врели,",
+                    "en": "ardent"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l012",
                 "text": "Окријепљен божијом силом, слободни сунчев сјај.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Окријепљен",
+                    "en": "strengthened"
+                  },
+                  {
+                    "sr": "божијом",
+                    "en": "God's"
+                  },
+                  {
+                    "sr": "силом,",
+                    "en": "power"
+                  },
+                  {
+                    "sr": "слободни",
+                    "en": "free"
+                  },
+                  {
+                    "sr": "сунчев",
+                    "en": "sun's"
+                  },
+                  {
+                    "sr": "сјај.",
+                    "en": "radiance"
+                  }
+                ]
               }
             ]
           },
@@ -13710,32 +14102,232 @@
               {
                 "id": "PV-9003-156cdb59d11c0d11-l013",
                 "text": "Ој, свани, свани, зоро! Разагнај тмину клету!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "свани,",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "свани,",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "зоро!",
+                    "en": "morning"
+                  },
+                  {
+                    "sr": "Разагнај",
+                    "en": "dispel"
+                  },
+                  {
+                    "sr": "тмину",
+                    "en": "darkness"
+                  },
+                  {
+                    "sr": "клету!",
+                    "en": "accursed"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l014",
                 "text": "Ох, дај нам, дај нам данак, свјетлости искру свету,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ох,",
+                    "en": "oh"
+                  },
+                  {
+                    "sr": "дај",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "нам,",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "дај",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "данак,",
+                    "en": "little day"
+                  },
+                  {
+                    "sr": "свјетлости",
+                    "en": "of light"
+                  },
+                  {
+                    "sr": "искру",
+                    "en": "spark"
+                  },
+                  {
+                    "sr": "свету,",
+                    "en": "sacred"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l015",
                 "text": "Та дуго нас је трала та кивна, тешка ноћ.",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Та",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "дуго",
+                    "en": "long"
+                  },
+                  {
+                    "sr": "нас",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "has"
+                  },
+                  {
+                    "sr": "трала",
+                    "en": "oppressed"
+                  },
+                  {
+                    "sr": "та",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "кивна,",
+                    "en": "angry"
+                  },
+                  {
+                    "sr": "тешка",
+                    "en": "heavy"
+                  },
+                  {
+                    "sr": "ноћ.",
+                    "en": "night"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l016",
                 "text": "Болне су наше груди... Дај нам свјетлости нове!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Болне",
+                    "en": "aching"
+                  },
+                  {
+                    "sr": "су",
+                    "en": "are"
+                  },
+                  {
+                    "sr": "наше",
+                    "en": "our"
+                  },
+                  {
+                    "sr": "груди...",
+                    "en": "breasts"
+                  },
+                  {
+                    "sr": "Дај",
+                    "en": "give"
+                  },
+                  {
+                    "sr": "нам",
+                    "en": "us"
+                  },
+                  {
+                    "sr": "свјетлости",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "нове!",
+                    "en": "new"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l017",
                 "text": "Оствари оне слатке паћене душе снове!",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Оствари",
+                    "en": "realize"
+                  },
+                  {
+                    "sr": "оне",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "слатке",
+                    "en": "sweet"
+                  },
+                  {
+                    "sr": "паћене",
+                    "en": "of suffering"
+                  },
+                  {
+                    "sr": "душе",
+                    "en": "soul"
+                  },
+                  {
+                    "sr": "снове!",
+                    "en": "dreams"
+                  }
+                ]
               },
               {
                 "id": "PV-9003-156cdb59d11c0d11-l018",
                 "text": "Ој, свани, свани, зоро, пробуди силу и моћ!",
-                "indent": 4
+                "indent": 4,
+                "gloss": [
+                  {
+                    "sr": "Ој,",
+                    "en": "O"
+                  },
+                  {
+                    "sr": "свани,",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "свани,",
+                    "en": "dawn"
+                  },
+                  {
+                    "sr": "зоро,",
+                    "en": "morning"
+                  },
+                  {
+                    "sr": "пробуди",
+                    "en": "awaken"
+                  },
+                  {
+                    "sr": "силу",
+                    "en": "strength"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "моћ!",
+                    "en": "power"
+                  }
+                ]
               }
             ]
           }
@@ -13779,7 +14371,187 @@
             ]
           }
         ],
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed."
+        }
+      },
+      {
+        "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-9003-156cdb59d11c0d11",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4_%D0%B7%D0%BE%D1%80%D1%83&oldid=11030",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b.txt",
+        "text_sha256": "6c34164b2b95687ec06ab3bf1dfd52482bb6f1410b509eec6172f0caed35f256",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "Before Dawn",
+        "stanzas": [
+          {
+            "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s001",
+            "lines": [
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s001-l001",
+                "text": "Dark midnight fades away, and its gloomy shadow;",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l001"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s001-l002",
+                "text": "The golden eagle wakes among dark, bare cliffs",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l002"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s001-l003",
+                "text": "And eagerly awaits the dawn and a ray of sun.",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l003"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s001-l004",
+                "text": "The hateful owl has fallen silent, its voice ever rarer;",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l004"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s001-l005",
+                "text": "Far away, far away it flees, hiding from the light,",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l005"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s001-l006",
+                "text": "From the face of sacred dawn that breaks darkness with a spear.",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l006"
+                ],
+                "indent": 4
+              }
+            ]
+          },
+          {
+            "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s002",
+            "lines": [
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s002-l001",
+                "text": "The sky grows brighter. And look, the east already blushes;",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l007"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s002-l002",
+                "text": "In the quiet, flowering grove the wistful nightingale wakes,",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l008"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s002-l003",
+                "text": "Sends greetings to the east, and rocks the countryside with song,",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l009"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s002-l004",
+                "text": "And calls the beloved dawn to bear the white day,",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l010"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s002-l005",
+                "text": "To awaken from sleep and raise that wondrous and ardent,",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l011"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s002-l006",
+                "text": "Free sunlight strengthened by divine power.",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l012"
+                ],
+                "indent": 4
+              }
+            ]
+          },
+          {
+            "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s003",
+            "lines": [
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s003-l001",
+                "text": "O dawn, dawn, O morning! Dispel this accursed darkness!",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l013"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s003-l002",
+                "text": "Oh, give us, give us the day, a sacred spark of light,",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l014"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s003-l003",
+                "text": "For that angry, oppressive night has crushed us long enough.",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l015"
+                ],
+                "indent": 4
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s003-l004",
+                "text": "Our breasts are aching... Give us new light!",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l016"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s003-l005",
+                "text": "Make true those sweet dreams of a suffering soul!",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l017"
+                ]
+              },
+              {
+                "id": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b-s003-l006",
+                "text": "O dawn, dawn, O morning, awaken strength and power!",
+                "source_line_ids": [
+                  "PV-9003-156cdb59d11c0d11-l018"
+                ],
+                "indent": 4
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-9003",
+          "sourceVersionId": "PV-9003-156cdb59d11c0d11",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4_%D0%B7%D0%BE%D1%80%D1%83&oldid=11030",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-9003-156cdb59d11c0d11-en-meaning-6c34164b2b",
+          "sha256": "6c34164b2b95687ec06ab3bf1dfd52482bb6f1410b509eec6172f0caed35f256",
+          "rightsEvidence": "Historical authorial verses of Aleksa Šantić (d. 1924), cited source witness from Serbian Wikisource with public-domain author work and attributed transcription under CC BY-SA 4.0; no new editorial materials copied."
+        }
       }
     ],
     "occurrences": [
@@ -13796,7 +14568,8 @@
     "source_date_kind": "source terminal date; composition/publication distinction not established",
     "stanza_ids": [
       "stanza-6"
-    ]
+    ],
+    "title_en": "Before Dawn"
   },
   {
     "id": "PW-ws-24032",

@@ -5037,12 +5037,76 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l001",
                 "text": "Волим књигу, у њојзи ми нацртане стоје слике,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "њојзи",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "нацртане",
+                    "en": "drawn"
+                  },
+                  {
+                    "sr": "стоје",
+                    "en": "stand"
+                  },
+                  {
+                    "sr": "слике,",
+                    "en": "pictures"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l002",
                 "text": "А у њима домовине видиш борце, трудбенике.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "њима",
+                    "en": "them"
+                  },
+                  {
+                    "sr": "домовине",
+                    "en": "of homeland"
+                  },
+                  {
+                    "sr": "видиш",
+                    "en": "you see"
+                  },
+                  {
+                    "sr": "борце,",
+                    "en": "fighters"
+                  },
+                  {
+                    "sr": "трудбенике.",
+                    "en": "workers"
+                  }
+                ]
               }
             ]
           },
@@ -5052,12 +5116,76 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l003",
                 "text": "Волим књигу, књига учи да прихвата братац брата.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "књига",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "учи",
+                    "en": "teaches"
+                  },
+                  {
+                    "sr": "да",
+                    "en": "that"
+                  },
+                  {
+                    "sr": "прихвата",
+                    "en": "embraces"
+                  },
+                  {
+                    "sr": "братац",
+                    "en": "little brother"
+                  },
+                  {
+                    "sr": "брата.",
+                    "en": "brother"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l004",
                 "text": "Волим књигу, јер проклиње издајицу свога јата.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "проклиње",
+                    "en": "curses"
+                  },
+                  {
+                    "sr": "издајицу",
+                    "en": "traitor"
+                  },
+                  {
+                    "sr": "свога",
+                    "en": "his own"
+                  },
+                  {
+                    "sr": "јата.",
+                    "en": "flock"
+                  }
+                ]
               }
             ]
           },
@@ -5067,12 +5195,76 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l005",
                 "text": "Волим књигу, она води на изворе златне среће,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "води",
+                    "en": "leads"
+                  },
+                  {
+                    "sr": "на",
+                    "en": "to"
+                  },
+                  {
+                    "sr": "изворе",
+                    "en": "springs"
+                  },
+                  {
+                    "sr": "златне",
+                    "en": "of golden"
+                  },
+                  {
+                    "sr": "среће,",
+                    "en": "happiness"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l006",
                 "text": "Гдје сунашце љепше блиста, неувело мирис цв'јеће.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Гдје",
+                    "en": "where"
+                  },
+                  {
+                    "sr": "сунашце",
+                    "en": "little sun"
+                  },
+                  {
+                    "sr": "љепше",
+                    "en": "more beautifully"
+                  },
+                  {
+                    "sr": "блиста,",
+                    "en": "shines"
+                  },
+                  {
+                    "sr": "неувело",
+                    "en": "unwithered"
+                  },
+                  {
+                    "sr": "мирис",
+                    "en": "fragrance"
+                  },
+                  {
+                    "sr": "цв'јеће.",
+                    "en": "flowers"
+                  }
+                ]
               }
             ]
           },
@@ -5082,12 +5274,80 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l007",
                 "text": "Волим књигу, она прича прадједова патње клете,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "прича",
+                    "en": "tells"
+                  },
+                  {
+                    "sr": "прадједова",
+                    "en": "forefathers'"
+                  },
+                  {
+                    "sr": "патње",
+                    "en": "sufferings"
+                  },
+                  {
+                    "sr": "клете,",
+                    "en": "cursed"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l008",
                 "text": "Што се бише и борише за опстанак вјере свете.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Што",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "се",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "бише",
+                    "en": "fought"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "борише",
+                    "en": "struggled"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "опстанак",
+                    "en": "survival"
+                  },
+                  {
+                    "sr": "вјере",
+                    "en": "of faith"
+                  },
+                  {
+                    "sr": "свете.",
+                    "en": "holy"
+                  }
+                ]
               }
             ]
           },
@@ -5097,12 +5357,88 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l009",
                 "text": "Волим књигу, она води kaq истини и врлини,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "води",
+                    "en": "leads"
+                  },
+                  {
+                    "sr": "kaq",
+                    "en": "towards (source typo)"
+                  },
+                  {
+                    "sr": "истини",
+                    "en": "truth"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "врлини,",
+                    "en": "virtue"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l010",
                 "text": "Ојача ми дух и разум, у челик ме сама чини.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Ојача",
+                    "en": "strengthen"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "дух",
+                    "en": "spirit"
+                  },
+                  {
+                    "sr": "и",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "разум,",
+                    "en": "reason"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "челик",
+                    "en": "steel"
+                  },
+                  {
+                    "sr": "ме",
+                    "en": "me"
+                  },
+                  {
+                    "sr": "сама",
+                    "en": "themselves"
+                  },
+                  {
+                    "sr": "чини.",
+                    "en": "make"
+                  }
+                ]
               }
             ]
           },
@@ -5112,12 +5448,88 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l011",
                 "text": "Волим књигу, моћ божанства у њојзи ми красно сије, -",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "моћ",
+                    "en": "power"
+                  },
+                  {
+                    "sr": "божанства",
+                    "en": "of divinity"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "in"
+                  },
+                  {
+                    "sr": "њојзи",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "красно",
+                    "en": "beautifully"
+                  },
+                  {
+                    "sr": "сије,",
+                    "en": "shines"
+                  },
+                  {
+                    "sr": "-",
+                    "en": "—"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l012",
                 "text": "Према чему срце моје с поштовањем жарким бије.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Према",
+                    "en": "towards"
+                  },
+                  {
+                    "sr": "чему",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "срце",
+                    "en": "heart"
+                  },
+                  {
+                    "sr": "моје",
+                    "en": "my"
+                  },
+                  {
+                    "sr": "с",
+                    "en": "with"
+                  },
+                  {
+                    "sr": "поштовањем",
+                    "en": "reverence"
+                  },
+                  {
+                    "sr": "жарким",
+                    "en": "ardent"
+                  },
+                  {
+                    "sr": "бије.",
+                    "en": "beats"
+                  }
+                ]
               }
             ]
           },
@@ -5127,12 +5539,80 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l013",
                 "text": "Волим књигу, јер ми она показује свјетлост пута,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "јер",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "ми",
+                    "en": "to me"
+                  },
+                  {
+                    "sr": "она",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "показује",
+                    "en": "shows"
+                  },
+                  {
+                    "sr": "свјетлост",
+                    "en": "light"
+                  },
+                  {
+                    "sr": "пута,",
+                    "en": "of path"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l014",
                 "text": "По коме је у вијенце света слава разасута.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "По",
+                    "en": "along"
+                  },
+                  {
+                    "sr": "коме",
+                    "en": "which"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "is"
+                  },
+                  {
+                    "sr": "у",
+                    "en": "into"
+                  },
+                  {
+                    "sr": "вијенце",
+                    "en": "wreaths"
+                  },
+                  {
+                    "sr": "света",
+                    "en": "sacred"
+                  },
+                  {
+                    "sr": "слава",
+                    "en": "glory"
+                  },
+                  {
+                    "sr": "разасута.",
+                    "en": "scattered"
+                  }
+                ]
               }
             ]
           },
@@ -5142,12 +5622,84 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l015",
                 "text": "Волим књигу, добру књигу, слогу љуби ко је штује,",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "добру",
+                    "en": "good"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "слогу",
+                    "en": "concord"
+                  },
+                  {
+                    "sr": "љуби",
+                    "en": "loves"
+                  },
+                  {
+                    "sr": "ко",
+                    "en": "who"
+                  },
+                  {
+                    "sr": "је",
+                    "en": "it"
+                  },
+                  {
+                    "sr": "штује,",
+                    "en": "honours"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l016",
                 "text": "А за слогом српска мајка цвили, тужи, јадикује.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "А",
+                    "en": "and"
+                  },
+                  {
+                    "sr": "за",
+                    "en": "for"
+                  },
+                  {
+                    "sr": "слогом",
+                    "en": "concord"
+                  },
+                  {
+                    "sr": "српска",
+                    "en": "Serbian"
+                  },
+                  {
+                    "sr": "мајка",
+                    "en": "mother"
+                  },
+                  {
+                    "sr": "цвили,",
+                    "en": "whimpers"
+                  },
+                  {
+                    "sr": "тужи,",
+                    "en": "grieves"
+                  },
+                  {
+                    "sr": "јадикује.",
+                    "en": "laments"
+                  }
+                ]
               }
             ]
           },
@@ -5157,12 +5709,84 @@
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l017",
                 "text": "Волим књигу, - оков тешки са робова патних скида;",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Волим",
+                    "en": "I love"
+                  },
+                  {
+                    "sr": "књигу,",
+                    "en": "book"
+                  },
+                  {
+                    "sr": "-",
+                    "en": "—"
+                  },
+                  {
+                    "sr": "оков",
+                    "en": "shackle"
+                  },
+                  {
+                    "sr": "тешки",
+                    "en": "heavy"
+                  },
+                  {
+                    "sr": "са",
+                    "en": "from"
+                  },
+                  {
+                    "sr": "робова",
+                    "en": "slaves"
+                  },
+                  {
+                    "sr": "патних",
+                    "en": "suffering"
+                  },
+                  {
+                    "sr": "скида;",
+                    "en": "remove"
+                  }
+                ]
               },
               {
                 "id": "PV-9045-4c170e7ce3a2a9ce-l018",
                 "text": "Слабе диже, свјетлошћу им оне горке ране вида.",
-                "indent": 0
+                "indent": 0,
+                "gloss": [
+                  {
+                    "sr": "Слабе",
+                    "en": "weak"
+                  },
+                  {
+                    "sr": "диже,",
+                    "en": "lift up"
+                  },
+                  {
+                    "sr": "свјетлошћу",
+                    "en": "with light"
+                  },
+                  {
+                    "sr": "им",
+                    "en": "their"
+                  },
+                  {
+                    "sr": "оне",
+                    "en": "those"
+                  },
+                  {
+                    "sr": "горке",
+                    "en": "bitter"
+                  },
+                  {
+                    "sr": "ране",
+                    "en": "wounds"
+                  },
+                  {
+                    "sr": "вида.",
+                    "en": "heal"
+                  }
+                ]
               }
             ]
           }
@@ -5194,7 +5818,211 @@
           "script": "sr-Cyrl",
           "sectionMarkers": []
         },
-        "source_line_ids_preserved": true
+        "source_line_ids_preserved": true,
+        "gloss_provenance": {
+          "method": "Contextual word-level glosses manually aligned by ChatGPT to exact historical source; not human reviewed."
+        }
+      },
+      {
+        "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36",
+        "language": "en",
+        "kind": "meaning",
+        "source_version_id": "PV-9045-4c170e7ce3a2a9ce",
+        "translator_id": "chatgpt",
+        "translator_name": "ChatGPT",
+        "status": "complete",
+        "source_url": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%BE%D0%BB%D0%B8%D0%BC_%D0%BA%D1%9A%D0%B8%D0%B3%D1%83&oldid=11084",
+        "edition_id": "PC-6a8d41dbbd64",
+        "year": null,
+        "text_path": "texts/PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36.txt",
+        "text_sha256": "4deecd7f3626aef9f6f4190a408ca470846f0c46ecd9b60b9a340a6ce60c8a19",
+        "rights": "Machine translation of the cited historical authorial text; source credit and applicable attribution retained.",
+        "title": "I Love Books",
+        "stanzas": [
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s001",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s001-l001",
+                "text": "I love books: in them I see depicted scenes",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l001"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s001-l002",
+                "text": "In which you see the homeland's fighters and workers.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l002"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s002",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s002-l001",
+                "text": "I love books: they teach a brother to embrace his brother.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l003"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s002-l002",
+                "text": "I love books, for they curse the traitor to his own flock.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l004"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s003",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s003-l001",
+                "text": "I love books: they lead to the springs of golden happiness,",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l005"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s003-l002",
+                "text": "Where the little sun shines brighter and flowers never lose their fragrance.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l006"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s004",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s004-l001",
+                "text": "I love books: they tell of the cursed sufferings of our forefathers,",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l007"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s004-l002",
+                "text": "Who fought and struggled for the survival of their holy faith.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l008"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s005",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s005-l001",
+                "text": "I love books: they lead towards truth and virtue,",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l009"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s005-l002",
+                "text": "They strengthen my spirit and reason; they make me steel.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l010"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s006",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s006-l001",
+                "text": "I love books: in them the power of the divine shines beautifully —",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l011"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s006-l002",
+                "text": "Before it, my heart beats with ardent reverence.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l012"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s007",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s007-l001",
+                "text": "I love books, for they show me the light of the path",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l013"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s007-l002",
+                "text": "Along which sacred glory is scattered in wreaths.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l014"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s008",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s008-l001",
+                "text": "I love books, good books; whoever honours them loves concord,",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l015"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s008-l002",
+                "text": "And for concord the Serbian mother weeps, grieves, laments.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l016"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s009",
+            "lines": [
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s009-l001",
+                "text": "I love books — they remove the heavy shackles from suffering slaves;",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l017"
+                ]
+              },
+              {
+                "id": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36-s009-l002",
+                "text": "They lift up the weak, and with their light heal those bitter wounds.",
+                "source_line_ids": [
+                  "PV-9045-4c170e7ce3a2a9ce-l018"
+                ]
+              }
+            ]
+          }
+        ],
+        "card": {
+          "recordId": "poesia:PW-ws-9045",
+          "sourceVersionId": "PV-9045-4c170e7ce3a2a9ce",
+          "sourceURL": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%BE%D0%BB%D0%B8%D0%BC_%D0%BA%D1%9A%D0%B8%D0%B3%D1%83&oldid=11084",
+          "method": "Complete literary translation prioritizing meaning. Stanza/line alignment checked; not independently human reviewed; no claim of preserved rhyme or metre.",
+          "translator": "ChatGPT",
+          "completeness": "complete",
+          "language": "en",
+          "versionId": "PV-9045-4c170e7ce3a2a9ce-en-meaning-4deecd7f36",
+          "sha256": "4deecd7f3626aef9f6f4190a408ca470846f0c46ecd9b60b9a340a6ce60c8a19",
+          "rightsEvidence": "Historical authorial verses of Aleksa Šantić (d. 1924), cited source witness from Serbian Wikisource with public-domain author work and attributed transcription under CC BY-SA 4.0; no new editorial materials copied."
+        }
       }
     ],
     "occurrences": [
@@ -5209,7 +6037,8 @@
     ],
     "stanza_ids": [
       "stanza-2"
-    ]
+    ],
+    "title_en": "I Love Books"
   },
   {
     "id": "PW-ws-24009",

@@ -106,3 +106,4 @@ main{min-height:68vh;padding:38px 0 70px}h1,h2,h3{font-family:var(--serif);font-
 .verse-examples-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .verse-examples-head h2{margin:0}
 @media(max-width:720px){.poesia-stat-body{padding:12px}.poesia-verse-layout.verse-split-open{grid-template-columns:1fr}.verse-split-open .verse-examples-pane{position:static;max-height:unset}.verse-split-open .verse-examples-pane{grid-row:1}}
+.search-export-panel{margin:1.1rem 0;padding:1rem;border:1px solid #9baec4;border-radius:.45rem}.search-export-panel h2{margin:0 0 .5rem;font-size:1.25rem}.search-export-controls{display:flex;gap:.6rem;flex-wrap:wrap}.search-export-panel [disabled]{opacity:.5;cursor:not-allowed}

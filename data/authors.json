@@ -264,11 +264,19 @@
     "name": "Јелена Димитријевић",
     "birth": 1862,
     "death": 1945,
-    "bio_source": "https://www.digitalna.nb.rs/view/URN%3ANB%3ARS%3AND_E4347708DEAA2A8DFA8B3720EDFF739D?virtuelne=NBS%2FSlike%2Fportreti",
+    "bio_source": "https://laguna.rs/katalog/autori/jelena-j-dimitrijevic/",
     "portrait_url": null,
     "portrait": "art/portraits/jelena-dimitrijevic.webp",
     "portrait_credit": "Народна библиотека Србије · COBISS-SR 83710476 · PDM",
-    "portrait_source": "https://www.digitalna.nb.rs/view/URN:NB:RS:ND_E4347708DEAA2A8DFA8B3720EDFF739D"
+    "portrait_source": "https://www.digitalna.nb.rs/view/URN:NB:RS:ND_E4347708DEAA2A8DFA8B3720EDFF739D",
+    "aliases": [
+      "Јелена Ј. Димитријевић",
+      "Jelena J. Dimitrijević"
+    ],
+    "canonical_author_id": "a-f739734d60e3a128",
+    "identity_source": "https://knjizenstvo.rs/index.php/knjizenstvo/sr_Latn/article/view/135",
+    "bio_sr": "Јелена Димитријевић (1862, Крушевац – 1945, Београд) објављивала је поезију, приповетке, романе и путописе. Прва збирка песама изашла је у Нишу 1894. године. Путовања по Европи, Америци и Азији оставила су трага у њеној прози; њену књижевну заоставштину чува Народна библиотека Србије.",
+    "bio_en": "Jelena Dimitrijević (1862, Kruševac – 1945, Belgrade) wrote poetry, short stories, novels and travel writing. Her first poetry collection appeared in Niš in 1894. Her travels in Europe, America and Asia informed her prose; the National Library of Serbia holds her literary papers."
   },
   {
     "id": "PA-acta-3ff156f3541b",

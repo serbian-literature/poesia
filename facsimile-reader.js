@@ -10,7 +10,7 @@ const verified=new Map(),lang=()=>document.documentElement.lang||'sr-Cyrl';
 const L=(lat,cy,en)=>lang()==='en'?en:lang().includes('Latn')?lat:cy;
 const el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(txt)x.textContent=txt;return x};
 const button=(txt,cls,fn)=>{const b=el('button',cls,txt);b.type='button';b.addEventListener('click',fn);return b};
-const pageURL=(s,p)=>'https://archive.org/details/'+s.item+'/page/'+p+'/mode/1up';
+const pageURL=(s,p)=>s.source_url;
 const imageURL=(s,p)=>'https://archive.org/download/'+s.item+'/page/'+p+'.jpg';
 const hrefFor=(id,p)=>{const q=new URLSearchParams(location.hash.split('?')[1]||'');q.set('source','PV-acta-skg-1901-02-04-085-e621fb5d3b93e559');q.set('mode','source');q.set('line',p);return '#pesma/'+id+'?'+q.toString()};
 const textSource=()=>new URL('texts/PV-acta-skg-1901-02-04-085-e621fb5d3b93e559.txt',script.src);
